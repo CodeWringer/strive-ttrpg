@@ -1724,6 +1724,19 @@ Only targets within and up to the given *distance* can be moved and only within 
 ### Telepathy (Arc/Wit)
 The ability to communicate wordlessly, to alter emotions and even issue compelling commands against another's will. 
 
+**Spell-Backfire**
+
+You are dazed and struck with confusion. Roll `1D4`: On `1`: Become [Berserk](./strive-core.md#berserk), `2`: [Jealous](./strive-core.md#jealous), `3`: [Terrified](./strive-core.md#terrified), `4`: [Stunned](./strive-core.md#stunned)
+
+**Spell Catalogue**
+
+A non-exhaustive catalogue of pre-defined Spells. Feel free to [invent more](#spell-construction)! 
+
+| Level | Name                   | Phenomenon        | Action /<br> Reaction | Geometry        | Targets    | Range          | Ob                        | AP   |
+| ----- | ---------------------- | ----------------- | --------------------- | --------------- | ---------- | -------------- | ------------------------- | ---- |
+| 0 / 1 | Wordless Communication | Connect: Establish a psychic connection, allowing wordless communication. | Action | Touch / Point | `1` / `SI` | `1` / `SI * 2` | `Opposed - SI` / `Opposed` | `2` |
+| 0 / 1 | Read Thoughts          | Intrude: Forcibly enter the mind of another, unbeknownst to them and read their immediate thoughts. | Action | Touch / Point | `1` / `SI` | `1` / `SI * 2` | `Opposed - SI` / `Opposed` | `2` |
+
 | Level | Name                   | AP | Distance       | Ob                             | Effect(s)                      | Backfire Effect(s) |
 | ----- | ---------------------- | -- | -------------- | ------------------------------ | ------------------------------ | ------------------ |
 | 0     | Wordless Communication | 2  | `SI * 4`       | `SI`                           | **Concentration**: Communicate wordlessly with `SI` MST. Language barriers do not apply to this form of communication. |  |
@@ -1737,6 +1750,13 @@ The ability to communicate wordlessly, to alter emotions and even issue compelli
 | Level | Name                 | Time Increment | Ob          | Ritualists | Effect(s)                      | Side-Effect(s)     | Backfire Effect(s) |
 | ----- | -------------------- | -------------- | ----------- | ---------- | ------------------------------ | ------------------ | ------------------ |
 | 5     | Confer Knowledge     | 1 Hour         | `6 - SI`    | 1 - 1      | Permanently confer `+1` Level of a Known Skill to a ST, but only up to your Level, minus two, in the Skill. Also, this costs **you** `-10` XP. Your Level in the Skill is unaffected. This can only be done once a day, to let the mind of the ST process its unnaturally gained knowledge. | You temporarily lose a Level in the Skill, for `1` day. | You permanently lose a Level in the Skill! |
+
+**Phenomena**
+
+| Level | Name                 | AP | Action /<br> Reaction | Effect(s)                      |
+| ----- | -------------------- | -- | --------------------- | ------------------------------ |
+| 0     | Connect              | 2  | Action                | Establish a psychic connection, allowing wordless communication, thought-reading and emotional exchange, both ways. |
+| 0     | Intrude              | 2  | Action                | Forcibly enter the mind of another, unbeknownst to them. Alter their state of mind and emotion, or implant a silent command. Can increase or reduce [Pacified](./strive-core.md#pacified), [Berserk](./strive-core.md#berserk), [Jealous](./strive-core.md#jealous), [Terrified](./strive-core.md#terrified) by `SI` points, or add or remove [Hasted](./strive-core.md#hasted). |
 
 ## List of Illnesses
 This list supplements the list of Injuries of the [Core rules](./strive-core.md#list-of-injuries). 
