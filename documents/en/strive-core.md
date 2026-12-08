@@ -1198,6 +1198,8 @@ The Self-Control Test to maintain Concentration is required **only once** when A
 
 > An Attack that causes a negative Condition, Damage and an Injury does **not** cause three Self-Control Tests. It still only necessitates **one**. 
 
+When a target of a Concentration effect leaves its area or distance of influence, immediately becomes unaffected by the Concentration effect. However, they will re-enter the Concentration effect if they come closer again. 
+
 #### Sustained
 A **Sustained** Skill or Expertise upholds its effect(s) once successfully enacted, for as long as the user desires. Under normal circumstances, a Character may only have **one Sustained** ability active at the same time. 
 
@@ -1802,7 +1804,7 @@ These Weapon Traits modify an [Attack's Profile](#damage--effects) in a particul
 | **Cruel**                 | A Solid Hit or better with this weapon deals an additional `Q * 2` Slashing Damage if the victim has at least one Injury. |
 | **Deflecting**            | This weapon is especially good at turning Attacks aside. When you use this weapon in a Defense Test and succeed, you may [Knock-Back](#forced-movement) the Attacker by `Q` Fields. |
 | **Foolproof**             | The first successful Attack each Round is treated as one Damage grade higher. I.e. Glancing -> Solid; Solid -> Masterful|
-| **Relentless**            | Once per Round, when an Attack with this weapon is successful, you may make one additional free Attack, with Ob `+2`. |
+| **Relentless**            | Once per Round, when an Attack with this weapon is successful, you may make one additional free Attack, with Ob `+1`. |
 | **Executioner**           | Attacks with this weapon deal an additional `Q * 2` Pure Damage to a foe whose HP are less than `20`. |
 | **Masterstroke**          | Once per Round, an Attack with this weapon may ignore conditions that would normally limit the Attack. For example, a cleave attack that normally requires two adjacent targets, may now affect two targets that are far apart. However, foundational limitations, such as the maximum usable range, still apply. |
 
