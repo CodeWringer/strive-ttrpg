@@ -1073,7 +1073,7 @@ For every `2` Levels in this Attribute, past Level `2` (i. e. starting at Level 
 For every Level in Toughness, a Character...
 * ...gains `+10` [maximum HP](#health-points-hp). All PCs have `10` base HP. 
 * ...raises their [maximum Stamina](#stamina) by `+2`. 
-* ...gains around `3` minutes of holding their breath. 
+* ...gains around `3` Turns of holding their breath. 
 * ...gains one additional die with which to try and Shrug Off an [Injury](#injury).
 
 | Level                        | 1   | 2   | 3   | 4   | 5   | 6   | 7   | 8   | 9   | 10  |
@@ -1118,7 +1118,7 @@ It is derived from the sum of their [Agility](#agility-agi) and [Toughness](#tou
 
 > A Character with an Agility of `3` and Toughness of `4`, has a Sprinting Speed of `(3 + 4) / 2 (RU) = 4`. 
 
-This Characteristic can also be used to determine whether a Character can outrun another. For that, both Characters roll via this Derived Attribute. Whoever achieves more Hits, succeeds at outrunning the other Character. 
+This Characteristic can also be used to determine whether a Character can outrun another. For that, both Characters roll `ND6` via this Derived Attribute, where *N* is their current Sprinting Speed. Whoever achieves more Hits, succeeds at outrunning the other Character. At a tie, both Characters either keep pace, or the Defender wins, as normal. 
 
 #### Stability (Stabil)
 <img src="../../img/stability.svg" style="width: 3rem; height: 3rem;">
@@ -2259,9 +2259,11 @@ Under normal circumstances, a Character (an average human) can move up to `4` Fi
 
 On **Difficult Terrain**, the distance moved per AP is half that, at `2` Fields. Difficult Terrain is any space that slows movement, but does not prevent it outright. Examples would be waist-high water, a surface of glue or a slowing force field. Allies also count as Difficult Terrain, while foes normally block movement. 
 
-It is also possible to **Sprint**, increasing the distance one can move per AP spent, at the cost of `-1` point of [Stamina](#stamina--strain) for every AP spent Sprinting. The movement distance is increased by a Character's [Sprinting Speed](#sprinting-speed-sprint), per AP. 
+It is also possible to **Sprint**, increasing the distance one can move per AP spent, by the [Sprinting Speed](#sprinting-speed-sprint), at the cost of `1` point of [Stamina](#stamina--strain), in addition to the AP spent to move. Sprints don't have to be contiguous.
 
-> A Character with a Sprinting Speed of `3` can increase their total movement distance to `7` Fields, at the cost of `-1` AP and `-1` point of Stamina. 
+> A Character with a Sprinting Speed of `3` can increase their total movement distance to `7 = 4 (always) + 3 (from Sprinting Speed)` Fields, at the cost of `1` AP and `1` point of Stamina, per AP spent sprinting. 
+>
+> If they choose to sprint once, then move normally, and then sprint again, they can move up to `18` Fields in total, at the cost of `3` AP and `2` Stamina, in total. 
 
 ### Forced Movement
 There are abilities and circumstances that can force a Character to be moved against their will. When this happens, the Character in question does not spend any [AP](#action-points-ap) on the movement, as they didn't initiate it. Even so, Forced Movement may cause [Opportunity Attacks](#opportunity-attacks)!
@@ -2271,9 +2273,9 @@ Under normal circumstances, the Forced Movement distance is reduced by an amount
 **Knock-Back** forces a Character away from you. Inversely, a **Pull** forces them closer to you. 
 
 #### Forced Collision
-If a Forced Movement intersects an obstacle, then the victim suffers `N * 3` points of Bludgeoning Damage, where *N* is the remaining Fields of movement at the time of collision. 
+If a Forced Movement intersects an obstacle, then the victim suffers `N * 3` points of Pure Damage, where *N* is the remaining Fields of movement at the time of collision. 
 
-> A Character is thrown with enough force to move them `5` Fields and they slam into a barrel after flying a distance of `2` Fields. At this point, the remaining distance of `3` Fields causes them to suffer `3 * 3 = 9` points of Bludgeoning Damage, as they slam into the barrel, which is knocked aside as they keep flying!
+> A Character is thrown with enough force to move them `5` Fields and they slam into a barrel after flying a distance of `2` Fields. At this point, the remaining distance of `3` Fields causes them to suffer `3 * 3 = 9` points of Pure Damage, as they slam into the barrel, which is knocked aside as they keep flying!
 
 If a Character slams into another when force moved, they both suffer half of the Damage (RU). 
 
@@ -2286,12 +2288,12 @@ An obstacle does not necessarily have to stop the unfortunate soul being thrown.
 
 "A Field of [...]" means there is a significant obstacle, whose dominant material is one of the listed types. Examples would be a wall, a large barrel, a column, a car, etc.. 
 
-At the time of collision, the Character **always** suffers the usual [Forced Collision](#forced-collision) Damage of `N * 3` points of Bludgeoning Damage, where *N* is the **remaining Fields of movement** at the time of collision. However, they will **not stop moving**!
+At the time of collision, the Character **always** suffers the usual [Forced Collision](#forced-collision) Damage of `N * 3` points of Pure Damage, where *N* is the **remaining Fields of movement** at the time of collision. However, they will **not stop moving**!
 
 ### Gravity Hurts
-When a Character falls more than `3` Fields and impacts with the ground, then they suffer `(N * 5) - Acrobatics` points of Bludgeoning Damage, where *N* is the number of `5` Field increments that they fell and `Acrobatics` is the Character's current Level in [Acrobatics](#acrobatics-agistr).
+When a Character falls more than `3` Fields and impacts with the ground, then they suffer `(N * 2) - Acrobatics` points of Pure Damage, where *N* is the number of Fields that they fell, counted from the `4th` Field. The Damage is reduced by the Character's current Level in [Acrobatics](#acrobatics-agistr).
 
-> A Character falls off a suspension bridge, down a shallow ravine. They fall a distance of `11` Fields. Upon impacting the ground, they fell `3` increments of `5` Fields and thus will suffer `3 * 5 = 15` points of Bludgeoning Damage. Their Level in Acrobatics is `3`, which reduces the Damage they finally suffer to `12`. 
+> A Character with Acrobatics `3` falls off a suspension bridge, down a shallow ravine. They fall a distance of `11` Fields. Upon impacting the ground, they will suffer `((11 - 3) * 2) - 3 (from Acrobatics) = 13` points of Pure Damage. 
 
 ### Flee Combat
 When [Combat](#combat) is a decidedly bad idea, one can try to flee from it. A fleeing Character can no longer perform any *hostile actions*. That means, they can no longer Attack or hinder any other Characters until the end of [Combat](#combat). 
