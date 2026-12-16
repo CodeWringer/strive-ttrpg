@@ -194,6 +194,7 @@ There is a [compendium document](./strive-fantasy-game-masters-resource.md) rese
       - [Faceless Hunter](#faceless-hunter)
       - [Lesser Wendigo](#lesser-wendigo)
       - [Possessed Zombie](#possessed-zombie)
+      - [Ravenling](#ravenling)
       - [Spineling](#spineling)
       - [Taskmaster](#taskmaster)
     - [Greater Demons](#greater-demons)
@@ -202,6 +203,7 @@ There is a [compendium document](./strive-fantasy-game-masters-resource.md) rese
         - [Second Stage](#second-stage)
           - [Unstoppable Hatred](#unstoppable-hatred)
       - [Greater Wendigo](#greater-wendigo)
+          - [Growing Darkness](#growing-darkness)
       - [Greater Demon of Engorgement](#greater-demon-of-engorgement)
       - [Doom Bringer](#doom-bringer)
       - [Hollow Gazer](#hollow-gazer)
@@ -296,10 +298,14 @@ This is the only Attribute that can have a Level of `0`, meaning playing a mage 
 Used to determine the [Arcane Overheat](#arcane-overheat--slag) thresholds.
 
 ## Corruption
-A [Health Condition](./strive-core.md#condition) that, when it reaches `5`, causes the victim to mutate into a [Corruption monster](#corruptions)!
+A [Health Condition](./strive-core.md#condition) that, when it reaches `10`, causes the victim to mutate into a [Corruption monster](#corruptions)!
 
 * Graded
-* Shrug Off: `-1` point with a [Medicine](./strive-core.md#medicine-agiwit) [Test](#tests) with Ob `2`. 
+  * `Corruption >= 2`: `-1D` to **all** Tests.
+  * `Corruption >= 5`: Suffer `3` Pure Damage every Tick. 
+  * `Corruption >= 7`: Once a Round, suffer `1` random [Mutation](./strive-core.md#list-of-mutations). 
+* Shrug Off: `-1` point with a [Medicine](./strive-core.md#medicine-agiwit), [Surgery](./strive-core.md#surgery-agiwit), [Restoration](#restoration-arcawar) or [Artificing](#artificing-arcwit) [Test](#tests) with Ob `2`. 
+* Automatic Shrug-Off: `-1` point at the end of the Turn. 
 
 # Magic
 For this supplement, magic is assumed to be a mostly invisible supernatural force that runs all throughout, like a magnetosphere. Perhaps it could be called the *Arcanosphere*. How magic manifests itself, is up to the world the GM is running. Is there a verbal component? Must the mage trace arcane symbols into the air or onto some surface? Are the magical currents visible and glow eerily? This supplement makes no assumptions in this regard. 
@@ -2035,7 +2041,7 @@ A massive, bipedal abomination. Its thin limbs are too long for its proportions,
   * `= 2` Hits: `10` Slashing; `+1` [Bleeding](./strive-core.md#bleeding)
   * `≥ 3` Hits: `13` Slashing; `+1` [Bleeding](./strive-core.md#bleeding)
 * **Spew Taint (Arc/Arc)**:
-  * Spew the Taint at a victim, up to `5` Fields away, causing `+1` [Corruption](#corruption) in the victim.
+  * Spew the Taint at a victim, up to `5` Fields away, causing `+2` [Corruption](#corruption) in the victim.
   * Level: `4`, AP: `2`, Ob: Opposed, Ranged, ST, Innate
 * **Tentacles (Agi/Str)**:
   * **Crushing Squeeze**:
@@ -2134,9 +2140,9 @@ A massive, monstrous mass of bare flesh and bone. Its skin is like fish's mail, 
 * **Corrupt Reality (Arc/Arc)**:
   * A shockwave sends tremors through reality. All in a `20` Field diameter around are affected. Chunks of earth begin to float and warp. The battlefield changes its visage, bending around the Time-Eater. 
   * Level: `5`, AP: `4`, Ob: `2`, Ranged, AoE, Innate
-  * `≤ 1` Hit: `6` Pure; `+1` [Corruption](#corruption); Knock-Back `3` Fields
-  * `= 2` Hits: `8` Pure; `+1` [Corruption](#corruption); Knock-Back `4` Fields
-  * `≥ 3` Hits: `10` Pure; `+1` [Corruption](#corruption); Knock-Back `5` Fields
+  * `≤ 1` Hit: `6` Pure; `+2` [Corruption](#corruption); Knock-Back `3` Fields
+  * `= 2` Hits: `8` Pure; `+2` [Corruption](#corruption); Knock-Back `4` Fields
+  * `≥ 3` Hits: `10` Pure; `+3` [Corruption](#corruption); Knock-Back `5` Fields
 
 **Legendary Actions**:
 * **Bend Light**:
@@ -2263,7 +2269,7 @@ This minor Demon towers above and punishes foes with reckless abandon. One of it
   * `≥ 3` Hits: `7` Burning
 
 #### Faceless Hunter
-This minor Demon looks like a pale, muscular man, but its head is elongated and lacks any facial features, save a teeth-lined maw and reptilian nostrils. Each hand holds a rusty sickle and trophies taken from its victims adorn its body. When it moves, it does so like a beast, rather than a man. 
+This minor Demon looks similar to a pale, muscular man, but its head is elongated, lacks any facial features, save a teeth-lined maw and reptilian nostrils. The upper head is covered by a blood-stained wicker mask. Each hand holds a rusty sickle and trophies taken from its victims adorn its body. When it moves, it does so more like a beast, than man. 
 
 * Power: Regular, CR: `12`
 * Summoning Ob: `3`, Requirements: `8` Bulk worth of [Abyssalite](#abyssalite)
@@ -2333,10 +2339,10 @@ This minor Demon appears like a half-rotted and calcified, large, bipedal Deer. 
 **Skills**:
 * **Claw Strike (Agi/Str)**:
   * Strike at two adjacent MST with your claws.
-  * Level: `4`, AP: `3`, Ob: `Opposed`, Melee, MST, Innate
+  * Level: `4`, AP: `2`, Ob: `Opposed`, Melee, MST, Innate
   * `≤ 1` Hit: `4` Slashing
-  * `= 2` Hits: `4` Slashing
-  * `≥ 3` Hits: `5` Slashing
+  * `= 2` Hits: `6` Slashing
+  * `≥ 3` Hits: `9` Slashing
 * **Shadow-Jump (Arc/Arc)**:
   * Diffuse into a burst of darkness, and re-appear in anoter location, up to `10` Fields away.
   * AP: `1`, Innate
@@ -2344,8 +2350,8 @@ This minor Demon appears like a half-rotted and calcified, large, bipedal Deer. 
   * Breathe darkness in a `3` Field AoE cone. 
   * Level: `4`, AP: `3`, Ob: `2`, AoE, Innate
   * `≤ 1` Hit: `1` Pure
-  * `= 2` Hits: `3` Pure; All victims whose Self-Control is `≤ 1` become Terrified of you! 
-  * `≥ 3` Hits: `5` Pure; All victims whose Self-Control is `≤ 3` become Terrified of you! 
+  * `= 2` Hits: `3` Pure
+  * `≥ 3` Hits: `5` Pure
 
 #### Possessed Zombie
 This minor Demon has been forced into the body of a Zombie. It has deformed, as if multiple bodies were merged into one, with multiple heads growing out of each other and the torso, and multiple pairs of arms sticking out, grasping at nothing. 
@@ -2399,6 +2405,44 @@ This minor Demon has been forced into the body of a Zombie. It has deformed, as 
   * Defy death once more, losing all Injuries and regaining all HP. Can only happen once. 
 * **Demon Freedom**:
   * A [Spineling](#spineling) bursts forth, in a spectacular explosion of blood, acid and gore, dealing `6` Acid Damage to all in a `5` Field diameter AoE around. The Possessed Zombie dies in the process. This can only happen once and only when below half HP. 
+
+#### Ravenling
+This minor Demon resembles a raven, but is deformed - it lacks legs, its beak is much too large and it has dozens of black eyes randomly dotting its skull. Its spotty plumage is wild and ungroomed. 
+
+* Power: Feeble, CR: `3`
+* Summoning Ob: `1`, Requirements: `3` Bulk worth of [Abyssalite](#abyssalite)
+* Roles: Disruptor, Guardian
+  * It is slow and will mostly stay close to an ally it can guard.
+  * Will use CAW whenever possible to interrupt Attacks on an adjacent ally. 
+* Behavior: 
+  * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and inconsolable. 
+
+| Agi   | Awar  | Str   | Tough | Wit   | Arc   |
+| ----- | ----- | ----- | ----- | ----- | ----- |
+| 2     | 4     | 2     | 1     | 2     | 5     |
+
+| BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
+| ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
+| 8      | 1      | 0      | 10  | 2          | 1D     |                   |
+
+**Traits**:
+* [Shambler](./strive-core.md#shambler-2-points--2-cr)
+
+**Assets**: None
+
+**Skills**:
+* **Peck (Agi/Awar)**:
+  * Peck at a ST. 
+  * AP: `2`, Ob: `Opposed`, Melee, ST, Innate
+  * `≤ 1` Hit: `4` Piercing
+  * `= 2` Hits: `5` Piercing
+  * `≥ 3` Hits: `7` Piercing
+* **CAW (Agi/Awar)**:
+  * **Reaction**: Upon an adjacent ally being Attacked, throw yourself at the Attacker, and interrupt their Action, which never comes to pass. Cannot be used against [Counter-Attacks](./strive-core.md#counter-attack). 
+  * AP: `2`, Ob: `1`, Melee, ST, Innate
+  * `≤ 1` Hit: `2` Piercing; Knock-back `1` Field
+  * `= 2` Hits: `4` Piercing; Knock-back `2` Fields
+  * `≥ 3` Hits: `7` Piercing; Knock-back `3` Fields
 
 #### Spineling
 This minor Demon is a canid-esque quadruped covered in countless bony spines, like a porcupine. It lacks fur, its skin is pallid and sunken, stretched taut across its bones. 
@@ -2476,6 +2520,7 @@ This minor Demon appears to be some sort of stone-golem. Molten lava drips from 
   * `≥ 3` Hits: `6` Bludgeoning
 
 ### Greater Demons
+Greater Demons are serious threats that will take an enormous effort to take down. They have multiple Legendary Actions, unfair abilities and are extremely resilient. They are designed to be end-game boss monsters. 
 
 #### Greater Demon Of Hatred
 This major Demon is a horned hulking mass of bulging muscle and covered in eternal flame. It is bipedal, with large claws and obsidian, scaly skin.
@@ -2501,7 +2546,7 @@ Flames dance across the Demon's obsidian skin and it roars with ferocity - yet a
 
 | BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
 | ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
-| 8      | 5      | 6      | 100 | 20         | 2D     | Burning Immune <br> -5 Freezing <br> 8 Slashing <br> 6 Piercing <br> 6 Bludgeoning <br> 6 Acid |
+| 8      | 5      | 6      | 100 | 20         |        | Burning Immune <br> -5 Freezing <br> 8 Slashing <br> 6 Piercing <br> 6 Bludgeoning <br> 6 Acid |
 
 **Traits**: [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr); [Leaper](./strive-core.md#leaper--3-points-2-cr); [Danger Blood (Burning)](./strive-core.md#danger-blood--1-point-1-cr); [Hyperactive + Multi-Initiative](./strive-core.md#hyperactive--7-points-4-cr)
 
@@ -2525,28 +2570,26 @@ Flames dance across the Demon's obsidian skin and it roars with ferocity - yet a
   * `= 2` Hits: `10` Piercing + `5` Burning
   * `≥ 3` Hits: `12` Piercing + `6` Burning
 * **Eruption (Tough/Arc)**:
-  * Flames erupt from your body, pushing back all in a `10` Field diameter around you and leaving a flame field in a `10` Field diameter around, that last `3` Rounds. The flame field deals `6` Burning Damage per Tick. 
+  * **Reaction**: Once per Round, upon being Attacked, flames erupt from your body, pushing back all in a `10` Field diameter around you and leaving a flame field in a `10` Field diameter around, that lasts `3` Rounds. The flame field deals `6` Burning Damage per Tick. 
   * Level: `6`, AP: `2`, Ob: `3`, AoE, Innate
-  * `≤ 1` Hit: Knock-Back `4` Fields; `4` Burning Damage
-  * `= 2` Hits: Knock-Back `6` Fields; `6` Burning Damage
+  * `≤ 1` Hit: Knock-Back `3` Fields; `4` Burning Damage
+  * `= 2` Hits: Knock-Back `5` Fields; `6` Burning Damage
   * `≥ 3` Hits: Knock-Back `8` Fields; `9` Burning Damage
 
 **Legendary Actions**:
 * **Ignore Damage**:
-  * Ignore an [Instance of Damage](./strive-core.md#damage--effects), up to `2` times per Round. 
+  * Once a Round, ignore an [Instance of Damage](./strive-core.md#damage--effects). 
 * **Shrug It All Off**:
-  * If you have a combined total of at least `8` points of Health Conditions, remove all of them, once a day. 
-* **Action Surge**:
-  * Gain `5` AP, once a day. 
+  * Once per Combat, if you have a combined total of at least `6` points of Health Conditions, remove all of them. 
 * **Building Hatred**:
   * Whenever a PC successfully Attacks you, regain `2` AP. 
 
 ##### Second Stage
-The Demon's form vanishes in a sea of fire, which rages and roars with unbridled aggression, as if reaching for foes. At the start of every Round, it loses `5` HP.
+The Demon's form vanishes in a sea of fire, which rages and roars with unbridled aggression, furiously reaching for foes. 
 
 | BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
 | ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
-| 8      | 5      | 6      | 100 | 20         | 2D     | Burning Immune <br> 8 Slashing <br> 6 Piercing <br> 6 Bludgeoning <br> 6 Acid |
+| 8      | 5      | 6      | 100 | 20         |        | Burning Immune <br> 8 Slashing <br> 6 Piercing <br> 6 Bludgeoning <br> 6 Acid |
 
 **Traits**: 
 * [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr)
@@ -2555,45 +2598,40 @@ The Demon's form vanishes in a sea of fire, which rages and roars with unbridled
 
 **Skills**:
 * **Breath Of Hate (Tough/Arc)**:
-  * Breathe flame in a `8` Field AoE cone. 
+  * Breathe flame in a `3` Field AoE cone. 
   * Level: `8`, AP: `4`, Ob: `2`, AoE, Innate
   * `≤ 1` Hit: `6` Burning; Knock-Back `2` Fields
   * `= 2` Hits: `8` Burning; Knock-Back `3` Fields
   * `≥ 3` Hits: `10` Burning; Knock-Back `4` Fields
+  * `Rage >= 3`: Increase the AoE to a `8` Field AoE cone. 
 * **Claw Strike (Agi/Str)**:
   * Strike with red-hot claws at everything in a `3` Field AoE cone.
   * Level: `8`, AP: `2`, Ob: `2`, Melee, AoE, Innate
   * `≤ 1` Hit: `10` Slashing + `6` Burning; Knock-Back `3` Fields
   * `= 2` Hits: `12` Slashing + `6` Burning; Knock-Back `4` Fields
   * `≥ 3` Hits: `14` Slashing + `6` Burning; Knock-Back `5` Fields
-* **Seek Revenge (Str/Arc)**:
-  * **Reaction**: Upon suffering Damage, leap to the ST foe who dealt it, and slam into them with both massive fists.
-  * Level: `4`, AP: `1`, Ob: `Opposed`, Melee, ST, Innate
-  * `≤ 1` Hit: `8` Bludgeoning + `6` Burning
-  * `= 2` Hits: `10` Bludgeoning + `8` Burning
-  * `≥ 3` Hits: `12` Bludgeoning + `10` Burning
+  * `Rage >= 3`: May now immediately and freely lunge toward one target after the Attack, up to `5` Fields far, provoking **no** Opportunity Attacks. 
 * **Flaming Whip (Tough/Arc)**:
   * Whip solid flame at a ST, up to `10` Fields away, and draw them closer.
   * Level: `6`, AP: `1`, Ob: `Opposed`, Ranged, ST, Innate
   * `≤ 1` Hit: Pull `6`; `4` Burning Damage
   * `= 2` Hits: Pull `7`; `6` Burning Damage
   * `≥ 3` Hits: Pull `8`; `9` Burning Damage
+  * `Rage >= 3`: The target is now also knocked [Prone](./strive-core.md#prone). 
 
 **Legendary Actions**:
-* **Ignore Damage**:
-  * Ignore an [Instance of Damage](./strive-core.md#damage--effects), up to `2` times per Round. 
 * **Shrug It All Off**:
-  * If you have a combined total of at least `8` points of Health Conditions, remove all of them, once every other Round. 
+  * Once per Combat, if you have a combined total of at least `6` points of Health Conditions, remove all of them. 
 * **Stop Heroism**:
-  * Prevent or end a Heroic Act's effects, once every other Round. 
+  * Once per Combat, prevent or end a Heroic Act's effects. 
 
 ###### Unstoppable Hatred
-Nothing will stop the Demon's fire, and it *will* have ***revenge***. Every time it is Attacked, it builds up `+1` **Rage**. 
-* At `3` Rage, it may move freely, up to `4` Fields far, every time it is Attacked, without provoking Opportunity Attacks. 
-* At `5` Rage, it heals up to `30` HP and suffers `-1` of every negative Health Condition, every time one is suffered. 
-* At `7` Rage, it may now launch a free Counter-Attack every time it is successfully Attacked.
-* At `9` Rage, it may now launch a free Counter-Attack every time it is Attacked, regardless of the success of the Attack.
-* At `12` Rage, it may now move up to `8` Fields far, and launch a free Counter-Attack every time it is Attacked, regardless of the success of the Attack.
+At the start of every Round, lose `5` HP and build up `+1` Rage. Every time you are Attacked, build up `+1` **Rage**. 
+* `Rage >= 4`: Heal up to `30` HP and shrug off `1` point of every negative Health Condition. 
+* `Rage >= 6`: You may now launch a free Counter-Attack every time you are Attacked.
+* `Rage >= 10`: Once per Round, at the cost of `4` AP, you may now summon a [Lesser Demon of Hatred](#lesser-demon-of-hatred) to your side. 
+
+Nothing will stop the Demon's fire, and it *will* have ***revenge***. 
 
 #### Greater Wendigo
 This major Demon looks like a massive half-rotted and calcified, hunched bipedal Deer. Multiple pairs of red eyes and vicious claws twitch hungrily, as bony wings contrast the eerily majestic antlers.
@@ -2612,42 +2650,50 @@ This major Demon looks like a massive half-rotted and calcified, hunched bipedal
 
 | BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
 | ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
-| 10     | 6      | 3      | 80  | 16         | 1      |                   |
+| 10     | 6      | 3      | 80  | 16         | 3D     |                   |
 
 **Traits**: 
 * [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr)
 * [Glider](./strive-core.md#glider--1-points-1-cr)
 * [Leaper](./strive-core.md#leaper--3-points-2-cr)
-* [Danger Blood (1D6 Burning)](./strive-core.md#danger-blood--1-point-1-cr)
 * [Forceful](./strive-core.md#forceful--2-points-1-cr)
 * [Hyperactive + Multi-Initiative](./strive-core.md#hyperactive--7-points-4-cr)
+* [Growing Darkness](#growing-darkness)
 
 **Assets**: None
 
 **Skills**:
 * **Claw Strike (Agi/Str)**:
   * Strike at everything in a `3` Field AoE cone.
-  * Level: `5`, AP: `3`, Ob: `2`, Melee, AoE, Innate
+  * Level: `5`, AP: `2`, Ob: `2`, Melee, AoE, Innate
   * `≤ 1` Hit: `4` Slashing
-  * `= 2` Hits: `5` Slashing
-  * `≥ 3` Hits: `6` Slashing
+  * `= 2` Hits: `8` Slashing
+  * `≥ 3` Hits: `12` Slashing
 * **Breath Of Death (Tough/Tough)**:
   * Breathe darkness in a `5` Field AoE cone. 
-  * Level: `5`, AP: `4`, Ob: `2`, AoE, Innate
+  * Level: `5`, AP: `3`, Ob: `2`, AoE, Innate
   * `≤ 1` Hit: `3` Pure
   * `= 2` Hits: `4` Pure; All victims whose Self-Control is `≤ 2` become Terrified of you! 
-  * `≥ 3` Hits: `6` Pure; All victims whose Self-Control is `≤ 3` become Terrified of you! 
+  * `≥ 3` Hits: `8` Pure; All victims whose Self-Control is `≤ 3` become Terrified of you! 
 * **Draw Life (Arc/Arc)**:
-  * With a terrible inverted howl, Pull all in a `10` Field diameter AoE around you towards you by `5` Fields. You cannot suffer impact Damage from this. 
-  * Level: `5`, AP: `4`, Ob: `2`, AoE, Innate
+  * With a terrible inverted howl, Pull all others, in a `10` Field diameter AoE around you, towards you by `5` Fields, who suffer `2` Pure Damage. You cannot suffer impact Damage from this. 
+  * Level: `5`, AP: `2`, Ob: `2`, AoE, Innate
 
 **Legendary Actions**:
 * **Shadow-Jump**:
-  * Diffuse into a burst of darkness, and re-appear in anoter location, up to `15` Fields away. Can be used to avoid Damage, up to `2` times per Round.
+  * Once a Round, diffuse into a burst of darkness, and re-appear in anoter location, up to `15` Fields away. Can be used to avoid Damage.
 * **Create Thorns**:
-  * Once a Round, cover a `5` diameter AoE area in thorns that count as difficult terrain and cause `3` Piercing Damage to all who move over it, once for each Field of movement. The Greater Wendigo is exempt from these penalties. The thorn fields last `3` Rounds. 
-* **Ignore Damage**:
-  * Ignore an [Instance of Damage](./strive-core.md#damage--effects), up to `2` times per Round. 
+  * Once a Round, at the cost of `1` AP, cover a `5` diameter AoE area in thorns that count as difficult terrain and cause `3` Piercing Damage to all who move over it, once for each Field of movement. The Greater Wendigo is exempt from these penalties. The thorn fields last `3` Rounds. 
+
+###### Growing Darkness
+At the start of every Round, build up `+1` Darkness and place Unnatural Darkness in a `3` Field AoE diameter in a spot of your choosing, up to `10` Fields far away. The Unnatural Darkness lasts until the end of Combat, or your death. 
+* `Darkness >= 2`: When you stand in Unnatural Darkness, you now have `4D` Defense.
+* `Darkness >= 4`: Foes who stand in Unnatural Darkness, suffer `3` Pure Damage every Tick. 
+* `Darkness >= 6`: When you stand in Unnatural Darkness, gain `+1` Edge at the start of every Round.
+* `Darkness >= 8`: Once per Combat, summon a [Lesser Wendigo](#lesser-wendigo) to your side, which emerges from a spot of Unnatural Darkness.
+* `Darkness >= 10`: Once per Round, when you stand in Unnatural Darkness, you may now ignore one [Instance of Damage](./strive-core.md#damage--effects).
+
+The Demon grows ever more elusive, as the darkness around it thickens. Linger too long, and the shadows will consume you. 
 
 #### Greater Demon of Engorgement
 This major Demon is a a quadrupedal mass of swollen flesh, with a massive and tooth-lined maw with an insatiable appetite for flesh. 
@@ -2682,9 +2728,9 @@ This major Demon is a a quadrupedal mass of swollen flesh, with a massive and to
 * **Chomp (Agi/Str)**:
   * Chomp down on up to `2` MST with your massive maw. 
   * Level: `5`, AP: `3`, Ob: `2`, AoE, Innate
-  * `≤ 1` Hit: `10` Piercing
-  * `= 2` Hits: `15` Piercing
-  * `≥ 3` Hits: `20` Piercing
+  * `≤ 1` Hit: `6` Piercing
+  * `= 2` Hits: `8` Piercing
+  * `≥ 3` Hits: `12` Piercing
 * **Devour (Str/Tough)**:
   * Devour a ST whole, for `2` Rounds. They suffer `6` Acid Damage at the start of your Turn and are considered [Grappled](./strive-core.md#grappled), and untargetable. They cannot Attack you from within, but can attempt to break free with an opposed Strength Test. 
   * AP: `2`, ST, Melee, Innate
@@ -2695,7 +2741,7 @@ This major Demon is a a quadrupedal mass of swollen flesh, with a massive and to
   * `= 2` Hits: `9` Poison; Knock-Back `4` Fields
   * `≥ 3` Hits: `12` Poison; Knock-Back `5` Fields
 * **Regurgitate (Awar/Tough)**:
-  * Throw up some half-digested remains of some poor sap, up to `10` Fields far, where, in a `2` Field AoE radius, it causes Damage. 
+  * Throw up some half-digested remains of some poor sap, up to `10` Fields far. 
   * Level: `5`, AP: `2`, Ob: `2`, Ranged, AoE, Innate
   * `≤ 1` Hit: `8` Acid
   * `= 2` Hits: `10` Acid
@@ -2703,9 +2749,9 @@ This major Demon is a a quadrupedal mass of swollen flesh, with a massive and to
 
 **Legendary Actions**:
 * **Did I Eat That?**:
-  * Regurgitate `2` [Zombies](#zombie), who join the fight on your side. Can only have up to `4` Zombies on the field through this Ability. Can only be used every other Turn. 
+  * Once per Round, regurgitate `1` [Zombie](#zombie), who joins the fight on your side. Can only have up to `4` Zombies on the field through this Ability. 
 * **Do You Smell That?**:
-  * Interrupt a foe's Action, make them lose `1` AP and force them to run away from you, up to `4` Fields far. Can be used once per Round, at any time. 
+  * **Reaction**: Interrupt a foe's Action, make them lose `1` AP and force them to run away from you, up to `4` Fields far. Can be used once per Round, at any time. 
 
 **Hostility Actions**:
 * [I don't Bleed](./strive-core.md#i-dont-bleed--5-points-6-cr)
@@ -2749,37 +2795,38 @@ This major Demon is a pale biped, without a head and many pairs of arms symmetri
   * `= 2` Hits: Knock-Back `4` Fields
   * `≥ 3` Hits: Knock-Back `5` Fields
 * **Prepare For Hell (Arc/Arc)**:
-  * **Sustained**: Place up to `9` columns of flame, up to `20` Fields far away. Each is `1` Field wide, `6` Fields tall and will deal `8` Burning Damage per Tick.
+  * **Sustained**: Place up to `3` columns of flame, up to `20` Fields far away. Each is `2` Fields in diameter, `6` Fields tall and will deal `8` Burning Damage per Tick.
   * Level: `4`, AP: `3`, Innate
 * **Terrible Reprisal (Arc/Arc)**:
   * Another pair of unfolded hands claps together and remains so. The next time this ability is used, the next pair claps together. Each has a different and ever stronger effect. Once all hands have clapped, they unfold and the cycle repeats. 
-    * 1st pair: The reverberation of the clap resonates within all in a `100` Field radius around. They suffer `+1` Bludgeoning Injury. 
-    * 2nd pair: All in a straight AoE line, up to `20` Fields far, suffer `+1` [Bleeding](./strive-core.md#bleeding). 
-    * 3rd pair: All in a `100` Field radius around suffer `+1` Strain. 
-    * 4th pair: Up to `3` MST become [Berserked](./strive-core.md#berserk), if they fail a Self-Control Ob `2` Test. 
-    * 5th pair: All in a `10` Fields radius, suffer `1D8` Pure Damage. 
-    * 6th pair: All in a `10` Fields radius, suffer `-1` to every Attribute, for `3 Rounds.
-    * 7th pair: Reprieve. All in a `30` Fields radius, regain `+10` HP and regain `3` Stamina.
-    * 8th pair: All in a `100` Field radius around suffer `+2` Strain. 
-    * 9th pair: All in a `20` Field radius around suffer `5` Pure Damage.
-    * 10th pair: Up to `3` MST become [Pacified](./strive-core.md#berserk), if they fail a Self-Control Ob `3` Test. 
-    * 11th pair: All in a `20` Field radius around suffer `10` Pure Damage.
-    * 12th pair: All in a `100` Field radius around suffer `3D10 + 10` Pure Damage.
+    * `1st` pair: The reverberation of the clap resonates within all in a `100` Field radius around. They suffer `+1` Bludgeoning Injury. 
+    * `2nd` pair: All in a straight AoE line, up to `20` Fields far, suffer `+1` [Bleeding](./strive-core.md#bleeding). 
+    * `3rd` pair: All in a `100` Field radius around suffer `+1` Strain. 
+    * `4th` pair: Up to `3` MST become [Berserked](./strive-core.md#berserk), if they fail a Self-Control Ob `2` Test. 
+    * `5th` pair: All in a `10` Fields radius, suffer `1D8` Pure Damage. 
+    * `6th` pair: All in a `10` Fields radius, suffer `-1` to every Attribute, for `3 Rounds.
+    * `7th` pair: Reprieve. All in a `30` Fields radius, regain `+10` HP and regain `3` Stamina.
+    * `8th` pair: All in a `100` Field radius around suffer `+2` Strain. 
+    * `9th` pair: All in a `20` Field radius around suffer `5` Pure Damage.
+    * `10th` pair: Up to `3` MST become [Pacified](./strive-core.md#berserk), if they fail a Self-Control Ob `3` Test. 
+    * `11th` pair: All in a `20` Field radius around suffer `10` Pure Damage.
+    * `12th` pair: All in a `100` Field radius around suffer `3D10 + 10` Pure Damage.
   * Level: `4`, AP: `4`, Innate
 
 **Legendary Actions**:
 * **Stop Time**:
   * Once a Round, at any time, stop time and move freely, up to `10` Fields far while no one else may act. Can be used to avoid Damage and other penalties. 
 * **Silent Clap**:
-  * Once a Round, a noiseless clap reverberates, shaking up the Arcanosphere, causing `1` Corruption in all magical creatures, in a `10` Field AoE radius around. 
+  * Once a Round, a noiseless clap reverberates, shaking up the Arcanosphere, causing `+1` [Corruption](#corruption) in all magical creatures, in a `10` Field AoE radius around. 
 
 #### Hollow Gazer
-This major Demon is but a husk of a creature. Its decrepit form can barely stand upright. Yet its piercing, red gaze is unwavering and merciless. 
+This major Demon is but a husk of a creature. Its decrepit form of a naked, deformed raven can barely stand upright. Yet its burning red gaze is unwavering and merciless. 
 
 * Power: Elite, CR: `15`
 * Summoning Ob: `4`, Requirements: [Murky Malevite Orb](#malevite) or greater
 * Roles: Artillery, Shock-Trooper
-  * This Demon is particularly deadly. It lacks utility, but makes up for that with its evil gaze, which can quickly turn deadly. 
+  * This Demon is particularly deadly. It lacks utility, but makes up for that with its evil gaze, which can threaten foes even behind cover. 
+  * Will summon Ravenlings to defend it, while it is the damage-dealer. 
   * It is immovable, meaning Force-Moving it around won't work. Its foes will have to come up with smarter solutions.
 * Behavior: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and inconsolable. 
@@ -2800,13 +2847,18 @@ This major Demon is but a husk of a creature. Its decrepit form can barely stand
 **Assets**: None
 
 **Skills**:
-* **Evil Gaze (Arc/Arc)**:
-  * **Passive**: All victims it can see, in a `20` Field AoE line from it, begin to bleed incessantly from every orifice, suffering `6` Pure Damage every Turn. Its maddening gaze is oppressive - its victims feel as though their head is being crushed and suffer `+1` [Strain](./strive-core.md#stamina--strain). This effect is constant and enduring.
+* **Deadly Gaze (Arc/Arc)**:
+  * **Passive**: All victims it can see, in a `20` Field AoE line from it, begin to bleed incessantly from every orifice, suffering `6` Pure Damage every Turn. Its gaze pierces **all** - it is impossible to take cover from. 
   * Ranged, AoE, Innate
+* **Oppressive Gaze (Arc/Arc)**:
+  * Its maddening gaze is oppressive - its victims feel as though their head is being crushed and suffer `+1` [Strain](./strive-core.md#stamina--strain). This effect is constant and enduring.
+  * AP: `2`, Ranged, AoE, Innate
 
 **Legendary Actions**:
-* **Pierce All**:
-  * Once every `3` Rounds, your gaze may pierce *any* obstacle. Breaking line of sight won't protect from the gaze anymore. 
+* **Ignore Damage**:
+  * Once a Round, ignore an [Instance of Damage](./strive-core.md#damage--effects). 
+* **Summon Ravenling**:
+  * Once a Round, summon a [Ravenling](#ravenling) to fight for you. You can have at most `3` Ravenlings at the same time through use of this Ability. 
 
 #### Preacher
 This major Demon appears as little more than a horned skull attached by chains to a torso of stone. Dark wings and brightly glowing arcane symbols flank the torso, almost giving it a divine appearance. It seems harmless, but this is part of its devious scheme. 
