@@ -2446,27 +2446,27 @@ What speed exactly that is, depends heavily on circumstance. As always, the GM's
 > In a medieval fantasy setting, even just someone in a full sprint may be fast enough to throw off an archer's aim. Someone on horse back, riding at speed may be very hard to hit with an arrow or a melee weapon. 
 
 ## Momentum
-**Momentum** is a resource that benefits PCs. It ranges from `-30` to `+30` and usually starts at `0`. As the PCs make progress in a fight, they gain Momentum and as they suffer setbacks, they lose it. It is a resource that represents the PCs superiority - or the inverse - and is expected to be constantly in flux, like in a tug-of-war. 
+**Momentum** is a resource that benefits PCs. It ranges from `-20` to `+20` and usually starts at `0`. As the PCs make progress in a fight, they gain Momentum and as they suffer setbacks, they lose it. It is a resource that represents the PCs superiority - or the inverse - and is expected to be constantly in flux, like in a tug-of-war. 
 
 The Momentum mechanics can make PCs feel very heroic! They allow them to finish a fight or turn the wheel of fate around, with decisive action and careful planning. If you desire a less heroic game, you may consider not using the Momentum rules, or perhaps reducing the availability of Momentum Actions. 
 
-When Momentum reaches `+30`, **Heroic Acts** become available. Inversely, when Momentum reaches `-25`, **Desperate Measures** become available. They may be enacted at **any time during a PC's Turn** or at the **end of a foe's Turn**. 
+When Momentum reaches `+20`, **Heroic Acts** become available. Inversely, when Momentum reaches `-15`, **Desperate Measures** become available. They may be enacted at **any time during a PC's Turn** or at the **end of a foe's Turn**. 
 
 The pairing of a Heroic Act and its counter-part, a Desperate Measure, is called a [Momentum Action](#momentum-actions). 
 
 When you gain or lose Momentum, only the most significant change counts! Note that it is **impossible** to gain Momentum through Heroic Acts! With Desperate Measures, it *is* possible to gain Momentum, but only once, each use. 
 
-> When successfully slaying a non-feeble foe, the PCs earn `+15` Momentum - and ***not*** `1 + 3 + 15`!
+> When successfully slaying a non-feeble foe, the PCs earn `+10` Momentum - and ***not*** `2 + 3 + 10`!
 
 > While under the effects of Pre-Emptive Strikes, a PC strikes down a foe with their first Attack that Round. They don't get to earn any Momentum from this success, because they got it while under the influence of a Heroic Act. 
 
 | Gaining Momentum <img src="../../img/momentum-shift_heroism.svg" width="48px" height="48px"></img> | Losing Momentum <img src="../../img/momentum-shift_desperation.svg" width="48px" height="48px"></img> |
-| -------------------------------------- | ----------------------------------------------------------- |
-| Successfully harming a foe: `+1`       | PC or ally being successfully harmed: `-2`                  |
-| Helping another PC or ally: `+3`       | A foe helping *their* ally: `-3`                            |
-| Causing an Injury in a foe: `+3`       | PC or ally suffering an Injury: `-5`                        |
-| Slaying a feeble foe: `+5`             | Ally struck down or PC brought to Death's Door: `-15`       |
-| Slaying a non-feeble foe: `+10`        | PC struck down `-40`                                        |
+| -------------------------------------------- | ----------------------------------------------------------- |
+| Successfully Attacking/hindering a foe: `+2` | PC or ally being successfully Attacked/hindered: `-2`       |
+| Helping another PC or ally: `+3`             | A foe helping *their* ally: `-3`                            |
+| Causing an Injury in a foe: `+3`             | PC or ally suffering an Injury: `-3`                        |
+| Slaying a feeble foe: `+5`                   | Ally struck down or PC brought to Death's Door: `-15`       |
+| Slaying a non-feeble foe: `+10`              | PC struck down `-40`                                        |
 
 In the table above, "harm" means inflicting Damage, negative Conditions or in any way effectively causing problems for your opponent. 
 
