@@ -1,6 +1,6 @@
 <div style="text-align: center; font-size: 6rem; line-height: 4rem; margin-top: 2.5rem;">STRIVE</div>
 <div style="text-align: center; font-size: 4rem">Fantasy Module</div>
-<div style="text-align: center; font-size: 1rem">Version 11 (Playtest)</div>
+<div style="text-align: center; font-size: 1rem">Version 12 (Playtest)</div>
 
 # Introduction
 This is the Module containing the rules enabling play in a medieval fantasy game world, which includes supernatural monsters and magic. Only the differences and additions to the core rules are included in this document. 
