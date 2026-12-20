@@ -43,8 +43,8 @@ There is a [compendium document](./strive-fantasy-game-masters-resource.md) rese
     - [Ambersteel](#ambersteel)
     - [Arcane Engine](#arcane-engine)
     - [Cerebillium](#cerebillium)
-    - [Sockets In Assets](#sockets-in-assets)
     - [Crystal Magic](#crystal-magic)
+      - [Sockets](#sockets)
     - [Runes](#runes)
       - [Using Runes](#using-runes)
       - [Creating Runes](#creating-runes)
@@ -274,6 +274,7 @@ There is a [compendium document](./strive-fantasy-game-masters-resource.md) rese
 | [Cerebillium](#cerebillium)                                 | A material that can *think*. Commonly used as the brains of golems and other such constructs. |
 | [Cold Arcane Overheat](#arcane-overheat--slag)              | The first Arcane Overheat threshold, which is *mostly safe*. |
 | [Consuming Arcane Overheat](#arcane-overheat--slag)         | The fourth and final Arcane Overheat threshold, which is *mortally perilous*. |
+| [Crystal](#crystal-magic)                                   | An Asset that grants bespoke passive Boons or active Spells, separate from the Schools of Magic. |
 | [Magic Echo](#magic-echoes)                                 | The residual disturbance of the Arcanosphere after the use of a Spell. |
 | [Magic Negation](#magic-negation)                           | The ability to negate another mage's Spell. |
 | [Magic School](#magic-school--school---attribute-)          | A special Skill that enables one type of magic use. |
@@ -533,15 +534,28 @@ The veins do not spread to other materials. Only the bright marble-like substanc
 
 However, if done right, a well-trained Cerebillium core can be employed to animate mechanisms, even entire artifical bodies, enabling the creation of golems.
 
-### Sockets In Assets
-Assets can hold up to `Q - 2` number of Sockets, into which [Crystals](#crystal-magic) and [Runes](#runes) may be inserted.
-
-While Crystals may be mixed and matched at will in the same Asset, the rule for Runes repulsing one another remains. Only one Rune may be inserted into an Asset. 
-
-Sockets can be added to Assets at any time, via [Artificing](#artificing-arcwit), [Armor Smithing](#armor-smithing-strwit), [Weapon Smithing](#weapon-smithing-strwit) and [Blacksmithing](#blacksmithing-agistr). This is a Craft, but not a proper Project. Sockets have no Quality Level. The Craft requires a Progress Increment of `20` at a Work-Rate of `3 / QoD`. 
-
 ### Crystal Magic
-<!-- TODO #396 -->
+**Crystals** offer bespoke passive Boons or active Spells, whose potency and cost is scaled by the Crystal's rarity grading.
+
+They can be interacted with in one the following ways:
+1. They can be used like [Runes](#runes), to invoke the Spell they hold as an Action. 
+2. They can be inserted into **Sockets** on Assets, modifying how those pieces of equipment function. 
+
+Crystals differ from Runes in that they cannot hold any Spells from the Schools of Magic. In fact, Crystals function completely separately from both the Schools of Magic and Runes. 
+
+There are three rarity gradings:
+1. **Common** Crystals offer the weakest Boons, almost always as a trade-off for some Penalty, or instead offer a weaker Spell. SI `2`. 
+2. **Rare** Crystals offer the strong Boons, frequently as a trade-off for some Penalty, and offer a potent Spell. SI `4`. 
+3. **Legendary** Crystals offer the strongest Boons, and potential trade-offs, as well as extremely potent Spells. These Crystals offer fantastical abilities that can have a heavy impact on a Character's capabilities. SI `6`. 
+
+#### Sockets
+Assets of `Q > 2` can have up to `3` Sockets, one for each `Q` above `2`, into which [Crystals](#crystal-magic) may be inserted.
+
+> An Asset of `Q 4` can have at most `2` Sockets. 
+
+Sockets can be added to Assets at any time, via [Artificing](#artificing-arcwit), [Armor Smithing](#armor-smithing-strwit), [Weapon Smithing](#weapon-smithing-strwit) and [Blacksmithing](#blacksmithing-agistr). This is a Craft, but not a proper Project. Sockets have no Quality Level. The Craft requires a Progress Increment of `20`, at a Work-Rate of `3 / QoD`. 
+
+Crystals can be easily inserted into free Sockets at any time. Once the Crystal is inserted into the Socket, it partly fuses with it, making it difficult to remove later. It takes another Test of one of the Skills named above, at Ob `3`, to remove the Crystal. If failing the Test, you must choose: destroy the Socket, or destroy the Crystal. If successful, both Crystal and Socket are fine and can be reused at will. 
 
 ### Runes
 Shards of [Abyssalite](#abyssalite) can be carved into **Runes**, which allow magic to flow through them in particular ways. Mechanically, they allow the casting of a particular spell of one of the [Schools Of Magic](#list-of-magic-schools), at a constant [Spell Intensity](#spell-intensity-si). 
