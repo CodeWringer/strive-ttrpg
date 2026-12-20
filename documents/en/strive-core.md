@@ -35,7 +35,7 @@ This is a very complex and difficult to describe design goal. Effectively, it bo
 ## Tactical
 First of all, STRIVE is **not a wargame**. It is not about coordinating large troop movements, managing supply lines or establishing chains of command (although you can feature such things in your game if you like). 
 
-Secondly, the game is **not *about* tactics**, either. However, the game features *tactical combat* in the sense that Characters take Turns, move on a grid of Squares or hexagons and have a limited number of actions they can take each Turn. The position of enemies and allies matters and even the battlefield itself may have an impact on the decisions to be made. There may be objectives, choke-points and hazards which the players are expected to deal with or exploit to their advantage. 
+Secondly, the game is **not *about* tactics**, either. However, the game features *tactical combat* in the sense that Characters take Turns, move on a grid of squares or hexagons and have a limited number of actions they can take each Turn. The position of enemies and allies matters and even the battlefield itself may have an impact on the decisions to be made. There may be objectives, choke-points and hazards which the players are expected to deal with or exploit to their advantage. 
 
 The very capabilities of Characters are in themselves a puzzle. There are many options to choose from for building and playing a Character. There are often multiple choices available for deciding *how* a Character will Move, Attack or Defend. 
 
@@ -170,6 +170,7 @@ By using STRIVE (that includes but is not limited to viewing, reading, referenci
       - [Beginner's Luck](#beginners-luck)
       - [Expertise](#expertise)
       - [Concentration](#concentration)
+      - [Sustained](#sustained)
     - [Languages](#languages)
     - [Advancement](#advancement)
       - [Experience Points (XP)](#experience-points-xp)
@@ -289,8 +290,8 @@ By using STRIVE (that includes but is not limited to viewing, reading, referenci
       - [Push Through](#push-through)
     - [Flanking](#flanking)
     - [Stealth Attacks](#stealth-attacks)
-    - [Free Strike (FS)](#free-strike-fs)
   - [Defending](#defending)
+    - [AoE Defense](#aoe-defense)
     - [Defending an Ally](#defending-an-ally)
       - [Counter-Attack](#counter-attack)
     - [Cover](#cover)
@@ -381,13 +382,16 @@ By using STRIVE (that includes but is not limited to viewing, reading, referenci
     - [Deep Lungs](#deep-lungs)
     - [Gritty](#gritty)
     - [Flows Like Water](#flows-like-water)
+    - [Inconspicuous](#inconspicuous)
     - [Innate Armor](#innate-armor)
     - [Long Arms](#long-arms)
     - [Productive](#productive)
     - [Quick Thinker](#quick-thinker)
+    - [Shrewd Trapper](#shrewd-trapper)
     - [Shrugs-A-Lot](#shrugs-a-lot)
     - [Substitutional Talent](#substitutional-talent)
     - [Steadfast](#steadfast)
+    - [Steady Aim](#steady-aim)
     - [Slippery](#slippery)
     - [Thorough Artisan](#thorough-artisan)
     - [Tough Skin](#tough-skin)
@@ -406,7 +410,7 @@ By using STRIVE (that includes but is not limited to viewing, reading, referenci
     - [Zealot](#zealot)
   - [List of Conditions](#list-of-conditions)
     - [Berserk](#berserk)
-    - [Burning](#burning)
+    - [Immolated](#immolated)
     - [Bleeding](#bleeding)
     - [Crippled](#crippled)
     - [Death's Door](#deaths-door)
@@ -462,14 +466,23 @@ By using STRIVE (that includes but is not limited to viewing, reading, referenci
   - [First Impressions Are Definitive](#first-impressions-are-definitive)
   - [Character Background Matters](#character-background-matters)
 - [Non-Player Character (NPC)](#non-player-character-npc)
-  - [Defense (Def)](#defense-def)
+  - [NPC Defense (Def)](#npc-defense-def)
   - [Challenge Rating (CR)](#challenge-rating-cr)
   - [NPC Squads](#npc-squads)
-    - [Squad HP Pool](#squad-hp-pool)
-    - [Squad Cohesion](#squad-cohesion)
+    - [Squad Resources](#squad-resources)
+      - [Squad HP](#squad-hp)
+        - [Squads Suffering AoE](#squads-suffering-aoe)
+        - [Squads Suffer No Injuries](#squads-suffer-no-injuries)
+        - [Squad Temporary HP](#squad-temporary-hp)
+      - [Squad Stamina](#squad-stamina)
+      - [Squad Action Points](#squad-action-points)
     - [Squad Actions](#squad-actions)
+      - [Squad Movement](#squad-movement)
+        - [Squad Cohesion](#squad-cohesion)
+      - [Squad Attacks](#squad-attacks)
+        - [Squad On Squad Violence](#squad-on-squad-violence)
+      - [Squad Defense](#squad-defense)
     - [Squad Captains](#squad-captains)
-    - [Squad On Squad Violence](#squad-on-squad-violence)
   - [Bring NPCs To Life](#bring-npcs-to-life)
   - [Retainers \& Pets](#retainers--pets)
     - [Gaining Retainers](#gaining-retainers)
@@ -481,6 +494,7 @@ By using STRIVE (that includes but is not limited to viewing, reading, referenci
   - [Legendary Actions](#legendary-actions)
 - [Hostility](#hostility)
 - [NPC Builder](#npc-builder)
+  - [Creature-Family](#creature-family)
   - [Combat Roles](#combat-roles)
   - [NPC Traits](#npc-traits)
     - [Mobility Traits](#mobility-traits)
@@ -572,11 +586,11 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Basic Action](#action-points-ap)                           | Any Action not requiring a Test, such as normal movement. |
 | [Berserk](#berserk)                                         | A Condition that forces a Character to Attack anyone they can see, including allies. |
 | [Binary Test](#binary-test)                                 | A Test that allows no room for failure. |
-| [Bleeding](#bleeding)                                       | A Condition that causes Bleeding Damage every Tick. |
+| [Bleeding](#bleeding)                                       | A Condition that causes Pure Damage every Tick. |
 | [Boon](#boons--penalties)                                   | A positive effect on a Character, for example one that grants Edge or which awards Temporary HP. |
 | [Brief](#quarters-of-a-day-qod)                             | A Brief activity takes only minutes. Many of these can happen in a [QoD](#quarters-of-a-day-qod), without advancing it meaningfully.  |
 | [Bulk](#bulk)                                               | Describes the weight, size and ease of use of an Asset. |
-| [Burning](#burning)                                         | A Condition that causes Burning Damage every Tick. |
+| [Immolated](#immolated)                                     | A Condition that causes Burning Damage every Tick. |
 | [Carrying Capacity](#carrying-capacity)                     | Limits how much a Character can carry on-person. |
 | [Character Trait](#character-traits)                        | A unique aspect of a Character, such as an exclusive ability or Title of Renown. |
 | [Combat](#combat)                                           | The state the game enters when a fight breaks out. Time is finely sliced and Characters act in Turns, with a limited number of actions they may take. |
@@ -603,12 +617,12 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Direct Damage](#damage--effects)                           | Damage that always comes from an [Action or Reaction](#actions-reactions--passives). |
 | [Disengage Action](#disengage)                              | A Combat Action that lets a Character safely avoid an Opportunity Attack. |
 | [Dissolving](#dissolving)                                   | A Condition that causes Acid Damage every Tick. |
-| [Distance Increment (DI)](#ranged)                          | Indicates a ranged weapon's/Attack's range increments. Attacking past this number of Squares incurs penalties to the Attack. |
+| [Distance Increment (DI)](#ranged)                          | Indicates a ranged weapon's/Attack's range increments. Attacking past this number of Fields incurs penalties to the Attack. |
 | [Down-Time](#time-management)                               | Down-Time has time flowing fairly rapidly, as events unfold on an abstract level. |
 | [Drivers](#drivers)                                         | Refers to a Character's Ambition, Aspirations and Quirks - goals to work towards and automatic triggers to get them into trouble. |
 | [Drug-Addicted](#drug-addicted)                             | A Condition that forces a Character to act compulsively. |
 | [Edge](#edge)                                               | A countable, temporary resource that grants a temporary **advantage to achieve Hits** in a Test and temporarily **raises the** [**Hit Limit**](#testing-a-skill) by `+1`, for each Edge. |
-| [Effective Damage](#damage--effects)                        | Refers to the Damage number that is actually applies to HP, after [Armor](#armor-assets) and [Resistances](#damage-resistances) have been applied. Damage that is completely negated by Armor and Resistances is **not** considered Effective Damage. |
+| [Effective Damage](#damage--effects)                        | Refers to the Damage number that is actually applies to HP, after [Armor](#armor-assets), [Resistances](#damage-resistances) and [Temporary HP](#temporary-health-points) have been applied. Damage that is completely negated by Armor and Resistances is **not** considered Effective Damage. |
 | [Electrified](#electrified)                                 | A Condition that forces a Character to spasm uncontrollably and thus be Force-Moved. |
 | [Exhausted](#exhausted)                                     | A Condition that Character suffer when they exert themselves too much. It makes them lethargic and their Tests harde to succeed. |
 | [Experience Point(s) (XP)](#experience-points-xp)           | Allows unrestricted Character Advancement. |
@@ -651,7 +665,7 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Language](#languages)                                      | A Character's ability to communicate and potentially read and write in a language that exists in your GM's world. |
 | [Learning Skill](#learning-skills)                          | A Skill at Level `0`, which is still considered unlearned. A Character has not yet gained the ability to properly utilize such a Skill, for example in Skill Forking. |
 | [Lengthy](#quarters-of-a-day-qod)                           | A Lengthy activity takes one or more hours and can consume a substantial portion of a [QoD](#quarters-of-a-day-qod).  |
-| [Long Reach](#foundational-weapon-traits)                   | A Weapon Trait for melee weapons that allow Attacking targets up to two Squares away. |
+| [Long Reach](#foundational-weapon-traits)                   | A Weapon Trait for melee weapons that allow Attacking targets up to two Fields away. |
 | [Luggage](#luggage)                                         | The Assets a Character is carrying on-person. |
 | [Major Fate-Point (MaFP)](#major-fate-points)               | A Fate-Point earned for a major achievement and great role-play. |
 | [Marked](#marked)                                           | A Condition that makes a Character easier to harm. |
@@ -668,8 +682,7 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Opportunity Attack](#opportunity-attacks)                  | An Attack that may trigger as a Reaction to a foe moving exiting the Range of Opportunity. This Attack stops the enemy. |
 | [Opposed Test](#opposed-test)                               | A Test that resolves when two Characters come into opposition. Most commonly finds use in Combat. |
 | [Overweight](#overweight)                                   | A Condition a Character suffers when they try to carry too much. |
-| [Overwhelmed](#flanking)                                    | The third and final degree of Flanking. An Overwhelmed Character's armor is no longer protects, at all and their Defense Tests are incredibly dfficult. |
-| [Overworld Square](#travel--terrain)                        | A single field of an overworld map representing an area `10km`/`6 mile` in diameter. |
+| [Overworld Field](#travel--terrain)                        | A single field of an overworld map representing an area `10km`/`6 mile` in diameter. |
 | [Owning Skill](#expertise)                                  | The Skill an Expertise is part of. |
 | [Pacified](#pacified)                                       | A Condition that cannot *willingly* take any hostile Actions. |
 | [Passive](#actions-reactions--passives)                     | An effect that is always active (when a defined condition is met). |
@@ -687,12 +700,12 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Project Booster](#project-boosters)                        | May add Progress or Quality to a Project. |
 | [Project Complications](#project-complications)             | An alternative to losing Quality when failing a Project Skill Test. |
 | [Project Skill](#progressing-a-project)                     | The Skill used to add Progress to a Project. |
-| [Project](#projects)                     | A long-term and abstract side-activity of a PC to Craft or research something. |
+| [Project](#projects)                                        | A long-term and abstract side-activity of a PC to Craft or research something. |
 | [Prone](#prone)                                             | A Condition for a Character currently low to the ground. They are easier to harm in melee, but harder to harm at range. |
 | [Property](#property)                                       | The Assets a Character owns but is not carrying on-person. |
 | [Pull](#forced-movement)                                    | Forces a Character closer to another. |
 | [Push Through Action](#push-through)                        | A Character may choose to move despite suffering an Opportunity Attack. |
-| [Quality](#projects)                     | A positive number that indicates how potent and useful the result of a Project is or will be, as well as general potency of an Asset. |
+| [Quality Level](#projects)                                  | A numeric value that describes the quality of an Asset or Project. |
 | [Quarter of a Day (QoD)](#quarters-of-a-day-qod)            | Each day is divided into four Quarters: **Night**, **Dawn**, **Midday**, and **Dusk**. Each Quarter lasts approximately six hours. |
 | [Quarterly](#quarters-of-a-day-qod)                         | A Quarterly activity lasts at least one full QoD. |
 | [Quirk](#quirk)                                             | Part of a Character's Drivers and always triggers when some defined condition is met, to get the Character in trouble or grant them an assurance. |
@@ -705,7 +718,7 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Round](#initiative-order)                                  | A Round comprises all Turns of Characters currently in Initiative Order. When all Characters have had their Turn, a Round is concluded and the next Round begun. |
 | [Rounded Down (RD)](#rounded-up--rounded-down)              | Indicates a step or result of a calculation is supposed to be rounded down. |
 | [Rounded Up (RU)](#rounded-up--rounded-down)                | Indicates a step or result of a calculation is supposed to be rounded up. |
-| [Serrated](#serrated)                                       | A Weapon Trait that indicates a weapon deals additional Bleeding Damage. |
+| [Serrated](#offensive-weapon-traits)                        | A Weapon Trait that indicates a weapon causes additional Bleeding. |
 | [Signature Virtues / Vices](#virtues--vices)                | Describes a Character's way of thinking and how they *will* act, in general. In fact, they are *known* to be this way! |
 | [Single Target (ST)](#single-target-st)                     | Indicates an Attack will only affect a single target. This can be a Character or object. |
 | [Skill Forking](#skill-forking)                             | Allows you to benefit from varied knowledge. You can Fork related Skills into a Test, if you can reasonably explain their use. |
@@ -713,7 +726,7 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Slow Reload](#foundational-weapon-traits)                  | A Weapon Trait that for a weapon that must be reloaded after every use, at the cost of AP. |
 | [Solid Success](#test-success-ratings)                      | A strong success of a Test. |
 | [Sprinting Speed / Sprint](#sprinting-speed-sprint)         | Can extend a Character's movement per AP, at the cost of Stamina. |
-| [Square](#distances--the-grid)                              | A single field of an encounter/battle map representing an area `1m`/`3'` in diameter. |
+| [Field](#distances--the-grid)                               | A single field of an encounter/battle map representing an area `1m`/`3'` in diameter. |
 | [Stability (Stab)](#stability-stabil)                       | Counter-acts Forced Movement. |
 | [Stamina](#stamina--strain)                                 | Stamina is a numeric resource that lets a Character endure physical and mental taxation. |
 | [Stepped Test](#stepped-test)                               | A Test that allows failing forward or offers multiple chances at recovery from a critical blunder. |
@@ -736,7 +749,7 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Unconscious](#unconscious)                                 | A Condition for a Character who is either asleep or knocked unconscious. |
 | [Unthreatened](#flanking)                                   | The default for all Unflanked Characters in Combat. Their defenses work to the fullest intent. |
 | [Untreated Injury](#injury-treatment)                       | An Untreated Injury reduces a Character's maximum HP and imposes additional penalties. |
-| [Very Long Reach](#foundational-weapon-traits)              | A Weapon Trait for melee weapons that allow Attacking targets up to three Squares away. |
+| [Very Long Reach](#foundational-weapon-traits)              | A Weapon Trait for melee weapons that allow Attacking targets up to three Fields away. |
 | [Very Slow Reload](#foundational-weapon-traits)             | A Weapon Trait that for a weapon that must be reloaded after every use, at the cost of more AP. |
 | [Virtue / Vice](#virtues--vices)                            | Describes a Character's way of thinking and how they should act, in general. |
 | [Weapon Asset](#weapon-assets)                              | An Asset designed to be used as a weapon. Improvised weapons don't count. |
@@ -758,11 +771,11 @@ Each player only directly controls a single Character. The GM is in control of e
 
 In some places, where distances are concerned, a single number is noted. If playing on a grid, this is equal to the number or squares/hexagons that the distance covers. Outside of combat, or if you're not playing with a grid, assume the number to be equal to `1m` or `3'`. Furthermore, a single, ordinary human, should occupy an entire square/hexagon. 
 
-These fields of the grid are henceforth referred to as **Squares**.
+These fields of the grid are henceforth referred to as **Fields**.
 
-> A distance of `4` Squares would be equal to `12'` or `4m`. 
+> A distance of `4` Fields would be equal to `12'` or `4m`. 
 
-In case of an overworld map, a Square may also refer to a segmentation of such a map into manageable chunks. See also [Travel & Terrain](#travel--terrain). 
+In case of an overworld map, a Field may also refer to a segmentation of such a map into manageable chunks. See also [Travel & Terrain](#travel--terrain). 
 
 ## Dice
 **STRIVE** uses a **dice pool** system of **six-sided dice** (henceforth referred to as `D6`) to resolve [Tests](#tests). *Dice pool* means a variable number of dice will be rolled, based on a Character's [Attributes](#attributes), [Skills](#skills), [Boons](#boons--penalties) and circumstance of the situation they're in. 
@@ -858,7 +871,7 @@ It is possible to Fork into Skill Tests, granting more dice and raising the Hit 
 When considering Advancement, ignore all Boons and Penalties. The Level with Boond and Penalties is referred to as the Modified Level, whereas without those Modifiers, it is called the Raw Level. 
 
 ### Test Success Ratings
-Based on the number of Hits achieved, Tests of some Skills and Expertises may offer graded successes:
+Based on the number of Hits achieved, Tests of some Skills and Expertises may offer graded effects:
 * **Glancing**: On `≤ 1` Hit. A fairly weak success.
 * **Solid**: On `= 2` Hits. A strong success.
 * **Masterful**: On `≥ 3` Hits. A masterful success with the strongest effects.
@@ -1060,7 +1073,7 @@ For every `2` Levels in this Attribute, past Level `2` (i. e. starting at Level 
 For every Level in Toughness, a Character...
 * ...gains `+10` [maximum HP](#health-points-hp). All PCs have `10` base HP. 
 * ...raises their [maximum Stamina](#stamina) by `+2`. 
-* ...gains around `3` minutes of holding their breath. 
+* ...gains around `3` Turns of holding their breath. 
 * ...gains one additional die with which to try and Shrug Off an [Injury](#injury).
 
 | Level                        | 1   | 2   | 3   | 4   | 5   | 6   | 7   | 8   | 9   | 10  |
@@ -1101,16 +1114,16 @@ See also [Initiative](#initiative-order).
 
 The Sprinting Speed of a Character represents the additional distance they can move, per [AP](#action-points-ap) spent, when [Sprinting in combat](#combat-movement). 
 
-It is derived from the sum of their [Agility](#agility-agi) and [Toughness](#toughness-tough), divided by two and rounded up. 
+It is derived from the sum of their [Agility](#agility-agi) and [Toughness](#toughness-tough), divided by two and rounded down. 
 
 > A Character with an Agility of `3` and Toughness of `4`, has a Sprinting Speed of `(3 + 4) / 2 (RU) = 4`. 
 
-This Characteristic can also be used to determine whether a Character can outrun another. For that, both Characters roll via this Derived Attribute. Whoever achieves more Hits, succeeds at outrunning the other Character. 
+This Characteristic can also be used to determine whether a Character can outrun another. For that, both Characters roll `ND6` via this Derived Attribute, where *N* is their current Sprinting Speed. Whoever achieves more Hits, succeeds at outrunning the other Character. At a tie, both Characters either keep pace, or the Defender wins, as normal. 
 
 #### Stability (Stabil)
 <img src="../../img/stability.svg" style="width: 3rem; height: 3rem;">
 
-The Stability of a Character represents their resistance to [Forced Movement](#forced-movement). For every point in this Derived Attribute, a Character is moved `-1` Square less. 
+The Stability of a Character represents their resistance to [Forced Movement](#forced-movement). For every point in this Derived Attribute, a Character is moved `-1` Field less. 
 
 By default, all Characters start with Stability `0`, which can be increased only through certain [Character Traits](#character-traits) or [Skills](#skills). Stability can never be less than `0`. 
 
@@ -1173,9 +1186,24 @@ An Ob may be noted on an Expertise. In order to activate it, a Test of the Ownin
 [Weapon Skills](#weapon--weapon-family---base-attributes-) use Expertises to denote the ways one can Attack with them. 
 
 #### Concentration
-A **Concentration** Skill or Expertise upholds its effect(s) once successfully enacted, for as long as the user desires or is conscious. Under normal circumstances, a Character may only have **one Concentration** ability active at the same time. 
+A **Concentration** Skill or Expertise upholds its effect(s) once successfully enacted, for as long as the user desires or is conscious for. Under normal circumstances, a Character may only have **one Concentration** ability active at the same time. 
 
-Concentration can be broken! This happens automatically, if the Character is incapacitated. When they are Attacked, they must succeed a [Self-Control](#self-control-toughwit) Test at Ob `3`. If Concentration is broken, the Concentration effects immediately end. 
+Concentration can be broken! If it is broken, all maintained effects immediately end.
+* This happens automatically, when a Character is made [**Unconscious**](#unconscious). 
+* When suffering an **Injury**, a **negative** [**Condition**](#condition) or at least `6` points of [**Effective Damage**](#damage--effects), a [Self-Control](#self-control-toughwit) Test is required to maintain Concentration. The Ob will be determined by the source of the Concentration and be noted in parentheses.
+
+> An Expertise whose description starts with "**Concentration (3)**:" requires a Self-Control Test at Ob `3` to **maintain** its effects. 
+
+The Self-Control Test to maintain Concentration is required **only once** when Attacked. 
+
+> An Attack that causes a negative Condition, Damage and an Injury does **not** cause three Self-Control Tests. It still only necessitates **one**. 
+
+When a target of a Concentration effect leaves its area or distance of influence, immediately becomes unaffected by the Concentration effect. However, they will re-enter the Concentration effect if they come closer again. 
+
+#### Sustained
+A **Sustained** Skill or Expertise upholds its effect(s) once successfully enacted, for as long as the user desires. Under normal circumstances, a Character may only have **one Sustained** ability active at the same time. 
+
+These effects are mostly reserved for *special* NPC abilities. 
 
 ### Languages
 Characters know languages that allow them to communicate. Each language a Character knows is graded and may optionally also allow reading and writing in it. Outside of mundane, every-day communication, when a Character tries to understand more advanced speech or writing in a given language, they may roll a [Test](#tests) for it. For the Test, your number of dice is composed of your Wit, summed with the number of bonus dice your degree of proficiency grants. It is impossible to understand a language you do not know. 
@@ -1188,7 +1216,7 @@ Characters know languages that allow them to communicate. Each language a Charac
 
 > A Character with Wit `3`, who is a Native speaker, tries understand some ancient lore written in their language. They get to roll `(3 (from Wit) + 8 (from Native language grade) = 11` dice for the Test. The Ob will be chosen by the GM, based on *just how ancient and obscure* the text is, meaning, how difficult to read it is. 
 
-Languages may be learned. Treat this like a [Research Project](#research-projects), with Work-Rate `2 / QoD` and PI: `12`. Instead of a Project Skill, use your [Wit](#wit-wit) to add Progress. The Project's achieved `Q` equals the language grade, up to a maximum of `3`. `1` results in a Dabbling, `2` in a Proficient and `3` in a Native language grade. 
+Languages may be learned. Treat this like a [Research Project](#research-projects), with Work-Rate `2 / QoD` and PI: `20`. Instead of a Project Skill, use your [Wit](#wit-wit) to add Progress. The Project's achieved `Q` equals the language grade, up to a maximum of `3`. `1` results in a Dabbling, `2` in a Proficient and `3` in a Native language grade. 
 
 ### Advancement
 Through [Tests](#tests), Characters learn and improve. For every Test, `+1` [XP](#experience-points-xp) is earned. If Testing a [Skill](#skills), then *additionally*, the Advancement Progress of that Skill is incremented by `+1`. 
@@ -1229,7 +1257,7 @@ For your convenience, the following table contains the precalculated requirement
 | 10    | 120       | 101          | 180       |
 
 #### Advancing Skills
-Whenever a Skill is [Tested](#tests), its current Advancement Progress must be incremented by `+1`. When it reaches a certain threshold, it advances (= "Levels Up"), thereby increasing its Level by `+1` and resetting all its Advancement Progress to `0`. The formula to determine the threshold is as follows: `8 + (N * 3)`, where *N* is the current Level. Note an exception applies to [Learning Skills](#learning-skills), whose threshold to advance is instead always `15`. 
+Whenever a Skill is [Tested](#tests), its current Advancement Progress must be incremented by `+1`. When it reaches a certain threshold, it advances - it **Levels Up** -, thereby increasing its Level by `+1` and resetting all its Advancement Progress to `0`. The formula to determine the threshold is as follows: `8 + (N * 3)`, where *N* is the current Level. Note an exception applies to [Learning Skills](#learning-skills), whose threshold to advance is instead always `15`. 
 
 For your convenience, the following table contains the precalculated requirements to advance a Skill Level. 
 * In the table, 'Level' is the Character's *current Level* in the Skill. 
@@ -1250,10 +1278,14 @@ For your convenience, the following table contains the precalculated requirement
 | 10    | 38  |
 
 #### Practice
-Whenever the Character's enjoy some [Down-Time](#time-management), away from adventuring, they may spend that time practicing. For every [QoD](#quarters-of-a-day-qod), of practice, they gain `+1` [Advancement Progress](#advancement). 
+Whenever your Character enjoys some [Down-Time](#time-management), away from adventuring, they may spend that time practicing. For every [QoD](#quarters-of-a-day-qod) (or whichever time interval works best in your game), of **Practice**, they gain `+1` [Advancement Progress](#advancement) to a Skill of your choice, but no [XP](#experience-points-xp). 
+
+For every contiguous phase of Down-Time, they can gain at most `+10` Advancement Progress in total, across all Practiced Skills. For very long Down-Times of several in-game months or even years, the GM may instead grant a flat Level-Up for one or two of the practiced Skills. 
 
 #### Teaching
-Much like it is possible for a Character to [Practice](#practice) on their own, they can also be taught by another, who knows more than them. Only [Skills](#skills) can be taught and the teacher's Skill Level must be at least one greater than that of their pupil. For every [QoD](#quarters-of-a-day-qod), of tutoring, the pupil gains `+2` [Advancement Progress](#advancement) to the Skill in question. 
+Much like it is possible for a Character to [Practice](#practice) on their own, they can also be taught by another, who knows more than them. Only [Skills](#skills) can be taught and the teacher's Skill Level must be at least one greater than that of their pupil. For every [QoD](#quarters-of-a-day-qod) (or whichever time interval works best in your game), of tutoring, the pupil gains `+2` [Advancement Progress](#advancement) to the Skill in question, but no [XP](#experience-points-xp). 
+
+Teaching is subject to the same restrictions as Practice.
 
 ### Innate Abilities
 An Innate Ability is an [Attribute](#attributes) or [Skill](#skills) unique to a specific ancestry, based on species, profession, culture and so on. An Innate Ability **cannot** be learned through regular means. Only a GM may decide whether a Character may acquire such an ability. Even PCs might receive Innate Abilities, based on their chosen ancestry, or through events that unfold during play.
@@ -1393,18 +1425,20 @@ Whenever a Character is hurt, the Damage that has been inflicted upon them is de
 An exception to this rule applies when the [Damage Type](#damage-types) that brought them to `0` HP was [Bludgeoning](#damage-types). For that, see [Bludgeoned To 0 Hp](#bludgeoned-to-0-hp). <br>
 A further exception applies, but only for PCs, who upon reaching `0` HP are brought to [Death's Door](#deaths-door) (unless they are knocked unconscious). 
 
-Whenever HP drop below a segment of `10`, an [Injury](#injury) *may* be suffered. HP segments are always based on the Character's maximum HP. 
+Whenever HP **reaches or crosses** a segment of `10`, an [Injury](#injury) *may* be suffered. HP segments are always based on the Character's maximum HP. 
 
 > A Character with `30` maximum HP has `3` HP segments. The thresholds are: `0` (death), `10` (Injury) and `20` (Injury). The *current* HP do not factor into the segments, at all. 
+>
+> Assuming their current HP at `31` and they suffer `1` point of Damage, and are brought to `30` HP, they *may* suffer an Injury. 
 
 See the [Toughness](#toughness-tough) Attribute to determine the maximum HP. Also, the maximum HP cannot be reduced to less than `10`, for any reason. 
 
 #### Recovering HP
-A [Graduated](#graduated-test) [Medicine](#medicine-agiwit) Test can restore `hits * D8` HP, up to the current maximum. This Test requires and consumes one unit of [Medical Supplies](#general-assets)! 
+A [Graduated](#graduated-test) [Medicine](#medicine-agiwit) Test can restore `Hits * 5` HP, up to the current maximum. This Test requires and consumes one unit of [Medical Supplies](#general-assets)! 
 
-> For `3` hits out of `7` rolled dice, a medic can restore `3D8` HP for themselves or an ally. 
+> For `3` Hits out of `7` rolled dice, a medic can restore `15 = 3 * 5` HP for themselves or an ally. 
 
-During a [Partial Rest](#resting), once per [QoD](#quarters-of-a-day-qod), up to `10` HP may be regained. A [Full Rest](#resting) always replenishes up to `30` HP. 
+During a [Partial Rest](#resting), once per [QoD](#quarters-of-a-day-qod), up to `Tough * 3` OR `9` HP may be regained. A [Full Rest](#resting) always replenishes up to `Tough * 5` OR `15` HP. 
 
 #### Bludgeoned to 0 HP
 When a Character is bludgeoned to `0` [HP](#health-points-hp), they might survive and fall [Unconscious](#unconscious), instead of dying. For that, they must succeed a [Toughness](#toughness-tough) [Test](#tests) at Ob `3`. If they fail, they die, after all.
@@ -1415,17 +1449,20 @@ When a Character is bludgeoned to `0` [HP](#health-points-hp), they might surviv
 > A Character with `22` HP and `5` Temporary HP suffers `6` points of Damage. After removing the `5` points of Temporary HP, the remaining `1` point of Damage overflows and reduces the regular HP to `21`. 
 
 ### Injury
-An **Injury** is a serious health impediment of a Character. It reduces the maximum [HP](#health-points-hp) and imposes other [Penalties](#boons--penalties), such as temporary reductions to [Attributes](#attributes).
+An **Injury** is a serious health impediment of a Character. 
 
-Whenever a Character's HP drop below a `10` HP segment, they *may* suffer an Injury, if they fail to **shrug it off**. Note this **does not** require `10+` Damage dealt in a single stroke! In fact, even just losing `1` HP can cause an Injury, if it happens to take the HP below a segment of `10`, for example from `40` down to `39`. At most `2` Injuries can be suffered from a single [Instance of Damage](#damage--effects). 
-
-> For example, someone unfortunate enough to suffer `30+` points of Damage in a single Attack need only fear suffering at most `2` Injuries from it. 
-
-For every Injury incurred, a Character's maximum HP are reduced by `-10`! A penalty to Toughness from an Injury **does not** further reduce the maximum HP! Even a treated Injury still applies the maximum HP penalty, until the moment it is fully healed and removed!
+Whenever a Character's HP reaches a segment of `10` HP, they *may* suffer an Injury, if they fail to **shrug it off**. Note this **does not** require `10+` Damage dealt in a single stroke! In fact, even just losing `1` HP can cause an Injury, for example from `41` down to `40`. Damage that causes your HP ro cross a threshold may also cause an Injury, for example from `41` down to `39`. What matters is that the threshold at `40` was reached. 
 
 There are two possible states of an Injury: **Untreated** or **Treated**. 
-* An **Untreated Injury** reduces [maximum HP](#health-points-hp) by `-10` *and* imposes additional penalites, such as to [Attributes](#attributes). 
-* A **Treated Injury** *still* reduces maximum HP by `-10`, but can no longer impose additional penalties.
+* An **Untreated Injury** reduces a Character's maximum HP by `-10` and reduces an [Attribute](#attributes)'s Level. 
+* A **Treated Injury** only reduces an [Attribute](#attributes)'s Level. 
+* A penalty to Toughness from an Injury **does not** further reduce maximum HP! 
+
+Additional, once-off penalties may also be applied, the moment the Injury is suffered.
+
+At most `2` Injuries can be suffered from a single [Instance of Damage](#damage--effects). 
+
+> Someone unfortunate enough to suffer `30+` points of Damage in a single Attack need only fear suffering at most `2` Injuries from it. 
 
 #### Shrugging Off An Injury
 To Shrug Off an Injury, they must succeed a [Toughness](#toughness-tough) Test with Ob at `N + 1`, where *N* is the number of successful Shrug-Offs, so far. Note that only PCs may Shrug Off Injuries. NPCs simply suffer Injuries, no Shrug-Offs are rolled. 
@@ -1468,7 +1505,7 @@ A `2D10 + 4` roll determines the number of **QoDs** the Injury takes to fully he
 #### Grit Points
 <img src="../../img/grit.svg" style="width: 3rem; height: 3rem;"> **Grit Points** let a Character stand up in defiance of their [Injuries](#injury) and make a last-ditch effort to turn the wheel of fate around. 
 
-Every time a Character suffers an Injury, they gain `+1` Grit Point. These are a one-time use resource and last until they are spent or until *any* Injury has fully healed. Under normal circumstances, only PCs gain Grit Points. 
+Every time a Character suffers an Injury, they gain `+1` Grit Point. These are a one-time use resource and last until they are spent, the end of Combat or the current scene, or until *any* Injury has been [Treated](#injury-treatment). Under normal circumstances, only PCs gain Grit Points. 
 
 You may spend Grit Points at any time during a Round for the following effects (but only one Grit Point per effect, per Round): 
 * On a [Test](#tests), gain `+2D`. 
@@ -1524,14 +1561,14 @@ A listing of all Conditions can be found [in the appendix](#list-of-conditions).
 An **Illness** is a serious long-term health impediment of a Character.
 
 #### Shrugging Off An Illness
-When a Character is about to contract an Illness, they must make a [Toughness](#toughness-tough) [Test](#tests) at Ob `3`. On a success, the Illness is shrugged off. But on a failure, the Illness is contracted and will immediately apply its effects to the Character. 
+When a Character is about to contract an Illness, they must make a [Toughness](#toughness-tough) [Test](#tests) at Ob `3`. On a success, the Illness is shrugged off. But on a failure, the Illness is contracted and immediately applies its effects to the Character. 
 
 #### Suffering an Illness
 Illnesses can be contracted in a variety of ways, such as an open wound exposed to bacteria, exposure to unhealthy fumes from bogs, sewers, mass graves and trash dumps, or from something ingested, such as spoiled or poisoned food. These could be the result of failing too many challenges of a [Creative Test](#creative-test), or from a particularly nasty enemy's abilities.
 
 Unless otherwise specified, a `D100` determines the suffered Illness from the [List Of Illnesses](#list-of-illnesses).
 
-An Illness can only be suffered once, at a time. It may be suffered again later, but you could also expect that a certain level of immunity within the body has built up, after the previous time it was suffered through. A Character gains `+2D` to any Shrug-Off Test of an Illness they have suffered in the past. Make sure to note past Illnesses on your Character sheet for this reason. 
+An Illness can only be suffered once, at a time, and may be suffered again later.
 
 #### Illness Recovery
 A `2D10 + 4` roll determines the number of **QoDs** the Illness takes to disappear. At the start of every QoD, increment its recovery progress by `+1`. This allows a Character to slowly recover on their own. 
@@ -1544,9 +1581,8 @@ All Damage is inflicted with one of these types, which dictate the type of [Inju
 | Damage Type | Description                                                            | Treatment Skill              | Additional Penalty                          |
 | ----------- | ---------------------------------------------------------------------- | ---------------------------- | ------------------------------------------- |
 | Acid        | Dissolves anything it touches, depending on circumstance.              | [Medicine](#medicine-agiwit) | `-1` [AP](#action-points-ap) per Turn       |
-| Bleeding    | Inflicted by [Bleeding](#bleeding). The result of open wounds.         | [Medicine](#medicine-agiwit) | `+1` [Bleeding](#bleeding)                  |
 | Bludgeoning | Inflicted by blunt weapons and [Unarmed](#unarmed-combat-agistr) Attacks. Can cause a Character to fall [Unconscious](#unconscious), for that, see [Bludgeoned To 0 Hp](#bludgeoned-to-0-hp). | [Surgery](#surgery-agiwit)   | `+1` [Strain](#strain)           |
-| Burning     | Inflicted by extreme heat.                                             | [Surgery](#surgery-agiwit)   | `+1` [Burning](#burning)                    |
+| Burning     | Inflicted by extreme heat.                                             | [Surgery](#surgery-agiwit)   | `+1` [Immolated](#immolated)                |
 | Electrical  | Inflicted by eletrical shock.                                          | [Medicine](#medicine-agiwit) | `+1` [Electrified](#electrified)            |
 | Freezing    | Inflicted by extreme cold.                                             | [Medicine](#medicine-agiwit) | `+1` [Frostbitten](#frostbitten)            |
 | Piercing    | Usually inflicted by any sort of stabbing weapon, like a spear, or an animal's stinger. | [Surgery](#surgery-agiwit)   | `+1` [Bleeding](#bleeding) |
@@ -1659,12 +1695,12 @@ Shields provide bonuses to Defense, making it harder for an enemy to succesfully
 
 | Shield Trait           | Description                                                                                   | 
 | ---------------------- | --------------------------------------------------------------------------------------------- |
-| **Hooked**             | Once per Round, when successfully Defending against an Attack with this shield, you may [Force-Move](#forced-movement) the Attacker around you by `Q` Squares. |
+| **Hooked**             | Once per Round, when successfully Defending against an Attack with this shield, you may [Force-Move](#forced-movement) the Attacker around you by `Q` Fields. |
 | **Interlocking**       | When adjacent to an ally who also wields a shield, you both gain `+1` [Stability](#stability-stabil). |
 | **Perfect Guard**      | Once per Round, a Defense Test with `≥3` Hits allows a free Counter-Attack regardless of the normal Counter-Attack requirements. |
 | **Reflective**         | Gain `+1` [Edge](#edge) against Attacks that involve light, glare or other visual effects. |
 | **Reprisal**           | When you successfully Defend an Attack by `≥3` Hits, the attacker suffers `Q` Bludgeoning Damage. |
-| **Towering**           | Gain `+1D` against Ranged Attacks, but also suffer `-1` Square of movement per AP. |
+| **Towering**           | Gain `+1D` against Ranged Attacks, but also suffer `-1` Field of movement per AP. |
 
 #### Legendary Shield Traits
 These Shield Traits modify a shield in a particularly powerful way. These are available solely at the GM's discretion and may serve as a source of inspiration for them to create their own uniques. 
@@ -1701,8 +1737,8 @@ These Weapon Traits define basic aspects of a weapon: how far away it can threat
 | Foundational Weapon Trait |                                                                              | Description                                                                                   | 
 | ------------------------- | ---------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
 | **Melee**                 | <img src="../../img/melee-1.svg" style="width: 3em; height: 3em;"></img>     | Allows Attacking an adjacent target. |
-| **Long Reach**            | <img src="../../img/melee-2.svg" style="width: 3em; height: 3em;"></img>     | Allows Attacking a target two Squares away. |
-| **Very Long Reach**       | <img src="../../img/melee-3.svg" style="width: 3em; height: 3em;"></img>     | Allows Attacking a target three Squares away. |
+| **Long Reach**            | <img src="../../img/melee-2.svg" style="width: 3em; height: 3em;"></img>     | Allows Attacking a target two Fields away. |
+| **Very Long Reach**       | <img src="../../img/melee-3.svg" style="width: 3em; height: 3em;"></img>     | Allows Attacking a target three Fields away. |
 | **Ranged**                | <img src="../../img/ranged.svg" style="width: 3em; height: 3em;"></img>      | The weapon can be used against targets up to a noted distance away from the user. See also [Ranged](#ranged). |
 | **Range Only**            | <img src="../../img/ranged-only.svg" style="width: 3em; height: 3em;"></img> | The weapon cannot be used against any targets adjacent to self. |
 | **Prefer Range**          |                                                                              | `+2` Ob to using the weapon against an adjacent target. |
@@ -1710,12 +1746,12 @@ These Weapon Traits define basic aspects of a weapon: how far away it can threat
 | **Very Slow Reload**      |                                                                              | Reloading the weapon costs `3` [AP](#action-points-ap). |
 
 ###### Ranged
-The range, in Squares, is noted in parentheses. This can either indicate a maximum distance, which cannot be exceeded, or a so-called **Distance Increment**, abbreviated **DI**, which may be exceeded, but with penalties. <br>
+The range, in Fields, is noted in parentheses. This can either indicate a maximum distance, which cannot be exceeded, or a so-called **Distance Increment**, abbreviated **DI**, which may be exceeded, but with penalties. <br>
 For every Distance Increment past the initial, an Attack suffers `+1` Ob and deals `-2` points of Damage. In other words, the farther you shoot, the harder it becomes to score an effective hit. 
 
-> A weapon with this Trait noted as `(max. 8)` can Attack a target up to a maximum of `8` Squares away. 
+> A weapon with this Trait noted as `(max. 8)` can Attack a target up to a maximum of `8` Fields away. 
 
-> A weapon with this Trait noted as `(10 DI)` has a Distance Increment of `10` Squares. Any Attack up to and including `10` Squares incurs no penalties, but starting from the `11`th Square, the Attack suffers `+1` Ob and if successful, deals `-2` points of Damage less. Starting from the `21`st Square, `+2` Ob and `-4` points of Damage, and so on.
+> A weapon with this Trait noted as `(10 DI)` has a Distance Increment of `10` Fields. Any Attack up to and including `10` Fields incurs no penalties, but starting from the `11`th Field, the Attack suffers `+1` Ob and if successful, deals `-2` points of Damage less. Starting from the `21`st Field, `+2` Ob and `-4` points of Damage, and so on.
 
 ##### Offensive Weapon Traits
 Weapon Traits whose focus is modifying an [Attack's Profile](#damage--effects) to cause greater harm. 
@@ -1736,7 +1772,7 @@ Weapon Traits whose focus lies on altering or improving defensive capabilities.
 
 | Defensive Weapon Traits | Description                                                                                   | 
 | ----------------------- | --------------------------------------------------------------------------------------------- |
-| **Anchoring**           | Once per Round, when failing a Defense against an Attack that causes you to [Force-Move](#forced-movement), you are moved `Q` Squares less. |
+| **Anchoring**           | Once per Round, when failing a Defense against an Attack that causes you to [Force-Move](#forced-movement), you are moved `Q` Fields less. |
 | **Protecting**          | Once per Round, Defending an adjacent ally with this weapon gains `+1` [Edge](#edge).         |
 | **Riposting**           | Once per Round, when succeeding a Defense Test with this weapon, you may make one free [Counter-Attack](#counter-attack), but at Ob `+1`. |
 
@@ -1745,17 +1781,16 @@ Weapon Traits whose focus lies on manipulating positioning.
 
 | Mobility Weapon Traits  | Description                                                                                   | 
 | ----------------------- | --------------------------------------------------------------------------------------------- |
-| **Driving**             | Once per Round, when an Attack causes [Forced-Movement](#forced-movement), you may move up to `Q` Squares toward the target without provoking [Opportunity Attacks](#opportunity-attacks). |
+| **Driving**             | Once per Round, when your Attack causes [Forced-Movement](#forced-movement), you may move up to `Q` Fields toward the target without provoking [Opportunity Attacks](#opportunity-attacks). |
 | **Heavy**               | Melee Attacks cause `+Q` [Knock-Back](#forced-movement).                                      |
-| **Hooked**              | Melee Attacks [Pull](./strive-core.md#forced-movement) by `+Q` Squares.                       |
-| **Rooting**             | A Masterful hit prevents a target from voluntarily moving more than `Q` Squares, on their next Turn. |
+| **Hooked**              | Melee Attacks [Pull](./strive-core.md#forced-movement) by `+Q` Fields.                       |
+| **Rooting**             | A Masterful hit prevents a target from voluntarily moving more than `Q` Fields, on their next Turn. |
 
 ##### Versatility Weapon Traits
 Weapon Traits whose focus lies on altering how they can be used. 
 
 | Versatility Weapon Traits | Description                                                                                   | 
 | ------------------------- | --------------------------------------------------------------------------------------------- |
-| **Adaptive**              | Once per Round, switch the Damage Type an Attack with this weapon may deal: Slashing, Piercing or Bludgeoning |
 | **Effortless**            | Once per Round, an Attack with this weapon costs `1` AP less, down to no less than `1`. |
 | **Returning**             | Whether through some supernatural force, or an intricate mechanical contraption, when [Thrown](#throwing), the weapon automatically returns to you after it has landed.  |
 
@@ -1766,10 +1801,10 @@ These Weapon Traits modify an [Attack's Profile](#damage--effects) in a particul
 
 | Legendary Weapon Traits   | Description                                                                                   | 
 | ------------------------- | --------------------------------------------------------------------------------------------- |
-| **Cruel**                 | A successful Attack with this weapon deals an additional `Q * 2` Bleeding Damage if the victim has at least one Injury. |
-| **Deflecting**            | This weapon is especially good at turning Attacks aside. When you use this weapon in a Defense Test and succeed, you may [Knock-Back](#forced-movement) the Attacker by `Q` Squares. |
+| **Cruel**                 | A Solid Hit or better with this weapon deals an additional `Q * 2` Slashing Damage if the victim has at least one Injury. |
+| **Deflecting**            | This weapon is especially good at turning Attacks aside. When you use this weapon in a Defense Test and succeed, you may [Knock-Back](#forced-movement) the Attacker by `Q` Fields. |
 | **Foolproof**             | The first successful Attack each Round is treated as one Damage grade higher. I.e. Glancing -> Solid; Solid -> Masterful|
-| **Relentless**            | Once per Round, when an Attack with this weapon is successful, you may make one additional free Attack, with Ob `+2`. |
+| **Relentless**            | Once per Round, when an Attack with this weapon is successful, you may make one additional free Attack, with Ob `+1`. |
 | **Executioner**           | Attacks with this weapon deal an additional `Q * 2` Pure Damage to a foe whose HP are less than `20`. |
 | **Masterstroke**          | Once per Round, an Attack with this weapon may ignore conditions that would normally limit the Attack. For example, a cleave attack that normally requires two adjacent targets, may now affect two targets that are far apart. However, foundational limitations, such as the maximum usable range, still apply. |
 
@@ -1906,9 +1941,9 @@ Once in a Round, you may delay your Turn, moving it to the end of the current Ro
 
 Note that Delaying your Turn does not prevent you suffering [Condition](#condition) or Turn effects. They still apply the instant you *would* have first gotten your Turn. However, **only the first time** they would apply, in a Round! 
 
-> It comes to a PC's Turn. Their player decides it is best to wait for later, and Delays their Turn. Their Character also happens to have the Burning Condition, whose effects must now be immediately applied. Only then is their Turn moved to the end of the Round.
+> It comes to a PC's Turn. Their player decides it is best to wait for later, and Delays their Turn. Their Character also happens to have the Immolated Condition, whose effects must now be immediately applied. Only then is their Turn moved to the end of the Round.
 >
-> Once the Round is nearly over, and the PC gets to act again, they may immediately begin. They **don't** have to apply the Burning Condition again! 
+> Once the Round is nearly over, and the PC gets to act again, they may immediately begin. They **don't** have to apply the Immolated Condition again! 
 
 ### Surprise Round
 If one party is surprised, for example during an ambush, then the ambushing party gets to act for a full Round, without the ambushed party getting a chance to act. This is called a **Surprise Round**. After the Surprise Round Initiative Order is handled as normal. Additionally, any surprised Characters **do not** get their starting [AP](#action-points-ap), until the end of the Surprise Round! 
@@ -1946,7 +1981,7 @@ A **Trivial Project** is a [Brief](#quarters-of-a-day-qod) and simple activity. 
 
 A single, immediately made Project Roll deterimes the final Quality of the product. In fact, this handles exactly like every other Skill Test in the game. Trivial Projects are not *actually* tracked as Projects, because they are **too small** to qualify as a Project and thus warrant **no Progress tracking**. 
 
-As such, a Trivial Project is unsuitable for Research or Invention Projects, and is not eligible to produce [Recipes](#crafting-it-again). 
+As such, a Trivial Project is unsuitable for proper Research and Invention Projects, and is not eligible to produce [Recipes](#crafting-it-again). 
 
 ### Complex Project
 A **Complex Project** is a longer-term activity, that comes with significant challenges and requirements. 
@@ -1958,20 +1993,20 @@ A **Complex Project** is a longer-term activity, that comes with significant cha
 #### Research Projects
 A Project can be about the research of **obscure** knowledge. You must visit various libraries, study dusty old tomes or comb countless digital archives, go on archeological digs and question other scholars. This is a task requiring substantial effort. For common, every-day knowledge that you may gain simply by asking strangers on the street, don't consider a Research Project. In fact, you might be better served simply role-playing such information-gathering, or resolving it with a Skill Test - that is, treat it as a [Trivial Project](#trivial-project). 
 
-The Quality you achieve in the end dictates the degree of knowledge you learned about your subject. You may always try to gain even deeper understanding of your topic, by researching the same subject matter again. Your previous knowledge *may* accelerate further studies, by lowering your Work-Rate. Your GM will have to figure out by how much. 
+The Quality Level you achieve in the end dictates the degree of knowledge you learned about your subject. You may always try to gain even deeper understanding of your topic, by researching the same subject matter again. Your previous knowledge *may* accelerate further studies, by improving your [Work-Rate](#progressing-a-project). Your GM will have to figure out by how much. 
 
 When you finish the research Project, you'll have the answers you seek and may gain the title [Loremaster of *Subject* (degree)](#loremaster-of--subject---degree-), where you replace *Subject* with the subject you researched and *degree* with the Quality. 
 
 #### Invention Projects
-Invention is a very unique activity, that rules do not easily fit around. Much of this Project depends on the type of invention and the means available to realize it. 
+Invention is a very unique activity, that rules do not easily fit around. The GM will have to do a lot of heavy lifting, determining [Work-Rate](#progressing-a-project) and [Progress Increments](#progressing-a-project), depending on the type of invention and the means available. 
 
-Mechanically, Invention Projects work no differently from ordinary Complex Projects:
-1. Define the Invention. Ask *What is it?* and *What can it do?*. Don't ask *how will it work?* - that is where implicit fiction takes over. The ***Character*** will figure out the *how*, over the course of their Project - ***not the player***.
+Mechanically, Invention Projects work like Complex Projects:
+1. Define the Invention. Ask *What is it?* and *What can it do?* Don't ask *how will it work?* - that is where implicit fiction takes over. The *Character* will figure out the *how* - over the course of their Project - ***not the player***.
 2. Based on the answers, and the feasibility within your world...
     1. ...determine [Work-Rate](#determining-work-rate).
     2. ...determine [Progress Increment](#determining-progress-increment).
 
-That's it. Really, this is how all Projects are built, the only difference is that system-provided Assets come with pre-determind Work-Rate and Progress Increment. 
+That's it. This is how all Projects are built, the only difference is that system-provided Assets come with pre-determind Work-Rate and Progress Increment. 
 
 > Narratively, every Work-Session will advance you through the following loop. By how much, will depend on the nature of the Project. Sometimes, a single Work-Session may catapult you forward several steps. Other times, only a single step. In the end, it doesn't matter from a mechanics stand-point, but may help you envision your Project in greater detail. The GM can even leverage this cycle to give you Project Events completely unique to your particular Project. 
 > * Designing
@@ -1989,7 +2024,17 @@ Every [non-Trivial Project's](#trivial-project) **Progress** is tracked numerica
 
 A **Work-Session** describes an instance of meaningful work being done, each of which results in Progress. **Work-Rate** determines how often Work-Sessions may occur, in the format `X / QoD`. A variable number of Work-Sessions may fit into a [QoD](#quarters-of-a-day-qod). 
 
-For every Work-Session you devote your time to, you may add your **Project Skill's Level** as points of Progress. Up to `5` assisting Characters may also add `+1` point of Progress every Work-Session, along with you. But of course, in the meantime, these Characters cannot work on their own Projects. Note that Progress isn't rolled for, it is simply added. 
+For every Work-Session you *devote* your time to, you may add your **Project Skill's Level** as points of Progress. You may *Fork* your related *Known Skills*, granting you `+1` additional progress for each of them. Their exact Level doesn't matter, but has to be at least `1`. 
+
+Up to `3` assisting Characters may also add `+1` point of Progress for every *Known Skill* they can help with. The Level of the assistant's Known Skills doesn't matter. But of course, in the meantime, these Characters cannot work on their own Projects or perform other tasks. Note that **Progress isn't rolled for**, it is simply added. 
+
+> An inventor type PC wants to invent a new type of gadget. Consulting their GM, they determine that the main Project Skill is Mechanics, and Metallurgy can be *Forked* into the Work-Sessions. 
+>
+> Assuming their Mechanics to be Level `3`, they get to add `4 = 3 (Mechanics) + 1 (Metallurgy, whose Level must be ≥ 1, but is otherwise irrelevant)` points of progress every Work-Session. 
+>
+> Additionally, another PC can help, by contributing their own knowledge in Mechanics and Metallurgy. The Level of each of those Skills must be `≥ 1`, but is otherwise irrelevant. 
+>
+> Thus, the final amount of progress to be made every Work-Session is `6 = 4 (from the inventor) + 2 (from their assistant's Metallurgy and Mechanics)`. 
 
 Every time you arrive at the current Required Progress, you must make a choice. **Finish** the Project and accept its current Quality, or **Push On**. 
 
@@ -2013,7 +2058,7 @@ When accepting a random Complication for a Project, roll for one of the results 
 | 4  | **Work-Accident**: in a moment of carelessness, you hurt yourself, accidentally. You suffer an [Injury](#injury)! Consult your GM to determine which. |
 
 #### Project Events
-Project Events are random events that may occur during long-lasting, significant Projects. The details of these should be reserved for the GM's eyes, only. 
+Project Events are random events that may occur during long-lasting, significant Projects. The details will be worked out by the GM. 
 
 | D12  | Event |
 | ---- | ----- |
@@ -2199,19 +2244,30 @@ At the start of a combat encounter, **all non-surprised Characters** start with 
 * Any action requiring a Test, usually costs `2` AP. 
 * [Expertises](#expertise) can cost varying amounts of AP. The exact number will be noted on the Expertise in question. 
 
+While AP are vital, you usually don't need to worry too much about optimizing their use. When unsure how to structure your Turn, consider the following patterns, which offer common Turn Action structure. 
+1. Move, Attack, Guard *OR* Attack, Move, Guard
+2. Attack, Attack
+3. Attack, Guard, Guard
+4. Utility, Attack
+5. Move, Utility, Guard
+
+Of course, your actual range of options is far more vast and depends on your particular Character's abilities, circumstance and your own preferences. 
+
 ### Action Point Saving
 If a Character ends their Turn with any AP unspent, those AP will be saved up and be available as additional AP at the start of their next Turn. 
 
 However, even with saved-up AP, the maximum a Character may **begin their Turn with** remains `5`. 
 
 ## Combat Movement
-Under normal circumstances, a Character (an average human) can move up to `4` Squares per AP spent. 
+Under normal circumstances, a Character (an average human) can move up to `4` Fields per AP spent. 
 
-On **Difficult Terrain**, the distance moved per AP is half that, at `2` Squares. Difficult Terrain is any space that slows movement, but does not prevent it outright. Examples would be waist-high water, a surface of glue or a slowing force field. Allies also count as Difficult Terrain, while foes normally block movement. 
+On **Difficult Terrain**, the distance moved per AP is half that, at `2` Fields. Difficult Terrain is any space that slows movement, but does not prevent it outright. Examples would be waist-high water, a surface of glue or a slowing force field. Allies also count as Difficult Terrain, while foes normally block movement. 
 
-It is also possible to **Sprint**, increasing the distance one can move per AP spent, at the cost of `-1` point of [Stamina](#stamina--strain) for every AP spent Sprinting. The movement distance is increased by a Character's [Sprinting Speed](#sprinting-speed-sprint), per AP. 
+It is also possible to **Sprint**, increasing the distance one can move per AP spent, by the [Sprinting Speed](#sprinting-speed-sprint), at the cost of `1` point of [Stamina](#stamina--strain), in addition to the AP spent to move. Sprints don't have to be contiguous.
 
-> A Character with a Sprinting Speed of `3` can increase their total movement distance to `7` Squares, at the cost of `-1` AP and `-1` point of Stamina. 
+> A Character with a Sprinting Speed of `3` can increase their total movement distance to `7 = 4 (always) + 3 (from Sprinting Speed)` Fields, at the cost of `1` AP and `1` point of Stamina, per AP spent sprinting. 
+>
+> If they choose to sprint once, then move normally, and then sprint again, they can move up to `18` Fields in total, at the cost of `3` AP and `2` Stamina, in total. 
 
 ### Forced Movement
 There are abilities and circumstances that can force a Character to be moved against their will. When this happens, the Character in question does not spend any [AP](#action-points-ap) on the movement, as they didn't initiate it. Even so, Forced Movement may cause [Opportunity Attacks](#opportunity-attacks)!
@@ -2221,27 +2277,27 @@ Under normal circumstances, the Forced Movement distance is reduced by an amount
 **Knock-Back** forces a Character away from you. Inversely, a **Pull** forces them closer to you. 
 
 #### Forced Collision
-If a Forced Movement intersects an obstacle, then the victim suffers `N * 3` points of Bludgeoning Damage, where *N* is the remaining Squares of movement at the time of collision. 
+If a Forced Movement intersects an obstacle, then the victim suffers `N * 3` points of Pure Damage, where *N* is the remaining Fields of movement at the time of collision. 
 
-> A Character is thrown with enough force to move them `5` Squares and they slam into a barrel after flying a distance of `2` Squares. At this point, the remaining distance of `3` Squares causes them to suffer `3 * 3 = 9` points of Bludgeoning Damage, as they slam into the barrel, which is knocked aside as they keep flying!
+> A Character is thrown with enough force to move them `5` Fields and they slam into a barrel after flying a distance of `2` Fields. At this point, the remaining distance of `3` Fields causes them to suffer `3 * 3 = 9` points of Pure Damage, as they slam into the barrel, which is knocked aside as they keep flying!
 
 If a Character slams into another when force moved, they both suffer half of the Damage (RU). 
 
 #### Hurled Through An Obstacle
 An obstacle does not necessarily have to stop the unfortunate soul being thrown. Depending on the remaining distance at the time of collision, they may break or push aside the obstacle and keep going:
-* `2+` through a Square of **glass**
-* `3+` through a Square of **wood**
-* `5+` through a Square of **stone**
-* `8+` through a Square of **metal**
+* `2+` through a Field of **glass**
+* `3+` through a Field of **wood**
+* `5+` through a Field of **stone**
+* `8+` through a Field of **metal**
 
-"A Square of [...]" means there is an obstacle large enough to actually be such, like a wall, a large barrel, a column, a car and so on. 
+"A Field of [...]" means there is a significant obstacle, whose dominant material is one of the listed types. Examples would be a wall, a large barrel, a column, a car, etc.. 
 
-At the time of collision, the Character **always** suffers the usual [Forced Collision](#forced-collision) Damage of `N * 3` points of Bludgeoning Damage, where *N* is the **remaining Squares of movement** at the time of collision. However, they will **not stop moving**!
+At the time of collision, the Character **always** suffers the usual [Forced Collision](#forced-collision) Damage of `N * 3` points of Pure Damage, where *N* is the **remaining Fields of movement** at the time of collision. However, they will **not stop moving**!
 
 ### Gravity Hurts
-When a Character falls more than `3` Squares and impacts with the ground, then they suffer `(N * 5) - Acrobatics` points of Bludgeoning Damage, where *N* is the number of `5` Square increments that they fell and `Acrobatics` is the Character's current Level in [Acrobatics](#acrobatics-agistr).
+When a Character falls more than `3` Fields and impacts with the ground, then they suffer `(N * 2) - Acrobatics` points of Pure Damage, where *N* is the number of Fields that they fell, counted from the `4th` Field. The Damage is reduced by the Character's current Level in [Acrobatics](#acrobatics-agistr).
 
-> A Character falls off a suspension bridge, down a shallow ravine. They fall a distance of `11` Squares. Upon impacting the ground, they fell `3` increments of `5` Squares and thus will suffer `3 * 5 = 15` points of Bludgeoning Damage. Their Level in Acrobatics is `3`, which reduces the Damage they finally suffer to `12`. 
+> A Character with Acrobatics `3` falls off a suspension bridge, down a shallow ravine. They fall a distance of `11` Fields. Upon impacting the ground, they will suffer `((11 - 3) * 2) - 3 (from Acrobatics) = 13` points of Pure Damage. 
 
 ### Flee Combat
 When [Combat](#combat) is a decidedly bad idea, one can try to flee from it. A fleeing Character can no longer perform any *hostile actions*. That means, they can no longer Attack or hinder any other Characters until the end of [Combat](#combat). 
@@ -2260,22 +2316,21 @@ An Attack is any Action or Reaction that targets another Character, to their det
 
 An Attack generally requires an [Opposed Test](#opposed-test) to be made. If the Attacker wins, [Damage](#damage--effects) is determined and applied to the Defender. If the Defender wins, they suffer **no Damage** or other negative effects. A Defender must *choose* how to defend, unless a specific Skill is required. See also [Defending](#defending).
 
+Note that it is impossible to [Fork](#skill-forking) into or receive [Assistance](#providing-assistance) for Attack and Defense Tests! 
+
 Sometimes, special circumstances apply, which make certain Attacks easier or harder to land. These are at the GM's discretion. They can impose an Ob penalty or boon whenever appropriate. Also keep in mind there may be times when rolling for an Attack is entirely unnecessary, such as against a helpless victim. In such a case, you may apply your malevolence with impunity, to the extent of your choosing. 
 
 ### Damage & Effects
 Damage is the number that reduces [HP](#health-points-hp), as a result of Attacks or environmental hazards. When HP reach `0`, death occurs (exception: PCs arrive at [Death's Door](#deaths-door)). Damage can also inflict [Injuries](#injury). [Armor](#armor) and [Resistances](#damage-resistances) reduce the amount of Damage that is actually applied to HP. 
 
-The Attack roll itself determines the severity of Damage and effects. They are **not** rolled separately. There are three gradings, based on the number of **Hits achieved over the Defender/Ob**, which always appear as a unit, referred to as a **Attack Profile**:
-* **Glancing**: On `≤ 1` Hit. A fairly weak hit. Low Damage and no effect or a weak one. 
-* **Solid**: On `= 2` Hits. A strong hit. Moderate Damage and a meaningful effect. 
-* **Masterful**: On `≥ 3` Hits. An overwhelming hit. Severe Damage and a powerful effect.
+The Attack roll itself determines the severity of Damage and effects. They are **not** rolled separately. There are three gradings, based on the number of **Hits achieved over the Defender/Ob**, which always appear as a unit, referred to as a **Attack Profile**. For the gradings, see the [Test Success Ratings](#test-success-ratings).
 
 Some additional terminology:
 * **Direct Damage** always comes from an [Action or Reaction](#actions-reactions--passives).
 * **Indirect Damage** always comes from the environment, or from Damage over time [Health Conditions](#condition). 
 * **Instance of Damage** refers to the moment in time when Damage is suffered, before it is reduced by [Armor](#armor-assets) and [Resistances](#damage-resistances). Multiple Types of Damage may be part of the same Instance of Damage. 
-* **Effective Damage** refers to the Damage number that is actually applied to HP, after [Armor](#armor-assets) and [Resistances](#damage-resistances) have been applied. Damage that is completely negated by Armor and Resistances is **not** part of the Effective Damage. 
-* **Primary Damage** refers to the most significant [Damage Type](#damage-types) of Effective Damage **after** Armor and Resistances are applied. This is the Damage Type that determines the [Injury](#injury) type that is inflicted. If there is a tie, the Damage Type that the armor reduces less is the Primary one. If there is still a tie, a coin flip could decide. <br>E.g. when suffering `6` Bludgeoning + `10` Slashing Damage, which Armor and Resistances reduce to `4` Bludgeoning + `2` Slashing Damage, then the Bludgeoning Damage is considered the Primary Damage of the Attack. If the Attack causes an Injury, then it will be a Bludgeoning Injury. 
+* **Effective Damage** refers to the Damage number that is actually applied to HP, after [Armor](#armor-assets), [Resistances](#damage-resistances) and [Temporary HP](#temporary-health-points) have been applied. Damage that is completely negated by Armor and Resistances is **not** part of the Effective Damage. 
+* **Primary Damage** refers to the most significant [Damage Type](#damage-types) of Effective Damage **after** Armor and Resistances are applied. This is the Damage Type that determines the [Injury](#injury) type that is inflicted. If there is a tie, the Damage Type that is less affected by armor is the Primary one. If there is still a tie, a coin flip could decide. <br>E.g. when suffering `6` Bludgeoning + `10` Slashing Damage, which Armor and Resistances reduce to `4` Bludgeoning + `2` Slashing Damage, then the Bludgeoning Damage is considered the Primary Damage of the Attack. If the Attack causes an Injury, then it will be a Bludgeoning Injury. 
 
 ### Targeting-Types
 The number of targets that an [Expertise](#expertise) can apply to, with a single use, is defined through the **targeting-types**. 
@@ -2284,7 +2339,7 @@ The number of targets that an [Expertise](#expertise) can apply to, with a singl
 **Single-Target** (**ST**) affects only a single target. The victim may usually Defend with an [Opposed Test](#opposed-test).
 
 #### Multiple Single Target (MST)
-**Multiple-Single-Target** (**MST**) affects at least one and up to a certain maximum number of targets. Each victim may usually Defend with an [Opposed Test](#opposed-test).
+**Multiple-Single-Target** (**MST**) affects at least one and up to a certain maximum number of targets. Each victim may usually Defend with an [Opposed Test](#opposed-test), however, a single Attack roll is made, no matter how many targets are affected. That means a single Attack roll determines the same result for all Defenders to roll against. 
 
 #### Area of Effect (AoE)
 **Area of Effect** (**aoe**) affects *every* target that is in the area of effect. The victims can only Defend through certain special Skills or Expertises.
@@ -2296,13 +2351,13 @@ There are four types of shapes that AoE effects can have:
 * <img src="../../img/aoe-line.svg" style="width: 2rem; height: 2rem;"></img> A line.
 
 ### Opportunity Attacks
-When a Character is within weapon's reach of another hostile Character, they're considered within the other's **Range of Opportunity**. Whenever a Character in an enemy's Range of Opportunity moves away from or more than `2` Squares *around* that enemy, that enemy can *choose* to perform an **Opportunity Attack**. 
+When a Character is within weapon's reach of another hostile Character, they're considered within the other's **Range of Opportunity**. Whenever a Character in an enemy's Range of Opportunity **moves away** from that enemy, that enemy can *choose* to perform an **Opportunity Attack**. 
 
 Performing an Opportunity Attack costs `-1` [AP](#action-points-ap) at a `-1D` penalty and will **halt** the enemy in question, preventing their movement, regardless of whether the Attack hits. When an Opportunity Attack against them is declared, the Defending Character may choose to [Push Through](#push-through), thus getting to move after all, but if they do, the Attacker instead of losing a die, gains `+1` [Edge](#edge) for their Opportunity Attack!
 
-It is possible to avoid an Opportunity Attack with a [Disengage](#disengage) combat action. 
+An Opportunity Attack is a [Reaction](#actions-reactions--passives) and a Character may only perform **one Opportunity Attack, per Round**. 
 
-An Opportunity Attack is a [Reaction](#actions-reactions--passives). 
+It is possible to avoid an Opportunity Attack with a [Disengage](#disengage) Combat Action. 
 
 #### Disengage
 It is possible to move out of an enemy's [Range of Opportunity](#opportunity-Attacks) without provoking an [Opportunity Attack](#opportunity-Attacks), by **Disengaging** for `-2` [AP](#action-points-ap). The Disengaging Character **must** move in a direction that will get them out of the Range of Opportunity the fastest and safest, as far as `1` AP of movement would get them. 
@@ -2321,12 +2376,11 @@ This circumstance changes, when the opponent is flanked and surrounded. Most arm
 
 To **Flank** an opponent, two allies must be within their weapons' range to and on **opposite sides** of the opponent. If both are Attacking from the same side, then the armor and shield will continue protecting fully. This applies to melee and ranged Attacks. 
 
-Three allies can **Surround** the opponent, further reducing their armor's and shield's effectiveness. Four or more allies can **Overwhelm** the opponent, rendering their defenses completely useless. The third and fourth (or any beyond that number) ally can **freely** choose a spot within weapon's reach. 
+Three allies can **Surround** the opponent, rendering their defenses completely useless. The third ally can **freely** choose a spot within weapon's reach. 
 
 * When **Unthreatened**, the armor and shield protect fully. No Defense penalties. 
 * When **Flanked**, the armor and shield protect only half (RU) as much. `-1D` to any Defense Test. 
-* When **Surrounded**, the armor and shield protect only one fourth (RU) as much. `-2D` to any Defense Test. 
-* When **Overwhelmed**, the armor and shield no longer protect **at all**. `-3D` to any Defense Test. 
+* When **Surrounded**, the armor and shield no longer protect **at all**. `-2D` to any Defense Test. 
 
 If one of the allies is using a weapon with a property to increase its reach, for example [Long Reach](#general-weapon-traits), then they need not be adjacent to the enemy to count towards the Flanking effect (but still within their weapon's reach to the enemy). 
 
@@ -2347,17 +2401,13 @@ When Attacking with [Bludgeoning](#damage-types), you may knock another Characte
 >
 > On the other hand, the same stealthy human Attacking a giant from stealth with a club cannot knock that giant unconscious, assuming that giant to have a Toughness of `10`. The difference of `8` Levels is simply too great. 
 
-### Free Strike (FS)
-The **Free Strike (FS)** number defines bonus Damage that Characters may inflict under certain circumstances. 
-
-This value is mostly reserved for NPCs, as this is the Damage value used when multiple of the same type of NPC launch an Attack at the same time, as a [Squad](#npc-squads). For this, the **main aggressor's Damage** is summed with **all assisting allies' Free Strike value**. Whether allies can join in to deal more Damage, depends on whether they are in their weapon's range to Attack and are part of the aggressor's [Squad](#npc-squads). 
-
 ## Defending
 Successfully **Defending** against an Attack negates all its Damage and other effects from occurring. Defense is a [Reaction](#actions-reactions--passives) and requires an [Opposed Test](#opposed-test). If the Attacker achieves more Hits than the Defender, they win. If it is a tie or the Attacker achieves fewer Hits, the Defender wins. 
 
 > If the Attacker achieves `3` and the Defender `2` Hits, then the Attacker wins. If both achieve `3` Hits, then the Defender wins. If the Attacker achieves `3` and the Defender `4` Hits, then the Defender wins. 
 
 The Defender must *choose* how to defend, unless a specific "Opposed by" Skill is noted on the Attacker's Skill. Valid choices are a [Weapon](#weapon--weapon-family---base-attributes-), the [Acrobatics](#acrobatics-agistr) or the [Shield](#shield-strtough) Skills. 
+* When Defending against a Ranged Attack with a Melee Ability (or vice versa), your Defense roll suffers `-1` Hit. E.g. Defending against a Ranged Attack with a Melee weapon. However, Acrobatics suffers no such penalty. 
 
 Defense is classified as follows:
 * [**Guarded**](#guarded) Defense, for which you gain `+1` [Edge](#edge) and reduces your Guarded by `-1`. During your Turn, you can spend `1` AP to gain `+1` Guarded, as many times as you like or until you have the maximum of `5` Guarded.  
@@ -2365,13 +2415,14 @@ Defense is classified as follows:
 * If you have `0` AP left, you may make an **Emergency Defense**, which borrows `1` AP from your next Turn. You will start that future Turn with `1` AP less. You may make an Emergency Defense **only twice per Round**. 
 * If you have no Guarded, nor AP left *and* have already spent all Emergency Defenses, you can no longer Defend! In this case, the Attacker's Ob is always `1`. 
 
-Defending against [Area Of Effect](#area-of-effect) Attacks has the same Ob as the AoE Attack, plus two. If successful, you suffer only half (RD) of the AoE's Damage and effects. If the AoE Attack has no Ob, treat it as if it has `2`. 
+*Wherever* Defense is concerned, you may either spend `1` AP or `1` Guarded to Defend, but not both at the same time. 
+
+### AoE Defense
+Defending against [Area Of Effect](#area-of-effect) Attacks has the same Ob as the AoE Attack, plus one. If successful, you suffer only half (RD) of the AoE's Damage and effects. If effects cannot be reasonably halved, they can instead be avoided, altogether. If the AoE Attack has no Ob, treat it as if it has Ob `2`. This Defense works on a per-Character basis. Everyone affected must Defend themselves, although they may also [Defended by an ally](#defending-an-ally) to the same effect. 
 
 > An Attacker uses an AoE Attack at Ob `2`. Having rolled their Attack Test, they determined their AoE Attack will deal `9` Burning damage to all foes around them. 
 >
-> The Ob to Defend against this AoE Attack is thus `4 = 2 (Attacker's Ob) + 2 (always)`. If successful, the Defender suffers only `4` Burning Damage.
-
-*Wherever* Defense is concerned, you may either spend `1` AP or `1` Guarded to Defend.
+> The Ob to Defend against this AoE Attack is thus `3 = 2 (Attacker's Ob) + 1 (always)`. If successful, the Defender suffers only `4` Burning Damage.
 
 ### Defending an Ally
 As a Reaction, it is possible to Defend an adjacent ally when they're being Attacked. This costs `1` [AP](#action-points-ap) or `1` [Guarded](#guarded) and results in you taking over the Defense Test, instead of your ally. 
@@ -2399,27 +2450,29 @@ What speed exactly that is, depends heavily on circumstance. As always, the GM's
 > In a medieval fantasy setting, even just someone in a full sprint may be fast enough to throw off an archer's aim. Someone on horse back, riding at speed may be very hard to hit with an arrow or a melee weapon. 
 
 ## Momentum
-**Momentum** is a resource that benefits PCs. It ranges from `-30` to `+30` and usually starts at `0`. As the PCs make progress in a fight, they gain Momentum and as they suffer setbacks, they lose it. It is a resource that represents the PCs superiority - or the inverse - and is expected to be constantly in flux, like in a tug-of-war. 
+**Momentum** is a resource that benefits PCs. It ranges from `-20` to `+20` and usually starts at `0`. As the PCs make progress in a fight, they gain Momentum and as they suffer setbacks, they lose it. It is a resource that represents the PCs superiority - or the inverse - and is expected to be constantly in flux, like in a tug-of-war. 
 
 The Momentum mechanics can make PCs feel very heroic! They allow them to finish a fight or turn the wheel of fate around, with decisive action and careful planning. If you desire a less heroic game, you may consider not using the Momentum rules, or perhaps reducing the availability of Momentum Actions. 
 
-When Momentum reaches `+30`, **Heroic Acts** become available. Inversely, when Momentum reaches `-25`, **Desperate Measures** become available. They may be enacted at **any time during a PC's Turn** or at the **end of a foe's Turn**. 
+When Momentum reaches `+20`, **Heroic Acts** become available. Inversely, when Momentum reaches `-15`, **Desperate Measures** become available. They may be enacted at **any time during a PC's Turn** or at the **end of a foe's Turn**. 
 
 The pairing of a Heroic Act and its counter-part, a Desperate Measure, is called a [Momentum Action](#momentum-actions). 
 
 When you gain or lose Momentum, only the most significant change counts! Note that it is **impossible** to gain Momentum through Heroic Acts! With Desperate Measures, it *is* possible to gain Momentum, but only once, each use. 
 
-> When successfully slaying a non-feeble foe, the PCs earn `+15` Momentum - and ***not*** `1 + 3 + 15`!
+> When successfully slaying a non-feeble foe, the PCs earn `+10` Momentum - and ***not*** `2 + 3 + 10`!
 
 > While under the effects of Pre-Emptive Strikes, a PC strikes down a foe with their first Attack that Round. They don't get to earn any Momentum from this success, because they got it while under the influence of a Heroic Act. 
 
 | Gaining Momentum <img src="../../img/momentum-shift_heroism.svg" width="48px" height="48px"></img> | Losing Momentum <img src="../../img/momentum-shift_desperation.svg" width="48px" height="48px"></img> |
-| -------------------------------------- | ----------------------------------------------------------- |
-| Successfully Attacking a foe: `+1`     | PC or ally being successfully Attacked: `-2`                |
-| Helping another PC or ally: `+3`       | A foe helping *their* ally: `-3`                            |
-| Causing an Injury in a foe: `+3`       | PC or ally suffering an Injury: `-5`                        |
-| Slaying a feeble foe: `+5`             | Ally struck down or PC brought to Death's Door: `-15`       |
-| Slaying a non-feeble foe: `+10`        | PC struck down `-40`                                        |
+| -------------------------------------------- | ----------------------------------------------------------- |
+| Successfully Attacking/hindering a foe: `+2` | PC or ally being successfully Attacked/hindered: `-2`       |
+| Helping another PC or ally: `+3`             | A foe helping *their* ally: `-3`                            |
+| Causing an Injury in a foe: `+3`             | PC or ally suffering an Injury: `-3`                        |
+| Slaying a feeble foe: `+5`                   | Ally struck down or PC brought to Death's Door: `-15`       |
+| Slaying a non-feeble foe: `+10`              | PC struck down `-40`                                        |
+
+In the table above, "harm" means inflicting Damage, negative Conditions or in any way effectively causing problems for your opponent. 
 
 #### Momentum Actions
 **Momentum Actions** are comprised of a **Heroic Act** and its counter-part, a **Desperate Measure**. The list below contains all the Momentum Actions that are always available to the PCs. 
@@ -2430,9 +2483,9 @@ When you gain or lose Momentum, only the most significant change counts! Note th
 | Finest Hour <br><img src="../../img/heroic-act_finest-hour.svg" width="64px" height="64px"></img>                      | `-30`                     | A PC of choice gets an immediate Turn, with `4` [AP](#action-points-ap). | All PCs get an immediate Turn, with `3` [AP](#action-points-ap), but also suffer `+3` points of [Bleeding](#bleeding). | `+20` | Final Hour <br><img src="../../img/desperate-measure_final-hour.svg" width="64px" height="64px"></img> |
 | Finish It! <br><img src="../../img/heroic-act_finish-it.svg" width="64px" height="64px"></img>                         | `-30`                     | A chosen PC launches an immediate Attack against a chosen foe, with `+1` [Edge](#edge). If successful, that foe suffers its `Injury count * 3` points of additional Pure Damage, after all other Damage is resolved. | A chosen PC launches an immediate Attack against a chosen foe, with `+1` [Edge](#edge). If successful, the foe suffers its `Injury count * 4` points of additional Pure Damage, after all other Damage is resolved. If the foe survives even after the additional Damage is applied, the PC suffers `(Injury count * 3) + 5` points of Pure Damage. | `+10` | You or Me <br><img src="../../img/desperate-measure_you-or-me.svg" width="64px" height="64px"></img> |
 | Pre-Emptive Strikes <br><img src="../../img/heroic-act_pre-emptive-strikes.svg" width="64px" height="64px"></img>      | `-30`                     | For `2` Rounds, a chosen PC's first self-initiated [Attack Action](#Attacking) every Round costs no [AP](#action-points-ap)! | Until the end of combat, a chosen PC's first self-initiated [Attack Action](#Attacking) every Round costs no [AP](#action-points-ap), with `+1` [Edge](#edge). However, one foe gets the same boon, albeit without the Edge bonus! | `+30` | Martial Trance <br><img src="../../img/desperate-measure_breakout-strikes.svg" width="64px" height="64px"></img> |
-| Tactical Repositioning <br><img src="../../img/heroic-act_tactical-repositioning.svg" width="64px" height="64px"></img>| `-10`                     | All PCs may immediately re-position, moving up to `10` Squares, without triggering any [Opportunity Attacks](#opportunity-Attacks). Normal [movement rules](#combat-movement) apply. | All PCs may immediately re-position, moving up to `15` Squares, without triggering any [Opportunity Attacks](#opportunity-Attacks). Normal [movement rules](#combat-movement) apply. However, up to three foes immediately gain `+1`, or one foe `+3` [AP](#action-points-ap). | `+10` | Desperate Repositioning <br><img src="../../img/desperate-measure_desperate-repositioning.svg" width="64px" height="64px"></img> |
+| Tactical Repositioning <br><img src="../../img/heroic-act_tactical-repositioning.svg" width="64px" height="64px"></img>| `-10`                     | All PCs may immediately re-position, moving up to `10` Fields, without triggering any [Opportunity Attacks](#opportunity-Attacks). Normal [movement rules](#combat-movement) apply. | All PCs may immediately re-position, moving up to `15` Fields, without triggering any [Opportunity Attacks](#opportunity-Attacks). Normal [movement rules](#combat-movement) apply. However, up to three foes immediately gain `+1`, or one foe `+3` [AP](#action-points-ap). | `+10` | Desperate Repositioning <br><img src="../../img/desperate-measure_desperate-repositioning.svg" width="64px" height="64px"></img> |
 | Unyielding <br><img src="../../img/heroic-act_unyielding.svg" width="64px" height="64px"></img>                        | `-20`                     | For `2` Rounds, a chosen PC may freely [Counter-Attack](#counter-Attack) all Attacks directed against them or an adjacent ally with `+1` [Edge](#edge). | Until the end of combat, a chosen PC may freely [Counter-Attack](#counter-Attack) all Attacks directed against them or an adjacent ally with `+1` [Edge](#edge). However up to `3` times per Round, all foes may now also freely [Counter-Attack](#counter-Attack) this PC's Attacks. The limit is a total across all foes, **not** for each foe individually. | `+20` | Cornered <br><img src="../../img/desperate-measure_cornered.svg" width="64px" height="64px"></img> |
-| Get Off Me!                                                                                                            | `-10`                     | All foes adjacent to a chosen PC are pushed back `2` Squares and cannot resist this Forced-Movement. That PC may then move up to `4` Squares, without triggering [Opportunity Attacks](#opportunity-Attacks). | A chosen PC switches places with an adjacent foe, and may then move up to `4` Squares, without provoking [Opportunity Attacks](#opportunity-Attacks). The foe they switched with may react and launch an immediate free [Counter-Attack](#counter-Attack), but cannot prevent the PC from moving. | `+10` | Outta My Way! |
+| Get Off Me!                                                                                                            | `-10`                     | All foes adjacent to a chosen PC are pushed back `2` Fields and cannot resist this Forced-Movement. That PC may then move up to `4` Fields, without triggering [Opportunity Attacks](#opportunity-Attacks). | A chosen PC switches places with an adjacent foe, and may then move up to `4` Fields, without provoking [Opportunity Attacks](#opportunity-Attacks). The foe they switched with may react and launch an immediate free [Counter-Attack](#counter-Attack), but cannot prevent the PC from moving. | `+10` | Outta My Way! |
 | Toughened Up                                                                                                           | `-15`                     | You may distribute a total of `40` [Temporary HP](#temporary-health-points) across all PCs, limited to each having at most `10`. | All PCs gain `10` [Temporary HP](#temporary-health-points), limited to them having at most this amount, but also suffer `3` [Strain](#strain). | `+15` | Scarred Up |
 | Locked In <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | `-20` | For `2` Rounds, all of a single chosen PC's Self-Control Tests gain `+1` [Edge](#edge). | For `2` Rounds, all of a single chosen PC's Self-Control Tests **always succeed**, but once those Rounds have passed, they suffer `+2` [Strain](#strain) and begin their next Turn with `2` AP less! | `+20` | Frantic Focus <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
 
@@ -2441,7 +2494,7 @@ Throwing things is a special type of Action, that follows the rules outlined bel
 
 ### Throwing-Distance
 **The maximum distance** something can be thrown is determined by the object's [Bulk](#bulk) and the Character's [Strength](#strength-str):
-* For every point in Strength, an object can be thrown an additional `5` Squares. 
+* For every point in Strength, an object can be thrown an additional `5` Fields. 
 * For every point in Bulk past `1`, the Strength value for throwing is reduced by `1`. 
 
 The steps to determine **distance** to throw are as follows:
@@ -2449,22 +2502,22 @@ The steps to determine **distance** to throw are as follows:
 2. Reduce Strength by the remaining Bulk. 
 3. Multiply by `5`. 
 
-> A Character with Strength `1` can throw an object of Bulk `1` up to `5` Squares far and cannot throw an object of Bulk `2` or higher, at all. 
+> A Character with Strength `1` can throw an object of Bulk `1` up to `5` Fields far and cannot throw an object of Bulk `2` or higher, at all. 
 > 
-> A Character with Strength `5` can throw an object of Bulk `1` up to `25` Squares far and an object of Bulk `3` up to `15` Squares far. 
+> A Character with Strength `5` can throw an object of Bulk `1` up to `25` Fields far and an object of Bulk `3` up to `15` Fields far. 
 
 ### Throwing-Accuracy
 How likely the object is to impact where intended is determined by the distance to throw and the Character's Level in the [Throwing](#throwing-agistr) Skill. If throwing _at_ another Character, then they may Defend against the throw.
-* For every `5` Square interval, the Ob increases by `+1`. 
-  * That means up to `5` Squares the Ob is `1`. Starting at `6` Squares, up to and including `10` Squares the Ob is `2`. Starting at `11` Squares, the Ob is `3`, and so on.
+* For every `5` Field interval, the Ob increases by `+1`. 
+  * That means up to `5` Fields the Ob is `1`. Starting at `6` Fields, up to and including `10` Fields the Ob is `2`. Starting at `11` Fields, the Ob is `3`, and so on.
 
 The steps to determine Ob to throw are as follows:
 1. Divide distance to throw by `5` and round up.
 2. If throwing _at_ another Character, add the Hits of the defender's Defense [Test](#tests).
 
-> A Character must succeed a Test at Ob `1` for a distance of `5` Squares. They must succeed a Test at Ob `2` for a distance of `6` Squares and a Test at Ob `3` for a distance of `11` Squares. 
+> A Character must succeed a Test at Ob `1` for a distance of `5` Fields. They must succeed a Test at Ob `2` for a distance of `6` Fields and a Test at Ob `3` for a distance of `11` Fields. 
 
-> A Character is throwing their weapon at an enemy standing `8` Squares away. The distance sets the base Ob to `2`. Additionally, the defender gets to roll their Defense Test and achieves `1` Hit. This raises the Ob to hit to `3`. 
+> A Character is throwing their weapon at an enemy standing `8` Fields away. The distance sets the base Ob to `2`. Additionally, the defender gets to roll their Defense Test and achieves `1` Hit. This raises the Ob to hit to `3`. 
 
 In case of an unsuccessful throw, the object lands only near the intended spot, instead of on it. In order to determine where a missed throw lands, refer to [Random Direction](#random-direction). `1D4` determines how far along that axis, measured from the intended spot, the object lands. <br>
 Note that the object cannot fly farther than the Character's Strength would allow. 
@@ -2488,9 +2541,9 @@ For your convenience, you can refer to the following chart:
 # Travel & Terrain
 Whenever players are presented with an overworld map, with distinct locations marked on it and players ask, "how do we get from *here* to *there*?", the question of travel comes up. The exact specifics will depend on the GM's world, and their forms of travel. Walking there on foot is sure to be slower than flying by plane. Or perhaps travel can even be instantaneous, through magic and technology, in which case this chapter may be entirely irrelevant. 
 
-For the purposes of this chapter, the overworld map is expected to have a grid of either squares or hexagons overlaid on top of it, segmenting it into manageable chunks. You may choose an appropriate chunk-size yourself or take the suggested size of a `10km` or `6 mile` diameter square or hexagon. Either way, this unit will henceforth be referred to as an **Overworld Square**. 
+For the purposes of this chapter, the overworld map is expected to have a grid of either squares or hexagons overlaid on top of it, segmenting it into manageable chunks. You may choose an appropriate chunk-size yourself or take the suggested size of a `10km` or `6 mile` diameter square or hexagon. Either way, this unit will henceforth be referred to as an **Overworld Field**. 
 
-The following table suggests how long it might take to traverse a particular Overworld Square, based on its dominant terrain and assuming you are on foot. To translate these, see [Quarters of a Day](#quarters-of-a-day-qod). Also suggested are Obs for [hunting and foraging](#foraging--hunting), if you feature survival aspects in your game.
+The following table suggests how long it might take to traverse a particular Overworld Field, based on its dominant terrain and assuming you are on foot. To translate these, see [Quarters of a Day](#quarters-of-a-day-qod). Also suggested are Obs for [hunting and foraging](#foraging--hunting), if you feature survival aspects in your game.
 
 | Terrain                | Time (on foot) | Hunting/Foraging Ob |
 | ---------------------- | -------------- | ------------------- |
@@ -2513,7 +2566,7 @@ It is possible to push on, for another QoD, at the cost of `+6` [Strain](#stamin
 For every QoD of travel, Characters will need to consume one [ration](#general-assets). If they don't, they suffer `+1` [Strain](#stamina--strain). 
 
 ## Foraging & Hunting
-It is possible to hunt/forage for food while traveling, without losing time. You may make Tests of an approproately chosen Skill, with an Ob appropriate to the current Square of terrain. If successful, the number of Hits you achieve equals the number of [rations](#general-assets) you gain. 
+It is possible to hunt/forage for food while traveling, without losing time. You may make Tests of an approproately chosen Skill, with an Ob appropriate to the current Field of terrain. If successful, the number of Hits you achieve equals the number of [rations](#general-assets) you gain. 
 
 # Appendix
 The appendix contains lists for reference only when needed. 
@@ -2689,9 +2742,8 @@ When choosing Skills, consider your Character's background. What fields of knowl
 * Choose `1` [Social](#social-skills) or [Knowledge](#knowledge-skills) Skill at Level `3`. This is something your Character is particularly knowledgable about. 
 * Choose `1` universal [Language](#languages) that will allow you to communicate with the other PCs. Although you need only worry about this, *if your GM does*. 
 * You can now spend **`8`** points to freely *learn* additional Skills and raise their Level, with the following limitations:
-  * No Skill Level can be higher than `3`. 
+  * No Skill Level can be higher than `3`, or less than `1`. 
   * You can add at most `7` Skills. 
-  * All Skills added this way but be at least Level `1`.
 
 #### Determine Character Traits
 During Character Creation, every PC may have one [Trait](#character-traits) from the [list of Traits](#list-of-character-traits). You may choose freely from that list. 
@@ -2740,7 +2792,7 @@ Performing acrobatic feats, such as jumping, tumbling and climbing, without inju
 
 | Level | Name                 | AP | Ob      | Description        |
 | ----- | -------------------- | -- | ------- | ------------------ |
-| 1     | Deft Evasion         |    |         | **Passive**: While not wearing any [Armor](#armor) and not wielding a shield of Bulk `2` or more, gain `+1` [Edge](#edge) to any [Defense Test](#defending) made using this Skill and increase your [Stability](#stability-stabil) by `+1`! |
+| 1     | Deft Evasion         |    |         | **Passive**: While not wearing any [Armor](#armor) or wearing Armor whose Bulk is no more than `1`, and not wielding a shield of Bulk `2+`, gain `+1` [Edge](#edge) to any [Defense Test](#defending) made using this Skill and increase your [Stability](#stability-stabil) by `+1`! |
 | 2     | Wind Out Of It       | 2  | 2       | When hit by an Attack, lose `-1` [Stamina](#stamina--strain), wind out of the hit and... <br> `≤ 1` Hit: suffer `3` points of Damage less. <br> `= 2` Hits: suffer `5` points of Damage less <br> `≥ 3` Hits: suffer `8 or half (RU)` Damage less, picking whichever number is higher. |
 
 #### Berserking (Tough/Tough)
@@ -2780,7 +2832,7 @@ Moving silently and performing actions undetected.
 
 | Level | Name                 | AP | Ob      | Description        |
 | ----- | -------------------- | -- | ------- | ------------------ |
-| 2     | Pocket-Sand          | 2  | Opposed | Disappear from a ST's sight, who is up to `2` Squares away and run up to... <br> `≤ 1` Hit: `1` AP worth of distance.  <br> `= 2` Hits: `2` AP worth of distance. <br> `≥ 3` Hits: `3` AP worth of distance. <br> This does not provoke Opportunity Attacks from that ST. Every time you use this Expertise, your next use is `+1` Ob harder, until the next scene. |
+| 2     | Pocket-Sand          | 2  | Opposed | Disappear from a ST's sight, who is up to `2` Fields away and run up to... <br> `≤ 1` Hit: `1` AP worth of distance.  <br> `= 2` Hits: `2` AP worth of distance. <br> `≥ 3` Hits: `3` AP worth of distance. <br> This does not provoke Opportunity Attacks from that ST. Every time you use this Expertise, your next use is `+1` Ob harder, until the next scene. |
 
 #### Swimming (Agi/Tough)
 The ability to safely stay afloat and move around in water. 
@@ -2811,11 +2863,11 @@ For any ally next to you, who's also using a shield, you both gain `+1D` on your
 
 | Level | Name                 | AP | Ob      | Description        |
 | ----- | -------------------- | -- | ------- | ------------------ |
-| 2     | Shield Slam          | 2  | Opposed | When using a shield... `≤ 1` Hit: Push a ST back by `1` Square. <br> `= 2` Hits: `Str` Bludgeoning Damage; Push a ST back by `1` Square. <br> `≥ 3` Hits: `Str * 2` Bludgeoning Damage; Knock a ST [Prone](#prone) or push them `2` Squares back. |  |
+| 2     | Shield Slam          | 2  | Opposed | When using a shield... `≤ 1` Hit: Push a ST back by `1` Field. <br> `= 2` Hits: `Str` Bludgeoning Damage; Push a ST back by `1` Field. <br> `≥ 3` Hits: `Str * 2` Bludgeoning Damage; Knock a ST [Prone](#prone) or push them `2` Fields back. |  |
 
 | Level | Heroic Act <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | Heroic Act Momentum Shift | Heroic Act Description | Desperate Measure Description | Desperate Measure Momentum Shift | Desperate Measure <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
 | ----- | ------------------------------------------------------------------------------------- | ------------------------- | ---------------------- | ----------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------- |
-| 4     | Launch! | `-15` | An adjacent ally jumps onto your shield, as you brace yourself and then, in a fluid motion, launch them over you. This way, your ally may travel up to your `Strength` Squares, without provoking [Attacks of Opportunity](#opportunity-Attacks). If they land adjacent to a foe, they may make an immediate free Attack against that foe. | An adjacent ally jumps onto your shield, as you brace yourself and then, with all your might, in a fluid motion, launch them over you. This way, your ally may travel up to your `Strength * 2` Squares, without provoking [Attacks of Opportunity](#opportunity-Attacks). If they land adjacent to a foe, they may make an immediate free Attack against that foe, with `+1` [Edge](#edge). *However*, **you** suffer `+3` [Strain](#stamina--strain). | `+15` | Strained Launch |
+| 4     | Launch! | `-15` | An adjacent ally jumps onto your shield, as you brace yourself and then, in a fluid motion, launch them over you. This way, your ally may travel up to your `Strength` Fields, without provoking [Attacks of Opportunity](#opportunity-Attacks). If they land adjacent to a foe, they may make an immediate free Attack against that foe. | An adjacent ally jumps onto your shield, as you brace yourself and then, with all your might, in a fluid motion, launch them over you. This way, your ally may travel up to your `Strength * 2` Fields, without provoking [Attacks of Opportunity](#opportunity-Attacks). If they land adjacent to a foe, they may make an immediate free Attack against that foe, with `+1` [Edge](#edge). *However*, **you** suffer `+3` [Strain](#stamina--strain). | `+15` | Strained Launch |
 
 #### Trapping (Awar/Wit)
 Setting traps in places where they're difficult to detect and the ability to disarm them. Used to set traps such as bear traps, pits filled with spikes, land mines and so on.
@@ -2830,25 +2882,25 @@ See [Throwing](#throwing).
 #### Unarmed Combat (Agi/Str)
 Sometimes, your own body is your greatest weapon. Fists and feet can cause a surprising amount of Damage. 
 
-Traits: [Melee](#foundational-weapon-traits), [FS](#free-strike-fs): `Str`
+Traits: [Melee](#foundational-weapon-traits)
 
 | Level | Name                       | AP | Ob                                   | Description           |
 | ----- | -------------------------- | -- | ------------------------------------ | --------------------- |
 | 0     | Punch, Kick, Headbutt      | 2  | Opposed                              | `≤ 1` Hit: `Str` Bludgeoning <br> `= 2` Hits: `Str * 2` Bludgeoning <br> `≥ 3` Hits: `Str * 2` Bludgeoning; Knock your opponent [Prone](#prone) |
-| 0     | Shove                      | 2  | Opposed by [Strength](#strength-str) | `≤ 1` Hit: Push a target `1` Square. <br> `= 2` Hits: Push a target `2` Squares and take their place, if you desire. Does not provoke [Opportunity Attacks](#opportunity-Attacks). <br> `≥ 3` Hits: Push a target `1 + Str` Squares and take their place, if you desire. Does not provoke [Opportunity Attacks](#opportunity-Attacks). |
+| 0     | Shove                      | 2  | Opposed by [Strength](#strength-str) | `≤ 1` Hit: Push a target up to `2` Fields. <br> `= 2` Hits: Push a target up to `3` OR `Str - 1` Fields and take their place, if you desire. Does not provoke [Opportunity Attacks](#opportunity-Attacks). <br> `≥ 3` Hits: Push a target up to `4` OR `Str + 1` Fields and take their place, if you desire. Does not provoke [Opportunity Attacks](#opportunity-Attacks). |
 | 1     | Grapple                    | 2  | Opposed by Unarmed Combat            | [Grapple](#grappled) a target. You can not use at least one hand for as long as you're grappling. <br> `≤ 1` Hit: The target is [Grappled](#grappled). <br> `= 2` Hits: The target is [Grappled](#grappled) and knocked [Prone](#prone) or disarmed, if possible. <br> `≥ 3` Hits: The target is [Grappled](#grappled), knocked [Prone](#prone) and disarmed, if possible. |
-| 3     | Be My Shield!              | 2  | /                                    | **Reaction**: If grappling an enemy and being hit with an Attack, make *them* take the hit, instead. The grappled enemy gets **no chance** to defend themself. |
+| 3     | Be My Shield!              | 2  |                                      | **Reaction**: Once per Round, if grappling an enemy and being hit with an Attack, make *them* take the hit, instead. The grappled enemy gets **no chance** to defend themself. At the end of the Attack, switch places, so that the Grappled target stands in between you and your Attacker. |
 
 | Level | Heroic Act <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | Heroic Act Momentum Shift | Heroic Act Description | Desperate Measure Description | Desperate Measure Momentum Shift | Desperate Measure <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
 | ----- | ------------------------------------------------------------------------------------- | ------------------------- | ---------------------- | ----------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------- |
-| 4     | Hammer and Anvil | `-15` | A PC may immediately Attack a foe, dealing `Strength` points of Bludgeoning Damage and Force-Moving the foe by `Strength` Squares. Adjacent allies may assist, each providing `+1` Square of movement. | A PC may immediately Attack an adjacent foe, dealing `Strength * 2` points of Bludgeoning Damage and force moving their foe by `Strength * 2` Squares, but also pushing themself in the opposite direction by the same distance. | `+15` | All Anvil |
+| 4     | Hammer and Anvil | `-15` | A PC may immediately Attack a foe, dealing `Strength` points of Bludgeoning Damage and Force-Moving the foe by `Strength` Fields. Adjacent allies may assist, each providing `+1` Field of movement. | A PC may immediately Attack an adjacent foe, dealing `Strength * 2` points of Bludgeoning Damage and force moving their foe by `Strength * 2` Fields, but also pushing themself in the opposite direction by the same distance. | `+15` | All Anvil |
 
 #### Weapon < Weapon-Family > (< Base Attributes >)
 Handling a weapon of a specific [Weapon-Family](#weapon-family). 
 
 Add Expertises to this Skill that define the available ways to use its respective weapon type. When doing so, keep in mind the normal structure for Damage-dealing Attacks, as outlined in [Attacking](#attacking). You may use the following as a template to define an [Attack's Profile](#damage--effects): `≤ 1` Hit: `X` Damage-Type <br> `= 2` Hits: `Y` Damage-Type <br> `≥ 3` Hits: `Z` Damage-Type<br>But also note that you are **not required** to add an Attack Profile to every Expertise! Some Expertises may have a constant, or simple effect, that doesn't require or benefit from gradings. 
 
-> For example: **Reaction**: Upon one of your allies attacking a foe, use the opportunity to move yourself `1` Square.
+> For example: **Reaction**: Upon one of your allies attacking a foe, use the opportunity to move yourself `1` Field.
 > 
 > This may be all you need. A grading would force you to add escalating effects, but perhaps it is well balanced, as it is. Adding gradings would threaten that balance. Or might simply be more bother to add than you care for at the moment, which is totally fine!
 
@@ -2881,7 +2933,7 @@ Speaking commands with booming authority.
 | 0     | Shake It Off!          | 2  | 2       | Remove another Character's [Exhausted](#exhausted) or [Terrified](#terrified) [Condition](#condition). |
 | 0     | Taunt                  | 2  | Opposed by [Self-Control](#self-control-toughwit) | <br> `≤ 1` Hit: Force a designated target to Attack *you* on their next Turn. <br> `= 2` Hits: Force a designated target to Attack *you* on their next Turn, at Ob `+1`. <br> `≥ 3` Hits: Force up to two designated targets to Attack *you* on their next Turn, at Ob `+1`. |
 | 1     | Hit That One!          | 1  |         | [Mark](#marked) a ST of choice. Moving your Mark to a different target, clears it from the previous one. |
-| 1     | Back Off, Fool!        | 1  | Opposed by [Toughness](#toughness-tough) | <br> `≤ 1` Hit: Force a designated target to back away from you for `1` Square. <br> `= 2` Hits: Force a designated target to back away from you for `2` Squares. <br> `≥ 3` Hits: Force up to two designated targets to back away from you for `2` Squares. |
+| 1     | Back Off, Fool!        | 1  | Opposed by [Toughness](#toughness-tough) | <br> `≤ 1` Hit: Force a designated target to back away from you for `1` Field. <br> `= 2` Hits: Force a designated target to back away from you for `2` Fields. <br> `≥ 3` Hits: Force up to two designated targets to back away from you for `2` Fields. |
 | 2     | Deep Lungs             |    | 2       | Once per Round, immediately grant yourself `+1` [AP](#action-points-ap), but suffer `-1` [Stamina](#stamina--strain). |
 
 ##### Commanding Specialization - Taskmaster
@@ -3008,15 +3060,19 @@ Knowledge about religions, legends and myths. May be used to recall knowledge ab
 #### Medicine (Agi/Wit)
 Diagnosing and treating mundane [Injuries](#injury), [Illnesses](#illness) and [Poisons](#poisoned). 
 
-This Skill may also find use in forensics, to identify poisons or the type of weapon that inflicted a wound. The Ob will depend on the rarity of the poison/weapon and will be determined by the GM. 
+A [Graduated](#graduated-test) [Medicine](#medicine-agiwit) Test can restore `Hits * 5` HP, up to the current maximum. This Test requires and consumes one unit of [Medical Supplies](#general-assets)! 
+
+> For `3` Hits out of `7` rolled dice, a medic can restore `15 = 3 * 5` HP for themselves or an ally. 
 
 [Crafting](#projects):
 * [Medical Supplies](#general-assets) (5x)
 * [Antidote](#general-assets) (4x)
 
+This Skill may also find use in forensics, to identify poisons or the type of weapon that inflicted a wound. The Ob will depend on the rarity of the poison/weapon and will be determined by the GM. 
+
 | Level | Heroic Act <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | Heroic Act Momentum Shift | Heroic Act Description | Desperate Measure Description | Desperate Measure Momentum Shift | Desperate Measure <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
 | ----- | ------------------------------------------------------------------------------------- | ------------------------- | ---------------------- | ----------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------- |
-| 4     | Immediate Response | `-25` | **You** may immediately move up to `5` Squares and treat a chosen Character without needing [Medical Supplies](#general-assets) and without triggering [Opportunity Attacks](#opportunity-Attacks). You get `+1` [Edge](#edge) for the treatment attempt. This does not cost you any [AP](#action-points-ap). | **You** may immediately move up to `10` Squares and treat a chosen Character without needing [Medical Supplies](#general-assets) and without triggering [Opportunity Attacks](#opportunity-Attacks). You get `+2` [Edge](#edge) for the treatment attempt. This does not cost you any [AP](#action-points-ap). *However*, **you** suffer `+1` [Injury](#injury) *after* the treatment attempt. | `+15` | Panic Medic |
+| 4     | Immediate Response | `-25` | **You** may immediately move up to `5` Fields and treat a chosen Character without needing [Medical Supplies](#general-assets) and without triggering [Opportunity Attacks](#opportunity-Attacks). You get `+1` [Edge](#edge) for the treatment attempt. This does not cost you any [AP](#action-points-ap). | **You** may immediately move up to `10` Fields and treat a chosen Character without needing [Medical Supplies](#general-assets) and without triggering [Opportunity Attacks](#opportunity-Attacks). You get `+2` [Edge](#edge) for the treatment attempt. This does not cost you any [AP](#action-points-ap). *However*, **you** suffer `+1` [Injury](#injury) *after* the treatment attempt. | `+15` | Panic Medic |
 
 #### Surgery (Agi/Wit)
 The ability to invasively treat ailments without making things worse for the patient. 
@@ -3037,17 +3093,17 @@ This governs the understanding of what makes defensive structures effective and 
 
 | Level | Name                   | AP | Ob     | Description        |
 | ----- | ---------------------- | -- | ------ | ------------------ |
-| 0     | Blitz Stratagem        | 1  | 1      | If you have placed a Key Zone, turn it into a Zone of Mobility, replacing all its effects. You and all allies beginning their movement from within this zone may move an additional `6` Squares per [AP](#action-points-ap) spent. |
-| 0     | Breakthrough Stratagem | 1  | 2      | If you have placed a Key Zone, turn it into a Breakthrough Zone, replacing all its effects. All enemies inside the zone, who are Attacked, may also be [Force Moved](#forced-movement) back, by a number of Squares equal to your achieved Hits. |
-| 0     | Designate Key Zone     | 1  | /      | **Concentration**: Designate a zone up to `2` Squares in radius. If such a zone already exists, it is replaced with this one. The zone lasts for as long as you desire. You instruct your allies, to get the most out of this area. Once you designate a type for it, they *will* know what to do. Effects from allies' zones do not stack with this one, if their zone is of the same type. |
-| 1     | Killzone Stratagem     | 1  | 2      | If you have placed a Key Zone, turn it into a Killzone, replacing all its effects. All enemies inside the zone, who are Damaged immediately die if their [HP](#health-points-hp) are brought to `2 * your Toughness + Hits` or less. | / |
-| 1     | Trenchline Stratagem   | 1  | 2      | If you have placed a Key Zone, turn it into a Trenchline Zone, replacing all its effects. All [AoE](#area-of-effect-aoe) Damage that applies to you and/or your allies is reduced by `Hits * 3`. Also, your and your allies' [Stability](#stability-stabil) is increased by `+2` while in the zone. | / |
-| 2     | Fear Stratagem         | 1  | 1      | If you have placed a Key Zone, turn it into a Zone of Fear, replacing all its effects. All enemies inside this zone, who suffer Damage must succeed a [Self-Control](#self-control-toughwit) Test at Ob equal to your number of Hits, or else become [Terrified](#terrified) of you or your allies inside the zone. | / |
-| 2     | Recovery Stratagem     | 1  | 2      | If you have placed a Key Zone, turn it into a Recovery Zone, replacing all its effects. You and all allies inside this zone regain `+1` [Stamina](#stamina--strain) and your Hits as [HP](#health-points-hp), at the start of the Turn. | / |
+| 0     | Blitz Stratagem        | 1  |        | Turn a Key Zone into a Zone of Mobility, replacing all its effects. You and all allies beginning their movement from within this zone may move an additional `6` Fields per [AP](#action-points-ap) spent. |
+| 0     | Breakthrough Stratagem | 1  | 0      | Turn a Key Zone into a Breakthrough Zone, replacing all its effects. All enemies inside the zone, who are Attacked, may also be [Knocked back](#forced-movement), by `Hits` Fields. |
+| 0     | Designate Key Zone     | 1  |        | **Concentration (2)**: Designate a zone up to `4` Fields in radius (i.e. `8` in diameter), up to `15` Fields far away. If such a zone already exists, it may be moved, retaining its currents effects. You instruct your allies to get the most out of this area. Once you designate a type for it, they *will* know what to do. Effects from allies' zones do not stack with this one, if their zone is of the same type. |
+| 1     | Killzone Stratagem     | 1  |        | Turn a Key Zone into a Killzone, replacing all its effects. All enemies inside the zone are [Marked](#marked) for one Round. |
+| 1     | Trenchline Stratagem   | 1  | 0      | Turn a Key Zone into a Trenchline Zone, replacing all its effects. All Damage you and your allies within the zone suffer is reduced by `Hits * 2`. Also, your and your allies' [Stability](#stability-stabil) is increased by `+2` while in the zone. |
+| 2     | Fear Stratagem         | 1  | 0      | Turn a Key Zone into a Zone of Fear, replacing all its effects. All enemies inside this zone, who suffer Damage must succeed a [Self-Control](#self-control-toughwit) Test at Ob equal to your `Hits`, or else become [Terrified](#terrified) of you and your allies inside the zone. |
+| 2     | Recovery Stratagem     | 1  |        | Turn a Key Zone into a Recovery Zone, replacing all its effects. You and all allies inside this zone regain `+1` [Stamina](#stamina--strain) and `Hits` as [HP](#health-points-hp), every Tick, before Damage over time Tick effects. |
 
 | Level | Heroic Act <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | Heroic Act Momentum Shift | Heroic Act Description | Desperate Measure Description | Desperate Measure Momentum Shift | Desperate Measure <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
 | ----- | ------------------------------------------------------------------------------------- | ------------------------- | ---------------------- | ----------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------- |
-| 4     | Take and Hold! <br><img src="../../img/heroic-act_take-and-hold.svg" width="64px" height="64px"></img> | `-30` | Designate an area up to `5` Squares in diameter that lasts `3` Rounds. Any PC and ally inside this zone can make `1` free Defense Test and gains `+1` [Edge](#edge) for it. If such a zone already exists, it is replaced with the new one. Momentum gain clarification: the first Defense Test of a PC within the zone is **not** eligible to gain Momentum. | Designate an area up to `4` Squares in diameter. Until the end of combat, any PC and ally inside this zone receives `+1` [Edge](#edge) for every Defense Test and may freely [Counter-Attack](#counter-Attack) every Attack directed against them, up to `2` times per Round. But every PC and ally *outside* this zone suffers `+1` Ob for **every Test**. If such a zone already exists, it is replaced with the new one. Momentum gain clarification: Defense Tests inside the zone are **never** eligible to gain Momentum. | `+30` | Not A Step Back! <br><img src="../../img/desperate-measure_not-a-step-back.svg" width="64px" height="64px"></img> |
+| 4     | Take and Hold! <br><img src="../../img/heroic-act_take-and-hold.svg" width="64px" height="64px"></img> | `-30` | Designate an area up to `5` Fields in diameter that lasts `3` Rounds. Any PC and ally inside this zone can make `1` free Defense Test and gains `+1` [Edge](#edge) for it. If such a zone already exists, it is replaced with the new one. Momentum gain clarification: the first Defense Test of a PC within the zone is **not** eligible to gain Momentum. | Designate an area up to `10` Fields in diameter. Until the end of combat, any PC and ally inside this zone receives `+1` [Edge](#edge) for every Defense Test and may freely [Counter-Attack](#counter-Attack) every Attack directed against them, up to `2` times per Round. But every PC and ally *outside* this zone suffers `+1` Ob for **every Test**. If such a zone already exists, it is replaced with the new one. Momentum gain clarification: Defense Tests inside the zone are **never** eligible to gain Momentum. | `+30` | Not A Step Back! <br><img src="../../img/desperate-measure_not-a-step-back.svg" width="64px" height="64px"></img> |
 
 ### Artisan Skills
 All artisan Skills require a mix of physical and mental Attributes, for the purpose of creating a wide variety of things. Mechanically speaking, these are [Crafting](#projects) Skills.
@@ -3070,7 +3126,7 @@ The ability to cook hearty and sweet meals that can strengthen and invigorate.
     * Grant `QD4` [Temporary HP](#temporary-health-points). 
     * Increase [Base Initiative](#base-initiative-bi) by `Q`. 
     * Increase [Strength](#strength-str) or [Toughness](#toughness-tough) by `Q / 2 (RU)`. 
-    * Resist `Q` [Freezing](#damage-types) or [Burning](#damage-types) or [Bleeding](#damage-types) Damage. 
+    * Resist `Q` [Freezing](#damage-types) or [Burning](#damage-types) Damage. 
 
 The boons from meals do not stack. Eating a second meal will have it override all of a previous meal's boons. The strength of boons is determined at the time of creation and are the same for all Characters who share in the meal. 
 
@@ -3082,10 +3138,10 @@ The boons from meals do not stack. Eating a second meal will have it override al
 The following is a list of all [Character Traits](#character-traits) of the core rules. 
 
 ### Competitive Tosser
-You can throw objects `+4` Squares far and gain `+1` [Edge](#edge) for all [Throwing](#throwing) Tests.
+You can throw objects `+4` Fields far and gain `+1` [Edge](#edge) for all [Throwing](#throwing) Tests.
 
 ### Dual Wielder
-Gain the ability to effectively use two weapons at the same time. When making successful Attacks with one weapon, add the [Free Strike](#free-strike-fs) value of the other to the Damage and gain `+1D` for Defense Tests made with your weapons.
+Gain the ability to effectively use two weapons at the same time. When making successful Attacks with one weapon, add half (RU) of the other's Damage to Attacks and gain `+1D` for Defense Tests made.
 
 ### Deep Lungs
 Raise your maximum Stamina by `+3`. 
@@ -3096,11 +3152,14 @@ Whenever you gain Grit Points, gain `+1` more.
 ### Flows Like Water
 Gain the ability to re-direct a Forced-Movement onto an adjacent Character, at the cost of `-1` AP.
 
+### Inconspicuous
+Gain `+1` [Edge](#edge) for [Stealth](#stealth-agiawar) Tests. 
+
 ### Innate Armor
 Whether naturally tough-skinned or artificially enhanced, your hide proves especially resistant against a chosen [type of Damage](#damage-types), with `+3` points of armor. 
 
 ### Long Arms
-All your Melee Attacks can be used against targets up to two Squares away. You effectively implicitly gain the [Long Reach Weapon Trait](#foundational-weapon-traits) for all Attacks.
+All your Melee Attacks can be used against targets up to two Fields away. You effectively implicitly gain the [Long Reach Weapon Trait](#foundational-weapon-traits) for all Attacks.
 
 ### Productive
 Whenever you Craft Assets, you produce twice as many.
@@ -3108,14 +3167,24 @@ Whenever you Craft Assets, you produce twice as many.
 ### Quick Thinker
 Improve your [Base Initiative](#base-initiative-bi) by `+3`
 
+### Shrewd Trapper
+Every trap you lay in advance is `+1` Ob harder to detect and will deal an additional `+5` points of Pure damage.
+
 ### Shrugs-A-Lot
-For a Test to Shrug Off a [Condition](#condition), you may add `+1` [Edge](#edge) at the cost of `-1` AP and `-1` [Stamina](#stamina--strain).
+For a Test to Shrug Off a [Condition](#condition), you may add `+1` [Edge](#edge) at the cost of `-1` [Stamina](#stamina--strain).
 
 ### Substitutional Talent
-For one of your Skills, change its Base Attributes to any other Attributes of your choice.
+For one of your Skills, change its Base Attributes to any other Attributes of your choice. Can additionally change the Attribute used in the resolution of a Skill's and its Expertises' effects. 
+
+> E.g. changing Unarmed Combat to use Agility instead of Strength for its effect resolutions. 
 
 ### Steadfast
 Increases [Stability](#stability-stabil) by `+2`. 
+
+### Steady Aim
+[Ranged](#ranged) penalties begin one Distance Increment later. 
+
+> Ranged: `10` -> Instead of suffering `+1` Ob at the `11`th Field, you instead suffer it at the `21`st Field!
 
 ### Slippery
 [Grappling](#grappled) you is `+1` Ob harder and you receive `+1` Edge for Tests to break free from being Grappled.
@@ -3135,7 +3204,7 @@ Adds the following Expertises to [Acrobatics](#acrobatics-agistr):
 
 | Name                 | AP | Ob          | Description        |
 | -------------------- | -- | ----------- | ------------------ |
-| Vault & Jab          | 2  | Opposed - 1 | Vault over an enemy, placing yourself directly behind them, launch a free Attack against them and push them away... <br> `≤ 1` Hit: `1` Square. <br> `= 2` Hits: `2` Squares. <br> `≥ 3` Hits: `3` Squares. |
+| Vault & Jab          | 2  | Opposed - 1 | Vault over an enemy, placing yourself directly behind them, launch a free Attack against them and push them away... <br> `≤ 1` Hit: `1` Field. <br> `= 2` Hits: `2` Fields. <br> `≥ 3` Hits: `3` Fields. |
 | Bounce Back          | /  | /           | **Reaction**: When knocked down immediately get back up, at no [AP](#action-points-ap) cost. You must not be wearing armor. Can only be used once per Round. |
 | Area Evasion         | 1  | 1           | **Reaction**: Suffer... <br> `≤ 1` Hit: `2` fewer points of AoE Damage. <br> `= 2` Hits: `4` fewer points of AoE Damage. <br> `≥ 3` Hits: `6` fewer points of AoE Damage. |
 | Shield Breaker       | /  | /           | **Passive**: You know to exploit the lethargy of shields and can circumvent their defensive bonuses. Against you, shields always count as `+1` degree of [Flanked](#flanking)! |
@@ -3238,22 +3307,22 @@ A Character who is in **Berserk** Condition, **must** Attack the creature neares
 * Immediate Cancel: When the Character is made [Unconscious](#unconscious) or no other creatures remain alive and/or conscious.
 * Difficult Repeats: Whenever shrugging off this Condition, you become **guarded** against it until the start of your next Turn, making any Attack or effect enacted against you that would cause you to suffer it again `+1` Ob harder for your foes. 
 
-### Burning
+### Immolated
 <img src="../../img/health-condition-burning.svg" style="width: 3rem; height: 3rem;"></img>
 
-For every point in the **Burning** Condition, a Character suffers `2` points of [Burning](#damage-types) Damage every [Tick](#ticks). 
+For every point in the **Immolated** Condition, a Character suffers `2` points of [Burning](#damage-types) Damage every [Tick](#ticks). 
 
 * Graded
 * Greedy: automatically increases by `+1` point **after** every [Tick](#ticks). 
 * Shrug Off: `-1` point per [AP](#action-points-ap) spent actively patting out flames, rolling on the floor and so on. 
 * Immediate Cancel: When the flames are extinguished through external means. 
 
-Adjacent allies can also help pat out the flames, by spending an [AP](#action-points-ap) for every point reduction of Burning. 
+Adjacent allies can also help pat out the flames, by spending an [AP](#action-points-ap) for every point reduction of Immolated. 
 
 ### Bleeding
 <img src="../../img/health-condition-bleeding.svg" style="width: 3rem; height: 3rem;"></img>
 
-For every point in the **Bleeding** Condition, a Character suffers `2` points of [Bleeding](#damage-types) Damage every [Tick](#ticks). 
+For every point in the **Bleeding** Condition, a Character suffers `2` points of [Pure](#damage-types) Damage every [Tick](#ticks). 
 
 * Graded
 * Shrug Off: `-2` points with a [Toughness](#toughness-tough) [Test](#tests) with Ob `1`. 
@@ -3272,7 +3341,7 @@ A **Crippled** Character suffers `+1` Ob to **all** Tests, for each [Injury](#in
 
 A PC at **Death's Door** must succeed at least one [Toughness](#toughness-tough) Test out of a possible of three. If they never succeed, they perish, irrevocably. The Ob is determined as half of the Character's [Toughness](#toughness-tough), rounded up. Such a Test must be made once at the end of every Round. 
 
-A Character can be helped out of the **Death's Door** Condition, if their [HP](#health-points-hp) are brought back up to at least `1`. 
+A Character can be helped out of the **Death's Door** Condition, if their [HP](#health-points-hp) are brought back up to at least `1`. When granted Temporary HP, a Character is also back up on their feet, but their Death's Door Condition is **frozen**, **not removed**. Once they go down the next time, they immediately lose one of their Death's Door Tests! 
 
 ### Dissolving
 <img src="../../img/health-condition-dissolving.svg" style="width: 3rem; height: 3rem;"></img>
@@ -3293,7 +3362,7 @@ A **Drug-Addicted** Character must take their drug once every day, or else enter
 ### Electrified
 <img src="../../img/health-condition-electrified.svg" style="width: 3rem; height: 3rem;"></img>
 
-An **Electrified** Character spasms, uncontrollably. They are force-moved in a [random direction](#random-direction) by `1` Square, which may trigger [Opportunity Attacks](#opportunity-Attacks). 
+An **Electrified** Character spasms, uncontrollably. They are force-moved in a [random direction](#random-direction) by `1` Field, which may trigger [Opportunity Attacks](#opportunity-Attacks). 
 
 * Automatic Shrug-Off: At the end of the Turn. 
 
@@ -3313,25 +3382,25 @@ For every point in **Frostbitten**, a Character suffers `-1D` to all [Tests](#te
 
 * Graded
 * Automatic Shrug-Off: `-1` point at the end of the Turn. 
-* Immediate Cancel: When thawed, for example through [Burning](#burning).
+* Immediate Cancel: When thawed, for example through [Immolated](#immolated).
 
 ### Grappled
 <img src="../../img/health-condition-grappled.svg" style="width: 3rem; height: 3rem;"></img>
 
-A **Grappled** Character is unable to move freely, counts as `+1` degree of [Flanked](#flanking) and can no longer perform [Opportunity Attacks](#opportunity-Attacks)!
+A **Grappled** Character is unable to move freely, counts as `+1` degree of [Flanked](#flanking), can no longer contribute to Flanking themselves, and can no longer perform [Opportunity Attacks](#opportunity-Attacks)!
 
 * Immediate Cancel: By winning an [Opposed](#opposed-test) [Unarmed Combat](#unarmed-combat-agistr) [Test](#tests) against the grappler. 
 
 ### Guarded
 A **Guarded** Character may [Defend](#defending) against the next Attack that would affect them with `1` [Edge](#edge). 
 
-* Graded; Limit: `5`
+* Graded; Limit: `2`
 * Automatic Shrug-Off: `-1` point at the start of the Turn. 
 
 ### Hasted
 <img src="../../img/health-condition-hasted.svg" style="width: 3rem; height: 3rem;"></img>
 
-A **Hasted** Character gets `+1` [AP](#action-points-ap) per Turn. 
+A **Hasted** Character gets `+1` [AP](#action-points-ap) per Turn and can, once per Turn, move at `-1` AP cost, down to no less than `0` (Stamina and Strain costs, and difficult terrain still apply). This can also reduce the AP cost of movement Actions, such as [Disengage](#disengage).
 
 ### Jealous
 <img src="../../img/health-condition-jealous.svg" style="width: 3rem; height: 3rem;"></img>
@@ -3346,7 +3415,7 @@ A Character who has been made unnaturally **Jealous**, will do anything in their
 ### Marked
 <img src="../../img/health-condition-marked.svg" style="width: 3rem; height: 3rem;"></img>
 
-A **Marked** Character suffers `-1D` to all Defense Tests and `+5` Pure Damage from all [Direct Sources](#damage--effects). 
+A **Marked** Character suffers `+5` Pure Damage from all [Direct Sources](#damage--effects), but only once per Attack, or if that is unapplicable, only once per Source. 
 
 * Automatic Shrug-Off: After `1` Round.
 
@@ -3408,6 +3477,7 @@ A **Terrified** Character **must** flee from whatever it is that terrified them,
 An **Unconscious** Character is unable to act and is mostly unaware of their surroundings. 
 
 * Immediate Cancel: If the Character is woken up through external stimulus. 
+* Shrug Off: Ob `2` Test of Awareness.
 * Difficult Repeats: Whenever shrugging off this Condition, you become **guarded** against it until the start of your next Turn, making any Attack or effect enacted against you that would cause you to suffer it again `+1` Ob harder for your foes. 
 
 ## List of Illnesses
@@ -3415,7 +3485,7 @@ See also [Illness](#illness).
 
 | Range D100 | Name              | Description                    | Treatment Skill                |
 | ---------- | ----------------- | ------------------------------ | ------------------------------ |
-| 1 - 8      | Strength Sap      | The muscles atrophy, despite any physical exercise. If not treated quickly, the victim will quickly find themselves unable to move, at all. `-1D4` [Strength](#strength-str); Max. `2` Squares movement. | [Medicine](#medicine-agiwit) Ob `1D4`; Reduces the duration by `2D4`. |
+| 1 - 8      | Strength Sap      | The muscles atrophy, despite any physical exercise. If not treated quickly, the victim will quickly find themselves unable to move, at all. `-1D4` [Strength](#strength-str); Max. `2` Fields movement. | [Medicine](#medicine-agiwit) Ob `1D4`; Reduces the duration by `2D4`. |
 | 9 - 16     | Lung Fever        | The victim finds themselves easily winded, even by simple acts, such as walking to the privy at night. `-(1D4 + 1)` [Toughness](#toughness-tough). | [Medicine](#medicine-agiwit) Ob `1`; The ill-effects are suspended for `24` hours. |
 | 17 - 24    | Water's Curse     | The victim sweats uncontrollably and has watery stools, thus dehydrating rapidly and losing consciousness frequently. `-1D4` [Toughness](#toughness-tough); [Exhausted](#exhausted). | [Medicine](#medicine-agiwit) Ob `1D4`; Reduces the duration by `1D10` and suspends the ill-effects for `24` hours. |
 | 25 - 32    | Jazz-Hands        | The victim can't stop the tremors in their arms. Any action requiring precise movements is impossible. `-1D4` [Agility](#agility-agi). | [Medicine](#medicine-agiwit) Ob `1`; The ill-effects are suspended for `24` hours. |
@@ -3446,7 +3516,7 @@ One should always keep in mind that despite the game mechanical effects of a mut
 | 67 - 73    | Blackened Nails        | Every finger and toe nail turns a goth black. That's about it. |
 | 74 - 80    | Hairless               | Every single hair falls from the body. A terminal case of baldness ensues. |
 | 81 - 86    | Special Needs Eyes     | The eyes turn a deep red and go cross-eyed. `-1` [Awareness](#awareness-awar) (seeing) |
-| 87 - 93    | Fetid Stench           | Whether from the mouth, or in general, a fetid stench emanates from the body, even assaulting the victim's own nose. `-1` [Awareness](#awareness-awar), `-1` [Stealth](#stealth-agiawar) (when smell is concerned). |
+| 87 - 93    | Fetid Stench           | Whether from the mouth, or in general, a fetid stench emanates from the body, even assaulting the victim's own nose. `-1` [Awareness](#awareness-awar), `-1D` to [Stealth](#stealth-agiawar) (when smell is concerned). |
 | 94 - 100   | Living Cadaver         | The body withers and pales. It is as if it had just risen from the grave. `-1` [Toughness](#toughness-tough). |
 
 # Game Mastery
@@ -3764,7 +3834,7 @@ NPCs are built differently from PCs. Not all the same rules apply to them. The f
 * NPCs don't *need* [Virtues & Vices](#virtues--vices). A GM *may choose* to include these for the *main actor* NPCs, but for your average animal or passing acquaintance, no personality should be noted down. 
 * NPCs don't *need* Advancement Progress to be tracked. Thus, they cannot have [Learning Skills](#learning-skills). 
 * NPCs don't have a base HP of `10`, thus, their max. HP values will always be `10` points lower than of PCs with the same Toughness Level. 
-* NPCs have additional characteristics: [Defense](#defense-def) and [Free Strike](#free-strike-fs).
+* NPCs have an additional characteristic: [Defense](#npc-defense-def).
 
 You may begin introducing most NPCs as simple and flesh out their Character sheets only as necessary. Sometimes, you may be surprised which NPCs the players take interest in, inviting you to flesh out what you expected to be only a passing acquaintance. 
 
@@ -3775,83 +3845,144 @@ There are three types of NPCs:
 
 To keep this chapter brief, and because you might decide you don't need it, the mechanical process of creating NPCs is detailed in a later chapter, the [NPC-Builder](#npc-builder). 
 
-## Defense (Def)
-The **Defense (Def)** characteristic is reserved solely for NPCs and is the number of hits an Attacker against them must achieve in order to hit the NPC. This ensures NPCs don't have to roll for their Defense, which allows you to tell your players the creature's Defense value and they can determine themselves whether they hit. This accelerates the game and alleviates some of the work in running NPCs. 
+## NPC Defense (Def)
+The **Defense (Def)** characteristic is reserved solely for NPCs. It may be noted in one of two ways:
+1. As a **flat number**: The Ob to Attack the NPC is always this value. This is potentially very strong Defense and should be applied with great care. Its advantage is greater resolution speed, as no dice need be rolled. 
+2. As `ND`: Roll *N* `D6` to determine the Ob for an Attack against the NPC. There is no Hit Limit. The rolled Hits equals the Ob. This Defense is variable and allows for "lucky" hits, but also slows down the game as dice must be rolled. 
 
-Of course, in order for the NPC to defend, they require [AP](#action-points-ap). If they have no AP left over, treat their Defense as `1`. 
-
-The Defense characteristic should be reserved for Feeble and Regular creatures or those creatures you wish to employ en masse. 
+NPC Defense costs the normal [AP](#action-points-ap) or [Guarded](#guarded) amount and is only possible if either of those two resources is available. [Emergency Defense](#defending) is unavailable to Feeble NPCs. In case a NPC cannot Defend, always treat the Ob to Attack them as `1`. 
 
 ## Challenge Rating (CR)
 The overall power-level of a NPC is **broadly abstracted** as **Challenge Rating (CR)**. It is a tool designed to let you make an *educated guess* about the difficulty a given NPC might pose to the PCs. 
 
 ## NPC Squads
-Squads are groups of NPCs who are all of the same type, who will act as a single unit. They share the same [AP](#action-points-ap), [Stamina](#stamina--strain) and [HP](#health-points-hp) pools and always act together, as a cohesive group. 
+**NPC Squads** are groups of NPCs who are **all of the same type**, who will act as **a single unit**. They share resources and always act together, as a cohesive group. 
 
-Squads are useful in two ways. Firstly, they allow PCs to feel more heroic, by quickly felling many foes before them. Secondly, it allows you to more easily challenge your players tactically, as the higher number of foes lets you control the battlefield easier, but without too much bureaucratic overhead. For example, a Squad with a lot of members should find it easy to surround the PCs, or to block off their access to some strategic location. 
+Squads are useful in two ways. Firstly, they allow PCs to feel more heroic, by quickly felling many foes before them. Secondly, it allows you to more easily challenge your players tactically, as the higher number of foes lets you control the effectively battlefield, with reduced bureaucratic overhead. A Squad with a lot of members should find it easy to surround the PCs, or to block off their access to some strategic location. 
 
 The recommended minimum number of NPCs in the same squad is `3`, while at most, it should be `8`. The specifics of this depend on the type of NPC you are using. Very weak creatures can be safely used in higher numbers, than more powerful foes. For every creature in the Squad, the sum of their CR, halved (RU) results in their Squad CR. 
 
-As NPC Squads mechanically behave in their own special way, be sure to share the information in this chapter with your players! They should understand the basics of how Squads work, which will enable them to make tactically sound decisions around this knowledge! 
-
-### Squad HP Pool
-When in a Squad, every NPC in the Squad is treated as if it had only half (RU) of its actual maximum HP. The total HP pool is comprised of the sum of their individual maximum HP numbers (which, again, are treated as half their actual value). 
-
-> `5` monsters all of the same type - for the example, let's say zombies - normally have `20` HP each. They are organized as a Squad and thus have a shared HP pool of `5 * (20 / 2) = 50` HP. 
-
-Every time any of the NPCs in the Squad suffers Damage, it is applied to the shared HP pool. When more than an individual's maximum HP is dealt in Damage, one of the Squad members perishes. The member directly Attacked always dies first. If enough Damage has been dealt to kill more than one, the next closest Squad member perishes, too. 
-
-> Back to the zombies example. A PC deals `12` points of Damage to the Squad. As an individual zombie normally has `20` maximum HP, half of which is `10`, that is enough to kill one of the zombies. The zombie Squad's shared HP are now at `50 - 12 = 38`. 
-
-If the Squad suffers an [Instance](#damage--effects) of [AoE](#area-of-effect-aoe) Damage, which hits multiple Squad members, the maximum Damage that can be dealt is limited to the sum of the maximum HP of those members affected. In other words, an AoE Attack can only kill those Squad members actually affected. 
-
-When preparing an encounter with a Squad, it may help to write down the thresholds when members of the Squad die, in advance.
-
-> When preparing the zombies encounter, it may help to write down that one zombie dies once the shared HP reach `40`, the next at `30`, then `20`, `10` and finally `0`. This way, you don't need to do this math once Damage starts rolling in, you can simply check if after the Damage is subtracted from the shared HP, if one of these thresholds was reached. If so, a member of the Squad is felled. 
-
-To keep Squads simple to run, they do not suffer [Injuries](#injury). 
-
-### Squad Cohesion
-It is imperative that all members of the Squad be within a distance of at most `3` to at least one other member of the Squad. If a member should be farther away than this distance, for example because their nearest peer was killed or they were force moved away, then the next time the Squad acts, this member will move closer towards the Squad, until they rejoin its cohesion. 
-
-This implies you may in fact snake the Squad along, each member at the maximum distance allowed from one another. But also be aware that if you do, the PCs may take advantage of this by killing a member in the middle of the snake and thus forcing at least one half of the Squad to spend the next action getting back to the other half, to restore cohesion. 
-
-However, this doesn't imply the inverse, either. You aren't required to blob up your Squad, as this will make them easy to bombard with AoE Attacks. Try to have them assume some formation that would be reasonable for the creatures involved. While zombies might just blob up without any sense of the peril they are in, combat robots may assume a spread-out wedge formation that would allow all members to fire their weapons, while minimizing AoE Damage threat and ensuring cohesion may be quickly restored. 
+As NPC Squads mechanically behave in their own special way, be sure to share the information in this chapter with your players! They should understand the basics of how Squads work, which will enable them to make tactically sound decisions regarding them! 
 
 To make Squads easier to manage, be sure to mark every member of a Squad somehow. Assign them a color or icon, or label that you and your players can easily distinguish and reference during play. 
 
+### Squad Resources
+All members in a Squad share the same pools of [AP](#action-points-ap), [Stamina](#stamina--strain) and [HP](#health-points-hp). No values are tracked for individual members. 
+
+#### Squad HP
+Every NPC in the Squad is treated as if it had only half (RU) of its actual maximum HP. Whenever maximum HP are referred to in this or the following sections, it means the **halved maximum HP**. The HP per Squad member are represented by the following formula: `h = H / 2 (RU)`, where *h* is the resulting maximum HP and *H* would be the normal maximum HP. 
+
+> A NPC who normally has `33` maximum HP, when added to a Squad, instead has `17 = 33 / 2` maximum HP. 
+
+The total HP pool is equal to the sum of its members' maximum HP numbers: `HP Squad = N * h`, where *N* is the number of Squad members and *h* is the halved individual's maximum HP, see above. 
+
+> A Squad of `5` zombies, who each normally have `20` maximum HP, when grouped in a Squad, each instead have `10` maximum HP. As a result, the entire Squad's HP pool is `50 = 5 * (20 / 2)`. 
+
+The maximum HP per member determines the increments of the Squad's **Death Thresholds**. There are as many Death Thresholds as there are members in the Squad, the first of which always begins at `0` HP. The following Death Thresholds are then determined in ascending order. 
+
+> A Squad of `3` members, each with `10` maximum HP, result in Death Thresholds in increments of `10`: `0`, `10`, `20`. 
+
+Every time any of the members suffer Damage, it is applied to the shared HP pool. Whenever the shared HP reach or fall below a Death Threshold, one of the Squad members dies. The member directly Attacked always dies first. If enough Damage has been dealt to kill more than one, the next closest Squad member dies, too. If multiple Death Thresholds are crossed by the same Damage source, resolve each of them, in succession.
+
+> Back to the `5` zombies example. They have `5` Death Thresholds: `0`, `10`, `20`, `30`, `40`. 
+> 
+> A PC deals `12` points of Damage to the Squad. The zombie Squad's shared HP are now at `50 - 12 = 38`, which crosses the threshold at `40`. The result is that one of the zombies dies. 
+>
+> Another Attack deals `8` Damage to the zombie Squad, bringing their shared HP to `30`. Another threshold is reached, and another zombie dies. 
+
+When preparing an encounter with a Squad, it may help to write down the thresholds when members of the Squad die, in advance.
+
+##### Squads Suffering AoE
+[AoE](#area-of-effect-aoe) Attacks Damage is counted for each affected Squad member, but cannot exceed the sum of the affected members' maximum HP. In other words, an **AoE Attack can only kill those Squad members actually affected**. 
+
+> A Squad with `5` members, each with `10` maximum HP (normally `20` maxium HP), is hit with an AoE Attack that deals `8` points of Damage in an area that reaches `3` of the Squad's members. 
+>
+> As the Damage is counted for each affected member, that results in `24 = 3 * 8`, which crosses the thresholds to kill two of those affected members.
+
+> A Squad with `5` members, each with `10` maximum HP (normally `20` maxium HP), is hit with an AoE Attack that deals `20` points of Damage in an area that reaches `3` of the Squad's members. 
+>
+> As the Damage is counted for each affected member, this would result in `60 = 3 * 20` Damage. However, the sum of the members' maximum HP is `30 = 3 * 10` and the Damage is limited to this number. 
+> 
+> Thus, only those `3` affected members are killed and the Squad's HP reduced by `30`, and no more. 
+
+Armor and resistances are summed and then applied **after** the Damage cap has been applied, further reducing the Effective Damage, before it is actually applied to the Squad's HP. 
+
+##### Squads Suffer No Injuries
+Squads **do not** suffer [Injuries](#injury).
+
+##### Squad Temporary HP
+Squads may have [Temporary HP](#temporary-health-points), which are always depleted before their regular HP. 
+
+When affected by an AoE Attack, Temporary HP will be depleted before the Squad's shared HP. Temporary HP do not affect the AoE's Damage cap. This means it can prevent one or more Squad members' deaths.
+
+> `3` members of a Squad, each with `10` maximum HP, and the Squad itself also having `10` Temporary HP, is hit with an AoE that deals `10` points of Damage. 
+>
+> The AoE applies for every member, but is also capped to their summed maximum HP. Thus, the resulting Damage of the AoE Attack is `30`. 
+>
+> The `10` Temporary HP are now depleted from the Squad, reducing the AoE's Effective Damage to `20`. Thus, in the end, instead of all `3` hit members dying, only `2` die, and `1` survives! 
+
+#### Squad Stamina
+A Squad's total Stamina pool is equal to the sum of each individual's maximum Stamina, divided by two (RU). 
+
+> `5` creatures each with maximum Stamina of `3` results in a shared Stamina pool of `8 = (5 (Squad members) * 3 (their maximum Stamina)) / 2`
+
+#### Squad Action Points
+As the entire Squad is handled as a single unit, it gains and spends AP in the normal way, as a single creature would. 
+
 ### Squad Actions
-When adding the Squad to combat initiative, only add the Squad as a whole. Do not bother tracking the initiative of individual members of the Squad, because they **always** act at the same time, with the same shared Action Point pool. 
+When adding the Squad to Combat [Initiative Order](#initiative-order), only add the Squad as a whole. Do not bother tracking the Initiative of individual members of the Squad, because they **always** act at the same time, with the same shared Action Point pool. 
 
-The Squad (re-)gains AP only as a whole. You do not track AP for each member, and the Squad only regains as many AP as a single individual would, if they weren't in a Squad. 
-
-When a Squad spends AP to move, **all** members of the Squad get to move, at the same time. And they **must** try to move to maintain [Cohesion](#squad-cohesion), if required. These movements can trigger [Opportunity Attacks](#opportunity-Attacks), for each member of the Squad. *However* they **cannot** be halted this way. If the Squad member survives, they get to finish their movement, so that cohesion may be maintained. 
-
-When a Squad spends AP to Attack, **all** members of the Squad get to Attack, at the same time. The Squad may have multiple targets for the Attack, but only **one roll** is made **for each target** Attacked by the Squad. All members **within reach** of one target may aid the Attack roll, with `+1D` each. Damage works similarly. If the Attack is successful, a **single Damage roll** is made. For every other member that aided the Attack roll, their [Free Strike](#free-strike-fs) value is added as additional Damage, that is simply **added on top**, without any roll! The resulting Damage number counts as a single [Instance of Damage](#damage--effects).
-
-When a Squad spends AP to defend, **all** members of the Squad defend. When defending, no roll is made. The defender's [Def](#defense-def) value equals the Ob for the Attacker. While usually, only a single member is Attacked and will be the defender, all **adjacent allies** may add `+1` to their [Def](#defense-def), provided the Squad has AP left to defend with. 
+The Squad (re-)gains AP only as a whole. You do not track AP for each individual member, and the Squad only regains as many AP as a single individual would, if they weren't in a Squad. 
 
 Every time a Squad acts, members may be skipped (i. e. they do nothing), if reasonable. For example, in a tight corridor, not all members of an all melee fighter Squad may be able to reach their foes. They cannot reasonably Attack and thus, simply do nothing, instead. 
 
+#### Squad Movement
+When a Squad spends AP to move, **all** members of the Squad get to move, at the same time. And they **must** try and maintain [Cohesion](#squad-cohesion). These movements *can* trigger [Opportunity Attacks](#opportunity-Attacks), which will halt only those members who were Opportunity Attacked. 
+
+##### Squad Cohesion
+It is imperative that all members of the Squad form a single, cohesive group wherein every member must be within a distance of at most `3` Fields to at least one other member. If any members should leave the group, for example because their nearest peer was killed or they were force-moved away, then the next time the Squad acts, these members must try and move closer towards the Squad, until they reform its **Cohesion**, as a **single** group. 
+
+That means when a Squad spends AP do anything else than move, for example to Attack, only some of the members will be Attacking, and the other will instead move towards their peers to reform Cohesion. They cannot participate in the Attack, but their movement also doesn't cost any extra AP. They may only move as far as the AP that were actually spent would get them, and this movement can provoke Opportunity Attacks, which *can* halt them. If they have been halted, their priority to re-group remains the same, the next time the Squad acts. Restoring Cohesion does **not** override normal movement rules! Difficult and impassable terrain still apply. 
+
+You may in fact *snake* a Squad along, each member at the maximum distance allowed from one another. But also be aware that if you do, the PCs may take advantage of this by killing a member in the middle of the snake and thus creating two groups within the Squad. This forces at least one group of the Squad to spend the next Action getting back to the other group, to restore Cohesion as a *single group*. 
+
+However, this doesn't imply the inverse, either. You aren't required to blob up your Squad, as this will make them easy to bombard with AoE Attacks. Try to have them assume some formation that would be reasonable for the creatures involved. While zombies might just blob up without any sense of the peril they are in, combat robots may assume a spread-out wedge formation that would allow all members to fire their weapons, while minimizing AoE Damage threat and ensuring Cohesion may be quickly restored. 
+
+#### Squad Attacks
+When a Squad spends AP to Attack, **one** member of the Squad gets to make the Attack roll. If the Attack is successful, a **single Damage roll** is made and up to **three** additional non-incapacitated members, within reach, contribute `+2` points to the Attack's main Damage Type, **before** armor and resistances are applied. Thus, at most `+6` Damage can be added in total, by the Attacker's allies. 
+
+The Squad's Attack does benefit from [Flanking](#flanking), even from its own members surrounding a target.
+
+##### Squad On Squad Violence
+Sometimes, the PCs are involved in a Combat that has two groups battling each other. The PCs might be a third party trying to cross a battlefield, or they may have brought allies. In case those two NPC Squads are GM-controlled, their fight is abstracted away, to accelerate the Combat's pace. 
+
+Under such circumstances, the Turns involving Squad vs. Squad should go by very quickly. When you have them performing Attacks against one another, don't bother rolling *any* Damage, and don't bother with Defense, at all! Simply assume they hit each other, and appyly the Damage. Simply **multiply the number of the Attacking Squad's surviving members by `3`** and apply the resulting number as Effective Damage from one Squad to the other. Ignore armor and resistances. 
+
+> A Squad with three members Attacks another Squad. Apply `9 = 3 (Squad members) * 3 (always)` to the Attacked Squad, and move on. 
+
+Squads treated like this always have to spend `3` AP to Attack. That means they only get one Attack Action per Turn. This is a deliberate design to prevent you from having to apply the same math twice, in succession, without anything exciting happening in-between. Thus, under normal circumstances, the Squad may then use its remaining AP to move, or perform Reactions when appropriate. 
+
+Ultimately, your players won't care about the potential validity of the numbers, as long as they or their own Characters aren't involved. It may even bore them watching the GM play the game alone for a while. Keep Turns that don't involve the PCs as short as possible. You may of course decide you need to roll the correct numbers, but you should consider doing so only when the outcome of the Squads' fight is meaningful to the PCs. You may in fact even **delegate running an allied Squad** to the players, thus giving them agency and ensuring the validity of the numbers actually becomes quite important! 
+
+#### Squad Defense
+Defense of a Squad works as it would for any non-Squad creature, with the following difference:
+* In case the Squad's [Def](#npc-defense-def) is a flat number, if there are two other members adjacent to the one being Attacked, increase the Ob by `+1`. 
+* In case the Squad's [Def](#npc-defense-def) is a rollable number, add `+1D` for up to two other members adjacent to the one being Attacked, each. 
+
+In case the Defense is successful, the Attack is entirely negated, as usual. 
+
 ### Squad Captains
-A Squad may or may not have an assigned Captain. The Squad will follow the Captain and treat it as part of the Squad in terms of [Cohesion](#squad-cohesion). A Squad Captain is treated as a separate entity. It does not share the HP, Stamina or AP pools. However, the Captain and their Squad will always act at the same time. For purposes of tracking the initiative ladder, you may use the Captain as the tracker for the Squad. 
+A Squad may or may not have an assigned Captain. The Squad will follow the Captain and treat it as part of the Squad in terms of [Cohesion](#squad-cohesion). A Squad Captain is treated as a separate entity. It does not share the HP, Stamina or AP pools. However, the Captain and their Squad will always act at the same time. For purposes of tracking the Initiative Order, you may use the Captain as the tracker for the Squad. 
 
 A Squad with an attached Captain enjoys one of the following benefits for you to choose from when you create the Squad:
-* **Spurred**: All members of the Squad may move an additional `2` Squares for every AP spent. 
-* **Hardened**: The Squad starts with an additional `15` Temporary HP. These must be depleted before members of the Squad may take Damage. 
-* **Drilled**: The Squad's Stamina pool has `+4` points.
-* **Indoctrinated**: The Squad receives `+1` AP at the start of its Turn, but all members lose `-1` Def. 
+* **Spurred**: All members of the Squad may move an additional `2` Fields for every AP spent. 
+* **Hardened**: The Squad starts with an additional `10` Temporary HP. 
+* **Drilled**: The Squad's Stamina pool has `+6` points.
+* **Hastened**: The Squad receives `+1` AP at the start of its Turn, up to the normal limit. 
 
 If the Captain is felled, the Squad loses the bonus immediately. 
 
 A Captain can but does not have to be a tactical leader. It could simply be a creature that bullies others into obedience, is so powerful and respected others simply flock to it or has some other power with which it may influence the will of others to obey it. 
-
-### Squad On Squad Violence
-Sometimes, the PCs are involved in a combat encounter that has two groups battling each other. The PCs might be a third party trying to cross a battlefield, or they may have brought allies. 
-
-Under such circumstances, the turns involving Squad vs. Squad should go by very quickly. Don't bother rolling any Damage, at all. Simply count the number of Squad members that are in weapon's range, sum their Free Strike value, and subtract that number from their enemy Squad's HP pool. This also implies Defense Tests aren't rolled. Simply assume they hit each other. The specifics of whether they would realistically hit are of no interest, least of all to your players. 
-
-Ultimately, your players won't care about the potential correctness of the numbers, as long as their own Characters aren't involved. It may even bore them watching the GM play the game alone for a while. Therefore, to re-iterate - keep Turns that don't involve the PCs as short as possible. After all, the PCs are the stars of the show! 
 
 ## Bring NPCs To Life
 Much like the PCs, or in fact real people, *proper* NPCs lead their own lives, with their own Ambition, Aspirations, Quirks, strengths and weaknesses. Keeping track of all of the numbers that implies, can become quite the challenge. But you won't need all of that data from the start, or even to track it all the time. Flesh out and update only as needed, to keep the work-load on your end low. You have enough work on your plate, as it is. Another way to think about NPCs is such: they are actors, who are born when they walk on stage, and who die, when they walk off stage. Every time they appear, you and your players may learn more about them and such knowledge comes gradually, bit by bit, over a long time. You'll only ever learn more than mere surface-level knowledge about the long-term actors. 
@@ -3945,7 +4076,12 @@ Secondly, you must choose a **power-level**:
 * **Elite**: Start with `40` points and a CR of `5`. An elite is highly trained or naturally talented. Just one of these may suffice to challenge a PC group. When coupled with other NPCs, this one should probably assume a supporting or leading role and instead of engaging the PCs to the same extent as its minions, hangs back a bit, to ensure it won't overwhelm the PCs. 
 * **Legendary**: Start with `60` points and a CR of `6`. A legendary creature is expected to be a boss encounter, which can easily challenge the entire PC group on its own. Be careful not to design it as too powerful. Instead, for an epic boss fight, split up its abilities into two or three stages. 
 
-The next steps after this are to pick a combat role, traits, Attributes and Skills. 
+The next steps after this are to assign a [Creature-Family](#creature-family) and then pick [combat role](#combat-roles), [traits](#npc-traits), [Attributes](#choosing-npc-characteristics) and [Skills](#choosing-npc-skills). 
+
+## Creature-Family
+A **Creature-Family** defines a grouping of creatures or NPCs that share certain defining properties. Such a grouping can be as broad or granular as you like. Broad examples would be "Aquatic", "Plantoid", "Human", "Demon", and so on. But you can also be as specific as "Worshippers of Gra-Shoal", "Swine-Beasts", "Secret Police of the grand duchy of Vivrait" and so on. You may of course also introduce sub-families, as needed. 
+
+Creature-Families don't just apply an overarching flavor to each of its members, but also groups their capabilities in a certain way. You may define [Hostility Actions](#hostility) that are associated with a Creature-Family. All its members thus automatically inherit those Hostility Actions! For example, when you want all Demons to have a Hostility Action named "Demonic Blood-Rage", you only need to define it once, for the "Demon" Creature-Family and then place all Demons within it. They automatiaclly get to use that Hostility Action, without you having to specify it on their NPC sheets. 
 
 ## Combat Roles
 A creature's role informs you about how to best employ it in a combat encounter. When used within their role, they will perform better and be a more challenging foe. You can also purposefully use a creature contra to their role, to make them easier to deal with. 
@@ -3976,10 +4112,10 @@ However, you are not limited to creating balanced creatures. You can also design
 These Traits can change up how a creature may engage the PCs, may allow them to circumvent hazards, quickly flee an encounter or reposition around the PCs. 
 
 #### Burrower (-2 points; +2 CR)
-The creature can burrow, moving up to `2` Squares, at a depth of up to `3` Squares, per AP spent. While burrowed, it cannot be targeted or make Attacks. 
+The creature can burrow, moving up to `2` Fields, at a depth of up to `3` Fields, per AP spent. While burrowed, it cannot be targeted or make Attacks. 
 
 Additions:
-* `-N` points: Can burrow an additional `N * 2` Squares, per AP spent. 
+* `-N` points: Can burrow an additional `N * 2` Fields, per AP spent. 
 
 #### Climber (-2 points; +1 CR)
 The creature is a natural climber, and can move at full speed while climbing, without Tests required. But this only applies to easily climbable surfaces that provide some actual grip, like a tree's bark, a rough cliff face or rope. It cannot climb perfectly flat surfaces or 
@@ -3988,10 +4124,10 @@ Additions:
 * `-1` point: **Sticky**: The creature can cling to any surface, without restriction. 
 
 #### Fast (-2 points; +1 CR)
-This creature moves an additional `+2` Squares, per AP spent. Exclusive with [Shambler](#shambler-2-points). 
+This creature moves an additional `+2` Fields, per AP spent. Exclusive with [Shambler](#shambler-2-points). 
 
 Additions:
-* `-N` points: Can move an additional `N * 2` Squares per AP spent. 
+* `-N` points: Can move an additional `N * 2` Fields per AP spent. 
 
 #### Glider (-1 points; +1 CR)
 The creature can glide at its normal movement speed, but only from higher to lower elevation. It does not suffer Damage from falling. 
@@ -4001,7 +4137,7 @@ Additions:
 * `-3` point: **Flyer**: Can move at full speed mid-air, as far and as long as it wants and at any elevation. 
 
 #### Leaper (-3 points; +2 CR)
-The creature can jump up to `6` Squares far, in a high arc, without provoking [Attacks of Opportunity](#opportunity-Attacks), over the heads of its foes. This costs `-1` [AP](./strive-core.md#action-points-ap) and `-1` [Stamina](#stamina--strain). 
+The creature can jump up to `6` Fields far, in a high arc, without provoking [Attacks of Opportunity](#opportunity-Attacks), over the heads of its foes. This costs `-1` [AP](./strive-core.md#action-points-ap) and `-1` [Stamina](#stamina--strain). 
 
 Additions:
 * `-2` points: **Dervish**: When leaping over opponents, this creature may also launch free Attacks against each of them, but with Ob `+1`.
@@ -4011,7 +4147,7 @@ The creature is at home in the water. They can move at full speed while swimming
 
 Additions:
 * `-1` point: **Aquatic**: The creature can breathe underwater. 
-* `-1` point: In one massive burst of energy, the creature may lunge out of the water, travelling up to `10` Squares. 
+* `-1` point: In one massive burst of energy, the creature may lunge out of the water, travelling up to `10` Fields. 
 
 ### Defensive Traits
 These Traits help a creature survive longer or at least deter certain forms of Attack against it. 
@@ -4034,7 +4170,7 @@ All melee Attackers against this creature suffer `6` points of a chosen type of 
 #### Death Rattle (-2 points; +2 CR)
 Upon dying, the creature can invoke one of the following effects (you must choose one now):
 * **Explode**: Cause Damage to all adjacent creatures. Choose one: `2D6 + 2 Slashing`, `2D6 Piercing`, or `2D4` of any other Damage type. 
-* **Terrifying** Screech: All foes in a `10` Square AoE radius around the creature must succeed a [Self-Control](#self-control-toughwit) Test at Ob `3`, or else become [Terrified](strive-core.md#terrified) for one Round. 
+* **Terrifying** Screech: All foes in a `10` Field AoE radius around the creature must succeed a [Self-Control](#self-control-toughwit) Test at Ob `3`, or else become [Terrified](strive-core.md#terrified) for one Round. 
 * **Reprisal**: Move up to `8` and launch a final, desperate and free Attack against a foe, with Ob `-1`. 
 * **Splitter**: Split into two halves, which each reform to a whole shape. They retain half of your Attributes and half your maximum HP and with current HP set to their new maximum. This split can only occur once. 
 
@@ -4045,7 +4181,7 @@ The creature cannot be [Terrified](#terrified), [Berserked](#berserk), made [Jea
 This creature cannot be [Force-Moved](strive-core.md#forced-movement). 
 
 #### Insurmountable (-4 points; +3 CR)
-This creature does not suffer [Flanking](strive-core.md#flanking). 
+This creature suffers `-1` degree of [Flanking](strive-core.md#flanking). 
 
 #### Unstoppable (-2 points; +1 CR)
 The creature cannot be stopped by [Opportunity Attacks](strive-core.md#opportunity-Attacks). 
@@ -4071,7 +4207,7 @@ The first Damage this creature deals on another that can contract diseases, will
 Suitable for: Any type of undead, rats and swamp creatures.
 
 #### Forceful (-2 points; +1 CR)
-Attacks that cause [Forced Movement](#forced-movement), have increased moving-distance by `+2` Squares. 
+Attacks that cause [Forced Movement](#forced-movement), have increased moving-distance by `+2` Fields. 
 
 #### Poisoner (-4 points; +2 CR)
 Successful Attacks deal an additional `6` points of poison Damage. 
@@ -4083,10 +4219,10 @@ These Traits grant a creature weaknesses that make it easier to defeat.
 If thrown in the water, the creature will drop like a rock. If it can drown, it will, unless rescued from such a horrible demise. Exclusive with [Swimmer](#swimmer--2-points)
 
 #### Light-weight (+2 points; -1 CR)
-The creature is easier to force move and can be pushed an additional `2` Squares per instance of being moved. 
+The creature is easier to force move and can be pushed an additional `2` Fields per instance of being moved. 
 
 #### Shambler (+2 points; -2 CR)
-The creature lacks finer motor skill and can move at most `2` Squares per AP spent. Exclusive with [Fast](#fast--2-points). 
+The creature lacks finer motor skill and can move at most `2` Fields per AP spent. Exclusive with [Fast](#fast--2-points). 
 
 Suitable for: Zombies, heavy robots, primitive armored vehicles (e.g. very early tanks)
 
@@ -4123,7 +4259,7 @@ Suitable for: Creatures that would *break* and be uninteresting to deal with, if
 #### Moon Affinity (-7 points; +4 CR)
 When basking in a full moon, the creature regains `6` HP at the start of its Turn and all its Attacks deal an additional `+4` points of Pure Damage.
 
-Gain the ability: **Moon Step**: At the cost of `1` AP, the creature can vanish into the moon light and re-appear in a spot also basked in moon light, up to `15` Squares away. It does not need line of sight to that spot. 
+Gain the ability: **Moon Step**: At the cost of `1` AP, the creature can vanish into the moon light and re-appear in a spot also basked in moon light, up to `15` Fields away. It does not need line of sight to that spot. 
 
 Suitable for: Creatures of the night, such as werewolves, vampires and ghosts. 
 
@@ -4135,8 +4271,7 @@ Attacks from in front of the creature cannot Damage it! It still suffers [Flanki
 
 ## Choosing NPC Characteristics
 * You may increase each Attribute `+1` at the cost of `-1` point. 
-* You may increase Stability, Defense or Free Strike `+1` at the cost of `-1` points. 
-  * The Damage type for the Free Strike may be freely chosen. 
+* You may increase Stability or Defense `+1` at the cost of `-1` points. 
 
 ## Choosing NPC Skills
 Custom Skills are that which brings the spice to every NPC and you are free to build them however you like, but keep the following guidelines in mind:
@@ -4155,42 +4290,42 @@ Bite a target for `1D4 + Strength` points of piercing Damage.
 Create a sticky, adhesive surface within hand's reach. This surface now counts as [Difficult Terrain](strive-core.md#combat-movement). Objects can also be stuck to this surface and require `2` AP to break loose.
 
 ### Charge (Str/Tough)
-Run at a target, up to `4` Squares away and slam into them with your body, dealing `Toughness` points of Damage and knocking your opponent back by `Strength` Squares. 
+Run at a target, up to `4` Fields away and slam into them with your body, dealing `Toughness` points of Damage and knocking your opponent back by `Strength` Fields. 
 
 ### Obscure Vision (Awar/Tough)
-Kick up dust, spray a cloud of ink or spew spores that heavily obscure vision, in a `3` Square AoE radius around you. All ranged Attacks within or through the area suffer `+2` Ob. 
+Kick up dust, spray a cloud of ink or spew spores that heavily obscure vision, in a `3` Field AoE radius around you. All ranged Attacks within or through the area suffer `+2` Ob. 
 
 ## General Hostility Actions
 The following Hostility Actions are a general offering for you to pick and choose from, as you deem fit for a combat encounter. You are free to invent your own, with these as a reference and STRIVE Modules may also offer more of these. 
 
 ### Advance! (-4 points; +2 CR)
-**`-3` Hostility**: The creature and up to `3` of its allies may immediately and freely move up to `5` Squares far. These movements may provoke [Opportunity Attacks](#opportunity-Attacks)!
+**`-3` Hostility**: The creature and up to `3` of its allies may immediately and freely move up to `5` Fields far. These movements may provoke [Opportunity Attacks](#opportunity-Attacks)!
 
 ### Collect Bounty (-4 points; +3 CR)
-**`-5` Hostility**: The creature moves up to `10` Squares and makes an immediate and free Attack against a chosen foe. Until the end of combat, or until a new victim is chosen with this ability, that foe is [Marked](strive-core.md#marked)!
+**`-5` Hostility**: The creature moves up to `10` Fields and makes an immediate and free Attack against a chosen foe. Until the end of combat, or until a new victim is chosen with this ability, that foe is [Marked](strive-core.md#marked)!
 
 ### Enraged (-5 points; +2 CR)
 **`-8` Hostility**: The creature immediately becomes [Berserked](strive-core.md#berserk) and deals an additional `5` points of Bludgeoning Damage on all their Attacks, until the end of the Round. 
 
 ### Get Off Me! (-5 points; +3 CR)
-**`-5` Hostility**: The creature pushes back all other, adjacent creatures by `3` Squares. 
+**`-5` Hostility**: The creature pushes back all other, adjacent creatures by `3` Fields. 
 
 ### Resonance Cascade (-4 points; +2 CR)
-**`-5` Hostility**: The creature and its allies begin to hum or thrum in the same cadence, as if one, with dizzying intensity. All other creatures, within a distance of `10` Squares to any of the resonating ones, lose `-1` AP!
+**`-5` Hostility**: The creature and its allies begin to hum or thrum in the same cadence, as if one, with dizzying intensity. All other creatures, within a distance of `10` Fields to any of the resonating ones, lose `-1` AP!
 
 Suitable for: Any creature that could reasonably emit such a thrumming sound, such as bats, frogs or machines
 
 ### Slip Away (-5 points; +3 CR)
-**`-5` Hostility**: When a foe moves into a space adjacent to this creature, as a Reaction, it may immediately move away, for up to `5` Squares, without provoking [Opportunity Attacks](strive-core.md#opportunity-Attacks)!
+**`-5` Hostility**: When a foe moves into a space adjacent to this creature, as a Reaction, it may immediately move away, for up to `5` Fields, without provoking [Opportunity Attacks](strive-core.md#opportunity-Attacks)!
 
 ### Sinkhole (-8 points; +2 CR)
-**`-8` Hostility**: The ground gives and in a `5` Square AoE radius around the creature, drops by `5` Squares. All creatures with `Stability ≤ 2` are covered by earth, become [Prone](strive-core.md#prone) and suffer `6` points of Bludgeoning Damage. All creatures with `Stability ≤ 3` become [Prone](strive-core.md#prone). 
+**`-8` Hostility**: The ground gives and in a `5` Field AoE radius around the creature, drops by `5` Fields. All creatures with `Stability ≤ 2` are covered by earth, become [Prone](strive-core.md#prone) and suffer `6` points of Bludgeoning Damage. All creatures with `Stability ≤ 3` become [Prone](strive-core.md#prone). 
 
 ### Trap Storm (-4 points; +3 CR)
-**`-8` Hostility**: The creature throws or lays or spews forth `3` traps, up to `10` Squares far, that now litter the battlefield. Each of these will deal `6` points of Damage. The Damage type should be chosen according to the nature of the traps. E. g. piercing for bear traps, acid for pools of acid, burning for bombs and so on. 
+**`-8` Hostility**: The creature throws or lays or spews forth `3` traps, up to `10` Fields far, that now litter the battlefield. Each of these will deal `6` points of Damage. The Damage type should be chosen according to the nature of the traps. E. g. piercing for bear traps, acid for pools of acid, burning for bombs and so on. 
 
 ### I Don't Bleed (-5 points; +6 CR)
-**`-10` Hostility**: Immediately clears all points of [Bleeding](#bleeding), [Burning](#burning) and [Frostbitten](strive-core.md#frostbitten) and awards `+10` Temporary HP. 
+**`-10` Hostility**: Immediately clears all points of [Bleeding](#bleeding), [Immolated](#immolated) and [Frostbitten](strive-core.md#frostbitten) and awards `+10` Temporary HP. 
 
 ### No, I Am The Hero! (-10 points; +8 CR)
 **`-20` Hostility**: Immediately after the PCs have activated a [Heroic Act](#momentum), this creature activates it again, but for itself and its allies, instead of the PCs!
