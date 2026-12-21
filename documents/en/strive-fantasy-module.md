@@ -44,7 +44,9 @@ There is a [compendium document](./strive-fantasy-game-masters-resource.md) rese
     - [Arcane Engine](#arcane-engine)
     - [Cerebillium](#cerebillium)
     - [Crystal Magic](#crystal-magic)
-      - [Sockets](#sockets)
+      - [Equipment Crystals](#equipment-crystals)
+        - [Sockets](#sockets)
+      - [Integrated Crystals](#integrated-crystals)
     - [Runes](#runes)
       - [Using Runes](#using-runes)
       - [Creating Runes](#creating-runes)
@@ -535,27 +537,68 @@ The veins do not spread to other materials. Only the bright marble-like substanc
 However, if done right, a well-trained Cerebillium core can be employed to animate mechanisms, even entire artifical bodies, enabling the creation of golems.
 
 ### Crystal Magic
-**Crystals** offer bespoke passive Boons or active Spells, whose potency and cost is scaled by the Crystal's rarity grading.
+**Crystals** are magical Assets that can either serve as personal equipment, offering bespoke Boons and/or Spells, or be integrated into a larger mechanical/magical system. 
 
-They can be interacted with in one the following ways:
-1. They can be used like [Runes](#runes), to invoke the Spell they hold as an Action. 
-2. They can be inserted into **Sockets** on Assets, modifying how those pieces of equipment function. 
+Crystals differ from Runes in that they cannot hold any Spells from the Schools of Magic, have limited uses, may have varying functions and aren't affected by the repulsion rules.
 
-Crystals differ from Runes in that they cannot hold any Spells from the Schools of Magic. In fact, Crystals function completely separately from both the Schools of Magic and Runes. 
+#### Equipment Crystals
+**Equipment Crystals** offer bespoke passive Boons or active Spells, whose potency and drawbacks are scaled by the Crystal's rarity grading:
+1. **Common** Crystals offer the weakest Boons, almost always as a trade-off for some Penalty, or instead offer a weaker Spell. 
+   1. SI `2`. 
+   2. Between `1-5` Charges.
+2. **Rare** Crystals offer the strong Boons, frequently as a trade-off for some Penalty, and offer a potent Spell. 
+   1. SI `4`. 
+   2. Between `1-10` Charges.
+3. **Legendary** Crystals offer the strongest Boons, and potential trade-offs, as well as extremely potent Spells. These Crystals offer fantastical abilities that can have a heavy impact on a Character's capabilities. 
+   1. SI `6`. 
+   2. Between `1-20` Charges.
 
-There are three rarity gradings:
-1. **Common** Crystals offer the weakest Boons, almost always as a trade-off for some Penalty, or instead offer a weaker Spell. SI `2`. 
-2. **Rare** Crystals offer the strong Boons, frequently as a trade-off for some Penalty, and offer a potent Spell. SI `4`. 
-3. **Legendary** Crystals offer the strongest Boons, and potential trade-offs, as well as extremely potent Spells. These Crystals offer fantastical abilities that can have a heavy impact on a Character's capabilities. SI `6`. 
+The number of **Charges** of a Crystal limit how often it can be used. A depleted Crystal ceases to function, entirely. It no longer provides any Boons, Penalties or Spells to use, as long as it is depleted. Unless otherwise noted, Crystals automatically recharge, at a rate of `1 / QoD`. A Charge is always consumed when a Crystal is activated, regardless of any Action's, Test's or other resolution's outcome that it affects. 
 
-#### Sockets
-Assets of `Q > 2` can have up to `3` Sockets, one for each `Q` above `2`, into which [Crystals](#crystal-magic) may be inserted.
+Every Equipment Crystal can have one or both of the following functions:
+1. A **Spell** that can be invoked as an Action. 
+   1. Invoking its Spell is an Action, consumes one of its Charges, costs `2` AP and requires a [Rune-Using](#rune-using-agiwit) Test, at an Ob as noted on the Crystal. Failing the Test causes a Spell-Backfire, unless otherwise noted. The user accumulates one third (rounded down, minimum 1) of the Crystal's Spell Intensity as Arcane Slag.
+   2. Invoking a Crystal Spell accumulates [Arcane Slag](#arcane-overheat--slag) in the user. 
+2. A **Socket Effect** for when it is inserted into a [Socket](#sockets) on an Asset, modifying how this piece of equipment functions. These are often passive Boons and Penalties that are tied to some condition. 
+   1. Whenever a Socket Effect's conditions are fulfilled, you may choose to activate it, which consumes one Charge. 
+   2. Only one Socket Effect may modify the same Action, Test or other resolution. If multiple Socket Effects could apply, choose which one to activate. 
+   3. While a Crystal is socketed, any Spell it offers cannot be invoked!
+
+By default, the minimum Bulk for any Crystal is `1`. 
+
+##### Sockets
+Assets of `Q 3+` can have up to `3` Sockets, one for each `Q` above `2`, into which [Crystals](#crystal-magic) may be inserted.
 
 > An Asset of `Q 4` can have at most `2` Sockets. 
+> 
+> An Asset of `Q 7` can have at most `3` Sockets. 
 
-Sockets can be added to Assets at any time, via [Artificing](#artificing-arcwit), [Armor Smithing](#armor-smithing-strwit), [Weapon Smithing](#weapon-smithing-strwit) and [Blacksmithing](#blacksmithing-agistr). This is a Craft, but not a proper Project. Sockets have no Quality Level. The Craft requires a Progress Increment of `20`, at a Work-Rate of `3 / QoD`. 
+A Socket can be added to any physically suitable Asset at any time, via [Artificing](#artificing-arcwit), [Armor Smithing](#armor-smithing-strwit), [Weapon Smithing](#weapon-smithing-strwit) and [Blacksmithing](#blacksmithing-agistr). This is a Craft, but not a proper Project, with a Progress Increment of `20` and a Work-Rate of `3 / QoD`. Each Socket requires its own Craft. Sockets have no Quality Level. 
 
-Crystals can be easily inserted into free Sockets at any time. Once the Crystal is inserted into the Socket, it partly fuses with it, making it difficult to remove later. It takes another Test of one of the Skills named above, at Ob `3`, to remove the Crystal. If failing the Test, you must choose: destroy the Socket, or destroy the Crystal. If successful, both Crystal and Socket are fine and can be reused at will. 
+> Physically suitable generally encompasses equippable Assets, such as weapons, shields, armor and clothing, but may also extend to jewelry (which remains in your Luggage) or other similar things. Consumables (e.g. Medical Supplies) are generally unsuitable to receive Sockets. 
+
+Crystals can be easily inserted into free Sockets at any time. If done during Combat, this costs `1` AP. Once the Crystal is inserted into the Socket, it partly fuses with it, making it difficult to remove later. It takes another Test of one of the Skills named above, at Ob `3`, to remove the Crystal. If failing the Test, you must choose: destroy the Socket and keep the Crystal, or destroy the Crystal and keep the Socket. But if successful, both Crystal and Socket are fine and can be reused at will. 
+
+Also, when inserting a Crystal of Bulk `1` into a Socket, its Bulk becomes irrelevant. Only Crystals whose Bulk is `2+` increase their host Asset's Bulk, by their own Bulk, minus one. 
+
+> Slotting a Crystal of Bulk `1` into a Bulk `3` sword does not change the sword's Bulk. But slotting a Bulk `2` Crystal into the sword raises its Bulk to `4 = 3 (sword's Bulk) + (2 (Crystal's Bulk) - 1 (always))`!
+
+Unless an explicit synergy is noted, only one Socket Effect may modify the same Action, Test or other resolution. If multiple Socket Effects could apply, choose which one to activate, consuming one Charge from the respective Crystal. 
+
+#### Integrated Crystals
+**Integrated Crystals** are components of a larger machine and don't quite follow the same rules. These Crystals mostly serve narrative purposes and allow more fantastical magical phenomena to be reasonably explainable. However, Integrated Crystals **only function in the System** they are integrated into! You cannot remove one from its system, insert it into a Socket and expect it to function the same way. In fact, it won't do anything at all! Integrated Crystals serve the GM, who can use them for world-building purposes. For example, they can keep an air ship aloft, power a robot or heat water so people can enjoy a hot shower. As a GM, be mindful to watch the power-creep this enables. The more powerful and fantastical magical machines should likely be very expensive and difficult to produce, have some significant drawback, or the Crystals they require are exceedingly rare. Of course, this is entirely your call, as is your world. 
+
+When introducing a new magical device using Integrated Crystals, answer the following question:
+
+1. **Purpose**: What specific thing does the Crystal accomplish in its system?
+
+Then, in addition, try to answer at least two of the following questions:
+
+1. **Limitations**: What can the Crystal **not** do? What drawbacks does it cause the system?
+2. **Requirements**: What components does the system need to allow the Crystal to function?
+3. **Maintenance**: How is the normal function of the system maintained? What does it cost? What happens when the system is damaged, neglected or deprived of resources?
+
+When inventing the narrative function of Integrated Crystals, keep in mind they mostly provide specific magical phenomena, like providing energy, negating gravity, changing temperature and so on. More complex devices with magical cognition generally require [Cerebillium](#cerebillium). Exceptionally powerful devices should typically require [Malevite](#malevite). Of course, you are free to decide on this yourself and make Integrated Crystals capable of anything you need, but then you're on your own to keep consistency in your world. 
 
 ### Runes
 Shards of [Abyssalite](#abyssalite) can be carved into **Runes**, which allow magic to flow through them in particular ways. Mechanically, they allow the casting of a particular spell of one of the [Schools Of Magic](#list-of-magic-schools), at a constant [Spell Intensity](#spell-intensity-si). 
