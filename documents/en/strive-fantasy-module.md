@@ -97,6 +97,7 @@ There is a [compendium document](./strive-fantasy-game-masters-resource.md) rese
       - [Firearm](#firearm)
     - [Weapon Traits](#weapon-traits)
     - [Magical Assets](#magical-assets-1)
+    - [Magic Crystals](#magic-crystals)
   - [Lists of Skills](#lists-of-skills)
     - [Physical Skills](#physical-skills)
       - [Rune-Using (Agi/Wit)](#rune-using-agiwit)
@@ -187,6 +188,10 @@ There is a [compendium document](./strive-fantasy-game-masters-resource.md) rese
       - [Jungle Rodent-Folk](#jungle-rodent-folk)
     - [Wolf-Folk](#wolf-folk)
 - [Creature Compendium](#creature-compendium)
+  - [Aquatic](#aquatic)
+    - [Fishman](#fishman)
+    - [Fishman Champion](#fishman-champion)
+    - [Flying Carpet](#flying-carpet)
   - [Cursed](#cursed)
     - [Werewolf](#werewolf)
   - [Corruptions](#corruptions)
@@ -560,7 +565,7 @@ Every Equipment Crystal can have one or both of the following functions:
    1. Invoking its Spell is an Action, consumes one of its Charges, costs `2` AP and requires a [Rune-Using](#rune-using-agiwit) Test, at an Ob as noted on the Crystal. Failing the Test causes a Spell-Backfire, unless otherwise noted. The user accumulates one third (rounded down, minimum 1) of the Crystal's Spell Intensity as Arcane Slag.
    2. Invoking a Crystal Spell accumulates [Arcane Slag](#arcane-overheat--slag) in the user. 
 2. A **Socket Effect** for when it is inserted into a [Socket](#sockets) on an Asset, modifying how this piece of equipment functions. These are often passive Boons and Penalties that are tied to some condition. 
-   1. Whenever a Socket Effect's conditions are fulfilled, you may choose to activate it, which consumes one Charge. 
+   1. Whenever a Socket Effect's conditions are fulfilled, you may choose to activate it, which consumes one Charge. A Socket Effect can only be activated once for every situation that satisfies its conditions. 
    2. Only one Socket Effect may modify the same Action, Test or other resolution. If multiple Socket Effects could apply, choose which one to activate. 
    3. While a Crystal is socketed, any Spell it offers cannot be invoked!
 
@@ -1082,19 +1087,51 @@ Additions to the [Core Weapon Traits](./strive-core.md#weapon-traits).
 ### Magical Assets
 In the table below, only assets with a given PI and TI can be crafted. If these values are absent, they can only be found in-world. 
 
-<!-- TODO #396 -->
-
 | Name                     | Bulk | Max. Stack Size | Description                                                              | Ingredients | PI  | Work-Rate  | Crafting Ob |
 | ------------------------ | ---- | --------------- | ------------------------------------------------------------------------ | ----------- | --- | ---------- | ----------- |
 | Cloak of Concealment     | 1    | 1               | Renders the wearer invisible. | Must be imbued with [Illusion](#illusion-arcawar) and [Divination](#divination-arcwit) magic. | 20 | `1 / QoD` | 3 |
-| Demon's Tongue           | 1    | 1               | A trophy taken from a demon. When dipped in fresh blood, begins to burn with unholy fire, causing `5` pure damage upon touch, and then extinguishing. | May be obtained as a trophy from a dead [demon](#demons). | /  | / |  |
+| Demon's Tongue           | 1    | 1               | A trophy taken from a demon. When dipped in fresh blood, begins to burn with unholy fire, causing `5` pure damage upon touch, and then extinguishing. | May be obtained as a trophy from a dead [demon](#demons). |  |  |  |
 | Mind Scrounger           | 2    | 2               | Like a crown, this many-pronged metal circlet is to be worn on the head. Its prongs dig into the scalp and project the thoughts of the wearer into a visible hologram a short distance ahead of them. Can also be used on the deceased, as long as the brain remains intact. | Requires some crown-shaped object with small prongs that dig a little into the scalp. Requires a [rune](#runes) imbued with [Divination](#divination-arcwit) or [Telepathy](#telepathy-arcwit) magic. | 60 | 1 Day |  |
-| Saint's Tongue           | 1    | 1               | Allows the wielder to speak and understand any language. | /  | / |  |
-| Saint's War Horn         | 1    | 1               | When blown into, its deep, sonorous voice bolsters the hearts and minds of the wielder and their allies, while demoralizing their foes. Upon use, increases [Momentum](./strive-core.md#momentum) by `+30`. If used while Momentum is in the positive, its tone changes into an agonizing screech, that reduces Momentum by `-30`. After that, its voice turns mute, for `3` days. | 30  | 1 Day |  |
-| Star Fragment            | 1    | 1               | A fist-sized, brilliant topaz, which shines with the radiance of a star. Its light is stopped by neither wall nor creature, in a `15` square radius. When a creature in its radius of influence suffers at least `5` points of damage, its beams pulsate with blinding intensity, restoring `8` HP to **all** creatures nearby and clearing the [Bleeding](./strive-core.md#bleeding), [Poisoned](./strive-core.md#poisoned), [Terrified](./strive-core.md#terrified), [Berserk](./strive-core.md#berserk) and [Jealous](./strive-core.md#jealous) Conditions. Then, its light dims, to a mere `2` square radius and the effect cannot trigger again, until `3` days later when its strength returns.  | /  | / |  |
-| Voidstone Mask           | 1    | 1               | Carved from Voidstone and imbued with illusion magic, this mask causes anyone who looks into its eyes to feel a strong affection toward the wearer. This effect lasts a day, after which the victim returns to their senses - often with anger and disappointment in their heart. | 30  | 1 Day |  |
-| Whistling Jar            | 1    | 1               | When blown into, the otherworldly whistle from this odd-shaped bone-made jar can summon ghosts from nearby corpses. Though they may be less than thrilled about their return to the plane of the living. | 30  | 1 Day |  |
-| Scrying Mirror           | 1    | 1               | Once a day, allows querying for a single person or object, which it then shows, no matter where they are. However, only its target is clearly visible, and everything in the peripheral blurred and foggy. | 60  | 1 Day |  |
+| Linguist Trumpet         | 1    | 1               | Allows the wielder to speak and understand any language. |  |  |  |  |
+| Saint's War Horn         | 1    | 1               | When blown into, its deep, sonorous voice bolsters the hearts and minds of the wielder and their allies, while demoralizing their foes. Upon use, increases [Momentum](./strive-core.md#momentum) by `+30`. If used while Momentum is in the positive, its tone changes into an agonizing screech, that reduces Momentum by `-30`. After that, its voice turns mute, for `3` days. |  | 30 | 1 Day |  |
+| Star Fragment            | 1    | 1               | A fist-sized, brilliant topaz, which shines with the radiance of a star. Its light is stopped by neither wall nor creature, in a `15` square radius. When a creature in its radius of influence suffers at least `5` points of damage, its beams pulsate with blinding intensity, restoring `8` HP to **all** creatures nearby and clearing the [Bleeding](./strive-core.md#bleeding), [Poisoned](./strive-core.md#poisoned), [Terrified](./strive-core.md#terrified), [Berserk](./strive-core.md#berserk) and [Jealous](./strive-core.md#jealous) Conditions. Then, its light dims, to a mere `2` square radius and the effect cannot trigger again, until `3` days later when its strength returns.  |  |  |  |  |
+| Voidstone Mask           | 1    | 1               | Carved from Voidstone and imbued with illusion magic, this mask causes anyone who looks into its eyes to feel a strong affection toward the wearer. This effect lasts a day, after which the victim returns to their senses - often with anger and disappointment in their heart. |  | 30 | 1 Day |  |
+| Whistling Jar            | 1    | 1               | When blown into, the otherworldly whistle from this odd-shaped bone-made jar can summon ghosts from nearby corpses. Though they may be less than thrilled about their return to the plane of the living. |  | 30 | 1 Day |  |
+| Scrying Mirror           | 1    | 1               | Once a day, allows querying for a single person or object, which it then shows, no matter where they are. However, only its target is clearly visible, and everything in the peripheral blurred and foggy. |  | 60 | 1 Day |  |
+| Portable Cloud           | 1    | 1               | When released from its container, the portable cloud can either form a temporary solid surface, in a `3` Field cube, for `3` Rounds, or form a dense fog in a `10` Field cube. All Tests requiring vision from within or through the fog suffer `+1` Ob. | Crushed [Aeronite](#magic-crystals); An airtight container | 20 | 3 Day |  |
+
+### Magic Crystals
+
+<!-- Ideas:
+* reduce Conditions
+* understand and speak languages
+* Stealth
+* Guarded
+Rares:
+* extend Attack range
+* anti-gravity + 0 Stability
+* temp-HP
+* Reflect an Attack
+* Attributes turned into Damage
+-->
+
+| Rarity     | Name                     | Description                                                                       | Bulk | Charges | Socket Effect(s)   | Socket Penaltie(s) | Spell(s)           |
+| ---------- | ------------------------ | --------------------------------------------------------------------------------- | ---- | ------- | ------------------ | ------------------ | ------------------ |
+| Common     | Aeronite                 | A light-blue crystal with a foggy inside.                                         | 1    | 5       | Armor/Shield: Extend the time you can hold your breath by `3` Rounds. Weapon: Briefly draw the air from the target's lungs. If they are holding their breath, the time is reduced by `2` Turns. Attacks that cause the target to Test to maintain Concentration are `+1` Ob harder. |  | Create a bubble of breathable air around you, that lasts `2` Rounds. |
+| Common     | Anchorite                | A dense, dark-blue crystal that feels unnaturally heavy.                          | 1    | 5       | Armor/Shield: Increase your Stability by `2`. Weapon: Increase a Forced-Movement effect by `2` Fields. | Upon activation, also reduce your movement speed by `1` Field per AP spent, for one Round. |  |
+| Common     | Cryonite                 | A dull, white-blue crystal that is very cold to the touch.                        | 1    | 5       | Armor/Shield: Reduce suffered Burning Damage by `2` points. Weapon: Cause an additional `2` points of Freezing Damage on an Attack. | Always increase suffered Freezing Damage by `2` points. | Cause `1` [Frostbitten](./strive-core.md#frostbitten) to a creature in hand's reach. |
+| Common     | Emberite                 | A warm, orange-red crystal that never quite cools down.                           | 1    | 5       | Armor/Shield: Reduce suffered Freezing Damage by `2` points. Weapon: Cause an additional `2` points of Burning Damage on an Attack. | Always increase suffered Burning Damage by `2` points. | Cause `1` [Immolated](./strive-core.md#immolated) to a creature in hand's reach. |
+| Common     | Gripstone                | A slightly rough crystal that seems to cling to everything it touches.            | 1    | 5       | Armor/Clothing: `+1` Edge on a Test to maintain your grip or resist being disarmed. | Always suffer `-1D` on any Test requiring delicate manipulation. |  |
+| Common     | Lumenite                 | A star-shaped crystal, glowing in a warm yellow.                                  | 1    | 5       | Emit a bright light in a `5` Field AoE radius. | Always suffer `-1` to Stealth. | Focus the light into a bright beam, in a `20` Field AoE line, that lasts `3` Rounds. |
+| Common     | Maroonite                | A tear-drop shaped, maroon-red crystal that feels warm to the touch.              | 1    | 1       | Armor/Shield: When suffering Bleeding, reduce it by `2` points. Weapon: When causing Bleeding, increase it by `1` point. | Upon activation, everyone else, in a `10` Field radius around, always intuitively knows the crystal's location, for `3` Rounds. | Hold the crystal to a sample of blood. For a short moment, you are now intuitively aware of the direction in which to find the creature that it belongs to. |
+| Common     | Resonite                 | An obsidian crystal that hums deafeningly when struck.                            | 1    | 5       | Weapon: Cause an additional `2` points of Bludgeoning Damage on an Attack against an opponent wearing armor. | Always, when suffering Damage while wearing armor, suffer an additional `2` of Bludgeoning Damage. |  |
+| Common     | Rubite                   | A deep-red crystal that makes you feel alive.                                     | 1    | 3       | When causing Damage, leech `4` HP from the target. | Upon activation, also transfer `1` point of Bleeding from the target to yourself, if it has any. | Fill yourself with rage, granting you `+1` Grit Point, but also causing yourself `1` point of [Berserk](./strive-core.md#berserk). |
+| Common     | Serenite                 | A clear crystal with a nebulous inside that changes color with your thoughts.     | 1    | 3       | Armor/Shield: When suffering [Berserk](./strive-core.md#berserk), [Jealous](./strive-core.md#jealous) or [Terrified](./strive-core.md#terrified), reduce its severity by `2` points. | Always suffer `+1` Ob on Tests to shrug off [Pacified](./strive-core.md#pacified). | Inflict `2` points of [Pacified](./strive-core.md#pacified) on a creature in hand's reach. |
+| Rare       | Migranite                | A jagged, dull crystal.                                                           | 1    | 3       |  |  | Cause a creature in hand's reach to suffer `their Wit * 2` Pure Damage. |
+| Legendary  | Looking-Glass            | A fist-sized, oval, muddy obsidian crystal that clears up when held to a surface. | 1    | 3       |  |  | When held onto a thin surface, like a wall or door, it becomes clear, and shows a picture of the other side of the obstacle, as if it weren't there. |
+| Legendary  | Memorite                 | A vaguely key-shaped, golden crystal.                                             | 1    | 1       |  |  | When held against a creature's head, and turned clockwise, it makes the creature forget everything it witnessed in the last `6` hours (= QoD). But when turned counter-clockwise, the creature becomes receptive to a new memory, that you may now implant and which the creature will accept as if it had always been there. If the crystal is used again, or destroyed, then the memory of the last creature it affected is restored to its proper state. |
+| Legendary  | Phasite                  | A barely visible, highly translucent crystal that seems to shift constantly.      | 1    | 1       | Armor/Shield: When being Attacked, the Attack phases through you, causing no harm. Weapon: When Attacking with a weapon, let it phase through your opponent's Defense, giving them no chance to Defend themself. You may immediately resolve the Damage and other effects of your Attack. | Always cause an ally targeting you with an ability `+1` Ob. | When pressed onto a thin obstacle, like a wall or door, it begins to phase through, capable of pulling its holder with it, letting them pass through the obstacle as if it weren't there. |
+| Legendary  | Warpite                  | Light bends around this crystal, making it impossible to actually see.            | 1    | 1       | Armor/Shield: `+3D` and `+1` Edge on a Stealth Test. | While the crystal isn't charged, suffer `+2` Ob to all Stealth Tests. | Teleport to a spot you can see, up to `10` Fields away. |
 
 ## Lists of Skills
 The following list does not and cannot aim to be a complete listing of all possible Skills in game. Adding new Skills as necessary will have to be done by the GM. 
@@ -2137,11 +2174,149 @@ A by no means exhaustive list of medieval-fantasy themed creatures for the GM to
 
 In the Characteristics blocks below, when armor is concerned, it may be noted in the form `U/F/S/O`, which are simply the pre-calculated values the armor provides under consideration of the degrees of [Flanking](./strive-core.md#flanking). The order is always: Unthreatened, Flanked, Surrounded and Overwhelmed. However, armor may also be noted as a plain value, e. g. `5`, which implies the creature does not suffer [Flanking](./strive-core.md#flanking).
 
+## Aquatic
+Creatures to be found at sea or in deep lakes. 
+
+### Fishman
+A stunted, bipedal fish-creature with a large maw lined with countless crooked shark-teeth. 
+
+* Power: Regular, CR: `4`
+* Roles: Brawler, Disruptor
+  * Fairly versatile, and can engage foes in melee and at range. 
+* Behavior: 
+  * Travels the sea in small groups, looking for easy prey and the occasional trading vessel to board and pillage. 
+  * Low morale - will not fight to the death and will flee if the fight goes poorly. 
+
+| Agi   | Awar  | Str   | Tough | Wit   | Arc   |
+| ----- | ----- | ----- | ----- | ----- | ----- |
+| 4     | 3     | 3     | 3     | 2     | 0     |
+
+| BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
+| ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
+| 9      | 3      | 0      | 30  | 6          | 3D     |                   |
+
+**Traits**:
+* [Swimmer + Aquatic](./strive-core.md#swimmer--1-point-1-cr)
+
+**Assets**: None
+
+**Skills**:
+* **Fresh Catch (Agi/Awar)**:
+  * Throw a net to impede your foes' movement.
+  * Level: `4`, AP: `2`, Ob: `2`, Ranged: `10`, AoE `2` Cube, Prefer Range, Innate
+  * `≤ 1`: Up to `1` target Rooted.
+  * `= 2`: Up to `2` targets Rooted.
+  * `≥ 3`: Up to `3` targets Rooted.
+  * It takes anyone captured by the net `3` AP to break free. It costs `2` AP to free *another* Character from the net. Anyone caught in the net **cannot help** their ally get free. 
+* **Slash (Agi/Str)**:
+  * Slash a sharp coral sword at a ST. 
+  * Level: `4`, AP: `2`, Ob: Opposed, Melee, ST, Innate
+  * `≤ 1`: `5` Slashing
+  * `= 2`: `7` Slashing
+  * `≥ 3`: `9` Slashing
+* **Throw Harpoon (Agi/Awar)**:
+  * Throw a net to impede your foes' movement.
+  * Level: `3`, AP: `2`, Ob: Opposed, Ranged: `6`, Prefer Range, Innate
+  * `≤ 1`: `4` Piercing
+  * `= 2`: `5` Piercing
+  * `≥ 3`: `7` Piercing
+
+### Fishman Champion
+A broad, bipedal fish-creature with a large maw lined with countless crooked shark-teeth. This variant is much taller and more muscular, with two pairs of finned arms. It holds a trident in one of its hands, around which arcs of electricity jump to its hands. 
+
+* Power: Elite, CR: `10`
+* Roles: Brawler, Commander
+  * Fairly versatile, and can engage foes in melee and at range. 
+* Behavior: 
+  * Often the leader of a Fishman raiding party. 
+
+| Agi   | Awar  | Str   | Tough | Wit   | Arc   |
+| ----- | ----- | ----- | ----- | ----- | ----- |
+| 4     | 3     | 4     | 4     | 3     | 5     |
+
+| BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
+| ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
+| 10     | 4      | 2      | 40  | 8          | 3D     |                   |
+
+**Traits**:
+* [Swimmer + Aquatic](./strive-core.md#swimmer--1-point-1-cr)
+* Tough Scaly Skin:
+  * Prot: `10/5/0` Slashing
+  * Prot: `6/3/0` Piercing
+  * Prot: `3/1/0` Bludgeoning
+
+**Assets**: None
+
+**Skills**:
+* **Trident Thrust (Agi/Str)**:
+  * Stab a ST with your trident. 
+  * Level: `4`, AP: `2`, Ob: `2`, Melee, AoE, Innate
+  * `≤ 1`: `6` Slashing
+  * `= 2`: `8` Slashing
+  * `≥ 3`: `12` Slashing
+* **Throw Lightning (Agi/Arc)**:
+  * Throw a bolt of lightning at a ST.
+  * Level: `3`, AP: `2`, Ob: Opposed, Ranged: `10`, Innate
+  * `≤ 1`: `7` Electrical
+  * `= 2`: `10` Electrical
+  * `≥ 3`: `14` Electrical
+  * `+1` Arcane Slag to self.
+* **Zap Into Action (Arc/Arc)**:
+  * Once per Round, zap an ally, electrifying them for `3` Electrical Damage and granting them an immediate Turn with `3` AP!
+  * Level: `4`, AP: `1`, Ob: `1`, Ranged: `10`, Innate
+  * `+1` Arcane Slag to self.
+
+### Flying Carpet
+This creature earns its peculiar name by its huge, flat body, shooting out of the water to pick sailors off ships. These predatorial monsters are covered in a dark, tar-like substance and their undersides are lined with hundreds of hook like legs. A flying carpet is a terror of many a sailor and has ended enough to birth legends and myths surrounding their kind. 
+
+While they prefer the water, they can also be found on land, where they'll keep most of their body off the ground at most times, further reinforcing their name. 
+
+Anything they catch on their hooks eventually gets absorbed into their underside, where it is digested.
+
+* Power: Legendary, CR: `20`
+* Roles: Ambusher, Tank
+  * Best employed as a narrative challenge, rather than a Combat challenge. This thing is quite capable of repeatedly smashing into ships with its massive body, causing considerable damage. 
+  * If you really need it in a Combat challenge, have its attacks grow fiercer over time, so the PCs have time to adjust to this foe. Keep in mind that it will take bigger ordnance to actually injure it. 
+* Behavior: 
+  * Mostly hunts by sweeping its massive body through schools of fish, hoping to catch some. 
+  * Mostly ambushes ships at night, trying to pick off sailors or to straight up break the ship down, to then hunt the drifting sailors in the water. 
+
+| Agi   | Awar  | Str   | Tough | Wit   | Arc   |
+| ----- | ----- | ----- | ----- | ----- | ----- |
+| 4     | 3     | 7     | 8     | 2     | 0     |
+
+| BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
+| ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
+| 9      | 6      | 5      | 80  | 16         | 0      |                   |
+
+**Traits**:
+* [Swimmer + Aquatic](./strive-core.md#swimmer--1-point-1-cr)
+* Tough Skin:
+  * Prot: `15` Slashing
+  * Prot: `15` Piercing
+  * Prot: `10` Bludgeoning
+
+**Assets**: None
+
+**Skills**:
+* **Body Slam (Agi/Tough)**:
+  * Slam your massive body down, crushing anything beneath in a straight `20` AoE Line. 
+  * Level: `5`, AP: `2`, Ob: `1`, Melee, AoE Line, Innate
+  * `≤ 1`: `8` Bludgeoning
+  * `= 2`: `12` Bludgeoning
+  * `≥ 3`: `20` Bludgeoning
+* **Fly (Agi/Str)**:
+  * Shoot out of the water and rake your myriad hooks across the target's surface, affecting everything in a `20` AoE Line. 
+  * Level: `5`, AP: `3`, Ob: `1`, Melee, AoE Line, Innate
+  * `≤ 1`: `6` Slashing
+  * `= 2`: `10` Slashing
+  * `≥ 3`: `16` Slashing
+
 ## Cursed
 Beings that suffer some terrible curse, both reversible and irreversible. 
 
 ### Werewolf
-Whether through the bite, or blood, a Werewolf's curse transforms its victim into a horribly twisted fusion of man and beast, driven by endless hunger. 
+Whether through the bite, or blood, a Werewolf's curse transforms its victim into a horribly twisted fusion of man and beast - a fierce predator driven by insatiable hunger. 
 
 * Power: Legendary, CR: `20`
 * Roles: Ambusher, Brawler, Shock-Trooper
@@ -3898,7 +4073,7 @@ Employ these for *special* Zombies.
   * Run up to `6` Fields far, knocking aside all other Characters by `2` Fields, once per Round. 
 
 ## Voidlings
-When a soul is thrust into the void between realities, it is stretched infinitely thin. Unable to fill the void, it snaps and implodes, bouncing back into reality, but broken. It cannot function as it once did and furthermore, keeps open a tear to the void. It apparates as a monster of swirling shadow, not quite corporeal, yet not fully ethereal. 
+When a soul is thrust into the void between realities, it is stretched infinitely thin. Unable to fill the void, it snaps and implodes, bouncing back into reality, but broken. It cannot function as it once did and furthermore, keeps open a tear to the void. It apparates as a monster of swirling shadow, neither quite corporeal, nor fully ethereal. 
 
 Desperate to fill the void within them, they seek out any source of heat and light to try and absorb. The souls of living things are of particular interest, as a Voidling desires to be made whole again. The only way it knows how, is by trying to merge its soul with another. As souls generally occupy a host and will not budge, the host must first be eliminated. As such, Voidlings act with utmost hostility towards living things and will stop at nothing to kill. 
 
