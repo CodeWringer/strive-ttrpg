@@ -98,6 +98,7 @@ There is a [compendium document](./strive-fantasy-game-masters-resource.md) rese
     - [Weapon Traits](#weapon-traits)
     - [Magical Assets](#magical-assets-1)
     - [Magic Crystals](#magic-crystals)
+      - [Magic Crystal Synergies](#magic-crystal-synergies)
   - [Lists of Skills](#lists-of-skills)
     - [Physical Skills](#physical-skills)
       - [Rune-Using (Agi/Wit)](#rune-using-agiwit)
@@ -549,27 +550,29 @@ Crystals differ from Runes in that they cannot hold any Spells from the Schools 
 #### Equipment Crystals
 **Equipment Crystals** offer bespoke passive Boons or active Spells, whose potency and drawbacks are scaled by the Crystal's rarity grading:
 1. **Common** Crystals offer the weakest Boons, almost always as a trade-off for some Penalty, or instead offer a weaker Spell. 
-   1. SI `2`. 
+   1. SI `2`, Ob: `1`, Arcane Slag: `1`
    2. Between `1-5` Charges.
 2. **Rare** Crystals offer the strong Boons, frequently as a trade-off for some Penalty, and offer a potent Spell. 
-   1. SI `4`. 
+   1. SI `4`, Ob: `2`, Arcane Slag: `1`
    2. Between `1-10` Charges.
 3. **Legendary** Crystals offer the strongest Boons, and potential trade-offs, as well as extremely potent Spells. These Crystals offer fantastical abilities that can have a heavy impact on a Character's capabilities. 
-   1. SI `6`. 
+   1. SI `6`, Ob: `3`, Arcane Slag: `2`
    2. Between `1-20` Charges.
 
 The number of **Charges** of a Crystal limit how often it can be used. A depleted Crystal ceases to function, entirely. It no longer provides any Boons, Penalties or Spells to use, as long as it is depleted. Unless otherwise noted, Crystals automatically recharge, at a rate of `1 / QoD`. A Charge is always consumed when a Crystal is activated, regardless of any Action's, Test's or other resolution's outcome that it affects. 
 
 Every Equipment Crystal can have one or both of the following functions:
-1. A **Spell** that can be invoked as an Action. 
-   1. Invoking its Spell is an Action, consumes one of its Charges, costs `2` AP and requires a [Rune-Using](#rune-using-agiwit) Test, at an Ob as noted on the Crystal. Failing the Test causes a Spell-Backfire, unless otherwise noted. The user accumulates one third (rounded down, minimum 1) of the Crystal's Spell Intensity as Arcane Slag.
-   2. Invoking a Crystal Spell accumulates [Arcane Slag](#arcane-overheat--slag) in the user. 
+1. A **Spell** that can be invoked as an Action:
+   1. This always consumes one of the Crystal's Charges.
+   2. This always costs `2` AP.
+   3. The user always accumulates Arcane Slag, as determined by the Crystal's rarity.
+   4. Requires a [Rune-Using](#rune-using-agiwit) Test, at an Ob determined by the Crystal's rarity. Failing the Test results in the Charge being wasted, and the Spell failing, but there are no Backfire effects. 
 2. A **Socket Effect** for when it is inserted into a [Socket](#sockets) on an Asset, modifying how this piece of equipment functions. These are often passive Boons and Penalties that are tied to some condition. 
-   1. Whenever a Socket Effect's conditions are fulfilled, you may choose to activate it, which consumes one Charge. A Socket Effect can only be activated once for every situation that satisfies its conditions. 
-   2. Only one Socket Effect may modify the same Action, Test or other resolution. If multiple Socket Effects could apply, choose which one to activate. 
+   1. Whenever a Socket Effect's conditions are fulfilled, you may choose to activate it, which always consumes one Charge. A Socket Effect can only be activated once for every situation that satisfies its conditions. 
+   2. Only one Socket Effect may modify the same Action, Test or other resolution. If multiple Socket Effects could apply, choose which one to activate. An exception applies to [Synergies](#magic-crystal-synergies), which can activate together. 
    3. While a Crystal is socketed, any Spell it offers cannot be invoked!
 
-By default, the minimum Bulk for any Crystal is `1`. 
+By default, the minimum Bulk for any Crystal is `1`. Crystals cannot have less Bulk than this! 
 
 ##### Sockets
 Assets of `Q 3+` can have up to `3` Sockets, one for each `Q` above `2`, into which [Crystals](#crystal-magic) may be inserted.
@@ -1091,26 +1094,20 @@ In the table below, only assets with a given PI and TI can be crafted. If these 
 | ------------------------ | ---- | --------------- | ------------------------------------------------------------------------ | ----------- | --- | ---------- | ----------- |
 | Cloak of Concealment     | 1    | 1               | Renders the wearer invisible. | Must be imbued with [Illusion](#illusion-arcawar) and [Divination](#divination-arcwit) magic. | 20 | `1 / QoD` | 3 |
 | Demon's Tongue           | 1    | 1               | A trophy taken from a demon. When dipped in fresh blood, begins to burn with unholy fire, causing `5` pure damage upon touch, and then extinguishing. | May be obtained as a trophy from a dead [demon](#demons). |  |  |  |
-| Mind Scrounger           | 2    | 2               | Like a crown, this many-pronged metal circlet is to be worn on the head. Its prongs dig into the scalp and project the thoughts of the wearer into a visible hologram a short distance ahead of them. Can also be used on the deceased, as long as the brain remains intact. | Requires some crown-shaped object with small prongs that dig a little into the scalp. Requires a [rune](#runes) imbued with [Divination](#divination-arcwit) or [Telepathy](#telepathy-arcwit) magic. | 60 | 1 Day |  |
 | Linguist Trumpet         | 1    | 1               | Allows the wielder to speak and understand any language. |  |  |  |  |
+| Mind Scrounger           | 2    | 2               | Like a crown, this many-pronged metal circlet is to be worn on the head. Its prongs dig into the scalp and project the thoughts of the wearer into a visible hologram a short distance ahead of them. Can also be used on the deceased, as long as the brain remains intact. | Requires some crown-shaped object with small prongs that dig a little into the scalp. Requires a [rune](#runes) imbued with [Divination](#divination-arcwit) or [Telepathy](#telepathy-arcwit) magic. | 60 | 1 Day |  |
+| Peeping Mirror           | 1    | 1               | Once a day, allows querying for a single person or object, which it then shows, no matter where they are. However, only its target is clearly visible, and everything in the peripheral blurred and foggy. |  | 60 | 1 Day |  |
+| Portable Cloud           | 1    | 1               | When released from its container, the portable cloud can either form a temporary solid surface, in a `3` Field cube, for `3` Rounds, or form a dense fog in a `10` Field cube. All Tests requiring vision from within or through the fog suffer `+1` Ob. | Crushed [Aeronite](#magic-crystals); An airtight container | 20 | 3 Day |  |
 | Saint's War Horn         | 1    | 1               | When blown into, its deep, sonorous voice bolsters the hearts and minds of the wielder and their allies, while demoralizing their foes. Upon use, increases [Momentum](./strive-core.md#momentum) by `+30`. If used while Momentum is in the positive, its tone changes into an agonizing screech, that reduces Momentum by `-30`. After that, its voice turns mute, for `3` days. |  | 30 | 1 Day |  |
 | Star Fragment            | 1    | 1               | A fist-sized, brilliant topaz, which shines with the radiance of a star. Its light is stopped by neither wall nor creature, in a `15` square radius. When a creature in its radius of influence suffers at least `5` points of damage, its beams pulsate with blinding intensity, restoring `8` HP to **all** creatures nearby and clearing the [Bleeding](./strive-core.md#bleeding), [Poisoned](./strive-core.md#poisoned), [Terrified](./strive-core.md#terrified), [Berserk](./strive-core.md#berserk) and [Jealous](./strive-core.md#jealous) Conditions. Then, its light dims, to a mere `2` square radius and the effect cannot trigger again, until `3` days later when its strength returns.  |  |  |  |  |
 | Voidstone Mask           | 1    | 1               | Carved from Voidstone and imbued with illusion magic, this mask causes anyone who looks into its eyes to feel a strong affection toward the wearer. This effect lasts a day, after which the victim returns to their senses - often with anger and disappointment in their heart. |  | 30 | 1 Day |  |
-| Whistling Jar            | 1    | 1               | When blown into, the otherworldly whistle from this odd-shaped bone-made jar can summon ghosts from nearby corpses. Though they may be less than thrilled about their return to the plane of the living. |  | 30 | 1 Day |  |
-| Scrying Mirror           | 1    | 1               | Once a day, allows querying for a single person or object, which it then shows, no matter where they are. However, only its target is clearly visible, and everything in the peripheral blurred and foggy. |  | 60 | 1 Day |  |
-| Portable Cloud           | 1    | 1               | When released from its container, the portable cloud can either form a temporary solid surface, in a `3` Field cube, for `3` Rounds, or form a dense fog in a `10` Field cube. All Tests requiring vision from within or through the fog suffer `+1` Ob. | Crushed [Aeronite](#magic-crystals); An airtight container | 20 | 3 Day |  |
+| Whistling Jar            | 1    | 1               | When blown into, the otherworldly whistle from this odd-shaped bone-made jar can summon ghosts from nearby corpses, who may be less than thrilled about their return to the plane of the living. |  | 30 | 1 Day |  |
 
 ### Magic Crystals
 
 <!-- Ideas:
-* reduce Conditions
-* understand and speak languages
-* Stealth
-* Guarded
-Rares:
 * extend Attack range
 * anti-gravity + 0 Stability
-* temp-HP
 * Reflect an Attack
 * Attributes turned into Damage
 -->
@@ -1127,11 +1124,25 @@ Rares:
 | Common     | Resonite                 | An obsidian crystal that hums deafeningly when struck.                            | 1    | 5       | Weapon: Cause an additional `2` points of Bludgeoning Damage on an Attack against an opponent wearing armor. | Always, when suffering Damage while wearing armor, suffer an additional `2` of Bludgeoning Damage. |  |
 | Common     | Rubite                   | A deep-red crystal that makes you feel alive.                                     | 1    | 3       | When causing Damage, leech `4` HP from the target. | Upon activation, also transfer `1` point of Bleeding from the target to yourself, if it has any. | Fill yourself with rage, granting you `+1` Grit Point, but also causing yourself `1` point of [Berserk](./strive-core.md#berserk). |
 | Common     | Serenite                 | A clear crystal with a nebulous inside that changes color with your thoughts.     | 1    | 3       | Armor/Shield: When suffering [Berserk](./strive-core.md#berserk), [Jealous](./strive-core.md#jealous) or [Terrified](./strive-core.md#terrified), reduce its severity by `2` points. | Always suffer `+1` Ob on Tests to shrug off [Pacified](./strive-core.md#pacified). | Inflict `2` points of [Pacified](./strive-core.md#pacified) on a creature in hand's reach. |
-| Rare       | Migranite                | A jagged, dull crystal.                                                           | 1    | 3       |  |  | Cause a creature in hand's reach to suffer `their Wit * 2` Pure Damage. |
+| Rare       | Echoite                  | A smoky grey crystal with concentric rings that vibrate faintly when exposed to sound. | 1    | 4       |  |  | Record up to one minute of sound. The recording can subsequently be played back at its original volume. Only one recording can be stored at a time. |
+| Rare       | Faultstone               | An ochre-coloured crystal with dark, branching lines running through its interior. | 1    | 4       |  |  | When touching an inanimate object, reveal its weakest structural point, hidden mechanical vulnerabilities or poorly secured components. This does not reveal unrelated hidden contents. When touching a creature, reveal one of its weaknesses or strengths. |
+| Rare       | Migranite                | A jagged, muddy-red crystal.                                                      | 1    | 3       |  |  | Cause a creature in hand's reach to suffer `their Wit * 2` Pure Damage. |
+| Rare       | Whistlite                | A clear crystal with a silver streak across it.                                   | 1    | 2       | Door/Wall: Designates a `3` Field AoE line facing away from it. Whenever anything at least fist-sized passes this threshold, it emits a sharp whistling noise. |  | When pressed strongly against a surface, the Crystal partly fuses with it. This designates a `5` Field AoE line facing away from it. Whenever anything at least fist-sized passes this threshold, it emits a sharp whistling noise. This consumes the Crystal and it ceases functioning after `3` days. |
+| Legendary  | Foldglass                | An unusually thin, transparent crystal with an interior that appears much deeper than its physical dimensions. | 1    | 1       | Clothing: One Bulk `<= 1` Asset can be hidden within the Crystal, which cannot be detected through ordinary searches. Retrieving the Asset from the Crystal costs only `1` AP, causes no Arcane Slag and doesn't require a Test. But it does still consume a Charge. | Open a tear into a temporary pocket dimension, a mere `20` Fields AoE cube in size. You can close the tear once the crystal is inside the pocket dimension, but until then, anyone or anything can enter it freely. From within the pocket dimension, you can open the tear again, which then begins pulling everything inside your pocket dimension towards it, with ever increasing force, until eventually forcefully evicting all things inside the pocket dimension and puffing out in a shower of sparks. |
 | Legendary  | Looking-Glass            | A fist-sized, oval, muddy obsidian crystal that clears up when held to a surface. | 1    | 3       |  |  | When held onto a thin surface, like a wall or door, it becomes clear, and shows a picture of the other side of the obstacle, as if it weren't there. |
 | Legendary  | Memorite                 | A vaguely key-shaped, golden crystal.                                             | 1    | 1       |  |  | When held against a creature's head, and turned clockwise, it makes the creature forget everything it witnessed in the last `6` hours (= QoD). But when turned counter-clockwise, the creature becomes receptive to a new memory, that you may now implant and which the creature will accept as if it had always been there. If the crystal is used again, or destroyed, then the memory of the last creature it affected is restored to its proper state. |
 | Legendary  | Phasite                  | A barely visible, highly translucent crystal that seems to shift constantly.      | 1    | 1       | Armor/Shield: When being Attacked, the Attack phases through you, causing no harm. Weapon: When Attacking with a weapon, let it phase through your opponent's Defense, giving them no chance to Defend themself. You may immediately resolve the Damage and other effects of your Attack. | Always cause an ally targeting you with an ability `+1` Ob. | When pressed onto a thin obstacle, like a wall or door, it begins to phase through, capable of pulling its holder with it, letting them pass through the obstacle as if it weren't there. |
-| Legendary  | Warpite                  | Light bends around this crystal, making it impossible to actually see.            | 1    | 1       | Armor/Shield: `+3D` and `+1` Edge on a Stealth Test. | While the crystal isn't charged, suffer `+2` Ob to all Stealth Tests. | Teleport to a spot you can see, up to `10` Fields away. |
+| Legendary  | Solite                   | A smooth, perfectly spherical gem that emits a piercing, warm light, like a small sun, which penetrates any obstacle as if it weren't there, in a `10` Field AoE radius. | 1    | 2       | Armor: When suffering an Injury, instantly set it to Treated. Weapon: Deal an additional `10` Pure Damage to corrupted, demon, undead and voidling creatures. | `+1` Ob to Stealth while the Crystal is Charged. | Grant `+10` Temporary HP to all creatures in the Crystal's area of effect. The Crystal's light dims afterwards. |
+| Legendary  | Warpite                  | Light bends around this crystal, making it impossible to actually see.            | 1    | 1       | Armor/Shield: `+3D` and `+1` Edge on a Stealth Test. | While the crystal isn't charged, suffer `+1` Ob to all Stealth Tests. | Teleport to a spot you can see, up to `10` Fields away. |
+| Legendary  | Whisperite               | A pearlescent crystal with a faint silver filament running through its entire length. These Crystals always occur in linked pairs. | 1    | 2       |  |  | Transmit a short spoken message to another linked Whisperite over a long distance. |
+
+#### Magic Crystal Synergies
+| Crystal A  | Crystal B  | Effect  |
+| ---------- | ---------- | ------- |
+| Cryonite   | Emberite   | When installed in the same Asset, the two Crystals can be activated simultaneously. Consume one Charge from each to produce an instantaneous cloud of dense steam in a `3` Field AoE radius, which obscures visibility for `1` Round. |
+| Anchorite  | Gripstone  | When installed in the same Armor, the two Crystals allow the wearer to anchor themselves to a solid surface. Consume one Charge from each to become effectively immovable until the beginning of your next Turn. |
+| Rubite     | Serenite   | When Rubite's Spell causes Berserk, Serenite may immediately consume a Charge to reduce the resulting Berserk by `2` points. |
+| Echoite    | Whisperite | An Echoite's stored recording can be transmitted through a linked Whisperite and played back remotely. |
 
 ## Lists of Skills
 The following list does not and cannot aim to be a complete listing of all possible Skills in game. Adding new Skills as necessary will have to be done by the GM. 
