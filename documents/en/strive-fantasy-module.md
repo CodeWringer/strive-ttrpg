@@ -26,10 +26,14 @@ There is a [compendium document](./strive-fantasy-game-masters-resource.md) rese
   - [Corruption](#corruption)
 - [Magic](#magic)
   - [Testing Magic](#testing-magic)
-  - [Spell Intensity (SI)](#spell-intensity-si)
+  - [Magic Spell](#magic-spell)
+    - [Spell Intensity (SI)](#spell-intensity-si)
+    - [Spell Duration](#spell-duration)
+    - [Spell-Backfire](#spell-backfire)
+    - [Spell Construction](#spell-construction)
+      - [Spell Modifiers](#spell-modifiers)
   - [Arcane Overheat \& Slag](#arcane-overheat--slag)
   - [Rituals](#rituals)
-  - [Spell-Backfire](#spell-backfire)
   - [Magic Negation](#magic-negation)
   - [Protection From Magic](#protection-from-magic)
   - [Magic Echoes](#magic-echoes)
@@ -39,6 +43,11 @@ There is a [compendium document](./strive-fantasy-game-masters-resource.md) rese
     - [Ambersteel](#ambersteel)
     - [Arcane Engine](#arcane-engine)
     - [Cerebillium](#cerebillium)
+    - [Crystal Magic](#crystal-magic)
+      - [Equipment Crystals](#equipment-crystals)
+        - [Sockets](#sockets)
+        - [Synergies](#synergies)
+      - [Integrated Crystals](#integrated-crystals)
     - [Runes](#runes)
       - [Using Runes](#using-runes)
       - [Creating Runes](#creating-runes)
@@ -47,7 +56,14 @@ There is a [compendium document](./strive-fantasy-game-masters-resource.md) rese
       - [Creating Magic Scrolls](#creating-magic-scrolls)
     - [Malevite](#malevite)
       - [Malevite Side-Effects](#malevite-side-effects)
-  - [Memorum](#memorum)
+    - [Memorum](#memorum)
+    - [Magical Assets](#magical-assets)
+      - [Magic Asset Medium](#magic-asset-medium)
+      - [Magic Asset Target](#magic-asset-target)
+      - [Magic Asset Trigger](#magic-asset-trigger)
+      - [Magic Asset Effect](#magic-asset-effect)
+      - [Magic Asset Manifestation](#magic-asset-manifestation)
+      - [Magic Asset Duration](#magic-asset-duration)
   - [Magic Momentum Actions](#magic-momentum-actions)
 - [The Veil](#the-veil)
 - [Appendix](#appendix)
@@ -81,6 +97,9 @@ There is a [compendium document](./strive-fantasy-game-masters-resource.md) rese
       - [Crossbow](#crossbow)
       - [Firearm](#firearm)
     - [Weapon Traits](#weapon-traits)
+    - [Magical Assets](#magical-assets-1)
+    - [Magic Crystals](#magic-crystals)
+      - [Magic Crystal Synergies](#magic-crystal-synergies)
   - [Lists of Skills](#lists-of-skills)
     - [Physical Skills](#physical-skills)
       - [Rune-Using (Agi/Wit)](#rune-using-agiwit)
@@ -171,6 +190,10 @@ There is a [compendium document](./strive-fantasy-game-masters-resource.md) rese
       - [Jungle Rodent-Folk](#jungle-rodent-folk)
     - [Wolf-Folk](#wolf-folk)
 - [Creature Compendium](#creature-compendium)
+  - [Aquatic](#aquatic)
+    - [Fishman](#fishman)
+    - [Fishman Champion](#fishman-champion)
+    - [Flying Carpet](#flying-carpet)
   - [Cursed](#cursed)
     - [Werewolf](#werewolf)
   - [Corruptions](#corruptions)
@@ -260,6 +283,7 @@ There is a [compendium document](./strive-fantasy-game-masters-resource.md) rese
 | [Cerebillium](#cerebillium)                                 | A material that can *think*. Commonly used as the brains of golems and other such constructs. |
 | [Cold Arcane Overheat](#arcane-overheat--slag)              | The first Arcane Overheat threshold, which is *mostly safe*. |
 | [Consuming Arcane Overheat](#arcane-overheat--slag)         | The fourth and final Arcane Overheat threshold, which is *mortally perilous*. |
+| [Crystal](#crystal-magic)                                   | An Asset that grants bespoke passive Boons or active Spells, separate from the Schools of Magic. |
 | [Magic Echo](#magic-echoes)                                 | The residual disturbance of the Arcanosphere after the use of a Spell. |
 | [Magic Negation](#magic-negation)                           | The ability to negate another mage's Spell. |
 | [Magic School](#magic-school--school---attribute-)          | A special Skill that enables one type of magic use. |
@@ -333,10 +357,61 @@ A mage can fail their [Test](./strive-core.md#tests) and thus suffer a [Spell-Ba
 5. Convert the SI to [Arcane Overheat & Slag](#arcane-overheat--slag). This **always** happens *after* the Spell is cast!
    1. If this brings the mage to a new [Arcane Overheat](#arcane-overheat--slag) threshold, its effects now apply. 
 
-## Spell Intensity (SI)
+## Magic Spell
+
+
+### Spell Intensity (SI)
 **Spell Intensity (SI)** is the strength at which a magic spell is being cast. A higher number causes stronger and further reaching effects, but also more [Arcane Overheat & Slag](#arcane-overheat--slag). 
 
 A spell's **maximum Intensity** is dictated by the Level in the corresponding [Magic School Skill](#magic-school--school---attribute-). However, the minimum SI for a spell cast is **always** `1`. 
+
+### Spell Duration
+All Spells may have a variable duration, including the pre-defined Spell Catalogues. 
+
+In the following table:
+* **Duration** defines how long a Spell lasts. 
+* **Level** defines the Level the mage must have in the respective [School of Magic](#magic-school--school---attribute-) to be allowed to use a particular Duration.
+* **AP** modifies the AP cost. E.g. `+1` means the Spell costs one more AP to cast. 
+
+| Duration                                                          | Level | AP   |
+| ----------------------------------------------------------------- | ----- | ---- |
+| **Momentary** / **Burst**                                         | **0** |      |
+| `SI` **Turns**                                                    | **1** | `+1` |
+| Sustained via [**Concentration**](./strive-core.md#concentration) | **3** | `+1` |
+
+### Spell-Backfire
+A **Spell-Backfire** is a critical blunder of a mage! They suffer negative effects and their Spell does not get cast the way they intended!
+
+Usually, a Magic Schools notes the effects of a Backfire. In case there are no specific effects, the mage suffers `+1` [Strain](./strive-core.md#stamina--strain). 
+
+It is possible for another nearby mage to prevent the Spell-Backfire, if they [negate the Spell](#magic-negation) as a Reaction. This also applies even if the Spell wouldn't affect them. If the other mage's attempt to negate the Spell *also* Backfires, then both of the mages suffer the Spell's effect at one greater [Intensity](#spell-intensity-si) level. 
+
+A Spell-Backfire may occur when a mage suffers from [Arcane Overheat](#arcane-overheat--slag). 
+
+### Spell Construction
+It is possible for both players and GM to construct their own Magic Spells! Doing so is fairly easy - you pick a **Phenomenon** from a [Magic School](#list-of-magic-schools) and then combine it with the [Spell Modifiers](#spell-modifiers), write down your creation and it's good to go. The pre-defined Spell catalogues are in fact constructed from the same parameters. You can use them as reference when creating your own. 
+
+A Phenomenon is one of a Magic School's basic capabilities - what a Spell *actually does*. Every Magic School has at least one of these. 
+
+#### Spell Modifiers
+When compiling a new Spell, it requires **one** of each of the following **Spell Modifiers**.
+
+In the following table:
+* **Geometry** defines the shape and volume of the magic manifestation. 
+* **Level** defines the Level the mage must have in the respective [School of Magic](#magic-school--school---attribute-) to be allowed to use a particular Geometry.
+* **Targets** defines how many objects and/or creatures can be affected. 
+* **Range** defines how far from the caster the effect may start. `1` implies adjacency. 
+* The **Ob** must be met in a Test, to successfully cast the Spell. In case a Spell targets an object that cannot Oppose the Test, you instead Test against the chosen SI. 
+* **AP** modifies the AP cost. E.g. `+1` means the Spell costs one more AP to cast. 
+* **SI** modifies the effective SI used to determine the magnitude of the Spell's effects. A larger Geometry results in a weaker Spell, as it is more difficult to fill the volume with the desired magic. 
+
+| Geometry                                                              | Level | Targets  | Range     | Ob                        | AP   | SI   |
+| --------------------------------------------------------------------- | ----- | -------- | ----------| ------------------------- | ---- | ---- |
+| **Touch**                                                             | **0** | `1`      | `1`       | `Opposed - SI` / `SI`     |      | `+1` |
+| **Point**                                                             | **1** | `SI`     | `SI * 2`  | `Opposed` / `SI`          |      |      |
+| **Object** / **Surface**, up to `SI * 3` Squares in diameter.         | **2** | `AoE`    | `SI * 3`  | `SI`                      |      |      |
+| **Line** / **Cone**, up to `SI * 4` Squares far.                      | **3** | `AoE`    | `1`       | `SI + 1`                  | `+1` | `-1` |
+| **Sphere** / **Ring** / **Cube**, up to `SI * 2` Squares in diameter. | **4** | `AoE`    | `SI * 3`  | `SI + 1`                  | `+1` | `-1` |
 
 ## Arcane Overheat & Slag
 Magic takes a toll on the caster's body and mind. As magic currents flow through their body, **Arcane Overheat** and **Arcane Slag** build up within them. Too much Arcane Overheat, and the mage will suffer various negative effects! 
@@ -379,6 +454,8 @@ At the start of every Turn, or every `5` seconds outside combat, a mage automati
 Arcane Slag *can* affect non-mages, too! That implies they can also suffer Arcane Overheat (although that does not make them mages)! 
 
 ## Rituals
+<!-- TODO #396 re-work to use QoDs -->
+
 While most magic may be cast instantaneously, some requires special preparation and an investment of time. Such Ritual magic is often particularly powerful and requires uninterrupted focus to succeed. 
 
 Some Rituals may require a minimum number of mages to take part, if it is to stand any chance of succeeding, while others may impose a limit of how many may join. Every mage that joins in the Ritual is considered a **Ritualist**, and for each of them, the Ritual's SI automatically increases by `+1`, at the cost of `+1` Arcane Slag every Time Increment. For Rituals with a minimum number of Ritualists, the SI increase only starts with the next Ritualist after the minimum. Every Ritual has a head Ritualist through whom the magic ultimately flows. They're the one in control of the Ritual's magic. 
@@ -388,15 +465,6 @@ All Ritual magic is stationary and must be performed **uninterrupted** for a cer
 Once the Ritual's time is up, a **Test** is required, to unleash its magic. If the Test is failed, the Ritual's magic still works, but may be weaker or have **side-effects**. If *any* Ritualist's [Concentration](./strive-core.md#concentration) is broken, the Ritual automatically fails and **Backfires** catastrophically! 
 
 Rituals may be strengthened by [Abyssalite](#abyssalite) and [Malevite Orbs](#malevite), or even require these things to work, at all. Whether a Ritual requires arcane symbols drawn onto a surface or some other medium, is up to the GM and their world. 
-
-## Spell-Backfire
-A **Spell-Backfire** is a critical blunder of a mage! They suffer negative effects and their spell does not get cast the way they intended!
-
-Usually, a spell notes the effects that happen when a Backfire occurs. In case there are no specific effects, the mage suffers `+1` [Strain](./strive-core.md#stamina--strain). 
-
-It is possible for another nearby mage to prevent the Spell-Backfire, if they [negate the Spell](#magic-negation) as a Reaction. This also applies even if the spell wouldn't affect them. If the other mage's attempt to negate the spell *also* Backfires, then both of the mages suffer the spell's effect at one greater [Intensity](#spell-intensity-si) level. 
-
-A Spell-Backfire may occur when a mage suffers from [Arcane Overheat](#arcane-overheat--slag). 
 
 ## Magic Negation
 It is possible to negate a Spell entirely, by absorbing it. The absorbing mage suffers the Spell's [Arcane Slag & Overheat](#arcane-overheat--slag), as if it was `+1` [SI](#spell-intensity-si) *and* they suffer Pure Damage equal to the actual `SI * 2` (meaning, without the `+1` modification of the SI). No Test is made. 
@@ -409,7 +477,7 @@ Armor made from [Ambersteel](#ambersteel) can reduce the Damage suffered through
 The [Quality Level](./strive-core.md#projects) of an armor or shield determines how much it protects the wearer. See [Ambersmithing](#ambersmithing-strwit) for the specific numbers. 
 
 ## Magic Echoes
-Whenever magic is cast, a pale reflection of it remains, invisible to the naked eye, lingering for `SI * 4` hours, based on the magic spell's [Intensity](#spell-intensity-si) when it was cast. 
+Whenever magic is cast, a pale reflection of it remains, invisible to the naked eye, lingering for `SI * 4` QoDs, based on the magic [SI](#spell-intensity-si) when it was cast. 
 
 Those sensitive to magic can detect it and if they know the [Magic School](#magic-school--school---attribute-) whence the spell stems, they instinctively recognize the echo. Otherwise, they may need to succeed an [Arcana](#arcana-arc) Test at Ob `2` to determine the type of magic that was cast. The same Test may also determine an estimate of how old the echo is. 
 
@@ -474,6 +542,79 @@ When sufficient magic is sent flowing through it, the veins glow strongly and ch
 The veins do not spread to other materials. Only the bright marble-like substance seems to find their favor. Thus, cultivating greater amounts of Cerebillium is very difficult and requires synthesization of a very unique chemical compound, which is then left to crystallize over a long time. 
 
 However, if done right, a well-trained Cerebillium core can be employed to animate mechanisms, even entire artifical bodies, enabling the creation of golems.
+
+### Crystal Magic
+**Crystals** are magical Assets that can either serve as personal equipment, offering bespoke Boons and/or Spells, or be integrated into a larger mechanical/magical system. 
+
+Crystals differ from Runes in that they cannot hold any Spells from the Schools of Magic, have limited uses, may have varying functions and aren't affected by the repulsion rules.
+
+#### Equipment Crystals
+**Equipment Crystals** offer bespoke passive Boons or active Spells, whose potency and drawbacks are scaled by the Crystal's rarity grading:
+1. **Common** Crystals offer the weakest Boons, almost always as a trade-off for some Penalty, or instead offer a weaker Spell. 
+   1. SI `2`, Ob: `1`, Arcane Slag: `1`
+   2. Between `1-5` Charges.
+2. **Rare** Crystals offer the strong Boons, frequently as a trade-off for some Penalty, and offer a potent Spell. 
+   1. SI `4`, Ob: `2`, Arcane Slag: `1`
+   2. Between `1-10` Charges.
+3. **Legendary** Crystals offer the strongest Boons, and potential trade-offs, as well as extremely potent Spells. These Crystals offer fantastical abilities that can have a heavy impact on a Character's capabilities. 
+   1. SI `6`, Ob: `3`, Arcane Slag: `2`
+   2. Between `1-20` Charges.
+
+The number of **Charges** of a Crystal limit how often it can be used. A depleted Crystal ceases to function, entirely. It no longer provides any Boons, Penalties or Spells to use, as long as it is depleted. Unless otherwise noted, Crystals automatically recharge, at a rate of `1 / QoD`. A Charge is always consumed when a Crystal is activated, regardless of any Action's, Test's or other resolution's outcome that it affects. 
+
+Every Equipment Crystal can have one or both of the following functions:
+1. A **Spell** that can be invoked as an Action:
+   1. This always consumes one of the Crystal's Charges.
+   2. This always costs `2` AP.
+   3. The user always accumulates Arcane Slag, as determined by the Crystal's rarity.
+   4. Requires a [Rune-Using](#rune-using-agiwit) Test, at an Ob determined by the Crystal's rarity. Failing the Test results in the Charge being wasted, and the Spell failing, but there are no Backfire effects. 
+2. A **Socket Effect** for when it is inserted into a [Socket](#sockets) on an Asset, modifying how this piece of equipment functions. These are often passive Boons and Penalties that are tied to some condition. 
+   1. Whenever a Socket Effect's conditions are fulfilled, you may choose to activate it, which always consumes one Charge. A Socket Effect can only be activated once for every situation that satisfies its conditions. 
+   2. Only one Socket Effect may modify the same Action, Test or other resolution. If multiple Socket Effects could apply, choose which one to activate. An exception applies to [Synergies](#magic-crystal-synergies), which can activate together. 
+   3. While a Crystal is socketed, any Spell it offers cannot be invoked!
+
+By default, the minimum Bulk for any Crystal is `1`. Crystals cannot have less Bulk than this! 
+
+##### Sockets
+Assets of `Q 3+` can have up to `3` Sockets, one for each `Q` above `2`, into which [Crystals](#crystal-magic) may be inserted.
+
+> An Asset of `Q 4` can have at most `2` Sockets. 
+> 
+> An Asset of `Q 7` can have at most `3` Sockets. 
+
+A Socket can be added to any physically suitable Asset at any time, via [Artificing](#artificing-arcwit), [Armor Smithing](#armor-smithing-strwit), [Weapon Smithing](#weapon-smithing-strwit) and [Blacksmithing](#blacksmithing-agistr). This is a Craft, but not a proper Project, with a Progress Increment of `20` and a Work-Rate of `3 / QoD`. Each Socket requires its own Craft. Sockets have no Quality Level. 
+
+> Physically suitable generally encompasses equippable Assets, such as weapons, shields, armor and clothing, but may also extend to jewelry (which remains in your Luggage) or other similar things. Consumables (e.g. Medical Supplies) are generally unsuitable to receive Sockets. 
+
+Crystals can be easily inserted into free Sockets at any time. If done during Combat, this costs `1` AP. Once the Crystal is inserted into the Socket, it partly fuses with it, making it difficult to remove later. It takes another Test of one of the Skills named above, at Ob `3`, to remove the Crystal. If failing the Test, you must choose: destroy the Socket and keep the Crystal, or destroy the Crystal and keep the Socket. But if successful, both Crystal and Socket are fine and can be reused at will. 
+
+Also, when inserting a Crystal of Bulk `1` into a Socket, its Bulk becomes irrelevant. Only Crystals whose Bulk is `2+` increase their host Asset's Bulk, by their own Bulk, minus one. 
+
+> Slotting a Crystal of Bulk `1` into a Bulk `3` sword does not change the sword's Bulk. But slotting a Bulk `2` Crystal into the sword raises its Bulk to `4 = 3 (sword's Bulk) + (2 (Crystal's Bulk) - 1 (always))`!
+
+Unless an explicit synergy is noted, only one Socket Effect may modify the same Action, Test or other resolution. If multiple Socket Effects could apply, choose which one to activate, consuming one Charge from the respective Crystal. 
+
+##### Synergies
+Crystal synergies add a particular function when two Crystals are either **socketed into the same Asset**, or their **Spells are invoked together**. See also the [catalogue of synergies](#magic-crystal-synergies). 
+
+When activated as Socketed Crystals, the Socket Penalty of both Crystals also activates, if applicable. There are no additional Penalties from the synergy. 
+
+When activated in either configuration, a Charge is always consumed from **both** Crystals.
+
+#### Integrated Crystals
+**Integrated Crystals** are components of a larger machine and don't quite follow the same rules. These Crystals mostly serve narrative purposes and allow more fantastical magical phenomena to be reasonably explainable. However, Integrated Crystals **only function in the System** they are integrated into! You cannot remove one from its system, insert it into a Socket and expect it to function the same way. In fact, it won't do anything at all! Integrated Crystals serve the GM, who can use them for world-building purposes. For example, they can keep an air ship aloft, power a robot or heat water so people can enjoy a hot shower. As a GM, be mindful to watch the power-creep this enables. The more powerful and fantastical magical machines should likely be very expensive and difficult to produce, have some significant drawback, or the Crystals they require are exceedingly rare. Of course, this is entirely your call, as is your world. 
+
+When introducing a new magical device using Integrated Crystals, answer the following question:
+
+1. **Purpose**: What specific thing does the Crystal accomplish in its system?
+
+Then, in addition, try to answer at least two of the following questions:
+
+1. **Limitations**: What can the Crystal **not** do? What drawbacks does it cause the system?
+2. **Requirements**: What components does the system need to allow the Crystal to function?
+3. **Maintenance**: How is the normal function of the system maintained? What does it cost? What happens when the system is damaged, neglected or deprived of resources?
+
+When inventing the narrative function of Integrated Crystals, keep in mind they mostly provide specific magical phenomena, like providing energy, negating gravity, changing temperature and so on. More complex devices with magical cognition generally require [Cerebillium](#cerebillium). Exceptionally powerful devices should typically require [Malevite](#malevite). Of course, you are free to decide on this yourself and make Integrated Crystals capable of anything you need, but then you're on your own to keep consistency in your world. 
 
 ### Runes
 Shards of [Abyssalite](#abyssalite) can be carved into **Runes**, which allow magic to flow through them in particular ways. Mechanically, they allow the casting of a particular spell of one of the [Schools Of Magic](#list-of-magic-schools), at a constant [Spell Intensity](#spell-intensity-si). 
@@ -582,10 +723,85 @@ Trigger (`1D6`):
 5. Light `1D4`: 1: Perfectly dark, 2: Dim, 3: Bright, 4: Blinding
 6. Blood
 
-## Memorum
+### Memorum
 A unique material, grown by a very specific family of fungus that thrives only in the deepest recesses of the world. 
 
 It has found practical use as a means of preserving the immaterial - thoughts, emotions, [Magic Echoes](#magic-echoes) and even raw knowledge. 
+
+### Magical Assets
+Every mundane object can be turned into a magical wonder. They can take any form, and their magic may be arbitrarily complex. Magical Assets all work the same way - using modular building blocks called Magic Traits, whose combination allows an interpretation of the magic's actual effects. These rules are deliberately kept light, with room for interpretation, so that the GM has to adjudicate. This way, Magical Assets are very flexible. You can define your own, simply by combining Magic Traits. Even contradictory Traits may be possible, with some creative interpretation. 
+
+All Magical Assets follow the same basic structure:
+1. A mundane [Medium](#magic-asset-medium) becomes the carrier of a magical enchantment. 
+2. One or more [Targets](#magic-asset-target) determine who or what gets affected. 
+3. One or more [Triggers](#magic-asset-trigger) determine how the magic is activated. 
+4. One or more [Magic Effects](#magic-asset-effect) determine the type and magnitude of the magic. 
+   1. The [SI](#spell-intensity-si) of a charge determines the magnitude of the magical effect. For example, at SI `1` [Pyromancy](#pyromancy-arcarc), this results in a small candle flame, SI `3` in a roaring fire and SI `5+` in a radiant inferno. 
+5. One or more [Manifestations](#magic-asset-manifestation) determine what form the effect takes on, once activated. 
+6. A single [Duration](#magic-asset-duration) determines the longevity of the effect. 
+
+Creation of a Magical Asset is primarily handled through [Artificing](#artificing-arcwit), but also requires other Magic Schools, based on the respectively chosen magics:
+1. An Artificing [Project](./strive-core.md#projects) prepares the Magical Asset. 
+   1. The [Quality](./strive-core.md#projects) achieved dictates fundamental aspects of the Magical Asset. 
+2. A separate Test of each required Magic School charges its respective magical effects. 
+   1. Failing one of the Tests results in only the respective magic not working. This means it is possible to partially charge a Magical Asset! 
+
+#### Magic Asset Medium
+A mundane Medium, such as a bottle, stone, ring, sword, cloak, etc. Anything will work. 
+
+#### Magic Asset Target
+Determines what gets affected by the magic, once activated. 
+
+| Target         | Description                                                 |
+| -------------- | ----------------------------------------------------------- |
+| Area           | Affects everything in an area.                              |
+| Creature       | Affects only one or more creatures, specific or in general. |
+| Material       | Affects only specific materials or elements.                |
+| Medium         | Affects the Medium, only.                                   |
+| Object         | Affects only one or more objects, specific or in general.   |
+| Wielder        | Affects only who wields the Medium.                         |
+
+#### Magic Asset Trigger
+Determines what activates the magic. 
+
+| Trigger                 | Description                                  |
+| ----------------------- | -------------------------------------------- |
+| Command                 | Activates when a specific command is given.  |
+| Contact                 | Activates when it comes in contact with a specific substance. |
+| Environmental Condition | Activates when exposed to the right environmental conditions. |
+| Health State            | Activates when it detects a particular health state change, such as low HP, an Injury, death, or similar. |
+| Immediate               | Activates as soon as the magic is charged. |
+| Impact                  | Activates when sufficient force is applied. |
+| Manual                  | Activates when manually interacted with. |
+| Proximity               | Activates when in proximity to something else. |
+| Time                    | Activates when a certain amount of time has elapsed. |
+
+#### Magic Asset Effect
+Determines the type of magic effect. This is where the actual [Schools of Magic](#list-of-magic-schools) come into play. Through them, you can define the magic's behavior. 
+
+#### Magic Asset Manifestation
+Determines the shape and volume affected. 
+
+| Manifestation   | Description                                              |
+| --------------- | -------------------------------------------------------- |
+| Beam            | An up to `Q * 2` Squares long AoE line.                  |
+| Cone            | An up to `Q` Squares long AoE cone.                      |
+| Sphere          | An up to `Q` Squares AoE diameter shape.                 |
+| Surface         | An up to `Q * 2` Squares large surface, overlaid ontop of another surface. |
+| Projectile      | A projectile that can be shot up to `Q * 2` Squares far. Its size is determined by the respective magic's SI. |
+
+
+| Gas             | An up to `Q` Squares AoE diameter gas.                   |
+| Solid           | An up to `Q` Squares large solid.                        |
+#### Magic Asset Duration
+Determines how long the magic lasts, once activated. 
+
+| Duration        | Description                                  |
+| --------------- | -------------------------------------------- |
+| Instant         | Lasts only momentarily.                      |
+| Sustained       | Lasts indefinitely.                          |
+| Temporary       | Lasts one or more Turns or Rounds.           |
+| Until Triggered | Lasts until triggered again.                 |
 
 ## Magic Momentum Actions
 These magic-themed Momentum Actions complement the [Core Momentum Actions](./strive-core.md#momentum-actions). 
@@ -602,7 +818,7 @@ These magic-themed Momentum Actions complement the [Core Momentum Actions](./str
 # The Veil
 Whenever a psion uses their ability, they mentally reach out to the forces *beyond* The Veil, which causes **Veil Degradation**. When Veil Degradation becomes too great, strange and horrible things ensue. 
 
-The limits for Veil Degradation are `0` and `100`. Unlike mages, who manage only their own resource, Veil Degradation is shared by **all** Characters in the current scene and follows the psion wherever they go. It automatically lowers by `10` every `6` hour interval or resets to `0` when The Veil *shatters*. 
+The limits for Veil Degradation are `0` and `100`. Unlike mages, who manage only their own resource, Veil Degradation is shared by **all** Characters in the current scene and follows the psion wherever they go. It automatically lowers by `10` every QoD or resets to `0` when The Veil *shatters*. 
 
 Whenever the psion uses their ability and Veil Degradation is above `0`, roll a percentile die (`2D10`, of which one is the "tenth" die and one is the "singles" die). If the result is above the current Veil Degradation, nothing happens. You were fortunate! But if it was below or equal to the current Veil Degradation, The Veil is lifted, momentarily. When that happens, one of the following effects ensue, based on the current Veil Degradation. Afterwards, Veil Degradation is lowered by `20`. However, if Veil Degradation reaches `100+`, the Veil *shatters*, causing it to reset to `0` and always results in a **Veil Entity** following the psion into their world.
 
@@ -667,7 +883,7 @@ See also the [Core rule's Asset appendix](./strive-core.md#assets-appendix).
 | Acid Arrows              | 1    | 20              | `4 / QoD` / `18`      | Ammunition for a bow that deals `Q * 2` additional points of Acid damge. A small acid-filled vial tips these arrows, ready to burst upon impact. |
 | Acid Bomb                | 1    | 3               | `4 / QoD` / `18`      | A small fragile shell with two compartments, filled with two liquids which, when they combine, act as a powerful acid. When shattered, deals `QD6 Acid` Damage to whatever it hits. |
 | Arrows                   | 1    | 20              | `4 / QoD` / `8`       | Ammunition for a bow. |
-| Blackpowder Bomb         | 1    | 2               | `3 / QoD` / `18` / +1 | A small iron-shelled bomb, filled with blackpowder. A short fuse sticks out and must be lit to set it off. Once lit, the bomb will detonate after `3` Turns or `15` seconds. Deals `QD4 Bludgeoning + QD4 Burning` Damage to anyone in a `2` Field AoE radius. |
+| Blackpowder Bomb         | 1    | 2               | `3 / QoD` / `18` / +1 | A small iron-shelled bomb, filled with blackpowder. A short fuse sticks out and must be lit to set it off. Once lit, the bomb will detonate after `3` Turns. Deals `QD4 Bludgeoning + QD4 Burning` Damage to anyone in a `2` Square AoE radius. |
 | Bolts                    | 1    | 20              | `4 / QoD` / `8`       | Ammunition for a crossbow. |
 | Calming Tea              | 1    | 3               | `3 / QoD` / `8`       | This herbal tea has the ability to calm nerves. Removes [Berserk](./strive-core.md#berserk), [Jealous](./strive-core.md#jealous) and [Terrified](./strive-core.md#terrified). Best enjoyed steaming hot, but not necessarily. |
 | Clothing                 | 1    | 2               | `2 / QoD` / `12`      | A full set of clothes, head to toe. |
@@ -879,6 +1095,84 @@ Additions to the [Core Weapon Traits](./strive-core.md#weapon-traits).
 | ---------------------- | --------------------------------------------------------------------------------------------- |
 | **Ambersteel-Forged**  | Attacks deal an additional `Q * 2` Pure Damage against mages and magical creatures.           |
 
+### Magical Assets
+These are the system-defined magic Assets. The list is non-exhaustive and you are encouraged to come up with your own additions! These things are craftable only with the GM's permission! 
+
+| Name                      | Bulk | Max. Stack Size | Description                                                              | Ingredients | PI  | Work-Rate  | Crafting Ob |
+| ------------------------- | ---- | --------------- | ------------------------------------------------------------------------ | ----------- | --- | ---------- | ----------- |
+| **Anchor-Wax**            | 1    | 3               | A special sealing wax that prevents someone from breaking the seal, unless they trace a particular symbol on it or speak a particular phrase. | Anchorite; Memorite; Beeswax; [Artificing](#artificing-arcwit). | 12 | `4 / QoD` |  |
+| **Cloak of Concealment**  | 1    | 1               | Renders the wearer invisible. | Warpite; Must be imbued with [Illusion](#illusion-arcawar) and [Divination](#divination-arcwit) magic. | 20 | `1 / QoD` | 3 |
+| **Demon's Tongue**        | 1    | 1               | A trophy taken from a demon. When dipped in fresh blood, begins to burn with unholy fire, causing `5` Pure Damage upon touch, and then extinguishing. | May be obtained as a trophy from a dead [demon](#demons). |  |  |  |
+| **Executioner's Coin**    | 1    | 3               | When placed on a corpse's tongue, its face warps to show the means by which the creature died. | Gravestone; Maroonite; [Soul-Binding](#soul-binding-arctough) magic. | 30 | `3 / QoD` |  |
+| **Invisible Ink**         | 1    | 3               | A small inkwell containing ink that produces invisible writing. The writing becomes visible only when someone speaks a designated password while holding the parchment. | Lumenite; Memorite; any ink; [Illusion](#illusion-arcawar) magic. | 24 | `2 / QoD` |  |
+| **Linguist Trumpet**      | 1    | 1               | Allows the wielder to speak and understand any language. | Aeronite; Must be imbued with [Telepathy](#telepathy-arcwit) magic. | 30 | `1 / QoD` |  |
+| **Locking Nail**          | 1    | 3               | An iron nail that can be hammered into a door. While it remains in place, the door cannot be opened by its normal mechanisms, regardless of whether it is unlocked and unblocked. The door can still be destroyed or removed from its hinges. Removing the nail ends the effect. | Anchorite; Iron nail; [Artificing](#artificing-arcwit) magic. | 18 | `3 / QoD` |  |
+| **Mind Scrounger**        | 2    | 2               | Like a crown, this many-pronged metal circlet is to be worn on the head. Its prongs dig into the scalp and project the thoughts of the wearer into a visible hologram a short distance ahead of them. Can also be used on the deceased, as long as the brain remains intact. | Memorite and Gravestone; Requires some crown-shaped object with small prongs that dig a little into the scalp. Must be imbued with [Divination](#divination-arcwit) or [Telepathy](#telepathy-arcwit) magic. | 60 | `1 / QoD` | 3 |
+| **Mourning Nail**         | 1    | 3               | A blackened iron nail intended to be driven into a corpse or its coffin. Once done so, the deceased's spirit cannot be summoned, recalled or compelled to return to the living world. Ghosts that have already manifested are banished. | Gravestone; Iron nail; [Soul-Binding](#soul-binding-arctough) magic. | 18 | `3 / QoD` |  |
+| **Peeping Mirror**        | 1    | 1               | Once a day, allows querying for a single person or object, which it then shows, no matter where they are. However, only its target is clearly visible, and everything in the peripheral blurred and foggy. | Looking-Glass; Phasite; Maroonite; A mirror-surface | 60 | `1 / QoD` |  |
+| **Portable Cloud**        | 1    | 1               | When released from its container, the portable cloud can either form a temporary solid surface, in a `3` Field cube, for `3` Rounds, or form a dense fog in a `10` Field cube. All Tests requiring vision from within or through the fog suffer `+1` Ob. | Crushed [Aeronite](#magic-crystals); An airtight container | 20 | `3 / QoD` |  |
+| **Saint's War Horn**      | 1    | 1               | When blown into, its deep, sonorous voice bolsters the hearts and minds of the wielder and their allies, while demoralizing their foes. If [Momentum](./strive-core.md#momentum) is negative, upon use, increases Momentum by `+30`. If used while Momentum is in the positive, its tone changes into an agonizing screech, that reduces Momentum by `-30`. After that, its voice turns mute, for `3` days. Can only be used during Combat. | Resonite; Migranite; Imbued with [Telepathy](#telepathy-arcwit) magic. | 30 | `1 / QoD` | 3 |
+| **Screaming Wax**         | 1    | 3               | A special sealing wax that, when its seal is broken, changes colour permanently and emits a sharp whistle, for a minute. It cannot be restored to its original state by melting or reshaping it. It does not prevent someone from breaking the seal. | Whistlite; Beeswax; Red pigment; [Artificing](#artificing-arcwit). | 12 | `4 / QoD` |  |
+| **Scribe's Cheat**        | 1    | 3               | A small inkwell containing ink that magically copies any piece of writing, or symbol, from a surface below the one it is applied to. For basic use, lay a sheet of paper onto a page of a book, spill the ink over the sheet of paper, and the ink will form into an exact copy of the writing found on the book's page beneath the sheet of paper. | Lumenite; Resonite; any ink; [Artificing](#artificing-arcwit) magic. | 12 | `4 / QoD` |  |
+| **Unmasking Mirror**      | 1    | 1               | A polished silver mirror that shows the true appearance of anything reflected in it, ignoring magical visual disguises and illusions. It does not undo actual physical transformations. | Looking-Glass; Silver mirror plate; [Illusion](#illusion-arcawar) and [Divination](#divination-arcwit) magic. | 30 | `2 / QoD` |  |
+| **Voidstone's Affection** | 1    | 1               | Carved from Voidstone and imbued with illusion magic, this mask causes anyone who looks into its eyes to feel a strong affection toward the wearer. This effect lasts `4` QoDs, after which the victim returns to their senses - often with anger and disappointment in their heart. The wearer must, upon placing the mask on their face, succeed a Self-Control Test at Ob `3`, or else becomes *insane* for `1` QoD. This may range from extreme paranoia to misplacing all their belongings, running around naked, to bouts of inane ramblings or to bursts of misguided creativity. | Voidstone (up to the GM); Migranite; Serenite; Imbued with [Telepathy](#telepathy-arcwit) magic. | 30 | `1 / QoD` |  |
+| **Whistling Jar**         | 1    | 1               | When blown into, the otherworldly whistle from this odd-shaped bone-made jar can summon ghosts from nearby corpses, who may be less than thrilled about their return to the plane of the living. | Gravestone; Resonite; [Soul-Binding](#soul-binding-arctough) magic. | 30 | `1 / QoD` |  |
+
+### Magic Crystals
+These are the system-defined magic Crystals. The list is non-exhaustive and you are encouraged to come up with your own additions!
+
+| Rarity     | Name                     | Description                                                                       | Charges | Socket Effect(s)   | Socket Penaltie(s) | Spell(s)           |
+| ---------- | ------------------------ | --------------------------------------------------------------------------------- | ------- | ------------------ | ------------------ | ------------------ |
+| Common     | **Aeronite**             | A light-blue crystal with a foggy inside.                                         | 5       | Armor/Shield: Extend the time you can hold your breath by `3` Rounds. <br>Weapon: Briefly draw the air from the target's lungs. If they are holding their breath, the time is reduced by `2` Turns. Attacks that threaten the target's Concentration cause them `+1` Ob for their Test to maintain it. | Airborne toxins always find a way into your lungs. If you are in the AoE of a toxin, always suffer `2` Poison Damage every Tick. | Create a bubble of purified, breathable air around you, in a `2` Fields AoE radius, that lasts `3` Rounds. |
+| Common     | **Anchorite**            | A dense, dark-blue crystal that feels unnaturally heavy.                          | 5       | Armor/Shield: Increase your Stability by `2`. <br>Weapon: Increase a Forced-Movement effect by `2` Fields. | Upon activation, also reduce your movement speed by `1` Field per AP spent, for one Round. |  |
+| Common     | **Cryonite**             | A dull, white-blue crystal that is very cold to the touch.                        | 5       | Armor/Shield: Reduce suffered Burning Damage by `2` points. <br>Weapon: Cause an additional `2` points of Freezing Damage on an Attack. | Always increase suffered Freezing Damage by `2` points. | Cause `1` [Frostbitten](./strive-core.md#frostbitten) to a creature in hand's reach. |
+| Common     | **Emberite**             | A warm, orange-red crystal that never quite cools down.                           | 5       | Armor/Shield: Reduce suffered Freezing Damage by `2` points. <br>Weapon: Cause an additional `2` points of Burning Damage on an Attack. | Always increase suffered Burning Damage by `2` points. | Cause `1` [Immolated](./strive-core.md#immolated) to a creature in hand's reach. |
+| Common     | **Gripstone**            | A slightly rough crystal that seems to cling to everything it touches.            | 5       | Armor/Clothing: `+1` Edge on a Test to maintain your grip or resist being disarmed. | Always suffer `-1D` on any Test requiring delicate manipulation. |  |
+| Common     | **Lumenite**             | A star-shaped crystal, glowing in a warm yellow.                                  | 5       | Emit a bright light in a `5` Field AoE radius. | Always suffer `-1` to Stealth. | Focus the light into a bright beam, in a `20` Field AoE line, that lasts `3` Rounds. |
+| Common     | **Maroonite**            | A tear-drop shaped, maroon-red crystal that feels warm to the touch.              | 1       | Armor/Shield: When suffering Bleeding, reduce it by `2` points. <br>Weapon: When causing Bleeding, increase it by `1` point. | Upon activation, everyone else, in a `10` Field radius around, always intuitively knows the crystal's location, for `3` Rounds. | Hold the crystal to a sample of blood. For a short moment, you are now intuitively aware of the direction in which to find the creature that it belongs to. |
+| Common     | **Resonite**             | An obsidian crystal that hums deafeningly when struck.                            | 5       | Weapon: Cause an additional `2` points of Bludgeoning Damage on an Attack against an opponent wearing armor. | Always, when suffering Damage while wearing armor, suffer an additional `2` of Bludgeoning Damage. | Strike the Crystal and cause it to hum deafeningly, making all hearing impossible in a `5` Field AoE radius, for `1` Round. |
+| Common     | **Rubite**               | A deep-red crystal that makes you feel alive.                                     | 3       | When causing Damage, leech `4` HP from the target. | Upon activation, also transfer `1` point of Bleeding from the target to yourself, if it has any. | Fill yourself with rage, granting you `+1` Grit Point, but also causing yourself `2` points of [Berserk](./strive-core.md#berserk). |
+| Common     | **Serenite**             | A clear crystal with a nebulous inside that changes color with your thoughts.     | 3       | Armor/Shield: When suffering [Berserk](./strive-core.md#berserk), [Jealous](./strive-core.md#jealous) or [Terrified](./strive-core.md#terrified), reduce its severity by `2` points. | Always suffer `+1` Ob on Tests to shrug off [Pacified](./strive-core.md#pacified). | Inflict `2` points of [Pacified](./strive-core.md#pacified) on a creature in hand's reach. |
+| Rare       | **Echoite**              | A smoky grey crystal with concentric rings that vibrate faintly when exposed to sound. | 4       |  |  | Record up to one minute of sound. The recording can subsequently be played back at its original volume. Only one recording can be stored at a time. |
+| Rare       | **Faultstone**           | An ochre-coloured crystal with dark, branching lines running through its interior. | 4       |  |  | When touching an inanimate object, reveal its weakest structural point, hidden mechanical vulnerabilities or poorly secured components. This does not reveal unrelated hidden contents. When touching a creature, reveal one of its weaknesses or strengths. |
+| Rare       | **Gravestone**           | A jagged, stone-grey crystal with streaks of ghostly green.                       | 3       | Armor/Shield: Compel an undead creature, up to `3` Fields away, to ignore you, for `1` Round. <br>Weapon: When causing Damage to an undead creature, cause it to become Terrified of you, for `1` Round. | Always suffer an additional `1` point of Pure Damage when an undead creature successfully Attacks you. | Temporarily capture a wandering ghost or recall the ghost of a creature that died no more than one QoD ago, and trap them inside an Asset of your choice, for `5` Rounds. With a successful Persuasion Test at Ob `2`, you may interrogate the ghost: <br>`≤ 1`: you may ask two questions, of which the ghost must answer one fully and truthfully. <br>`= 2`: you may ask three questions, of which the ghost must answer two fully and truthfully. <br>`≥ 3`: you may ask five questions, of which the ghost must answer four fully and truthfully.<br>Once the ghost is free of the Crystal's magic, it may become angry at what you've done. |
+| Rare       | **Migranite**            | A jagged, muddy-red crystal.                                                      | 3       | Weapon: Cause a creature you Damage to suffer `their Wit * 2` Pure Damage. | When suffering Damage yourself, you always suffer an additional `your Wit` Pure Damage. | Cause a creature in hand's reach to suffer `their Wit` Pure Damage and to drop all their current Concentration effects. |
+| Rare       | **Whistlite**            | A clear crystal with a silver streak across it.                                   | 2       | Door/Wall: Designates a `3` Field AoE line facing away from it. Whenever anything at least fist-sized passes this threshold, it emits a sharp whistling noise. <br>Armor/Shield/Clothing: When squeezed, emits a loud shriek that draws the attention of all hostile creatures, in a `10` Field AoE radius, taunting them into focusing on you. | The Crystal always emits a quiet, low hum while installed in a Socket. | When pressed strongly against a surface, the Crystal partly fuses with it. This designates a `5` Field AoE line facing away from it. Whenever anything at least fist-sized passes this threshold, it emits a sharp whistling noise. This consumes the Crystal and it ceases functioning after `3` days. |
+| Legendary  | **Foldglass**            | An unusually thin, transparent crystal with an interior that appears much deeper than its physical dimensions. | 1       | Clothing: One Bulk `≤ 1` Asset can be hidden within the Crystal, which cannot be detected through ordinary searches. Retrieving the Asset from the Crystal costs only `1` AP, causes no Arcane Slag and doesn't require a Test. But it does still consume a Charge. | | Open a tear into a temporary pocket dimension, a mere `20` Fields AoE cube in size. You can close the tear once the crystal is inside the pocket dimension, but until then, anyone or anything can enter it freely. From within the pocket dimension, you can open the tear again, which then begins pulling everything inside your pocket dimension towards it, with ever increasing force, until eventually forcefully evicting all things inside the pocket dimension and puffing out in a shower of sparks. There is no limit on how long the pocket dimension can exist, until you open the tear again. |
+| Legendary  | **Looking-Glass**        | A fist-sized, oval, muddy obsidian crystal that clears up when held to a surface. | 3       |  |  | When held onto a thin surface, like a wall or door, it becomes clear, and shows a picture of the other side of the obstacle, as if it weren't there. However, light does not travel through the Looking-Glass. If the other side is dark, then you will see nothing but blackness. |
+| Legendary  | **Memorite**             | A vaguely key-shaped, golden crystal.                                             | 1       |  |  | When held against a creature's head, and turned clockwise, it makes the creature forget everything it witnessed in the last `6` hours (= QoD). But when turned counter-clockwise, the creature becomes receptive to a new memory, that you may now implant and which the creature will accept as if it had always been there. If the crystal is used again, or destroyed, then the memory of the last creature it affected is restored to its proper state. |
+| Legendary  | **Phasite**              | A barely visible, highly translucent crystal that seems to shift constantly.      | 1       | Armor/Shield: When being Attacked, the Attack phases through you, causing no harm. <br>Weapon: When Attacking with a weapon, let it phase through your opponent's Defense, giving them no chance to Defend themself. You may immediately resolve the Damage and other effects of your Attack. | Always cause an ally targeting you with an ability `+1` Ob. | When pressed onto a thin obstacle, like a wall or door, it begins to phase through, capable of pulling its holder with it, letting them pass through the obstacle as if it weren't there. |
+| Legendary  | **Solite**               | A smooth, perfectly spherical gem that emits a piercing, warm light, like a small sun, which penetrates any obstacle as if it weren't there, in a `10` Field AoE radius. The Crystal's light dims when uncharged. | 2       | Armor: When suffering an Injury, instantly set it to Treated. <br>Weapon: Deal an additional `10` Pure Damage to corrupted, demon, undead and voidling creatures. | `+1` Ob to Stealth while the Crystal is Charged. | Grant `+10` Temporary HP to all creatures in a `10` Field AoE radius. |
+| Legendary  | **Warpite**              | Light bends around this crystal, making it impossible to actually see.            | 1       | Armor/Shield: `+3D` and `+1` Edge on a Stealth Test. | While the crystal isn't charged, suffer `+1` Ob to all Stealth Tests. | Teleport to a spot you can see, up to `10` Fields away. |
+| Legendary  | **Whisperite**           | A pearlescent crystal with a faint silver filament running through its entire length. These Crystals always occur in linked pairs. | 2       |  |  | Transmit a short spoken message to another linked Whisperite over a long distance. |
+
+#### Magic Crystal Synergies
+These are the system-defined magic [Crystal Synergies](#synergies). The list is non-exhaustive and you are encouraged to come up with your own additions!
+
+| Crystal A         | Crystal B         | Socket Synergy  | Spell Synergy   |
+| ----------------- | ----------------- | --------------- | --------------- |
+| **Aeronite**      | **Lumenite**      |  | The breathable bubble created by the Aeronite increases to a `3` Field AoE radius and is also illuminated by the Lumenite. The light is contained entirely within the bubble and cannot be seen from the outside. |
+| **Aeronite**      | **Resonite**      |  | The breathable bubble created by the Aeronite increases to a `3` Field AoE radius and creates a sound barrier. Creatures inside cannot hear anything from outside, nor can creatures outside hear anything originating inside. |
+| **Anchorite**     | **Gripstone**     | When you are grappling a creature, prevent them from breaking free, bypassing any Test. | |
+| **Cryonite**      | **Emberite**      | Produce an instantaneous cloud of dense steam in a `3` Field AoE radius, which obscures visibility for `1` Round, causing `+1` Ob to all Tests requiring vision within or through the cloud. | |
+| **Echoite**       | **Resonite**      |  | An Echoite's stored recording can be amplified and played back at much higher volume. |
+| **Echoite**       | **Whisperite**    |  | An Echoite's stored recording can be transmitted through a linked Whisperite and played back remotely. |
+| **Faultstone**    | **Resonite**      | Weapon: Attacks against an opponent wearing armor always count as `+1` degree of [Flanking](./strive-core.md#flanking). | When both Crystals are pressed together and against a surface, a deafening hum is emitted from the Resonite, which then sinks into the structure of the surface, becoming quieter and causing the entire structure to hum ominously, causing the weakest structural point to fail or at least weaken to the point it could be undone manually. |
+| **Gravestone**    | **Memorite**      | | When successfully interrogating a ghost imprisoned by Gravestone, preserve one of the ghost's answers as a living memory. Anyone touching the Memorite to their forehead can experience that memory from the ghost's perspective. The memory is subjective and may be incomplete or mistaken. |
+| **Gravestone**    | **Whistlite**     | The Whistlite only triggers when an undead creature or ghost crosses its designated threshold. | The Whistlite only triggers when an undead creature or ghost crosses its designated threshold. |
+| **Looking-Glass** | **Foldglass**     |  | While inside Foldglass's pocket dimension, hold Looking-Glass against its boundary. It shows the corresponding view of the outside world, as though the boundary weren't there. However, light does not pass through the Looking-Glass. If the other side is dark, you will see nothing but blackness. It is **not** possible to also combine this with a Lumenite. |
+| **Looking-Glass** | **Warpite**       |  | When both Crystals are held against a surface, you can teleport to a spot you can see, through the obstacle, up to `10` Fields away, provided that the obstacle is no thicker than this. |
+| **Lumenite**      | **Cryonite**      | Armor/Shield: Reduce suffered Burning Damage for you and all other creatures, in a `3` Field AoE radius, by `2` points. But also always increase all suffered Freezing Damage by `4` points. | When activated, cast a brief, crystalline-blue beam, in a `10` Field AoE line that causes `1` point of [Frostbitten](./strive-core.md#frostbitten) on everything it hits. |
+| **Lumenite**      | **Emberite**      | Armor/Shield: Reduce suffered Freezing Damage for you and all other creatures, in a `3` Field AoE radius, by `2` points. But also always increase all suffered Burning Damage by `4` points. | When activated, cast a brief, burning-orange beam, in a `10` Field AoE line that causes `1` point of [Immolated](./strive-core.md#immolated) on everything it hits. |
+| **Lumenite**      | **Looking-Glass** |  | When both Crystals are held onto a thin surface, like a wall or door, the Looking-Glass becomes clear, and shows a picture of the other side of the obstacle, as if it weren't there. The light from the Lumenite travels through the Looking-Glass into the other side of the obstacle, illuminating it brightly. However, any creature on the other side may be surprised by their environment suddenly lighting up. |
+| **Lumenite**      | **Solite**        | Armor/Shield/Clothing: Dim the light radius to a `3` Field AoE radius. When any creature within this radius suffers an Injury, instantly set it to Treated. | When activated, cast a bright beam, in a `10` Field AoE line, that lasts `3` Rounds and grants `4` Temporary HP every Tick. |
+| **Maroonite**     | **Rubite**        | When causing Damage to another creature, choose: cause `2` points of Bleeding, OR leech `8` HP from the target. | Fill yourself with rage, granting you `+2` Grit Points and instantly become aware of the weakest or most injured creature in a `10` Field AoE radius around you, and suffer `+2` points of Berserk, directed at that creature. |
+| **Memorite**      | **Solite**        | | Project a living creature's memories of the last `6` hours (= QoD) into a holographic image. The projection reproduces what the creature actually witnessed, from its own perspective. It cannot reveal anything the creature did not perceive, nor does it provide interpretations or conclusions. |
+| **Migranite**     | **Whistlite**     | Weapon: Cause all creatures (including your allies) in a `5` Field AoE radius to suffer `their Wit` as Pure Damage and to drop all their current Concentration effects. | When both Crystals are pressed strongly against a surface, they both fuse together and onto the surface. This designates a `5` Field AoE line facing away from it. Whenever a creature passes this threshold, the Crystals emit a sharp whistling noise and the creature is [Stunned](./strive-core.md#stunned) for `1` Round. This consumes the Crystals and they cease functioning after `1` day. |
+| **Phasite**       | **Looking-Glass** |  | While Looking-Glass is held against a thin obstacle, Phasite allows the user to extend one hand and any held tool through it. The user can manipulate objects on the other side, provided they are within arm's reach. This does not allow pulling things from the other side back through the obstacle. |
+| **Rubite**        | **Serenite**      |  | When Rubite's Spell causes Berserk, Serenite may immediately consume a Charge to reduce the resulting Berserk by `2` points. |
+| **Solite**        | **Warpite**       | Both Crystals' Stealth Penalty is always negated. | Grant `+10` Temporary HP to all creatures in a `5` Field AoE radius, at a spot of your choosing, up to `10` Fields away. |
+
 ## Lists of Skills
 The following list does not and cannot aim to be a complete listing of all possible Skills in game. Adding new Skills as necessary will have to be done by the GM. 
 
@@ -1029,6 +1323,7 @@ The ability to make armor from conventional materials, such as metal and leather
 * [Light Armor](#light-armor) (1x)
 * [Medium Armor](#medium-armor) (1x)
 * [Heavy Armor](#heavy-armor) (1x)
+* [Asset Socket](#sockets-in-assets) (but only for armor)
 
 #### Ambersmithing (Str/Wit)
 The ability to make things from [Amberite](#amberite) and [Ambersteel](#ambersteel). 
@@ -1077,6 +1372,7 @@ The ability to create every-day Assets and tools from metal.
 [Crafting](./strive-core.md#projects):
 * [Tools](#general-assets) (2x)
 * [Trap: Bear](#general-assets) (1x)
+* [Asset Socket](#sockets-in-assets) (but only for non-armor and non-weapons)
 
 #### Bow-Making (Agi/Awar)
 The ability to craft bows and crossbows. 
@@ -1177,6 +1473,7 @@ The ability to make weapons from metal.
 * [Light Blade](#light-blade) (1x)
 * [Long Blade](#long-blade) (1x)
 * [Polearm](#polearm) (1x)
+* [Asset Socket](#sockets-in-assets) (but only for weapons)
 
 At Level `4+`, you may also craft the following:
 * At the cost one `-1 Q`, it is possible to add each of the following to a weapon (the weapon **must** have at least `Q 2`):
@@ -1261,6 +1558,7 @@ The setting of arcane traps and creation of arcane artifacts and materials. Can 
 
 [Crafting](./strive-core.md#projects):
 * [Arcane Engine](#arcane-engine) (1x)
+* [Asset Socket](#sockets-in-assets)
 * [Magic Recorder](#general-assets) (1x)
 * [Magic Scroll](#magic-scrolls) (1x)
 
@@ -1447,7 +1745,7 @@ Creation of non-physical influences on the senses. That includes images, sounds 
 | 3     | Fake World           | 1 Hour         | `SI`        | 1+         | **Concentration (3)**: Create a stationary illusion of image, sound and smell in a radius of up to `SI * 10` Fields around you. The illusion is flawless and can only be debunked with an Observation Test at Ob `SI + 1`. | The illusion is faulty in places. | Your worst fears manifest, haunting and [Terrifying](./strive-core.md#terrified) you for `SI` Rounds. |
 
 ### Pyromancy (Arc/Arc)
-The summoning and control of fire. The flame being a destructive force, pyromancers enjoy little utility from their magic, beyond the ability to create light and heat. 
+The summoning and control of fire. 
 
 | Level | Name                 | AP | Distance       | Ob                        | Effect(s)                      | Backfire Effect(s) |
 | ----- | -------------------- | -- | -------------- | ------------------------- | ------------------------------ | ------------------ |
@@ -1464,6 +1762,14 @@ The summoning and control of fire. The flame being a destructive force, pyromanc
 | Level | Name                 | Time Increment | Ob          | Ritualists | Effect(s)                      | Side-Effect(s)     | Backfire Effect(s) |
 | ----- | -------------------- | -------------- | ----------- | ---------- | ------------------------------ | ------------------ | ------------------ |
 | 5     | Rain of Fire         | 3 Hours        | `SI`        | 1+         | **Concentration (4)**: Fire rains from the sky in a `SI * 10` Field radius, up to `SI * 15` Fields far away. Everything caught in the falling flames and sparks catches fire, suffering `SI * 3` Burning Damage and `+1` [Immolated](./strive-core.md#immolated) Condition! | The blanket of firery precipitation has holes. | You are immolated, suffering `SI * 3` Burning Damage and `+3` [Immolated](./strive-core.md#immolated) Condition! |
+
+**Phenomena**
+
+| Level | Name                 | AP | Action /<br> Reaction | Effect(s)                      |
+| ----- | -------------------- | -- | --------------------- | ------------------------------ |
+| 0     | Harmful Flame        | 2  | Action                | Create a flame. It creates light in a `SI * 2` Squares radius AoE sphere.<br>`≤ 1` Hit: `SI * 2` Burning; `+1` [Burning](./strive-core.md#burning) <br> `= 2` Hits: `SI * 3` Burning; `+1` [Burning](./strive-core.md#burning) <br> `≥ 3` Hits: `SI * 4` Burning; `+2` [Burning](./strive-core.md#burning) |
+| 1     | Attached Flame       | 2  | Action                | Create and attach a flame to something. Attacks wit it may deal an additional `SI * 2` Burning Damage. Whatever the flame is attached to, doesn't get burned by it. It creates light in a `SI` Squares radius AoE sphere. |
+| 1     | Protective Flame     | 1  | Action / Reaction: When you or an ally is Attacked | Create and attach a flame to something, shielding the target from `SI * 3` points of Damage from magical sources. Whatever the flame is attached to, doesn't get burned by it. It creates light in a `SI` Squares radius AoE sphere. |
 
 ### Restoration (Arc/Awar)
 The mending of the body and mind.
@@ -1550,6 +1856,19 @@ Only targets within and up to the given *distance* can be moved and only within 
 ### Telepathy (Arc/Wit)
 The ability to communicate wordlessly, to alter emotions and even issue compelling commands against another's will. 
 
+**Spell-Backfire**
+
+You are dazed and struck with confusion. Roll `1D4`: On `1`: Become [Berserk](./strive-core.md#berserk), `2`: [Jealous](./strive-core.md#jealous), `3`: [Terrified](./strive-core.md#terrified), `4`: [Stunned](./strive-core.md#stunned)
+
+**Spell Catalogue**
+
+A non-exhaustive catalogue of pre-defined Spells. Feel free to [invent more](#spell-construction)! 
+
+| Level | Name                   | Phenomenon        | Action /<br> Reaction | Geometry        | Targets    | Range          | Ob                        | AP   |
+| ----- | ---------------------- | ----------------- | --------------------- | --------------- | ---------- | -------------- | ------------------------- | ---- |
+| 0 / 1 | Wordless Communication | Connect: Establish a psychic connection, allowing wordless communication. | Action | Touch / Point | `1` / `SI` | `1` / `SI * 2` | `Opposed - SI` / `Opposed` | `2` |
+| 0 / 1 | Read Thoughts          | Intrude: Forcibly enter the mind of another, unbeknownst to them and read their immediate thoughts. | Action | Touch / Point | `1` / `SI` | `1` / `SI * 2` | `Opposed - SI` / `Opposed` | `2` |
+
 | Level | Name                   | AP | Distance       | Ob                             | Effect(s)                      | Backfire Effect(s) |
 | ----- | ---------------------- | -- | -------------- | ------------------------------ | ------------------------------ | ------------------ |
 | 0     | Wordless Communication | 2  | `SI * 4`       | `SI`                           | **Concentration (1)**: Communicate wordlessly with `SI` MST. Language barriers do not apply to this form of communication. |  |
@@ -1558,6 +1877,13 @@ The ability to communicate wordlessly, to alter emotions and even issue compelli
 | 2     | Change a Mind          | 2  | `SI * 4`       | Opposed by `Self-Control - SI` | Alter a creature's current state of mind and emotion. | You are affected, instead. |
 | 3     | Pressing Thought       | 2  | `SI * 10`      | `SI + 1`                       | **Concentration (2)**: [Hasten](./strive-core.md#hasted) up to `SI` MST of choice. | You and your targets suffer `+1` [Strain](./strive-core.md#stamina--strain). |
 | 4     | Quiet Command          | 2  | `SI * 10`      | Opposed by `2 + Self-Control - SI` | **Concentration (3)**: Issue a command to another creature, which they feel **strongly** compelled to follow. At the end of their Turn, the victim may attempt to resist it at a Self-Control Test with Ob equal to your `SI`.  | `+1` [Strain](./strive-core.md#stamina--strain) to self. |
+
+**Phenomena**
+
+| Level | Name                 | AP | Action /<br> Reaction | Effect(s)                      |
+| ----- | -------------------- | -- | --------------------- | ------------------------------ |
+| 0     | Connect              | 2  | Action                | Establish a psychic connection, allowing wordless communication, thought-reading and emotional exchange, both ways. |
+| 0     | Intrude              | 2  | Action                | Forcibly enter the mind of another, unbeknownst to them. Alter their state of mind and emotion, or implant a silent command. Can increase or reduce [Pacified](./strive-core.md#pacified), [Berserk](./strive-core.md#berserk), [Jealous](./strive-core.md#jealous), [Terrified](./strive-core.md#terrified) by `SI` points, or add or remove [Hasted](./strive-core.md#hasted). |
 
 ## List of Illnesses
 This list supplements the list of Injuries of the [Core rules](./strive-core.md#list-of-injuries). 
@@ -1888,11 +2214,149 @@ A by no means exhaustive list of medieval-fantasy themed creatures for the GM to
 
 In the Characteristics blocks below, when armor is concerned, it may be noted in the form `U/F/S/O`, which are simply the pre-calculated values the armor provides under consideration of the degrees of [Flanking](./strive-core.md#flanking). The order is always: Unthreatened, Flanked, Surrounded and Overwhelmed. However, armor may also be noted as a plain value, e. g. `5`, which implies the creature does not suffer [Flanking](./strive-core.md#flanking).
 
+## Aquatic
+Creatures to be found at sea or in deep lakes. 
+
+### Fishman
+A stunted, bipedal fish-creature with a large maw lined with countless crooked shark-teeth. 
+
+* Power: Regular, CR: `4`
+* Roles: Brawler, Disruptor
+  * Fairly versatile, and can engage foes in melee and at range. 
+* Behavior: 
+  * Travels the sea in small groups, looking for easy prey and the occasional trading vessel to board and pillage. 
+  * Low morale - will not fight to the death and will flee if the fight goes poorly. 
+
+| Agi   | Awar  | Str   | Tough | Wit   | Arc   |
+| ----- | ----- | ----- | ----- | ----- | ----- |
+| 4     | 3     | 3     | 3     | 2     | 0     |
+
+| BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
+| ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
+| 9      | 3      | 0      | 30  | 6          | 3D     |                   |
+
+**Traits**:
+* [Swimmer + Aquatic](./strive-core.md#swimmer--1-point-1-cr)
+
+**Assets**: None
+
+**Skills**:
+* **Fresh Catch (Agi/Awar)**:
+  * Throw a net to impede your foes' movement.
+  * Level: `4`, AP: `2`, Ob: `2`, Ranged: `10`, AoE `2` Cube, Prefer Range, Innate
+  * `≤ 1`: Up to `1` target Rooted.
+  * `= 2`: Up to `2` targets Rooted.
+  * `≥ 3`: Up to `3` targets Rooted.
+  * It takes anyone captured by the net `3` AP to break free. It costs `2` AP to free *another* Character from the net. Anyone caught in the net **cannot help** their ally get free. 
+* **Slash (Agi/Str)**:
+  * Slash a sharp coral sword at a ST. 
+  * Level: `4`, AP: `2`, Ob: Opposed, Melee, ST, Innate
+  * `≤ 1`: `5` Slashing
+  * `= 2`: `7` Slashing
+  * `≥ 3`: `9` Slashing
+* **Throw Harpoon (Agi/Awar)**:
+  * Throw a net to impede your foes' movement.
+  * Level: `3`, AP: `2`, Ob: Opposed, Ranged: `6`, Prefer Range, Innate
+  * `≤ 1`: `4` Piercing
+  * `= 2`: `5` Piercing
+  * `≥ 3`: `7` Piercing
+
+### Fishman Champion
+A broad, bipedal fish-creature with a large maw lined with countless crooked shark-teeth. This variant is much taller and more muscular, with two pairs of finned arms. It holds a trident in one of its hands, around which arcs of electricity jump to its hands. 
+
+* Power: Elite, CR: `10`
+* Roles: Brawler, Commander
+  * Fairly versatile, and can engage foes in melee and at range. 
+* Behavior: 
+  * Often the leader of a Fishman raiding party. 
+
+| Agi   | Awar  | Str   | Tough | Wit   | Arc   |
+| ----- | ----- | ----- | ----- | ----- | ----- |
+| 4     | 3     | 4     | 4     | 3     | 5     |
+
+| BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
+| ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
+| 10     | 4      | 2      | 40  | 8          | 3D     |                   |
+
+**Traits**:
+* [Swimmer + Aquatic](./strive-core.md#swimmer--1-point-1-cr)
+* Tough Scaly Skin:
+  * Prot: `10/5/0` Slashing
+  * Prot: `6/3/0` Piercing
+  * Prot: `3/1/0` Bludgeoning
+
+**Assets**: None
+
+**Skills**:
+* **Trident Thrust (Agi/Str)**:
+  * Stab a ST with your trident. 
+  * Level: `4`, AP: `2`, Ob: `2`, Melee, AoE, Innate
+  * `≤ 1`: `6` Slashing
+  * `= 2`: `8` Slashing
+  * `≥ 3`: `12` Slashing
+* **Throw Lightning (Agi/Arc)**:
+  * Throw a bolt of lightning at a ST.
+  * Level: `3`, AP: `2`, Ob: Opposed, Ranged: `10`, Innate
+  * `≤ 1`: `7` Electrical
+  * `= 2`: `10` Electrical
+  * `≥ 3`: `14` Electrical
+  * `+1` Arcane Slag to self.
+* **Zap Into Action (Arc/Arc)**:
+  * Once per Round, zap an ally, electrifying them for `3` Electrical Damage and granting them an immediate Turn with `3` AP!
+  * Level: `4`, AP: `1`, Ob: `1`, Ranged: `10`, Innate
+  * `+1` Arcane Slag to self.
+
+### Flying Carpet
+This creature earns its peculiar name by its huge, flat body, shooting out of the water to pick sailors off ships. These predatorial monsters are covered in a dark, tar-like substance and their undersides are lined with hundreds of hook like legs. A flying carpet is a terror of many a sailor and has ended enough to birth legends and myths surrounding their kind. 
+
+While they prefer the water, they can also be found on land, where they'll keep most of their body off the ground at most times, further reinforcing their name. 
+
+Anything they catch on their hooks eventually gets absorbed into their underside, where it is digested.
+
+* Power: Legendary, CR: `20`
+* Roles: Ambusher, Tank
+  * Best employed as a narrative challenge, rather than a Combat challenge. This thing is quite capable of repeatedly smashing into ships with its massive body, causing considerable damage. 
+  * If you really need it in a Combat challenge, have its attacks grow fiercer over time, so the PCs have time to adjust to this foe. Keep in mind that it will take bigger ordnance to actually injure it. 
+* Behavior: 
+  * Mostly hunts by sweeping its massive body through schools of fish, hoping to catch some. 
+  * Mostly ambushes ships at night, trying to pick off sailors or to straight up break the ship down, to then hunt the drifting sailors in the water. 
+
+| Agi   | Awar  | Str   | Tough | Wit   | Arc   |
+| ----- | ----- | ----- | ----- | ----- | ----- |
+| 4     | 3     | 7     | 8     | 2     | 0     |
+
+| BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
+| ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
+| 9      | 6      | 5      | 80  | 16         | 0      |                   |
+
+**Traits**:
+* [Swimmer + Aquatic](./strive-core.md#swimmer--1-point-1-cr)
+* Tough Skin:
+  * Prot: `15` Slashing
+  * Prot: `15` Piercing
+  * Prot: `10` Bludgeoning
+
+**Assets**: None
+
+**Skills**:
+* **Body Slam (Agi/Tough)**:
+  * Slam your massive body down, crushing anything beneath in a straight `20` AoE Line. 
+  * Level: `5`, AP: `2`, Ob: `1`, Melee, AoE Line, Innate
+  * `≤ 1`: `8` Bludgeoning
+  * `= 2`: `12` Bludgeoning
+  * `≥ 3`: `20` Bludgeoning
+* **Fly (Agi/Str)**:
+  * Shoot out of the water and rake your myriad hooks across the target's surface, affecting everything in a `20` AoE Line. 
+  * Level: `5`, AP: `3`, Ob: `1`, Melee, AoE Line, Innate
+  * `≤ 1`: `6` Slashing
+  * `= 2`: `10` Slashing
+  * `≥ 3`: `16` Slashing
+
 ## Cursed
 Beings that suffer some terrible curse, both reversible and irreversible. 
 
 ### Werewolf
-Whether through the bite, or blood, a Werewolf's curse transforms its victim into a horribly twisted fusion of man and beast, driven by endless hunger. 
+Whether through the bite, or blood, a Werewolf's curse transforms its victim into a horribly twisted fusion of man and beast - a fierce predator driven by insatiable hunger. 
 
 * Power: Legendary, CR: `20`
 * Roles: Ambusher, Brawler, Shock-Trooper
@@ -3649,7 +4113,7 @@ Employ these for *special* Zombies.
   * Run up to `6` Fields far, knocking aside all other Characters by `2` Fields, once per Round. 
 
 ## Voidlings
-When a soul is thrust into the void between realities, it is stretched infinitely thin. Unable to fill the void, it snaps and implodes, bouncing back into reality, but broken. It cannot function as it once did and furthermore, keeps open a tear to the void. It apparates as a monster of swirling shadow, not quite corporeal, yet not fully ethereal. 
+When a soul is thrust into the void between realities, it is stretched infinitely thin. Unable to fill the void, it snaps and implodes, bouncing back into reality, but broken. It cannot function as it once did and furthermore, keeps open a tear to the void. It apparates as a monster of swirling shadow, neither quite corporeal, nor fully ethereal. 
 
 Desperate to fill the void within them, they seek out any source of heat and light to try and absorb. The souls of living things are of particular interest, as a Voidling desires to be made whole again. The only way it knows how, is by trying to merge its soul with another. As souls generally occupy a host and will not budge, the host must first be eliminated. As such, Voidlings act with utmost hostility towards living things and will stop at nothing to kill. 
 
