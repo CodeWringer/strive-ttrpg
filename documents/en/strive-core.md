@@ -3153,7 +3153,7 @@ Raise your maximum Stamina by `+5`.
 Whenever you gain Grit Points, gain `+1` more.
 
 ### Hyperattentive
-Can [Concentrate](./strive-core.md#concentration) on `+1` Concentration effect simultaneously.
+Can maintain `+1` [Concentration](#concentration) effect simultaneously.
 
 ### Flows Like Water
 Gain the ability to re-direct a Forced-Movement onto an adjacent Character, at the cost of `-1` AP.
