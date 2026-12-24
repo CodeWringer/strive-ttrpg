@@ -3747,7 +3747,7 @@ If you want your players to kill monsters and defeat the "bad guys", reward them
 
 Exactly how you present the promise of reward is up to you. Whether you hand out cards, in the format of goal - reward, or simply have NPCs that tell your player Characters about rewards, will depend on what works best for you and your players. 
 
-When presenting multiple options, avoid overloading your players with *too many* promises of reward. That could lead to analysis paralysis - the inability to prioritise and commit to a goal. This problem is exacerbated by timed rewards - rewards that will expire after a certain amount of time. If too many of those timed rewards exist, your players will find it very difficult to pick one, for fear of losing out on the other ones. 
+When presenting multiple options, avoid overloading your players with *too many* promises of reward. That could lead to analysis paralysis - the inability to prioritise and commit to a goal. This problem is exacerbated by timed rewards - which will expire after a certain amount of time. If too many of timed rewards exist, your players will find it very difficult to pick one, for fear of losing out on the other ones. 
 
 To re-iterate - **reward behaviors** you wish to **encourage**. 
 
