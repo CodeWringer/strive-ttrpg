@@ -164,7 +164,6 @@ There is a [compendium document](./strive-fantasy-game-masters-resource.md) rese
     - [Armored Confidence](#armored-confidence)
     - [Breath Weapon](#breath-weapon)
     - [Hot-Head](#hot-head)
-    - [Hyperattentive](#hyperattentive)
     - [Radiator](#radiator)
     - [Tempered](#tempered)
   - [Archetype Characters](#archetype-characters)
@@ -454,8 +453,6 @@ At the start of every Turn, or every `5` seconds outside combat, a mage automati
 Arcane Slag *can* affect non-mages, too! That implies they can also suffer Arcane Overheat (although that does not make them mages)! 
 
 ## Rituals
-<!-- TODO #396 re-work to use QoDs -->
-
 While most magic may be cast instantaneously, some requires special preparation and an investment of time. Such Ritual magic is often particularly powerful and requires uninterrupted focus to succeed. 
 
 Some Rituals may require a minimum number of mages to take part, if it is to stand any chance of succeeding, while others may impose a limit of how many may join. Every mage that joins in the Ritual is considered a **Ritualist**, and for each of them, the Ritual's SI automatically increases by `+1`, at the cost of `+1` Arcane Slag every Time Increment. For Rituals with a minimum number of Ritualists, the SI increase only starts with the next Ritualist after the minimum. Every Ritual has a head Ritualist through whom the magic ultimately flows. They're the one in control of the Ritual's magic. 
@@ -1135,8 +1132,8 @@ These are the system-defined magic Crystals. The list is non-exhaustive and you 
 | Common     | **Serenite**             | A clear crystal with a nebulous inside that changes color with your thoughts.     | 3       | Armor/Shield: When suffering [Berserk](./strive-core.md#berserk), [Jealous](./strive-core.md#jealous) or [Terrified](./strive-core.md#terrified), reduce its severity by `2` points. | Always suffer `+1` Ob on Tests to shrug off [Pacified](./strive-core.md#pacified). | Inflict `2` points of [Pacified](./strive-core.md#pacified) on a creature in hand's reach. |
 | Rare       | **Echoite**              | A smoky grey crystal with concentric rings that vibrate faintly when exposed to sound. | 4       |  |  | Record up to one minute of sound. The recording can subsequently be played back at its original volume. Only one recording can be stored at a time. |
 | Rare       | **Faultstone**           | An ochre-coloured crystal with dark, branching lines running through its interior. | 4       |  |  | When touching an inanimate object, reveal its weakest structural point, hidden mechanical vulnerabilities or poorly secured components. This does not reveal unrelated hidden contents. When touching a creature, reveal one of its weaknesses or strengths. |
-| Rare       | **Gravestone**           | A jagged, stone-grey crystal with streaks of ghostly green.                       | 3       | Armor/Shield: Compel an undead creature, up to `3` Fields away, to ignore you, for `1` Round. <br>Weapon: When causing Damage to an undead creature, cause it to become Terrified of you, for `1` Round. | Always suffer an additional `1` point of Pure Damage when an undead creature successfully Attacks you. | Temporarily capture a wandering ghost or recall the ghost of a creature that died no more than one QoD ago, and trap them inside an Asset of your choice, for `5` Rounds. With a successful Persuasion Test at Ob `2`, you may interrogate the ghost: <br>`≤ 1`: you may ask two questions, of which the ghost must answer one fully and truthfully. <br>`= 2`: you may ask three questions, of which the ghost must answer two fully and truthfully. <br>`≥ 3`: you may ask five questions, of which the ghost must answer four fully and truthfully.<br>Once the ghost is free of the Crystal's magic, it may become angry at what you've done. |
-| Rare       | **Migranite**            | A jagged, muddy-red crystal.                                                      | 3       | Weapon: Cause a creature you Damage to suffer `their Wit * 2` Pure Damage. | When suffering Damage yourself, you always suffer an additional `your Wit` Pure Damage. | Cause a creature in hand's reach to suffer `their Wit` Pure Damage and to drop all their current Concentration effects. |
+| Rare       | **Gravestone**           | A jagged, stone-grey crystal with streaks of ghostly green.                       | 3       | Armor/Shield: Compel an undead creature, up to `3` Fields away, to ignore you, for `1` Round. <br>Weapon: When causing Damage to an undead creature, cause it to become Terrified of you, for `1` Round. | Always suffer an additional `1` point of Psychic Damage when an undead creature successfully Attacks you. | Temporarily capture a wandering ghost or recall the ghost of a creature that died no more than one QoD ago, and trap them inside an Asset of your choice, for `5` Rounds. With a successful Persuasion Test at Ob `2`, you may interrogate the ghost: <br>`≤ 1`: you may ask two questions, of which the ghost must answer one fully and truthfully. <br>`= 2`: you may ask three questions, of which the ghost must answer two fully and truthfully. <br>`≥ 3`: you may ask five questions, of which the ghost must answer four fully and truthfully.<br>Once the ghost is free of the Crystal's magic, it may become angry at what you've done. |
+| Rare       | **Migranite**            | A jagged, muddy-red crystal.                                                      | 3       | Weapon: Cause a creature you Damage to suffer `their Wit * 2` Psychic Damage. | When suffering Damage yourself, you always suffer an additional `your Wit` Psychic Damage. | Cause a creature in hand's reach to suffer `their Wit` Psychic Damage and to drop all their current Concentration effects. |
 | Rare       | **Whistlite**            | A clear crystal with a silver streak across it.                                   | 2       | Door/Wall: Designates a `3` Field AoE line facing away from it. Whenever anything at least fist-sized passes this threshold, it emits a sharp whistling noise. <br>Armor/Shield/Clothing: When squeezed, emits a loud shriek that draws the attention of all hostile creatures, in a `10` Field AoE radius, taunting them into focusing on you. | The Crystal always emits a quiet, low hum while installed in a Socket. | When pressed strongly against a surface, the Crystal partly fuses with it. This designates a `5` Field AoE line facing away from it. Whenever anything at least fist-sized passes this threshold, it emits a sharp whistling noise. This consumes the Crystal and it ceases functioning after `3` days. |
 | Legendary  | **Foldglass**            | An unusually thin, transparent crystal with an interior that appears much deeper than its physical dimensions. | 1       | Clothing: One Bulk `≤ 1` Asset can be hidden within the Crystal, which cannot be detected through ordinary searches. Retrieving the Asset from the Crystal costs only `1` AP, causes no Arcane Slag and doesn't require a Test. But it does still consume a Charge. | | Open a tear into a temporary pocket dimension, a mere `20` Fields AoE cube in size. You can close the tear once the crystal is inside the pocket dimension, but until then, anyone or anything can enter it freely. From within the pocket dimension, you can open the tear again, which then begins pulling everything inside your pocket dimension towards it, with ever increasing force, until eventually forcefully evicting all things inside the pocket dimension and puffing out in a shower of sparks. There is no limit on how long the pocket dimension can exist, until you open the tear again. |
 | Legendary  | **Looking-Glass**        | A fist-sized, oval, muddy obsidian crystal that clears up when held to a surface. | 3       |  |  | When held onto a thin surface, like a wall or door, it becomes clear, and shows a picture of the other side of the obstacle, as if it weren't there. However, light does not travel through the Looking-Glass. If the other side is dark, then you will see nothing but blackness. |
@@ -1168,7 +1165,7 @@ These are the system-defined magic [Crystal Synergies](#synergies). The list is 
 | **Lumenite**      | **Solite**        | Armor/Shield/Clothing: Dim the light radius to a `3` Field AoE radius. When any creature within this radius suffers an Injury, instantly set it to Treated. | When activated, cast a bright beam, in a `10` Field AoE line, that lasts `3` Rounds and grants `4` Temporary HP every Tick. |
 | **Maroonite**     | **Rubite**        | When causing Damage to another creature, choose: cause `2` points of Bleeding, OR leech `8` HP from the target. | Fill yourself with rage, granting you `+2` Grit Points and instantly become aware of the weakest or most injured creature in a `10` Field AoE radius around you, and suffer `+2` points of Berserk, directed at that creature. |
 | **Memorite**      | **Solite**        | | Project a living creature's memories of the last `6` hours (= QoD) into a holographic image. The projection reproduces what the creature actually witnessed, from its own perspective. It cannot reveal anything the creature did not perceive, nor does it provide interpretations or conclusions. |
-| **Migranite**     | **Whistlite**     | Weapon: Cause all creatures (including your allies) in a `5` Field AoE radius to suffer `their Wit` as Pure Damage and to drop all their current Concentration effects. | When both Crystals are pressed strongly against a surface, they both fuse together and onto the surface. This designates a `5` Field AoE line facing away from it. Whenever a creature passes this threshold, the Crystals emit a sharp whistling noise and the creature is [Stunned](./strive-core.md#stunned) for `1` Round. This consumes the Crystals and they cease functioning after `1` day. |
+| **Migranite**     | **Whistlite**     | Weapon: Cause all creatures (including your allies) in a `5` Field AoE radius to suffer `their Wit` as Psychic Damage and to drop all their current Concentration effects. | When both Crystals are pressed strongly against a surface, they both fuse together and onto the surface. This designates a `5` Field AoE line facing away from it. Whenever a creature passes this threshold, the Crystals emit a sharp whistling noise and the creature is [Stunned](./strive-core.md#stunned) for `1` Round. This consumes the Crystals and they cease functioning after `1` day. |
 | **Phasite**       | **Looking-Glass** |  | While Looking-Glass is held against a thin obstacle, Phasite allows the user to extend one hand and any held tool through it. The user can manipulate objects on the other side, provided they are within arm's reach. This does not allow pulling things from the other side back through the obstacle. |
 | **Rubite**        | **Serenite**      |  | When Rubite's Spell causes Berserk, Serenite may immediately consume a Charge to reduce the resulting Berserk by `2` points. |
 | **Solite**        | **Warpite**       | Both Crystals' Stealth Penalty is always negated. | Grant `+10` Temporary HP to all creatures in a `5` Field AoE radius, at a spot of your choosing, up to `10` Fields away. |
@@ -1794,7 +1791,7 @@ In the common tongue, blood magic, utilizes fresh mage blood to disturbing effec
 | Level | Name                 | AP | Distance        | Ob                         | Effect(s)                      | Backfire Effect(s) |
 | ----- | -------------------- | -- | --------------- | -------------------------- | ------------------------------ | ------------------ |
 | 0     | Infusion             | 1  |                 | `SI`                       | **Concentration (1)**: Cut a gash into your skin, arcanically charge your blood and smear it on something (like a weapon). The blood begins to boil, causing it to deal an additional `SI * 3` [Burning](./strive-core.md#damage-types) Damage. You may avoid suffering [Arcane Overheat](#arcane-overheat--slag) if you choose to suffer `1D10` Pure Damage, instead. | You suffer `SI D4` points of Pure Damage. |
-| 0     | Snap                 | 2  | `10`            | Opposed by `Toughness + 1` | Snap a twig or similar and channel the destructive power into a victim. They suffer a [Bludgeoning Injury](./strive-core.md#bludgeoning-injuries) and `SI * 3` points of Pure Damage. | You suffer the Injury, instead. |
+| 0     | Snap                 | 2  | `10`            | Opposed by `Toughness + 1` | Snap a twig or similar thing and channel the destructive power into a victim. They suffer a [Bludgeoning Injury](./strive-core.md#bludgeoning-injuries) and `SI * 2` points of Pure Damage. | You suffer the Injury, instead. |
 | 1     | Blood Whip           | 2  | `SI * 5`        | `Opposed`                  | Have your blood lash out at a ST. You may avoid suffering [Arcane Overheat](#arcane-overheat--slag) if you choose to suffer `1D10` Pure Damage, instead. <br> `≤ 1` Hit: `5 + SI` [Slashing](./strive-core.md#damage-types) <br> `= 2` Hits: `5 + SI * 2` [Slashing](./strive-core.md#damage-types) <br> `≥ 3` Hits: `5 + SI * 3` [Slashing](./strive-core.md#damage-types) | You suffer `1D10` points of Pure Damage. |
 | 2     | Blood Boil           | 2  | `SI * 2`        | Opposed by `Toughness + 1` | Bring a ST's blood to a boil. <br> `≤ 1` Hit: `SI * 2` Pure <br> `= 2` Hits: `SI * 3` Pure <br> `≥ 3` Hits: `SI * 4` Pure | You suffer `1D10 Burning` Damage, instead. |
 | 2     | Bond of Suffering    | 1  | `SI * 5`        | `SI`                       | **Concentration (2)**: Your blood forms a bond between two designated creatures, who then share all Damage and healing. You may avoid suffering [Arcane Overheat](#arcane-overheat--slag) if you choose to suffer `1D10` Pure Damage, instead. | You suffer twice as much [Direct Damage](./strive-core.md#damage--effects), until the start of your next Turn. |
@@ -1816,16 +1813,16 @@ In order to bind a soul, a Soul-Seal is required. This seal has to take the form
 
 | Level | Name                 | AP | Distance      | Ob                     | Effect(s)                      | Backfire Effect(s) |
 | ----- | -------------------- | -- | ------------- | ---------------------- | ------------------------------ | ------------------ |
-| 0     | Soul Blast           | 2  | `SI * 5`      | Opposed by `Tough + 1` | Blast the soul from a ST's body. The experience weakens them, rendering them [Marked](strive-core.md#marked). <br> `≤ 1` Hit: `SI * 2` Pure <br> `= 2` Hits: `SI * 3` Pure <br> `≥ 3` Hits: `SI * 4` Pure | You are affected, instead. |
+| 0     | Soul Blast           | 2  | `SI * 5`      | Opposed by `Tough + 1` | Blast the soul from a ST's body. The experience weakens them, rendering them [Marked](strive-core.md#marked). <br> `≤ 1` Hit: `SI * 2` Psychic <br> `= 2` Hits: `SI * 3` Psychic <br> `≥ 3` Hits: `SI * 4` Psychic | You are affected, instead. |
 | 1     | Command Bound Soul   | 1  | `SI * 3`      | Opposed by `Wit - SI`  | Issue a single command that a bound soul **must** follow. | Instead of the intended command, it will hear some other, random order. Consult your GM! |
-| 1     | Break Binding        | 3  |               | `SI of the seal`       | Break a Soul-Binding and send the soul back to the Plane Of The Dead, leaving its former body inanimate and soulless. | Your soul is momentarily displaced from your body. You suffer `10` points of Pure Damage! |
+| 1     | Break Binding        | 3  |               | `SI of the seal`       | Break a Soul-Binding and send the soul back to the Plane Of The Dead, leaving its former body inanimate and soulless. | Your soul is momentarily displaced from your body. You suffer `10` points of Psychic Damage! |
 | 2     | Soul Tether          | 1  | `SI * 5`      | `2`                    | **Concentration (3)**: An ethereal tether forms between two designated creatures, who then share all Damage and healing. Both creatures are perfectly aware of each other's location and current emotional state and may even exchange thoughts. | You suffer twice as much Damage from all physical sources, until the start of your next Turn. |
 
 **Rituals**
 
 | Level | Name                 | Time Increment | Ob          | Ritualists | Effect(s)                      | Side-Effect(s)     | Backfire Effect(s) |
 | ----- | -------------------- | -------------- | ----------- | ---------- | ------------------------------ | ------------------ | ------------------ |
-| 0     | Call and Bind a Soul | 10 Minutes     | `SI`        | 1+         | Create a Soul-Binding at the strength of the chosen `SI`. The larger, heavier and more complex a body is, the harder it is to create a binding. Anything larger than, heavier or more complex than a human will make the Soul-Binding harder. `2` for a small and simple, `3` for a moderate, `4` for a large and `5+` for a huge and complex binding. Consult your GM. Requires a Soul-Seal. Replacing an existing binding is possible, but the Test must exceed the original soul-seal's strength. | The ordeal is particularly difficult and causes `+3` [Strain](./strive-core.md#stamina--strain). | Your soul is momentarily displaced from your body. You suffer `1D10` points of Pure Damage! |
+| 0     | Call and Bind a Soul | 10 Minutes     | `SI`        | 1+         | Create a Soul-Binding at the strength of the chosen `SI`. The larger, heavier and more complex a body is, the harder it is to create a binding. Anything larger than, heavier or more complex than a human will make the Soul-Binding harder. `2` for a small and simple, `3` for a moderate, `4` for a large and `5+` for a huge and complex binding. Consult your GM. Requires a Soul-Seal. Replacing an existing binding is possible, but the Test must exceed the original soul-seal's strength. | The ordeal is particularly difficult and causes `+3` [Strain](./strive-core.md#stamina--strain). | Your soul is momentarily displaced from your body. You suffer `1D10` points of Psychic Damage! |
 | 5     | Call back a Soul     | 1 Hour         | `5`         | 1+         | Target a specific soul and recall them into their prior body. This isn't, strictly speaking, the same as binding a soul. It is easier to recall the soul that previously inhabited a body, the shorter the time of death has been. However, targeting a specific soul is an immensely difficult undertaking and shouldn't be taken lightly. | The ordeal is particularly difficult and causes `+3` [Strain](./strive-core.md#stamina--strain). | Your soul is evicted from your body and another soul takes its place. Your Character is effectively removed from the world. |
 | 5     | Create Phylactery    | 1 Hour         | `4`         | 1          | Bind a portion of your Aetherium - soul and DNA - to a chunk of Abyssalite. For as long as the Phylactery remains intact, every time you die, it will bring you back to life near it, but every revival will cost you some of your sanity and you lose `-1` Wit. | The Phylactery becomes flawed. It will revive you as planned, but imperfectly. You suffer `+1` random Injury upon revival. | Your soul is temporarily drawn into the Phylactery and your body becomes a mindless Zombie for `5` Rounds! |
 
@@ -1899,19 +1896,16 @@ The following is a list of all [Character Traits](#character-traits) of this Mod
 You are entirely incapable of Magic, to the point that the Arcanosphere slows around you. Your [Arcana](#arcana-arc) Attribute can never be above Level `0`. All Magic used against you loses `1` [SI](#spell-intensity-si) **or** deals `5` points of Damage less - *you choose*.
 
 ### Armored Confidence
-When wearing heavy armor, your confidence in it allows you to [Counter-Attack](./strive-core.md#counter-Attack) whenever you are hit, at the cost of `-1` [Stamina](./strive-core.md#stamina--strain).
+When wearing heavy armor, your confidence in it allows you to freely [Counter-Attack](./strive-core.md#counter-Attack) once per Round when you are Attacked.
 
 ### Breath Weapon
-Obvious jokes aside, your breath can deal some tangible Damage. `1D8 + 2` of either Acid, Burning, Freezing or Poison Damage (choose one when receiving the Trait). This costs `1` AP and `1` [Stamina](./strive-core.md#stamina--strain) and launches a ranged Attack in an AoE cone with a distance of `3` Fields. Can only be used once per Turn. 
+Obvious jokes aside, your breath can deal some tangible Damage. `1D8 + 2` of either Acid, Burning, Freezing or Poison Damage (choose one when receiving the Trait). This costs `1` AP and `1` [Stamina](./strive-core.md#stamina--strain) and launches a ranged Attack in an AoE cone with a distance of `3` Fields. Can only be used once per Round. 
 
 ### Hot-Head
 When in the [Consuming Arcane Overheat](#arcane-overheat--slag) threshold, suffer `-5` points of Damage (minimum `0`) from it.
 
-### Hyperattentive
-Can [Concentrate](./strive-core.md#concentration) on `+1` spell.
-
 ### Radiator
-Whenever your Arcane Slag is reduced, it is reduced by `+2` more. Whenever your Arcane Overheat is reduced, it is reduced by `+3` more.
+Whenever your Arcane Slag is reduced, it is reduced by `+1` more. Whenever your Arcane Overheat is reduced, it is reduced by `+2` more.
 
 ### Tempered
 Your [Arcane Overheat](#arcane-overheat--slag) thresholds are calculated as if your Arcana was `+1` Level higher.
@@ -2604,9 +2598,9 @@ A massive, monstrous mass of bare flesh and bone. Its skin is like fish's mail, 
 * **Corrupt Reality (Arc/Arc)**:
   * A shockwave sends tremors through reality. All in a `20` Field diameter around are affected. Chunks of earth begin to float and warp. The battlefield changes its visage, bending around the Time-Eater. 
   * Level: `5`, AP: `4`, Ob: `2`, Ranged, AoE, Innate
-  * `≤ 1` Hit: `6` Pure; `+2` [Corruption](#corruption); Knock-Back `3` Fields
-  * `= 2` Hits: `8` Pure; `+2` [Corruption](#corruption); Knock-Back `4` Fields
-  * `≥ 3` Hits: `10` Pure; `+3` [Corruption](#corruption); Knock-Back `5` Fields
+  * `≤ 1` Hit: `6` Psychic; `+2` [Corruption](#corruption); Knock-Back `3` Fields
+  * `= 2` Hits: `8` Psychic; `+2` [Corruption](#corruption); Knock-Back `4` Fields
+  * `≥ 3` Hits: `10` Psychic; `+3` [Corruption](#corruption); Knock-Back `5` Fields
 
 **Legendary Actions**:
 * **Bend Light**:
@@ -2968,14 +2962,14 @@ This minor Demon appears to be some sort of stone-golem. Molten lava drips from 
 **Skills**:
 * [Self-Control (Tough/Wit)](./strive-core.md#self-control-toughwit): Level `4`
 * **Obey! (Tough/Wit)**:
-  * **Concentration (3)**: Command any ST, up to `6` Fields away, to obey you! Their will is no longer their own. Commands are given telepathically, at the cost of `-1` AP. 
+  * **Concentration (3)**: Command any ST, up to `6` Fields away, to obey you! Their will is no longer their own. Commands are given telepathically, at the cost of `1` AP. 
   * Level: `4`, AP: `3`, Ob: `Opposed by Self-Control`, Ranged, ST, Innate
 * **Serve Harder!**:
   * If dominating another creature's mind, bolster it, at the cost of its health.
   * AP: `3`, Ob: `1`, Ranged, ST, Innate
-  * `≤ 1` Hit: Your servant must move towards a foe, up to `4` Fields far, which may provoke Opportunity Attacks, and also suffers `2` Pure Damage.
-  * `= 2` Hits: Your servant gets an immediate Turn, and must fulfill your command, but also suffers `5` Pure Damage.
-  * `≥ 3` Hits: Your servant gets an immediate Turn, with `+2` AP, and must fulfill your command, but also suffers `8` Pure Damage.
+  * `≤ 1` Hit: Your servant must immediately move towards a foe, up to `4` Fields far, which may provoke Opportunity Attacks, and also suffers `2` Psychic Damage.
+  * `= 2` Hits: Your servant gets an immediate Turn, and must fulfill your command, but also suffers `5` Psychic Damage.
+  * `≥ 3` Hits: Your servant gets an immediate Turn, with `+2` AP, and must fulfill your command, but also suffers `8` Psychic Damage.
 * **Whip Strike (Agi/Str)**:
   * Strike a ST, up to `3` Fields away, with your stone-whip. 
   * Level: `3`, AP: `2`, Ob: `Opposed`, Ranged, ST, Innate
@@ -3136,11 +3130,11 @@ This major Demon looks like a massive half-rotted and calcified, hunched bipedal
 * **Breath Of Death (Tough/Tough)**:
   * Breathe darkness in a `5` Field AoE cone. 
   * Level: `5`, AP: `3`, Ob: `2`, AoE, Innate
-  * `≤ 1` Hit: `3` Pure
-  * `= 2` Hits: `4` Pure; All victims whose Self-Control is `≤ 2` become Terrified of you! 
-  * `≥ 3` Hits: `8` Pure; All victims whose Self-Control is `≤ 3` become Terrified of you! 
-* **Draw Life (Arc/Arc)**:
-  * With a terrible inverted howl, Pull all others, in a `10` Field diameter AoE around you, towards you by `5` Fields, who suffer `2` Pure Damage. You cannot suffer impact Damage from this. 
+  * `≤ 1` Hit: `3` Psychic
+  * `= 2` Hits: `4` Psychic; All victims whose Self-Control is `≤ 2` become Terrified of you! 
+  * `≥ 3` Hits: `8` Psychic; All victims whose Self-Control is `≤ 3` become Terrified of you! 
+* **Call Prey (Arc/Arc)**:
+  * With a terrible inverted howl, Force-Move all others, in a `10` Field diameter AoE around you, towards you by `5` Fields, who suffer `2` Psychic Damage. You cannot suffer impact Damage from this. 
   * Level: `5`, AP: `2`, Ob: `2`, AoE, Innate
 
 **Legendary Actions**:
@@ -3152,7 +3146,7 @@ This major Demon looks like a massive half-rotted and calcified, hunched bipedal
 ###### Growing Darkness
 At the start of every Round, build up `+1` Darkness and place Unnatural Darkness in a `3` Field AoE diameter in a spot of your choosing, up to `10` Fields far away. The Unnatural Darkness lasts until the end of Combat, or your death. 
 * `Darkness >= 2`: When you stand in Unnatural Darkness, you now have `4D` Defense.
-* `Darkness >= 4`: Foes who stand in Unnatural Darkness, suffer `3` Pure Damage every Tick. 
+* `Darkness >= 4`: Foes who stand in Unnatural Darkness, suffer `3` Psychic Damage every Tick. 
 * `Darkness >= 6`: When you stand in Unnatural Darkness, gain `+1` Edge at the start of every Round.
 * `Darkness >= 8`: Once per Combat, summon a [Lesser Wendigo](#lesser-wendigo) to your side, which emerges from a spot of Unnatural Darkness.
 * `Darkness >= 10`: Once per Round, when you stand in Unnatural Darkness, you may now ignore one [Instance of Damage](./strive-core.md#damage--effects).
@@ -3616,10 +3610,10 @@ An intelligent and cruel leader among the Swine. Its gaze attentively surveys al
   * A shaman commands respect and terror.
   * Level: `5`, Innate
   * **Fire Up The Blood**:
-    * Strike up a haunting chant, in demonic language, stirring the blood of your fellow Swine. One of of them, up to `15` Fields away is enraged, and overwhelmed with their demoic blood beginning to boil, which starts leaking out of their eyes and nostrils. Until the end of combat, every tick, they suffer `3` points of Pure Damage, but also deal an additional `8` points of Bludgeoning Damage on every successful Attack. 
+    * Strike up a haunting chant, in demonic language, stirring the blood of your fellow Swine. One of of them, up to `15` Fields away is enraged, as their demonic blood begins to boil and leak out of their eyes and nostrils. Until the end of Combat, every tick, this enraged Swine suffers `3` points of Pure Damage, but also deals an additional `8` points of Bludgeoning Damage on every successful Attack. 
     * AP: `3`, Ob: `2`, ST (ally Swine), Ranged: `15`, Vocal
   * **Drums Of Terror**:
-    * Beating on a drum with a... face... stretched across it, instill terror in your foes. Every non-Swine in a `15` Field AoE radius around must succeed a Self-Control Test, or else become [Terrified](strive-core.md#terrified) of the shaman. 
+    * Beating on a drum with a human face stretched across it, instill terror in your foes. Every non-Swine in a `15` Field AoE radius around must succeed a Self-Control Test with Ob equal to the Shaman's `Hits + 1`, or else become [Terrified](strive-core.md#terrified) of the shaman. 
     * AP: `2`, Ob: `Opposed by Self-Control + 1`, MST, Ranged: `15`, Auditory
   * **You Die When I Let You!**:
     * **Reaction**: Once in a battle, when an ally's HP are reduced to `0`, they are instead reduced to your `Hits * 3`. 
@@ -3828,7 +3822,7 @@ Alps are a fairly common occurence throughout the world. How they reproduce is a
 **Skills**: 
 * **Stealth**: Level `3`
 * **Induce Nightmare (Wit/Arc)**:
-  * Induces nightmares on all nearby (`20` Field AoE radius around the Alp) sleeping Characters. This strengthens the Alp, removing `1` active Injury for every induced nightmare. The Alp gains `+3` to Strength and `+1` to Toughness. While nightmare lasts, every Turn the Alp regains `5` HP for every nightmare and every victim suffers `5` Pure Damage. Nightmare lasts for `5` Rounds or `30` minutes. Any creature with a nightmare can be woken up (in any way you like), at Ob `3`. The Alp immediately loses boons for every Character woken up early. This ability does not stack with itself. After the time is up, the affected creatures automatically wake up. 
+  * Induces nightmares on all nearby (`20` Field AoE radius around the Alp) sleeping Characters. This strengthens the Alp, removing `1` active Injury for every induced nightmare. The Alp gains `+3` to Strength and `+1` to Toughness. While nightmare lasts, every Turn the Alp regains `5` HP for every nightmare and every victim suffers `5` Psychic Damage. Nightmare lasts for `5` Rounds or `30` minutes. Any creature with a nightmare can be woken up (in any way you like), at Ob `3`. The Alp immediately loses boons for every Character woken up early. This ability does not stack with itself. After the time is up, the affected creatures automatically wake up. 
   * Does not stack: Every sleeping Character can only be affected once. 
   * Level: `7`, AP: `2`
 * **Induce Sleep (Wit/Arc)**:
@@ -4193,14 +4187,15 @@ Traits:
   * `≥ 3` Hits: `9` Burning
 
 ### Void's Lament
-This variant of Voidling is a floating ball of swirling shadow. Eyes regularly materialize and then disintegrate on its body. 
+This variant of Voidling is a floating ball of swirling shadow. Eyes regularly materialize and disintegrate on its body. 
 
 * Power: Elite, CR: `12`
-* Roles: Artillery
+* Roles: Artillery, Brawler
   * A particularly tricky foe, that floats just out of melee reach, keeping its distance and using a variety of Gazes to deadly effect. 
   * Will use every Gaze it has, one after another, except Lamenting Gaze, which it uses only after all other Gazes. 
+  * Lamenting Gaze allows it to heal, increasing its staying power considerably, as it also has significant armor.
 * Behavior: 
-  * 
+  * Always floats towards minds that it can sense, seeking to oppose them. 
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -4215,7 +4210,7 @@ Traits: [Glider + Floater (`10` Fields above the ground)](./strive-core.md#glide
 
 **Skills**:
 * **Chilling Gaze (Arc/Arc)**:
-  * The Void calls, its gaze merciless. A ST is chilled to the bone. 
+  * The Void calls, its gaze is cold and merciless. A ST is chilled to the bone. 
   * Level `5`, AP: `2`, Ob: `Opposed by Toughness`, Ranged, ST, Innate
   * `≤ 1` Hit: `4` Freezing
   * `= 2` Hits: `6` Freezing
@@ -4232,6 +4227,6 @@ Traits: [Glider + Floater (`10` Fields above the ground)](./strive-core.md#glide
 * **Lamenting Gaze (Arc/Arc)**:
   * All targets in a `10` Field AoE cone are stricken with inconsolable emptiness, their soul is briefly drawn from their body, before it snaps back into place. Can only be used after all othr Gazes have been used at least once before. 
   * Level: `5`, AP: `3`, Ob: `1`, Ranged, AoE, Innate
-  * `≤ 1` Hit: `4` Pure; Self `+10` HP
-  * `= 2` Hits: `6` Pure; Self `+15` HP
-  * `≥ 3` Hits: `8` Pure; Self `+20` HP
+  * `≤ 1` Hit: `4` Psychic; Self `+10` HP
+  * `= 2` Hits: `6` Psychic; Self `+15` HP
+  * `≥ 3` Hits: `10` Psychic; Self `+20` HP

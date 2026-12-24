@@ -381,10 +381,12 @@ By using STRIVE (that includes but is not limited to viewing, reading, referenci
     - [Dual Wielder](#dual-wielder)
     - [Deep Lungs](#deep-lungs)
     - [Gritty](#gritty)
+    - [Hyperattentive](#hyperattentive)
     - [Flows Like Water](#flows-like-water)
     - [Inconspicuous](#inconspicuous)
     - [Innate Armor](#innate-armor)
     - [Long Arms](#long-arms)
+    - [Mind Bastion](#mind-bastion)
     - [Productive](#productive)
     - [Quick Thinker](#quick-thinker)
     - [Shrewd Trapper](#shrewd-trapper)
@@ -1512,7 +1514,7 @@ You may spend Grit Points at any time during a Round for the following effects (
 * On a [Test](#tests), gain `+1` [Edge](#edge). 
 * Increase [Stamina](#stamina) by `1D4`. 
 * Reduce [Strain](#strain) by `1`. 
-* On your next successful Attack, deal `+8` points of [Pure Damage](#damage-types). 
+* On your next successful Attack, deal `+5` points of [Pure Damage](#damage-types). 
 * Gain `+1D4` [AP](#action-points-ap). 
 
 ### Stamina & Strain
@@ -1581,13 +1583,14 @@ All Damage is inflicted with one of these types, which dictate the type of [Inju
 | Damage Type | Description                                                            | Treatment Skill              | Additional Penalty                          |
 | ----------- | ---------------------------------------------------------------------- | ---------------------------- | ------------------------------------------- |
 | Acid        | Dissolves anything it touches, depending on circumstance.              | [Medicine](#medicine-agiwit) | `-1` [AP](#action-points-ap) per Turn       |
-| Bludgeoning | Inflicted by blunt weapons and [Unarmed](#unarmed-combat-agistr) Attacks. Can cause a Character to fall [Unconscious](#unconscious), for that, see [Bludgeoned To 0 Hp](#bludgeoned-to-0-hp). | [Surgery](#surgery-agiwit)   | `+1` [Strain](#strain)           |
+| Bludgeoning | Inflicted by blunt weapons and [Unarmed](#unarmed-combat-agistr) Attacks. Can cause a Character to fall [Unconscious](#unconscious), for that, see [Bludgeoned To 0 Hp](#bludgeoned-to-0-hp). | [Surgery](#surgery-agiwit) | `+1` [Strain](#strain) |
 | Burning     | Inflicted by extreme heat.                                             | [Surgery](#surgery-agiwit)   | `+1` [Immolated](#immolated)                |
 | Electrical  | Inflicted by eletrical shock.                                          | [Medicine](#medicine-agiwit) | `+1` [Electrified](#electrified)            |
 | Freezing    | Inflicted by extreme cold.                                             | [Medicine](#medicine-agiwit) | `+1` [Frostbitten](#frostbitten)            |
 | Piercing    | Usually inflicted by any sort of stabbing weapon, like a spear, or an animal's stinger. | [Surgery](#surgery-agiwit)   | `+1` [Bleeding](#bleeding) |
 | Poison      | Inflicted over time, through imbibed or injected substances.           | [Medicine](#medicine-agiwit) | Flip a coin. On heads - `+1` [Berserk](#berserk), on tails - `+1` [Terrified](#terrified) |
-| Pure        | A special Damage type that **cannot be reduced in any way**.           | [Surgery](#surgery-agiwit)   | `+1` [Strain](#strain)                      |
+| Psychic     | Damage inflicted directly upon a creature's mind, consciousness or sense of self. Ordinary physical Armor cannot reduce Psychic Damage, but specific resistances may. | [Medicine](#medicine-agiwit) | `+1` Ob to [Self-Control](#self-control-toughwit) Tests. |
+| Pure        | A special Damage type that **cannot be reduced in any way**.           | [Surgery](#surgery-agiwit)   |                                             |
 | Slashing    | Usually inflicted by any sort of cutting/slashing weapon, like a blade, or a talon. | [Medicine](#medicine-agiwit) | `+1` [Bleeding](#bleeding)     |
 
 ### Damage Resistances
@@ -2481,7 +2484,7 @@ In the table above, "harm" means inflicting Damage, negative Conditions or in an
 | ---------------------------------------------------------------------------------------------------------------------- | ------------------------- | ---------------------- | ----------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------- |
 | Death Mark <br><img src="../../img/heroic-act_death-mark.svg" width="64px" height="64px"></img>                        | `-15`                     | Until the end of combat, a chosen enemy is [Marked](#marked). Every [Instance of Direct Damage](#damage--effects) they suffer causes them `+1` point of [Bleeding](#bleeding). This [Condition](#condition) cannot be removed normally. | Until the end of combat, a chosen **enemy and PC** are [Marked](#marked). Every [Instance of Direct Damage](#damage--effects) either suffers causes them `+1` point of [Bleeding](#bleeding). The effects from Death Pact and Damage over time effects do not trigger the Bleeding increase. This [Condition](#condition) cannot be removed normally, and ends automatically when one of the two Characters is struck down. Also, when that happens, the survivor gains `+10` [Temporary HP](#temporary-health-points). | `+15` | Death Pact <br><img src="../../img/desperate-measure_death-pact.svg" width="64px" height="64px"></img> |
 | Finest Hour <br><img src="../../img/heroic-act_finest-hour.svg" width="64px" height="64px"></img>                      | `-30`                     | A PC of choice gets an immediate Turn, with `4` [AP](#action-points-ap). | All PCs get an immediate Turn, with `3` [AP](#action-points-ap), but also suffer `+3` points of [Bleeding](#bleeding). | `+20` | Final Hour <br><img src="../../img/desperate-measure_final-hour.svg" width="64px" height="64px"></img> |
-| Finish It! <br><img src="../../img/heroic-act_finish-it.svg" width="64px" height="64px"></img>                         | `-30`                     | A chosen PC launches an immediate Attack against a chosen foe, with `+1` [Edge](#edge). If successful, that foe suffers its `Injury count * 3` points of additional Pure Damage, after all other Damage is resolved. | A chosen PC launches an immediate Attack against a chosen foe, with `+1` [Edge](#edge). If successful, the foe suffers its `Injury count * 4` points of additional Pure Damage, after all other Damage is resolved. If the foe survives even after the additional Damage is applied, the PC suffers `(Injury count * 3) + 5` points of Pure Damage. | `+10` | You or Me <br><img src="../../img/desperate-measure_you-or-me.svg" width="64px" height="64px"></img> |
+| Finish It! <br><img src="../../img/heroic-act_finish-it.svg" width="64px" height="64px"></img>                         | `-30`                     | A chosen PC launches an immediate Attack against a chosen foe, with `+1` [Edge](#edge). If successful, that foe suffers its `Injury count * 3` points of additional Psychic Damage, after all other Damage is resolved. | A chosen PC launches an immediate Attack against a chosen foe, with `+1` [Edge](#edge). If successful, the foe suffers its `Injury count * 4` points of additional Psychic Damage, after all other Damage is resolved. If the foe survives even after the additional Damage is applied, the PC suffers `(Injury count * 3) + 5` points of Psychic Damage. | `+10` | You or Me <br><img src="../../img/desperate-measure_you-or-me.svg" width="64px" height="64px"></img> |
 | Pre-Emptive Strikes <br><img src="../../img/heroic-act_pre-emptive-strikes.svg" width="64px" height="64px"></img>      | `-30`                     | For `2` Rounds, a chosen PC's first self-initiated [Attack Action](#Attacking) every Round costs no [AP](#action-points-ap)! | Until the end of combat, a chosen PC's first self-initiated [Attack Action](#Attacking) every Round costs no [AP](#action-points-ap), with `+1` [Edge](#edge). However, one foe gets the same boon, albeit without the Edge bonus! | `+30` | Martial Trance <br><img src="../../img/desperate-measure_breakout-strikes.svg" width="64px" height="64px"></img> |
 | Tactical Repositioning <br><img src="../../img/heroic-act_tactical-repositioning.svg" width="64px" height="64px"></img>| `-10`                     | All PCs may immediately re-position, moving up to `10` Fields, without triggering any [Opportunity Attacks](#opportunity-Attacks). Normal [movement rules](#combat-movement) apply. | All PCs may immediately re-position, moving up to `15` Fields, without triggering any [Opportunity Attacks](#opportunity-Attacks). Normal [movement rules](#combat-movement) apply. However, up to three foes immediately gain `+1`, or one foe `+3` [AP](#action-points-ap). | `+10` | Desperate Repositioning <br><img src="../../img/desperate-measure_desperate-repositioning.svg" width="64px" height="64px"></img> |
 | Unyielding <br><img src="../../img/heroic-act_unyielding.svg" width="64px" height="64px"></img>                        | `-20`                     | For `2` Rounds, a chosen PC may freely [Counter-Attack](#counter-Attack) all Attacks directed against them or an adjacent ally with `+1` [Edge](#edge). | Until the end of combat, a chosen PC may freely [Counter-Attack](#counter-Attack) all Attacks directed against them or an adjacent ally with `+1` [Edge](#edge). However up to `3` times per Round, all foes may now also freely [Counter-Attack](#counter-Attack) this PC's Attacks. The limit is a total across all foes, **not** for each foe individually. | `+20` | Cornered <br><img src="../../img/desperate-measure_cornered.svg" width="64px" height="64px"></img> |
@@ -3138,16 +3141,19 @@ The boons from meals do not stack. Eating a second meal will have it override al
 The following is a list of all [Character Traits](#character-traits) of the core rules. 
 
 ### Competitive Tosser
-You can throw objects `+4` Fields far and gain `+1` [Edge](#edge) for all [Throwing](#throwing) Tests.
+You can throw objects `+4` Fields far, regardless of their Bulk and gain `+1` [Edge](#edge) for all [Throwing](#throwing) Tests.
 
 ### Dual Wielder
 Gain the ability to effectively use two weapons at the same time. When making successful Attacks with one weapon, add half (RU) of the other's Damage to Attacks and gain `+1D` for Defense Tests made.
 
 ### Deep Lungs
-Raise your maximum Stamina by `+3`. 
+Raise your maximum Stamina by `+5`. 
 
 ### Gritty
 Whenever you gain Grit Points, gain `+1` more.
+
+### Hyperattentive
+Can [Concentrate](./strive-core.md#concentration) on `+1` Concentration effect simultaneously.
 
 ### Flows Like Water
 Gain the ability to re-direct a Forced-Movement onto an adjacent Character, at the cost of `-1` AP.
@@ -3161,11 +3167,14 @@ Whether naturally tough-skinned or artificially enhanced, your hide proves espec
 ### Long Arms
 All your Melee Attacks can be used against targets up to two Fields away. You effectively implicitly gain the [Long Reach Weapon Trait](#foundational-weapon-traits) for all Attacks.
 
+### Mind Bastion
+Your mind is particularly fortified. Once per Round, Resist up to `6` Psychic Damage or gain `+1` [Edge](#edge) on a Test to resist or shrug off [Berserk](#berserk), [Drug-Addicted](#drug-addicted), [Jealous](#jealous), [Pacified](#pacified) and [Terrified](#terrified). 
+
 ### Productive
 Whenever you Craft Assets, you produce twice as many.
 
 ### Quick Thinker
-Improve your [Base Initiative](#base-initiative-bi) by `+3`
+Improve your [Base Initiative](#base-initiative-bi) by `+5`
 
 ### Shrewd Trapper
 Every trap you lay in advance is `+1` Ob harder to detect and will deal an additional `+5` points of Pure damage.
@@ -3179,7 +3188,7 @@ For one of your Skills, change its Base Attributes to any other Attributes of yo
 > E.g. changing Unarmed Combat to use Agility instead of Strength for its effect resolutions. 
 
 ### Steadfast
-Increases [Stability](#stability-stabil) by `+2`. 
+Increases [Stability](#stability-stabil) by `+4`. 
 
 ### Steady Aim
 [Ranged](#ranged) penalties begin one Distance Increment later. 
@@ -3205,9 +3214,9 @@ Adds the following Expertises to [Acrobatics](#acrobatics-agistr):
 | Name                 | AP | Ob          | Description        |
 | -------------------- | -- | ----------- | ------------------ |
 | Vault & Jab          | 2  | Opposed - 1 | Vault over an enemy, placing yourself directly behind them, launch a free Attack against them and push them away... <br> `≤ 1` Hit: `1` Field. <br> `= 2` Hits: `2` Fields. <br> `≥ 3` Hits: `3` Fields. |
-| Bounce Back          | /  | /           | **Reaction**: When knocked down immediately get back up, at no [AP](#action-points-ap) cost. You must not be wearing armor. Can only be used once per Round. |
+| Bounce Back          |    |             | **Reaction**: When knocked down immediately get back up, at no [AP](#action-points-ap) cost. You must not be wearing armor. Can only be used once per Round. |
 | Area Evasion         | 1  | 1           | **Reaction**: Suffer... <br> `≤ 1` Hit: `2` fewer points of AoE Damage. <br> `= 2` Hits: `4` fewer points of AoE Damage. <br> `≥ 3` Hits: `6` fewer points of AoE Damage. |
-| Shield Breaker       | /  | /           | **Passive**: You know to exploit the lethargy of shields and can circumvent their defensive bonuses. Against you, shields always count as `+1` degree of [Flanked](#flanking)! |
+| Shield Breaker       |    |             | **Passive**: You know to exploit the lethargy of shields and can circumvent their defensive bonuses. Against you, shields always count as `+1` degree of [Flanked](#flanking)! |
 
 ### Wordsmith
 Your cunning with words is unmatched. You gain `+1` [Edge](#edge) to [Persuasion](#persuasion-witwit) Tests. 
