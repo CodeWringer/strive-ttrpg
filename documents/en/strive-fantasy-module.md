@@ -901,7 +901,7 @@ See also the [Core rule's Asset appendix](./strive-core.md#assets-appendix).
 | Poison Resistance Potion | 1    | 2               | `4 / QoD` / `18`      | Once imbibed, reduces all incurred poison Damage by `Q * 2`, for up to `Q` hours. |
 | Sleeping Poison          | 1    | 3               | `3 / QoD` / `18` / +1 | Causes a victim to feel incredibly sleepy. Unless they succeed a [Self-Control](./strive-core.md#self-control-toughwit) Test at Ob `Q`, they will fall asleep the first chance they get. They cannot be woken from this state for at least `6` hours, except through the use of harmful force. |
 | Smoke Bomb               | 1    | 3               | `4 / QoD` / `12`      | A small fragile shell, filled with a very fine powder which when broken causes an area in a `Q` Field AoE radius to be covered in smoke. It is impossible to see through and ranged Attacks within or through the smoke-covered area suffer `+2` Ob. Victims caught in the smoke may be forced to cough. The smoke lasts `6` Turns or `30` seconds. |
-| Throwing Blade           | 1    | 6               | `3 / QoD` / `18`      | A small weighted blade, like a knife or star, well suited to being thrown. Can be used in melee and acts like a [Dagger](#light-blade), but with a penalty of `-2D` to Attack and Defense. `+1D` when [Thrown](./strive-core.md#throwing) for a ranged Attack. <br> `≤ 1` Hit: `4 + Str` Piercing <br> `= 2` Hits: `6 + Str` Piercing <br> `≥ 3` Hits: `8 + Str` Piercing |
+| Throwing Blade           | 1    | 6               | `3 / QoD` / `18`      | A small weighted blade, like a knife or star, well suited to being thrown. Can be used in melee and acts like a [Dagger](#light-blade), but with a penalty of `-2D` to Attack and Defense. `+1D` when [Thrown](./strive-core.md#throwing) for a ranged Attack. <br> `≤ 1`: `4 + Str` Piercing <br> `= 2`: `6 + Str` Piercing <br> `≥ 3`: `8 + Str` Piercing |
 | Tools                    | 1    | 2               | `3 / QoD` / `18`      | Various metal-made, proper tools. |
 | Trap: Acid               | 1    | 3               | `3 / QoD` / `18`      | A small metal frame with a central pressure pad which, when stepped on, sprays acid upwards at the victim. Causes `(Q * 2) + 6` Acid Damage. |
 | Trap: Bear               | 1    | 3               | `3 / QoD` / `18`      | A metal-jawed trap, capable of breaking bone and flesh. Deals `Q * 2` Bludgeoning and `Q * 2` Piercing Damage. Causes [Rooted](./strive-core.md#rooted) in the victim, which costs `3` AP to clear. |
@@ -1181,7 +1181,7 @@ Skill at using [Magic Runes](#runes).
 
 | Level | Name                 | AP | Ob     | Descripti          |
 | ----- | -------------------- | -- | ------ | ------------------ |
-| 4     | Hot Potato           | 1  | 3      | If using a Rune would fail and result in a [Spell-Backfire](#spell-backfire), drop the Rune, causing it to fire at...<br> `≤ 1` Hit: `-1` SI. <br> `= 2` Hits: `-2` SI. <br> `≥ 3` Hits: `-3` SI. |
+| 4     | Hot Potato           | 1  | 3      | If using a Rune would fail and result in a [Spell-Backfire](#spell-backfire), drop the Rune, causing it to fire at...<br> `≤ 1`: `-1` SI. <br> `= 2`: `-2` SI. <br> `≥ 3`: `-3` SI. |
 
 #### Sailing (Awar/Wit)
 Steering and maintaining a naval vessel. 
@@ -1193,9 +1193,9 @@ Traits: [Melee](./strive-core.md#foundational-weapon-traits)
 
 | Level | Name                 | AP | Ob          | Description <br> Damage                   |
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
-| 0     | Hack                 | 2  | Opposed     | Strike a ST. <br> `≤ 1` Hit: `4` Slashing + `2` Bludgeoning <br> `= 2` Hits: `5` Slashing + `3` Bludgeoning <br> `≥ 3` Hits: `6` Slashing + `2 + Str` Bludgeoning |
-| 0     | Savage Slash         | 2  | Opposed + 1 | Strike a ST. <br> `≤ 1` Hit: `3` Slashing; `+1` [Bleeding](./strive-core.md#bleeding) to the target (if it can bleed) <br> `= 2` Hits: `3` Slashing; `+2` [Bleeding](./strive-core.md#bleeding) to the target (if it can bleed) <br> `≥ 3` Hits:  `4` Slashing; `+3` [Bleeding](./strive-core.md#bleeding) to the target (if it can bleed) |
-| 2     | Cleave               | 3  | 2           | Attack up to `3` targets at once, in a `2` Field AoE cone in front of you. <br> `≤ 1` Hit: `4` Slashing <br> `= 2` Hits: `5` Slashing <br> `≥ 3` Hits:  `6` Slashing |
+| 0     | Hack                 | 2  | Opposed     | Strike a ST. <br> `≤ 1`: `4` Slashing + `2` Bludgeoning <br> `= 2`: `5` Slashing + `3` Bludgeoning <br> `≥ 3`: `6` Slashing + `2 + Str` Bludgeoning |
+| 0     | Savage Slash         | 2  | Opposed + 1 | Strike a ST. <br> `≤ 1`: `3` Slashing; `+1` [Bleeding](./strive-core.md#bleeding) to the target (if it can bleed) <br> `= 2`: `3` Slashing; `+2` [Bleeding](./strive-core.md#bleeding) to the target (if it can bleed) <br> `≥ 3`:  `4` Slashing; `+3` [Bleeding](./strive-core.md#bleeding) to the target (if it can bleed) |
+| 2     | Cleave               | 3  | 2           | Attack up to `3` targets at once, in a `2` Field AoE cone in front of you. <br> `≤ 1`: `4` Slashing <br> `= 2`: `5` Slashing <br> `≥ 3`:  `6` Slashing |
 
 #### Weapon \<Light Blade\> (Agi/Str)
 Skill for any [Light Blade](#light-blade) type weapons, such as daggers and one-handed swords. Versatile, but best used against inconvenienced foes, with an emphasis on Piercing Damage. 
@@ -1204,11 +1204,11 @@ Traits: [Melee](./strive-core.md#foundational-weapon-traits)
 
 | Level | Name                 | AP | Ob          | Description <br> Damage                   |
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
-| 0     | Slash                | 2  | Opposed     | Strike a ST. <br> `≤ 1` Hit: `4` Slashing <br> `= 2` Hits: `6` Slashing <br> `≥ 3` Hits: `7` Slashing |
-| 0     | Stab                 | 2  | Opposed     | Strike a ST. <br> `≤ 1` Hit: `5` Piercing <br> `= 2` Hits: `6` Piercing <br> `≥ 3` Hits: `8` Piercing |
-| 1     | Artery Cut           | 2  | Opposed + 1 | Strike a ST. <br> `≤ 1` Hit: `2` Slashing; `+1` [Bleeding](./strive-core.md#bleeding) to the target (if it can bleed). <br> `= 2` Hits: `3` Slashing; `+2` [Bleeding](./strive-core.md#bleeding) to the target (if it can bleed). <br> `≥ 3` Hits: `5` Slashing; `+2` [Bleeding](./strive-core.md#bleeding) to the target (if it can bleed). |
+| 0     | Slash                | 2  | Opposed     | Strike a ST. <br> `≤ 1`: `4` Slashing <br> `= 2`: `6` Slashing <br> `≥ 3`: `7` Slashing |
+| 0     | Stab                 | 2  | Opposed     | Strike a ST. <br> `≤ 1`: `5` Piercing <br> `= 2`: `6` Piercing <br> `≥ 3`: `8` Piercing |
+| 1     | Artery Cut           | 2  | Opposed + 1 | Strike a ST. <br> `≤ 1`: `2` Slashing; `+1` [Bleeding](./strive-core.md#bleeding) to the target (if it can bleed). <br> `= 2`: `3` Slashing; `+2` [Bleeding](./strive-core.md#bleeding) to the target (if it can bleed). <br> `≥ 3`: `5` Slashing; `+2` [Bleeding](./strive-core.md#bleeding) to the target (if it can bleed). |
 | 1     | Grappling Feint      | 2  | Opposed - 1 | Attack a ST with a feint, immediately close the distance and [Grapple](./strive-core.md#grappled) them. |
-| 2     | Target Weak-Spot     | 2  | Opposed + 2 | Strike a ST. `-2 Ob` against [Proned](./strive-core.md#prone) and/or [Grappled](./strive-core.md#grappled) targets. <br> `≤ 1` Hit: `5` Pure <br> `= 2` Hits: `6` Pure <br> `≥ 3` Hits: `8` Pure |
+| 2     | Target Weak-Spot     | 2  | Opposed + 2 | Strike a ST. `-2 Ob` against [Proned](./strive-core.md#prone) and/or [Grappled](./strive-core.md#grappled) targets. <br> `≤ 1`: `5` Pure <br> `= 2`: `6` Pure <br> `≥ 3`: `8` Pure |
 
 #### Weapon \<Long Blade\> (Agi/Str)
 Skill for any [Long Blade](#long-blade) type weapons, such as longswords and great-swords. Versatile and powerful with an emphasis on Slashing Damage. 
@@ -1217,11 +1217,11 @@ Traits: [Melee](./strive-core.md#foundational-weapon-traits), [Long Reach](./str
 
 | Level | Name                 | AP | Ob          | Description <br> Damage                   |
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
-| 0     | Slash                | 2  | Opposed     | `≤ 1` Hit: `5` Slashing <br> `= 2` Hits: `8` Slashing <br> `≥ 3` Hits: `12` Slashing |
-| 0     | Stab                 | 2  | Opposed     | `≤ 1` Hit: `4` Piercing <br> `= 2` Hits: `6` Piercing <br> `≥ 3` Hits: `9` Piercing |
-| 1     | Cleave               | 3  | 2           | Attack up to `2` targets at once, in a `2` Field AoE cone in front of you. <br> `≤ 1` Hit: `3` Slashing <br> `= 2` Hits: `4` Slashing <br> `≥ 3` Hits:  `6` Slashing |
-| 2     | Mord-Strike          | 2  | Opposed + 1 | Flip your weapon around and strike a ST on the head with the weight of the pommel. <br> `≤ 1` Hit: `3` Bludgeoning <br> `= 2` Hits: `4` Bludgeoning <br> `≥ 3` Hits: `3 + Str` Bludgeoning |
-| 3     | Whirlwind            | 3  | 2           | With far reaching swings of your weapon, let yourself be turned around by the flying blade, spinning like a carroussel and moving in a direction of your choosing, up to `4` Fields far. All other Characters are forced back by your onslaught. This does not provoke Opportunity Attacks. <br> `≤ 1` Hit: `1` Field <br> `= 2` Hits: `2` Fields <br> `≥ 3` Hits: `3` Fields |
+| 0     | Slash                | 2  | Opposed     | `≤ 1`: `5` Slashing <br> `= 2`: `8` Slashing <br> `≥ 3`: `12` Slashing |
+| 0     | Stab                 | 2  | Opposed     | `≤ 1`: `4` Piercing <br> `= 2`: `6` Piercing <br> `≥ 3`: `9` Piercing |
+| 1     | Cleave               | 3  | 2           | Attack up to `2` targets at once, in a `2` Field AoE cone in front of you. <br> `≤ 1`: `3` Slashing <br> `= 2`: `4` Slashing <br> `≥ 3`:  `6` Slashing |
+| 2     | Mord-Strike          | 2  | Opposed + 1 | Flip your weapon around and strike a ST on the head with the weight of the pommel. <br> `≤ 1`: `3` Bludgeoning <br> `= 2`: `4` Bludgeoning <br> `≥ 3`: `3 + Str` Bludgeoning |
+| 3     | Whirlwind            | 3  | 2           | With far reaching swings of your weapon, let yourself be turned around by the flying blade, spinning like a carroussel and moving in a direction of your choosing, up to `4` Fields far. All other Characters are forced back by your onslaught. This does not provoke Opportunity Attacks. <br> `≤ 1`: `1` Field <br> `= 2`: `2` Fields <br> `≥ 3`: `3` Fields |
 
 #### Weapon \<Chained Blade\> (Agi/Agi)
 Skill for [Chained Blade](#chained-blade) type weapons, an exotic and fantastical weapon type that uses an angled blade at the end of a light chain. A very versatile weapon that can move yourself and foes around and support an ally's Attacks. 
@@ -1230,8 +1230,8 @@ Traits: [Melee](./strive-core.md#foundational-weapon-traits), [Ranged (max. `8`)
 
 | Level | Name                 | AP | Ob          | Description <br> Damage                   |
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
-| 0     | Curved Toss          | 2  | Opposed     | Throw the weapon just past a ST and then with a flick, make it jump at their back. <br> `≤ 1` Hit: `4` Slashing <br> `= 2` Hits: `7` Slashing <br> `≥ 3` Hits: `10` Slashing |
-| 0     | Come Closer          | 2  | Opposed     | Throw the weapon just past a ST and then yank it back, catching them with it and pulling them closer to you. If the target is much larger and/or heavier than you, then you may pull *yourself* closer to them, for the same distance. <br> `≤ 1` Hit: `2` Fields; `2` Slashing <br> `= 2` Hits: `3` Fields; `3` Slashing <br> `≥ 3` Hits: `4` Fields; `4` Slashing |
+| 0     | Curved Toss          | 2  | Opposed     | Throw the weapon just past a ST and then with a flick, make it jump at their back. <br> `≤ 1`: `4` Slashing <br> `= 2`: `7` Slashing <br> `≥ 3`: `10` Slashing |
+| 0     | Come Closer          | 2  | Opposed     | Throw the weapon just past a ST and then yank it back, catching them with it and pulling them closer to you. If the target is much larger and/or heavier than you, then you may pull *yourself* closer to them, for the same distance. <br> `≤ 1`: `2` Fields; `2` Slashing <br> `= 2`: `3` Fields; `3` Slashing <br> `≥ 3`: `4` Fields; `4` Slashing |
 | 2     | Leg Sweep            | 2  | Opposed     | Swing the weapon at length and low, to sweep for an opponent's legs. Upon impact, yank the chain to sweep them off their feet, rendering them [Prone](./strive-core.md#prone). |
 | 4     | Think Twice          | 1  |             | **Reaction**: Upon one of your allies Attacking an enemy, you also throw your weapon straight at that enemy. Your ally's Attack is `-1` Ob easier as the enemy is confused by the two simultaneous Attacks! Your Attack does **not** cost the enemy any additional AP to defend against and is successful only if your ally's Attack is successful. Only possible once per Round. |
 
@@ -1242,9 +1242,9 @@ Traits: [Melee](./strive-core.md#foundational-weapon-traits)
 
 | Level | Name                 | AP | Ob          | Description <br> Damage                   |
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
-| 0     | Smash                | 2  | Opposed     | Strike a ST. <br> `≤ 1` Hit: `4` Bludgeoning <br> `= 2` Hits: `5` Bludgeoning <br> `≥ 3` Hits: `5 + Str` Bludgeoning |
-| 0     | Knockout Blow        | 2  | Oppose      | Strike a ST. <br> `≤ 1` Hit: `3` Bludgeoning; `-2` [Stamina](./strive-core.md#stamina--strain) to the target. <br> `= 2` Hits: `4` Bludgeoning; `-2` [Stamina](./strive-core.md#stamina--strain) to the target. <br> `≥ 3` Hits: `5` Bludgeoning; `-3` [Stamina](./strive-core.md#stamina--strain) to the target. |
-| 0     | Mighty Smash         | 2  | Opposed + 1 | Strike a ST. Costs `2` AP to defend against! <br> `≤ 1` Hit: `5 + Str` Bludgeoning <br> `= 2` Hits: `6 + Str` Bludgeoning <br> `≥ 3` Hits: `7 + Str` Bludgeoning |
+| 0     | Smash                | 2  | Opposed     | Strike a ST. <br> `≤ 1`: `4` Bludgeoning <br> `= 2`: `5` Bludgeoning <br> `≥ 3`: `5 + Str` Bludgeoning |
+| 0     | Knockout Blow        | 2  | Oppose      | Strike a ST. <br> `≤ 1`: `3` Bludgeoning; `-2` [Stamina](./strive-core.md#stamina--strain) to the target. <br> `= 2`: `4` Bludgeoning; `-2` [Stamina](./strive-core.md#stamina--strain) to the target. <br> `≥ 3`: `5` Bludgeoning; `-3` [Stamina](./strive-core.md#stamina--strain) to the target. |
+| 0     | Mighty Smash         | 2  | Opposed + 1 | Strike a ST. Costs `2` AP to defend against! <br> `≤ 1`: `5 + Str` Bludgeoning <br> `= 2`: `6 + Str` Bludgeoning <br> `≥ 3`: `7 + Str` Bludgeoning |
 
 #### Weapon \<Polearm\> (Str/Tough)
 Skill for [Polearm](#polearm) type weapons, like halberds, voulges, bardiches and pollaxes. An ideal support weapon, that can be used from the back-row. 
@@ -1253,11 +1253,11 @@ Traits: [Melee](./strive-core.md#foundational-weapon-traits), [Long Reach](./str
 
 | Level | Name                 | AP | Ob          | Description <br> Damage                   |
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
-| 0     | Slash                | 2  | Opposed     | Strike a ST. <br> `≤ 1` Hit: `6` Slashing <br> `= 2` Hits: `8` Slashing <br> `≥ 3` Hits: `10` Slashing |
-| 0     | Stab                 | 2  | Opposed     | Strike a ST. <br> `≤ 1` Hit: `6` Piercing <br> `= 2` Hits: `7` Piercing <br> `≥ 3` Hits: `8` Piercing |
+| 0     | Slash                | 2  | Opposed     | Strike a ST. <br> `≤ 1`: `6` Slashing <br> `= 2`: `8` Slashing <br> `≥ 3`: `10` Slashing |
+| 0     | Stab                 | 2  | Opposed     | Strike a ST. <br> `≤ 1`: `6` Piercing <br> `= 2`: `7` Piercing <br> `≥ 3`: `8` Piercing |
 | 2     | Blade Barrier        | 3  |             | Until the start of your next Turn, whenever any Character moves **into** a spot within reach, can **freely** Attack that Character with a **Stab** at Ob `+1` and if successful, force them back `1` Field. |
-| 2     | Breakthrough         | 3  | Opposed     | Charge at a ST, up to `4` Fields away. <br> `≤ 1` Hit: `4` Piercing; Knock-Back `1` Field <br> `= 2` Hits: `4` Piercing; Knock-Back `2` Fields <br> `≥ 3` Hits:  `5` Piercing; Knock-Back `3` Fields |
-| 2     | Cleave               | 3  | 2           | Attack up to `4` targets at once, in a `3` Field AoE cone in front of you. <br> `≤ 1` Hit: `3` Slashing <br> `= 2` Hits: `4` Slashing <br> `≥ 3` Hits:  `5` Slashing |
+| 2     | Breakthrough         | 3  | Opposed     | Charge at a ST, up to `4` Fields away. <br> `≤ 1`: `4` Piercing; Knock-Back `1` Field <br> `= 2`: `4` Piercing; Knock-Back `2` Fields <br> `≥ 3`:  `5` Piercing; Knock-Back `3` Fields |
+| 2     | Cleave               | 3  | 2           | Attack up to `4` targets at once, in a `3` Field AoE cone in front of you. <br> `≤ 1`: `3` Slashing <br> `= 2`: `4` Slashing <br> `≥ 3`:  `5` Slashing |
 
 #### Weapon \<Short-Bow\> (Agi/Awar)
 Skill for [Short-Bow](#short-bow) type weapons. Versatile, but light on Damage. 
@@ -1266,9 +1266,9 @@ Traits: [Ranged (10 DI)](./strive-core.md#foundational-weapon-traits), [Range On
 
 | Level | Name                 | AP | Ob          | Description <br> Damage                   |
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
-| 0     | Loose                | 2  | Opposed     | Shoot a ST. <br> `≤ 1` Hit: `4` Piercing <br> `= 2` Hits: `5` Piercing <br> `≥ 3` Hits: `6 + Awar` Piercing  |
-| 1     | Double Pin           | 2  | Opposed     | Shoot `2` MST in their foot, [Rooting](./strive-core.md#rooted) them in-place until the end of their next Turn. <br> `≤ 1` Hit: `2` Piercing <br> `= 2` Hits: `3` Piercing <br> `≥ 3` Hits: `4` Piercing |
-| 2     | Double Shot          | 2  | Opposed + 1 | Shoot up to `2` MST at once. <br> `≤ 1` Hit: `3` Piercing <br> `= 2` Hits: `4` Piercing <br> `≥ 3` Hits: `5` Piercing |
+| 0     | Loose                | 2  | Opposed     | Shoot a ST. <br> `≤ 1`: `4` Piercing <br> `= 2`: `5` Piercing <br> `≥ 3`: `6 + Awar` Piercing  |
+| 1     | Double Pin           | 2  | Opposed     | Shoot `2` MST in their foot, [Rooting](./strive-core.md#rooted) them in-place until the end of their next Turn. <br> `≤ 1`: `2` Piercing <br> `= 2`: `3` Piercing <br> `≥ 3`: `4` Piercing |
+| 2     | Double Shot          | 2  | Opposed + 1 | Shoot up to `2` MST at once. <br> `≤ 1`: `3` Piercing <br> `= 2`: `4` Piercing <br> `≥ 3`: `5` Piercing |
 
 #### Weapon \<Longbow\> (Awar/Str)
 Skill for [Longbow](#longbow) type weapons. Great Damage, but no utility. 
@@ -1277,8 +1277,8 @@ Traits: [Ranged (20 DI)](./strive-core.md#foundational-weapon-traits), [Range On
 
 | Level | Name                 | AP | Ob          | Description <br> Damage                   |
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
-| 0     | Loose                | 2  | Opposed     | Shoot a ST. <br> `≤ 1` Hit: `5` Piercing <br> `= 2` Hits: `6` Piercing <br> `≥ 3` Hits: `8` Piercing |
-| 2     | Heavy Shot           | 2  | Opposed + 1 | Shoot a ST. `+1` [Strain](./strive-core.md#strain) to self. <br> `≤ 1` Hit: `5 + Str` Piercing <br> `= 2` Hits: `6 + Str` Piercing <br> `≥ 3` Hits: `8 + Str` Piercing   |
+| 0     | Loose                | 2  | Opposed     | Shoot a ST. <br> `≤ 1`: `5` Piercing <br> `= 2`: `6` Piercing <br> `≥ 3`: `8` Piercing |
+| 2     | Heavy Shot           | 2  | Opposed + 1 | Shoot a ST. `+1` [Strain](./strive-core.md#strain) to self. <br> `≤ 1`: `5 + Str` Piercing <br> `= 2`: `6 + Str` Piercing <br> `≥ 3`: `8 + Str` Piercing   |
 
 #### Weapon \<Crossbow\> (Awar/Awar)
 Skill for [Crossbow](#crossbow) type weapons. Deadly, but slow to reload and offering only little utility. 
@@ -1287,8 +1287,8 @@ Traits: [Ranged (15 DI)](./strive-core.md#foundational-weapon-traits), [Prefer R
 
 | Level | Name                 | AP | Ob          | Description <br> Damage                   |
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
-| 0     | Loose                | 2  | Opposed     | Shoot a ST. <br> `≤ 1` Hit: `6` Piercing <br> `= 2` Hits: `8` Piercing <br> `≥ 3` Hits: `10` Piercing |
-| 1     | Pin                  | 2  | Opposed     | Shoot a ST in their foot, [Rooting](./strive-core.md#rooted) them in-place until the end of their next Turn. <br> `≤ 1` Hit: `4` Piercing <br> `= 2` Hits: `5` Piercing <br> `≥ 3` Hits: `6` Piercing |
+| 0     | Loose                | 2  | Opposed     | Shoot a ST. <br> `≤ 1`: `6` Piercing <br> `= 2`: `8` Piercing <br> `≥ 3`: `10` Piercing |
+| 1     | Pin                  | 2  | Opposed     | Shoot a ST in their foot, [Rooting](./strive-core.md#rooted) them in-place until the end of their next Turn. <br> `≤ 1`: `4` Piercing <br> `= 2`: `5` Piercing <br> `≥ 3`: `6` Piercing |
 
 #### Weapon \<Firearm\> (Awar/Tough)
 Skill for [Firearm](#firearm) type weapons. It takes great discipline to not flinch at the sparks and smoke upon ignition. Very deadly, but also very slow to reload and without any utility. 
@@ -1297,7 +1297,7 @@ Traits: [Ranged (10 DI)](./strive-core.md#foundational-weapon-traits), [Prefer R
 
 | Level | Name                 | AP | Ob          | Description <br> Damage                   |
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
-| 0     | Fire                 | 2  | Opposed + 1 | Shoot a ST. <br> `≤ 1` Hit: `8` Piercing + `2` Pure <br> `= 2` Hits: `10` Piercing + `3` Pure <br> `≥ 3` Hits: `12` Piercing + `4` Pure |
+| 0     | Fire                 | 2  | Opposed + 1 | Shoot a ST. <br> `≤ 1`: `8` Piercing + `2` Pure <br> `= 2`: `10` Piercing + `3` Pure <br> `≥ 3`: `12` Piercing + `4` Pure |
 
 ### Knowledge Skills
 These Skills have a dominant mental aspect and are strongly related to a Character's *mental Attributes*. 
@@ -1539,7 +1539,7 @@ The control of air, to create and change its flow, for benefit and detriment.
 | Level | Name                 | AP | Distance      | Ob          | Effect(s)                      | Backfire Effect(s) |
 | ----- | -------------------- | -- | ------------- | ----------- | ------------------------------ | ------------------ |
 | 0     | Wind Tunnel          | 2  | `SI * 3`      | `SI`        | Conjure up a stream of air, that [Force Moves](strive-core.md#forced-movement) all creatures and objects of Bulk less than `SI * 2` in its direction, by `SI * 3` Fields. This gust originates from you. The wind tunnel can also point up, down or any other direction. Can clear away gases and the like. | You lose control and are tossed `SI * 3` Fields in a random direction! |
-| 0     | Wind Lance           | 2  | `SI * 3`      | `Opposed`   | Hurl a directed, compacted bolt of air towards a ST. Upon impact, creates a loud whipping noise. <br> `≤ 1` Hit: `2 + SI` Bludgeoning <br> `= 2` Hits: `5 + (SI * 2)` Bludgeoning <br> `≥ 3` Hits: `10 + (SI * 2)` Bludgeoning | The Attack is launched in a random direction, instead. |
+| 0     | Wind Lance           | 2  | `SI * 3`      | `Opposed`   | Hurl a directed, compacted bolt of air towards a ST. Upon impact, creates a loud whipping noise. <br> `≤ 1`: `2 + SI` Bludgeoning <br> `= 2`: `5 + (SI * 2)` Bludgeoning <br> `≥ 3`: `10 + (SI * 2)` Bludgeoning | The Attack is launched in a random direction, instead. |
 | 1     | Breathing Bubble     | 2  | `1`           | `SI`        | **Concentration (1)**: Form a stationary bubble of clean air, in a `SI * 2` Fields AoE diameter. | The air is displaced from your lungs for `1` Round, making you unable to speak and you suffer `+1` [Strain](./strive-core.md#stamina--strain)! |
 | 2     | Vacuumize            | 2  | `8`           | `SI`        | **Concentration (2)**: Drive all air out of a stationary `SI * 2` Field AoE radius. All creatures caught in the anti-air bubble start suffocating, as all air is driven from their lungs. They suffer `+1` [Strain](strive-core.md#stamina--strain) at the start of every Turn. | The air around you is displaced, instead of the spot of their choosing. The effect lasts `1` Round and you cannot concentrate on any other spell, for as long as it lasts. |
 | 3     | Crushing Compression | 2  | `SI * 6`      | `SI`        | Compress the air around a ST, crushing it with `SI * 5` points of Bludgeoning Damage. | The air compresses around you instead. |
@@ -1601,8 +1601,8 @@ Attributes: `+2` Agi, `+3` Str, `+1` Tough, `-2` Wit; Below, *Level* is the Leve
 
 | Skill                | Level | AP | Ob          | Description <br> Damage                |
 | -------------------- | ----- | -- | ----------- | -------------------------------------- |
-| Bite (Agi /Str)      | 3     | 2  | Opposed     | Bite a ST. <br> `≤ 1` Hit: `4` Piercing <br> `= 2` Hits: `6` Piercing <br> `≥ 3` Hits: `8` Piercing |
-| Rend (Agi/Str)       | 4     | 2  | Opposed     | Tear a ST to shreds! <br> `≤ 1` Hit: `Str + 3` Slashing; `+1` [Bleeding](./strive-core.md#bleeding) <br> `= 2` Hits: `Str + 4` Slashing; `+2` [Bleeding](./strive-core.md#bleeding) <br> `≥ 3` Hits: `Str + 6` Slashing; `+3` [Bleeding](./strive-core.md#bleeding) |
+| Bite (Agi /Str)      | 3     | 2  | Opposed     | Bite a ST. <br> `≤ 1`: `4` Piercing <br> `= 2`: `6` Piercing <br> `≥ 3`: `8` Piercing |
+| Rend (Agi/Str)       | 4     | 2  | Opposed     | Tear a ST to shreds! <br> `≤ 1`: `Str + 3` Slashing; `+1` [Bleeding](./strive-core.md#bleeding) <br> `= 2`: `Str + 4` Slashing; `+2` [Bleeding](./strive-core.md#bleeding) <br> `≥ 3`: `Str + 6` Slashing; `+3` [Bleeding](./strive-core.md#bleeding) |
 
 #### Werebear-Shape
 A bipedal bear armed with terrifying claws and protected by a mass of muscle!
@@ -1611,8 +1611,8 @@ Attributes: `-1` Agi, `+4` Str, `+3` Tough, `-2` Wit; Below, *Level* is the Leve
 
 | Skill                | Level | AP | Ob            | Description <br> Damage          |
 | -------------------- | ----- | -- | ------------- | -------------------------------- |
-| Rend (Agi/Str)       | 3     | 2  | Opposed       | Tear a ST to shreds! <br> `≤ 1` Hit: `Str` Slashing <br> `= 2` Hits: `Str + 2` Slashing <br> `≥ 3` Hits: `Str + 4` Slashing |
-| Bear-Hug (Tough/Str) | 4     | 2  | Opposed + 1   | Bear-hug and squeeze the life out of a ST, who is considered [Grappled](./strive-core.md#grappled)! <br> `≤ 1` Hit: `Str * 2` Bludgeoning <br> `= 2` Hits: `(Str * 2) + 2` Bludgeoning <br> `≥ 3` Hits: `(Str * 2) + 4` Bludgeoning |
+| Rend (Agi/Str)       | 3     | 2  | Opposed       | Tear a ST to shreds! <br> `≤ 1`: `Str` Slashing <br> `= 2`: `Str + 2` Slashing <br> `≥ 3`: `Str + 4` Slashing |
+| Bear-Hug (Tough/Str) | 4     | 2  | Opposed + 1   | Bear-hug and squeeze the life out of a ST, who is considered [Grappled](./strive-core.md#grappled)! <br> `≤ 1`: `Str * 2` Bludgeoning <br> `= 2`: `(Str * 2) + 2` Bludgeoning <br> `≥ 3`: `(Str * 2) + 4` Bludgeoning |
 
 ### Cryomancy (Arc/Arc)
 The summoning and control of ice. Cryomancer's can freeze things, so they're heavier and harder to break. 
@@ -1620,11 +1620,11 @@ The summoning and control of ice. Cryomancer's can freeze things, so they're hea
 | Level | Name                  | AP | Distance      | Ob                           | Effect(s)                      | Backfire Effect(s) |
 | ----- | --------------------- | -- | ------------- | ---------------------------- | ------------------------------ | ------------------ |
 | 0     | Freezing Touch        | 2  | `1`           | `Opposed - SI`               | A fist-sized spot on a ST, in hand's reach, freezes over and deals `SI * 3` points of Freezing Damage. Causes `+1` [Frostbitten](./strive-core.md#frostbitten) | You are affected, instead. |
-| 1     | Cold Finger Gun       | 2  | `SI * 5`      | `Opposed`                    | Shoot an ice spike at a ST from your hand. <br> `≤ 1` Hit: `2 + SI` Freezing; `+1` [Frostbitten](./strive-core.md#frostbitten) <br> `= 2` Hits: `6 + SI` Freezing; `+2` [Frostbitten](./strive-core.md#frostbitten) <br> `≥ 3` Hits: `10 + SI` Freezing; `+3` [Frostbitten](./strive-core.md#frostbitten) | The Attack is launched in a random direction, instead. |
+| 1     | Cold Finger Gun       | 2  | `SI * 5`      | `Opposed`                    | Shoot an ice spike at a ST from your hand. <br> `≤ 1`: `2 + SI` Freezing; `+1` [Frostbitten](./strive-core.md#frostbitten) <br> `= 2`: `6 + SI` Freezing; `+2` [Frostbitten](./strive-core.md#frostbitten) <br> `≥ 3`: `10 + SI` Freezing; `+3` [Frostbitten](./strive-core.md#frostbitten) | The Attack is launched in a random direction, instead. |
 | 2     | Ice Shape             | 2  | `SI * 5`      | `SI`                         | Turn humidity into ice, in the shape of your choosing, in an AoE radius of up to `SI` Fields. | You suffer `+1` [Frostbitten](./strive-core.md#frostbitten)! |
 | 3     | Ice Armor             | 1  |               | `SI`                         | **Reaction**: Upon you or an adjacent target being successfully Attacked, turn the surrounding humidity into armor, that absorbs up to `SI * 3` points of Damage, before shattering immediately afterwards! The Damage the armor absorbs, is the Damage you do not suffer! | You suffer `+1` [Frostbitten](./strive-core.md#frostbitten)! |
 | 3     | Ice Heart             | 3  |               | `SI`                         | **Concentration (2)**: Up to `SI` MST are protected from the cold and its effects. They do not suffer any Frostbitten and `SI * 2` less Freezing Damage. | You suffer `+1` [Frostbitten](./strive-core.md#frostbitten)! |
-| 4     | Rooting Freeze        | 3  | `SI * 5`      | `SI + 1`                     | A spot of your choosing freezes over. Anyone caught within the AoE radius of up to `SI * 3` Fields will be frozen to the spot and thus [Rooted](./strive-core.md#rooted) and also suffer <br> `≤ 1` Hit: `SI * 2` points of Freezing Damage. <br> `= 2` Hits: `SI * 3` points of Freezing Damage. <br> `≥ 3` Hits: `SI * 4` points of Freezing Damage. <br> They can break free via a successful [Strength](./strive-core.md#strength-str) Test at Ob `SI`. Or wait, until the ice thaws, which, under normal conditions, will take `2` Rounds. | The spot beneath your own feet is affected, instead. |
+| 4     | Rooting Freeze        | 3  | `SI * 5`      | `SI + 1`                     | A spot of your choosing freezes over. Anyone caught within the AoE radius of up to `SI * 3` Fields will be frozen to the spot and thus [Rooted](./strive-core.md#rooted) and also suffer <br> `≤ 1`: `SI * 2` points of Freezing Damage. <br> `= 2`: `SI * 3` points of Freezing Damage. <br> `≥ 3`: `SI * 4` points of Freezing Damage. <br> They can break free via a successful [Strength](./strive-core.md#strength-str) Test at Ob `SI`. Or wait, until the ice thaws, which, under normal conditions, will take `2` Rounds. | The spot beneath your own feet is affected, instead. |
 
 **Rituals**
 
@@ -1665,7 +1665,7 @@ Catching glimpses of the unknowable and nudging fate. A Divination mage prefers 
 
 | Level | Name                 | Time Increment | Ob          | Ritualists | Effect(s)                      | Side-Effect(s)     | Backfire Effect(s) |
 | ----- | -------------------- | -------------- | ----------- | ---------- | ------------------------------ | ------------------ | ------------------ |
-| 2     | Look Ahead           | 1 Hour         | `2`         | 1+         | Your Ob is your SI. Glimpse into the future. Causes `+2` [Strain](./strive-core.md#stamina--strain). Consult your GM: <br> `≤ 1` Hit: A momentary glimpse into the immediate future. <br> `= 2` Hits: A brief glimpse of a near future. <br> `≥ 3` Hits: A detailed vision of a *possible* future event. | You glimpse a vision, but you cannot be certain of whether it is the future or past or even from which universe. | Instead of a vision of the future, your mind is brought before the attention of an ancient horror, which overwhelms your senses and sends you into shock! You are [Stunned](./strive-core.md#stunned) for `3` hours! |
+| 2     | Look Ahead           | 1 Hour         | `2`         | 1+         | Your Ob is your SI. Glimpse into the future. Causes `+2` [Strain](./strive-core.md#stamina--strain). Consult your GM: <br> `≤ 1`: A momentary glimpse into the immediate future. <br> `= 2`: A brief glimpse of a near future. <br> `≥ 3`: A detailed vision of a *possible* future event. | You glimpse a vision, but you cannot be certain of whether it is the future or past or even from which universe. | Instead of a vision of the future, your mind is brought before the attention of an ancient horror, which overwhelms your senses and sends you into shock! You are [Stunned](./strive-core.md#stunned) for `3` hours! |
 
 ### Electromancy (Agi/Arc)
 The summoning and control of lightning. Electricity is fairly versatile - it can injure, revive and power or trigger electrical and electronic devices. 
@@ -1676,7 +1676,7 @@ The summoning and control of lightning. Electricity is fairly versatile - it can
 | 1     | Shock                 | 2  | `SI * 3`       | `Opposed`                    | An arc of lightning strikes the vulnerable internals of a ST, and may arc around corners, dealing `SI * 4` points of Electrical Damage. Causes [Electrified](./strive-core.md#electrified) in the victim. | You are affected, instead. |
 | 1     | Power-Up              | 2  | `SI * 2`       | `SI`                         | An electrical device is powered up for `SI * 5` minutes. | The device breaks or otherwise seizes up and becomes unusable. |
 | 2     | Defibrillate          | 2  | `SI * 2`       | `Opposed`                    | An [Unconscious](./strive-core.md#unconscious) ST is jolted back to consciousness! This includes Characters at [Death's Door](./strive-core.md#deaths-door). They still have to succeed Tests to end the [Death's Door](./strive-core.md#deaths-door) Condition. | You are [Stunned](./strive-core.md#stunned) for `1` Round. |
-| 4     | UNLIMITED POWER       | 2  | `SI * 5`       | `SI + 1`                     | An AoE cone of lightning spews forth from your finger tips. Up to `SI + 1` targets can be hit with the shock. Causes [Electrified](./strive-core.md#electrified) in the victims. <br> `≤ 1` Hit: `3` Electrical <br> `= 2` Hits: `5` Electrical <br> `≥ 3` Hits: `8` Electrical | You and anyone next to you is affected, instead. |
+| 4     | UNLIMITED POWER       | 2  | `SI * 5`       | `SI + 1`                     | An AoE cone of lightning spews forth from your finger tips. Up to `SI + 1` targets can be hit with the shock. Causes [Electrified](./strive-core.md#electrified) in the victims. <br> `≤ 1`: `3` Electrical <br> `= 2`: `5` Electrical <br> `≥ 3`: `8` Electrical | You and anyone next to you is affected, instead. |
 
 **Rituals**
 
@@ -1693,7 +1693,7 @@ The casting of curses to weaken others.
 | 0     | Slow Down             | 2  | `SI * 3`      | Opposed by `Self-Control` | Reduce a ST's [AP](./strive-core.md#action-points-ap) regain per Turn by `-1` for `SI` Turns and reduce their current AP by `-1`. Does not stack. | You are affected, instead. |
 | 1     | Weaken                | 2  | `SI * 5`      | Opposed by `Toughness`    | **Concentration (2)**: Cause a ST to take `SI * 2` more points of Damage from a chosen Damage type. | You are affected, instead. The effect lasts for `1` Round and you **cannot** concentrate on any other spell for that duration. |
 | 2     | Atrophy               | 2  | `SI * 3`      | Opposed by `Toughness`    | **Concentration (2)**: Weaken a ST's Strength by `SI` Levels. Also, they deal `SI * 2` fewer points of Damage per physical Attack. | You are affected, instead. The effect lasts for `1` Round and you **cannot** concentrate on any other spell for that duration. |
-| 2     | Spray Acid            | 2  | `SI * 3`      | `SI`                      | Spray acid in an AoE cone. <br> `≤ 1` Hit: `SI * 2` Acid <br> `= 2` Hits: `SI * 3` Acid <br> `≥ 3` Hits: `SI * 4` Acid | The effect triggers in reverse, pointing the cone straight through you and backwards! |
+| 2     | Spray Acid            | 2  | `SI * 3`      | `SI`                      | Spray acid in an AoE cone. <br> `≤ 1`: `SI * 2` Acid <br> `= 2`: `SI * 3` Acid <br> `≥ 3`: `SI * 4` Acid | The effect triggers in reverse, pointing the cone straight through you and backwards! |
 | 3     | Slag to Acid          | 2  | `SI * 5`      | Opposed by `Toughness`    | Convert the [Arcane Slag](#arcane-overheat--slag) of a ST within reach into acid! They lose `SI` points of [Arcane Slag](#arcane-overheat--slag), which convert into `N * 6` points of Acid Damage, where *N* is the number of [Arcane Slag](#arcane-overheat--slag) points removed! | You are affected, instead! |
 
 **Rituals**
@@ -1712,9 +1712,9 @@ Contact with **magically fouled water** will always cause [Illnesses](./strive-c
 | ----- | -------------------- | -- | ------------- | ------------------------- | ------------------------------ | ------------------ |
 | 0     | Alter Liquid         | 2  | `SI * 5`      | `SI`                      | Change a non-blood body of liquid in up to a `SI * 3` Field AoE radius to change into pure water, acid or poison. | The liquid instead evaporates. |
 | 0     | Shape Water          | 2  | `SI * 5`      | `SI`                      | **Concentration (1)**: Cause water in a `SI * 3` Field diameter or line to assume any shape you desire. | You lose control and the water instead becomes hyper-dense and shoots bullet-like droplets in every direction! All in a `SI` Field radius around the intended spot suffer `SI * 2` Piercing Damage. |
-| 1     | Fluid Whip           | 2  | `SI * 3`      | `Opposed`                 | Cause a fluid to lash out at a ST, like a whip. <br> `≤ 1` Hit: `SI * 4` Slashing <br> `= 2` Hits: `SI * 6` Slashing <br> `≥ 3` Hits: `SI * 8` Slashing | You lose control and the whip strikes in a random direction! |
+| 1     | Fluid Whip           | 2  | `SI * 3`      | `Opposed`                 | Cause a fluid to lash out at a ST, like a whip. <br> `≤ 1`: `SI * 4` Slashing <br> `= 2`: `SI * 6` Slashing <br> `≥ 3`: `SI * 8` Slashing | You lose control and the whip strikes in a random direction! |
 | 2     | Harden Fluid         | 2  | `SI * 3`      | `SI`                      | **Concentration (1)**: Cause a fluid in an AoE diameter or line of up to `SI * 5` Fields to become as solid as rock and sturdy enough to walk on and prevent all movement hrough it. | You lose control and the water instead gets sucked onto your body, where it hardens, rendering you [Rooted](./strive-core.md#rooted) for `3` Rounds! |
-| 2     | Water Bullet         | 2  | `SI * 5`      | `Opposed`                 | Cause a fluid to become hyper-dense and shoot towards a ST, like a bullet. <br> `≤ 1` Hit: `SI * 5` Piercing <br> `= 2` Hits: `SI * 6` Piercing <br> `≥ 3` Hits: `SI * 7` Piercing | You lose control and the bullet shoots in a random direction! |
+| 2     | Water Bullet         | 2  | `SI * 5`      | `Opposed`                 | Cause a fluid to become hyper-dense and shoot towards a ST, like a bullet. <br> `≤ 1`: `SI * 5` Piercing <br> `= 2`: `SI * 6` Piercing <br> `≥ 3`: `SI * 7` Piercing | You lose control and the bullet shoots in a random direction! |
 | 3     | Desiccate            | 2  | `SI * 5`      | `Opposed`                 | Draw the water right out of a ST! They suffer `+3` [Strain](./strive-core.md#stamina--strain) and `SI * 2` Pure Damage. Only works on bodies that actually contain water. | You are affected, instead! |
 | 3     | Explosive Evaporation| 3  | `SI * 10`     | `SI`                      | Cause non-blood liquid in a `SI` Field AoE diameter to instantaneously evaporate, separating out the hydrogen, some of which explodes, dealing `SI * 3` Bludgeoning Damage! | You are instead Desiccated! |
 
@@ -1747,10 +1747,10 @@ The summoning and control of fire.
 | Level | Name                 | AP | Distance       | Ob                        | Effect(s)                      | Backfire Effect(s) |
 | ----- | -------------------- | -- | -------------- | ------------------------- | ------------------------------ | ------------------ |
 | 0     | Burning Touch        | 2  | `1`        | `Opposed - SI`            | A controlled flame erupts and stays in your hand, inflicting `SI * 3` points of Burning Damage and `+1` [Immolated](./strive-core.md#immolated) on touch, to a ST. | You are affected, instead. |
-| 1     | Flame Whip           | 2  | `SI * 3`   | `Opposed`                 | Lash out at a ST with a whip made of pure fire. <br> `≤ 1` Hit: `SI * 2` Burning; `+1` [Immolated](./strive-core.md#immolated) <br> `= 2` Hits: `SI * 4` Burning; `+2` [Immolated](./strive-core.md#immolated) <br> `≥ 3` Hits: `SI * 6` Burning; `+3` [Immolated](./strive-core.md#immolated) | You lose control and the whip lashes out in a random direction, instead! |
+| 1     | Flame Whip           | 2  | `SI * 3`   | `Opposed`                 | Lash out at a ST with a whip made of pure fire. <br> `≤ 1`: `SI * 2` Burning; `+1` [Immolated](./strive-core.md#immolated) <br> `= 2`: `SI * 4` Burning; `+2` [Immolated](./strive-core.md#immolated) <br> `≥ 3`: `SI * 6` Burning; `+3` [Immolated](./strive-core.md#immolated) | You lose control and the whip lashes out in a random direction, instead! |
 | 1     | Imbue Flame          | 2  | `SI * 3`   | `SI`                      | **Concentration (1)**: Cover an object in flames that do not burn it! All Attacks made with that object deal an additional `SI * 2` points of Burning Damage! | The flames *do* consume the object they cover! The object *can* still be carried or wielded, but will deal `SI * 2` points of Burning Damage to whoever does, at the start of their every Turn! |
-| 2     | Cone of Fire         | 3  | `SI * 2`   | `SI + 1`                  | Shoot a burst of fire in an AoE cone. <br> `≤ 1` Hit: `SI * 2` Burning; `+1` [Immolated](./strive-core.md#immolated) <br> `= 2` Hits: `SI * 4` Burning; `+2` [Immolated](./strive-core.md#immolated) <br> `≥ 3` Hits: `SI * 6` Burning; `+3` [Immolated](./strive-core.md#immolated) | The effect triggers in reverse, pointing the cone backwards, through your face. |
-| 3     | Fire Ball            | 2  | `SI * 15`  | `SI`                      | Form a large ball of flame between your hands, ready to be flung at a target location, affecting an AoE radius of `SI` Fields. <br> `≤ 1` Hit: `SI` Burning; `+1` [Immolated](./strive-core.md#immolated) <br> `= 2` Hits: `SI * 2` Burning; `+1` [Immolated](./strive-core.md#immolated) <br> `≥ 3` Hits: `SI * 3` Burning; `+2` [Immolated](./strive-core.md#immolated) | The fire ball instead launches in a random direction, impacting with the first obstacle it comes across! |
+| 2     | Cone of Fire         | 3  | `SI * 2`   | `SI + 1`                  | Shoot a burst of fire in an AoE cone. <br> `≤ 1`: `SI * 2` Burning; `+1` [Immolated](./strive-core.md#immolated) <br> `= 2`: `SI * 4` Burning; `+2` [Immolated](./strive-core.md#immolated) <br> `≥ 3`: `SI * 6` Burning; `+3` [Immolated](./strive-core.md#immolated) | The effect triggers in reverse, pointing the cone backwards, through your face. |
+| 3     | Fire Ball            | 2  | `SI * 15`  | `SI`                      | Form a large ball of flame between your hands, ready to be flung at a target location, affecting an AoE radius of `SI` Fields. <br> `≤ 1`: `SI` Burning; `+1` [Immolated](./strive-core.md#immolated) <br> `= 2`: `SI * 2` Burning; `+1` [Immolated](./strive-core.md#immolated) <br> `≥ 3`: `SI * 3` Burning; `+2` [Immolated](./strive-core.md#immolated) | The fire ball instead launches in a random direction, impacting with the first obstacle it comes across! |
 | 3     | Flame Armor          | 1  |               | `SI`                         | **Reaction**: Upon you or an adjacent target being successfully Attacked, engulf yourself or them in flames, that burst forth and absorb up to `SI * 3` points of Damage. | You suffer `+1` [Immolated](./strive-core.md#immolated)! |
 | 4     | Flame Jet            | 3  | `SI * 3`   | `SI + 1`                  | **Concentration (3)**: A steady stream of flame shoots from your hands, dealing `SI * 2` points of Burning Damage and inflicting `+1` [Immolated](./strive-core.md#immolated) to anything caught by it, in a straight AoE line. | The line of fire erupts backwards, through you! This lasts `1` Round and you **cannot** concentrate on any other spells in the meantime! |
 
@@ -1764,7 +1764,7 @@ The summoning and control of fire.
 
 | Level | Name                 | AP | Action /<br> Reaction | Effect(s)                      |
 | ----- | -------------------- | -- | --------------------- | ------------------------------ |
-| 0     | Harmful Flame        | 2  | Action                | Create a flame. It creates light in a `SI * 2` Squares radius AoE sphere.<br>`≤ 1` Hit: `SI * 2` Burning; `+1` [Burning](./strive-core.md#burning) <br> `= 2` Hits: `SI * 3` Burning; `+1` [Burning](./strive-core.md#burning) <br> `≥ 3` Hits: `SI * 4` Burning; `+2` [Burning](./strive-core.md#burning) |
+| 0     | Harmful Flame        | 2  | Action                | Create a flame. It creates light in a `SI * 2` Squares radius AoE sphere.<br>`≤ 1`: `SI * 2` Burning; `+1` [Burning](./strive-core.md#burning) <br> `= 2`: `SI * 3` Burning; `+1` [Burning](./strive-core.md#burning) <br> `≥ 3`: `SI * 4` Burning; `+2` [Burning](./strive-core.md#burning) |
 | 1     | Attached Flame       | 2  | Action                | Create and attach a flame to something. Attacks wit it may deal an additional `SI * 2` Burning Damage. Whatever the flame is attached to, doesn't get burned by it. It creates light in a `SI` Squares radius AoE sphere. |
 | 1     | Protective Flame     | 1  | Action / Reaction: When you or an ally is Attacked | Create and attach a flame to something, shielding the target from `SI * 3` points of Damage from magical sources. Whatever the flame is attached to, doesn't get burned by it. It creates light in a `SI` Squares radius AoE sphere. |
 
@@ -1773,9 +1773,9 @@ The mending of the body and mind.
 
 | Level | Name                 | AP | Distance   | Ob                           | Effect(s)                      | Backfire Effect(s) |
 | ----- | -------------------- | -- | ---------- | ---------------------------- | ------------------------------ | ------------------ |
-| 0     | Treating Touch       | 2  | `1`    | `Injury Ob - SI`             | An [Injury](./strive-core.md#injury) of a ST of your choosing, in hand's reach, is magically healed and removed. Only one such treatment can safely be made, per creature, every `6` hours. If a treatment is made before the waiting time is up, roll a `D6` - a `1` will cause the patient to suffer a mutation, while a `2` through `5` will cause them and you `+2` [Arcane Slag](#arcane-overheat--slag). A `6` is lucky and will cause no negative effects. <br> `≤ 1` Hit: Also restores `SI * 2` [HP](./strive-core.md#health-points-hp) <br> `= 2` Hits: Also restores `SI * 3` [HP](./strive-core.md#health-points-hp) <br> `≥ 3` Hits: Also restores `SI * 4` [HP](./strive-core.md#health-points-hp) | You suffer `SI * 2` points of Pure Damage. |
+| 0     | Treating Touch       | 2  | `1`    | `Injury Ob - SI`             | An [Injury](./strive-core.md#injury) of a ST of your choosing, in hand's reach, is magically healed and removed. Only one such treatment can safely be made, per creature, every `6` hours. If a treatment is made before the waiting time is up, roll a `D6` - a `1` will cause the patient to suffer a mutation, while a `2` through `5` will cause them and you `+2` [Arcane Slag](#arcane-overheat--slag). A `6` is lucky and will cause no negative effects. <br> `≤ 1`: Also restores `SI * 2` [HP](./strive-core.md#health-points-hp) <br> `= 2`: Also restores `SI * 3` [HP](./strive-core.md#health-points-hp) <br> `≥ 3`: Also restores `SI * 4` [HP](./strive-core.md#health-points-hp) | You suffer `SI * 2` points of Pure Damage. |
 | 2     | Clear Mind           | 2  | `SI 3` | `2`                          | Removes the [Terrified](strive-core.md#terrified), [Jealous](strive-core.md#jealous), [Pacified](./strive-core.md#pacified), [Marked](./strive-core.md#marked) and [Stunned](./strive-core.md#stunned) Conditions from a ST in reach. | You become [Stunned](./strive-core.md#stunned)! |
-| 2     | Life Leech           | 2  | `1`    | Opposed by `Toughness`       | Draw the life from a ST creature. Deals Damage while healing the your own [HP](./strive-core.md#health-points-hp) for the same amount. May transfer `SI` points of [Bleeding](./strive-core.md#bleeding) or [Poisoned](./strive-core.md#poisoned) to the Damaged creature, if you so choose. <br> `≤ 1` Hit: `SI * 2` Pure <br> `= 2` Hits: `SI * 3` Pure <br> `≥ 3` Hits: `SI * 4` Pure | The effect triggers in reverse. |
+| 2     | Life Leech           | 2  | `1`    | Opposed by `Toughness`       | Draw the life from a ST creature. Deals Damage while healing the your own [HP](./strive-core.md#health-points-hp) for the same amount. May transfer `SI` points of [Bleeding](./strive-core.md#bleeding) or [Poisoned](./strive-core.md#poisoned) to the Damaged creature, if you so choose. <br> `≤ 1`: `SI * 2` Pure <br> `= 2`: `SI * 3` Pure <br> `≥ 3`: `SI * 4` Pure | The effect triggers in reverse. |
 | 2     | Expel Illness        | 3  | `1`    | `Illness Ob - SI`            | Removes one [Illness](./strive-core.md#illness) of choice from a ST of choice, in hand's reach. | You contract a random [Illness](./strive-core.md#illness). | 
 | 4     | Reduce Slag          | 3  | `1`    | `SI + 1`                     | Remove `SI` points of [Arcane Slag](#arcane-overheat--slag) from a ST! If successful, this spell does not cause [Arcane Slag](#arcane-overheat--slag). | Instead of removing any [Arcane Slag](#arcane-overheat--slag), you gain `+2` points of it! |
 
@@ -1792,8 +1792,8 @@ In the common tongue, blood magic, utilizes fresh mage blood to disturbing effec
 | ----- | -------------------- | -- | --------------- | -------------------------- | ------------------------------ | ------------------ |
 | 0     | Infusion             | 1  |                 | `SI`                       | **Concentration (1)**: Cut a gash into your skin, arcanically charge your blood and smear it on something (like a weapon). The blood begins to boil, causing it to deal an additional `SI * 3` [Burning](./strive-core.md#damage-types) Damage. You may avoid suffering [Arcane Overheat](#arcane-overheat--slag) if you choose to suffer `1D10` Pure Damage, instead. | You suffer `SI D4` points of Pure Damage. |
 | 0     | Snap                 | 2  | `10`            | Opposed by `Toughness + 1` | Snap a twig or similar thing and channel the destructive power into a victim. They suffer a [Bludgeoning Injury](./strive-core.md#bludgeoning-injuries) and `SI * 2` points of Pure Damage. | You suffer the Injury, instead. |
-| 1     | Blood Whip           | 2  | `SI * 5`        | `Opposed`                  | Have your blood lash out at a ST. You may avoid suffering [Arcane Overheat](#arcane-overheat--slag) if you choose to suffer `1D10` Pure Damage, instead. <br> `≤ 1` Hit: `5 + SI` [Slashing](./strive-core.md#damage-types) <br> `= 2` Hits: `5 + SI * 2` [Slashing](./strive-core.md#damage-types) <br> `≥ 3` Hits: `5 + SI * 3` [Slashing](./strive-core.md#damage-types) | You suffer `1D10` points of Pure Damage. |
-| 2     | Blood Boil           | 2  | `SI * 2`        | Opposed by `Toughness + 1` | Bring a ST's blood to a boil. <br> `≤ 1` Hit: `SI * 2` Pure <br> `= 2` Hits: `SI * 3` Pure <br> `≥ 3` Hits: `SI * 4` Pure | You suffer `1D10 Burning` Damage, instead. |
+| 1     | Blood Whip           | 2  | `SI * 5`        | `Opposed`                  | Have your blood lash out at a ST. You may avoid suffering [Arcane Overheat](#arcane-overheat--slag) if you choose to suffer `1D10` Pure Damage, instead. <br> `≤ 1`: `5 + SI` [Slashing](./strive-core.md#damage-types) <br> `= 2`: `5 + SI * 2` [Slashing](./strive-core.md#damage-types) <br> `≥ 3`: `5 + SI * 3` [Slashing](./strive-core.md#damage-types) | You suffer `1D10` points of Pure Damage. |
+| 2     | Blood Boil           | 2  | `SI * 2`        | Opposed by `Toughness + 1` | Bring a ST's blood to a boil. <br> `≤ 1`: `SI * 2` Pure <br> `= 2`: `SI * 3` Pure <br> `≥ 3`: `SI * 4` Pure | You suffer `1D10 Burning` Damage, instead. |
 | 2     | Bond of Suffering    | 1  | `SI * 5`        | `SI`                       | **Concentration (2)**: Your blood forms a bond between two designated creatures, who then share all Damage and healing. You may avoid suffering [Arcane Overheat](#arcane-overheat--slag) if you choose to suffer `1D10` Pure Damage, instead. | You suffer twice as much [Direct Damage](./strive-core.md#damage--effects), until the start of your next Turn. |
 | 2     | Life Leech           | 2  | `1`             | Opposed by `Toughness`     | Draw the life from a ST creature of choice. Deals `SI * 3` points of Pure Damage while healing your own [HP](./strive-core.md#health-points-hp) for the same amount. May transfer `SI` points of [Bleeding](./strive-core.md#bleeding) or [Poisoned](./strive-core.md#poisoned) from to the creature, if you so choose. | The effect triggers in reverse. |
 | 3     | Blood Armor          | 1  |                 | `SI`                       | **Reaction**: Upon you or an adjacent target being successfully Attacked, have your or your ally's blood form a hardened shell that absorbs up to `SI * 3` points of Damage. | You suffer `+1` [Bleeding](./strive-core.md#bleeding)! |
@@ -1813,7 +1813,7 @@ In order to bind a soul, a Soul-Seal is required. This seal has to take the form
 
 | Level | Name                 | AP | Distance      | Ob                     | Effect(s)                      | Backfire Effect(s) |
 | ----- | -------------------- | -- | ------------- | ---------------------- | ------------------------------ | ------------------ |
-| 0     | Soul Blast           | 2  | `SI * 5`      | Opposed by `Tough + 1` | Blast the soul from a ST's body. The experience weakens them, rendering them [Marked](strive-core.md#marked). <br> `≤ 1` Hit: `SI * 2` Psychic <br> `= 2` Hits: `SI * 3` Psychic <br> `≥ 3` Hits: `SI * 4` Psychic | You are affected, instead. |
+| 0     | Soul Blast           | 2  | `SI * 5`      | Opposed by `Tough + 1` | Blast the soul from a ST's body. The experience weakens them, rendering them [Marked](strive-core.md#marked). <br> `≤ 1`: `SI * 2` Psychic <br> `= 2`: `SI * 3` Psychic <br> `≥ 3`: `SI * 4` Psychic | You are affected, instead. |
 | 1     | Command Bound Soul   | 1  | `SI * 3`      | Opposed by `Wit - SI`  | Issue a single command that a bound soul **must** follow. | Instead of the intended command, it will hear some other, random order. Consult your GM! |
 | 1     | Break Binding        | 3  |               | `SI of the seal`       | Break a Soul-Binding and send the soul back to the Plane Of The Dead, leaving its former body inanimate and soulless. | Your soul is momentarily displaced from your body. You suffer `10` points of Psychic Damage! |
 | 2     | Soul Tether          | 1  | `SI * 5`      | `2`                    | **Concentration (3)**: An ethereal tether forms between two designated creatures, who then share all Damage and healing. Both creatures are perfectly aware of each other's location and current emotional state and may even exchange thoughts. | You suffer twice as much Damage from all physical sources, until the start of your next Turn. |
@@ -2380,21 +2380,21 @@ Whether through the bite, or blood, a Werewolf's curse transforms its victim int
 * **Bite (Agi/Str)**:
   * Bite down hard at a ST with strong and sharp teeth. 
   * Level: `4`, AP: `2`, Ob: Opposed, Melee, ST, Innate
-  * `≤ 1` Hit: `6` Piercing
-  * `= 2` Hits: `8` Piercing
-  * `≥ 3` Hits: `10` Piercing
+  * `≤ 1`: `6` Piercing
+  * `= 2`: `8` Piercing
+  * `≥ 3`: `10` Piercing
 * **Rend (Agi/Str)**:
   * Strike at a ST with sharp claws. 
   * Level: `5`, AP: `2`, Ob: Opposed, Melee, ST, Innate
-  * `≤ 1` Hit: `7` Slashing
-  * `= 2` Hits: `9` Slashing; `+1` [Bleeding](./strive-core.md#bleeding)
-  * `≥ 3` Hits: `11` Slashing; `+2` [Bleeding](./strive-core.md#bleeding)
+  * `≤ 1`: `7` Slashing
+  * `= 2`: `9` Slashing; `+1` [Bleeding](./strive-core.md#bleeding)
+  * `≥ 3`: `11` Slashing; `+2` [Bleeding](./strive-core.md#bleeding)
 * **Shoot Spine (Agi/Awar)**:
   * Shoot a spine from your back at a ST, up to `10` Fields away. 
   * Level: `4`, AP: `2`, Ob: `Opposed`, Ranged, ST, Innate
-  * `≤ 1` Hit: `4` Piercing
-  * `= 2` Hits: `5` Piercing
-  * `≥ 3` Hits: `6` Piercing
+  * `≤ 1`: `4` Piercing
+  * `= 2`: `5` Piercing
+  * `≥ 3`: `6` Piercing
 
 ## Corruptions
 Wherever powerful magic is cast, the Arcanosphere is disturbed, its winds accelerated unnaturally. If the torrents become too great, they begin warping reality unpredictably. Things caught in the storm become affected. If exposure is too long, they morph and transform into Corruption monsters - nightmarish things that don't follow the rules of this reality. While some of these abominations may be relatively feeble, others would challenge armies. 
@@ -2460,9 +2460,9 @@ Muscle and bone are laid bare and mutated, as the monster's skin is akin to a tr
 * **Rend (Agi/Str)**:
   * Tear a ST to shreds with your claws. 
   * Level: `3`, AP: `2`, Ob: Opposed, Melee, ST, Innate
-  * `≤ 1` Hit: `3` Slashing
-  * `= 2` Hits: `4` Slashing
-  * `≥ 3` Hits: `5` Slashing
+  * `≤ 1`: `3` Slashing
+  * `= 2`: `4` Slashing
+  * `≥ 3`: `5` Slashing
 * **Grapple (Agi/Str)**:
   * Grapple a ST. Gain `+1` Edge for Grapple Tests.
   * Level: `3`, AP: `2`, Ob: Opposed, Melee, ST, Innate
@@ -2495,9 +2495,9 @@ A massive, bipedal abomination. Its thin limbs are too long for its proportions,
 * **Rend (Str/Tough)**:
   * Tear a ST to shreds with your claws. Cannot be used against a target you're currently Grappling. 
   * Level: `5`, AP: `2`, Ob: Opposed, Melee, ST, Innate
-  * `≤ 1` Hit: `8` Slashing
-  * `= 2` Hits: `10` Slashing; `+1` [Bleeding](./strive-core.md#bleeding)
-  * `≥ 3` Hits: `13` Slashing; `+1` [Bleeding](./strive-core.md#bleeding)
+  * `≤ 1`: `8` Slashing
+  * `= 2`: `10` Slashing; `+1` [Bleeding](./strive-core.md#bleeding)
+  * `≥ 3`: `13` Slashing; `+1` [Bleeding](./strive-core.md#bleeding)
 * **Spew Taint (Arc/Arc)**:
   * Spew the Taint at a victim, up to `5` Fields away, causing `+2` [Corruption](#corruption) in the victim.
   * Level: `4`, AP: `2`, Ob: Opposed, Ranged, ST, Innate
@@ -2548,9 +2548,9 @@ Stilted legs hold aloft a large body comprised of tendrils pulsating with light.
 * **Zap (Agi/Arc)**:
   * Send a bolt of lightning from your tendrils to a ST victim, up to `5` Fields away.
   * Level: `5`, AP: `2`, Ob: Opposed, Ranged, ST, Innate
-  * `≤ 1` Hit: `6` Electrical
-  * `= 2` Hits: `8` Electrical
-  * `≥ 3` Hits: `10` Electrical
+  * `≤ 1`: `6` Electrical
+  * `= 2`: `8` Electrical
+  * `≥ 3`: `10` Electrical
 
 ### Time-Eater
 A massive, monstrous mass of bare flesh and bone. Its skin is like fish's mail, made of screaming eyeless faces, forever contorted in horror. Reality warps oddly around it, like around a black hole, but with it remaining clearly visible at the center. 
@@ -2598,9 +2598,9 @@ A massive, monstrous mass of bare flesh and bone. Its skin is like fish's mail, 
 * **Corrupt Reality (Arc/Arc)**:
   * A shockwave sends tremors through reality. All in a `20` Field diameter around are affected. Chunks of earth begin to float and warp. The battlefield changes its visage, bending around the Time-Eater. 
   * Level: `5`, AP: `4`, Ob: `2`, Ranged, AoE, Innate
-  * `≤ 1` Hit: `6` Psychic; `+2` [Corruption](#corruption); Knock-Back `3` Fields
-  * `= 2` Hits: `8` Psychic; `+2` [Corruption](#corruption); Knock-Back `4` Fields
-  * `≥ 3` Hits: `10` Psychic; `+3` [Corruption](#corruption); Knock-Back `5` Fields
+  * `≤ 1`: `6` Psychic; `+2` [Corruption](#corruption); Knock-Back `3` Fields
+  * `= 2`: `8` Psychic; `+2` [Corruption](#corruption); Knock-Back `4` Fields
+  * `≥ 3`: `10` Psychic; `+3` [Corruption](#corruption); Knock-Back `5` Fields
 
 **Legendary Actions**:
 * **Bend Light**:
@@ -2667,21 +2667,21 @@ This minor Demon is a horned mass of bulging muscle and covered in eternal flame
 * **Breath Of Fire (Tough/Arc)**:
   * Breathe flame in a `3` Field AoE cone. 
   * Level: `4`, AP: `3`, Ob: `2`, AoE, Innate
-  * `≤ 1` Hit: `4` Burning
-  * `= 2` Hits: `6` Burning
-  * `≥ 3` Hits: `9` Burning
+  * `≤ 1`: `4` Burning
+  * `= 2`: `6` Burning
+  * `≥ 3`: `9` Burning
 * **Charge (Str/Tough)**:
   * Charge at a ST, knocking them back and engulfing them in flame.
   * Level: `5`, AP: `3`, Ob: `Opposed`, Melee, ST, Innate
-  * `≤ 1` Hit: `5` Bludgeoning + `5` Burning; Knocked back `2` Fields
-  * `= 2` Hits: `6` Bludgeoning + `6` Burning; Knocked back `3` Fields
-  * `≥ 3` Hits: `8` Bludgeoning + `8` Burning; Knocked back `5` Fields
+  * `≤ 1`: `5` Bludgeoning + `5` Burning; Knocked back `2` Fields
+  * `= 2`: `6` Bludgeoning + `6` Burning; Knocked back `3` Fields
+  * `≥ 3`: `8` Bludgeoning + `8` Burning; Knocked back `5` Fields
 * **Claw Strike (Agi/Str)**:
   * Strike with burning claws at a ST.
   * Level: `5`, AP: `3`, Ob: `Opposed`, Melee, ST, Innate
-  * `≤ 1` Hit: `8` Slashing + `6` Burning
-  * `= 2` Hits: `10` Slashing + `8` Burning
-  * `≥ 3` Hits: `13` Slashing + `10` Burning
+  * `≤ 1`: `8` Slashing + `6` Burning
+  * `= 2`: `10` Slashing + `8` Burning
+  * `≥ 3`: `13` Slashing + `10` Burning
 
 #### Dread Guard
 This minor Demon towers above and punishes foes with reckless abandon. One of its bony arms morphs into a shield of bone, the other into a wicked blade.
@@ -2714,17 +2714,17 @@ This minor Demon towers above and punishes foes with reckless abandon. One of it
 * **Wicked Blade Strike (Agi/Str)**:
   * Strike at a ST with your blade-like arm.
   * Level: `4`, AP: `2`, Ob: `Opposed`, Melee, ST, Innate
-  * `≤ 1` Hit: `6` Slashing
-  * `= 2` Hits: `8` Slashing; `+1` [Bleeding](./strive-core.md#bleeding)
-  * `≥ 3` Hits: `10` Slashing; `+2` [Bleeding](./strive-core.md#bleeding)
+  * `≤ 1`: `6` Slashing
+  * `= 2`: `8` Slashing; `+1` [Bleeding](./strive-core.md#bleeding)
+  * `≥ 3`: `10` Slashing; `+2` [Bleeding](./strive-core.md#bleeding)
 * **Retaliate (Agi/Str)**:
   * **Reaction**: When being Attacked, immediately launch a free Counter-Attack with your Wicked Blade Strike. But in doing so, allow one *other* Character than the one you're retaliating against to *also* launch a free and immediate Counter-Attack against *you*! You cannot Retaliate against that other Character - the chain of Counter-Attacks ends with them. 
 * **Vomit Blood (Agi/Tough)**:
   * Cough up a blast of your own blood, its Demonic fire will burn all in a `3` Field AoE cone.
   * Level: `3`, AP: `3`, Ob: `1`, Ranged, AoE, Innate
-  * `≤ 1` Hit: `3` Burning
-  * `= 2` Hits: `5` Burning
-  * `≥ 3` Hits: `7` Burning
+  * `≤ 1`: `3` Burning
+  * `= 2`: `5` Burning
+  * `≥ 3`: `7` Burning
 
 #### Faceless Hunter
 This minor Demon looks similar to a pale, muscular man, but its head is elongated, lacks any facial features, save a teeth-lined maw and reptilian nostrils. The upper head is covered by a blood-stained wicker mask. Each hand holds a rusty sickle and trophies taken from its victims adorn its body. When it moves, it does so more like a beast, than man. 
@@ -2766,9 +2766,9 @@ This minor Demon looks similar to a pale, muscular man, but its head is elongate
 * **Sickle Strike (Agi/Agi)**:
   * Strike at a ST with your sickles.
   * Level: `4`, AP: `2`, Ob: `Opposed`, Melee, ST, Innate
-  * `≤ 1` Hit: `3` Slashing
-  * `= 2` Hits: `4` Slashing; `+1` [Bleeding](./strive-core.md#bleeding)
-  * `≥ 3` Hits: `5` Slashing; `+2` [Bleeding](./strive-core.md#bleeding)
+  * `≤ 1`: `3` Slashing
+  * `= 2`: `4` Slashing; `+1` [Bleeding](./strive-core.md#bleeding)
+  * `≥ 3`: `5` Slashing; `+2` [Bleeding](./strive-core.md#bleeding)
 
 #### Lesser Wendigo
 This minor Demon appears like a half-rotted and calcified, large, bipedal Deer. Red eyes and vicious claws plainly demonstrate its rage-filled nature. 
@@ -2798,18 +2798,18 @@ This minor Demon appears like a half-rotted and calcified, large, bipedal Deer. 
 * **Claw Strike (Agi/Str)**:
   * Strike at two adjacent MST with your claws.
   * Level: `4`, AP: `2`, Ob: `Opposed`, Melee, MST, Innate
-  * `≤ 1` Hit: `4` Slashing
-  * `= 2` Hits: `6` Slashing
-  * `≥ 3` Hits: `9` Slashing
+  * `≤ 1`: `4` Slashing
+  * `= 2`: `6` Slashing
+  * `≥ 3`: `9` Slashing
 * **Shadow-Jump (Arc/Arc)**:
   * Diffuse into a burst of darkness, and re-appear in anoter location, up to `10` Fields away.
   * AP: `1`, Innate
 * **Breath Of Death (Tough/Tough)**:
   * Breathe darkness in a `3` Field AoE cone. 
   * Level: `4`, AP: `3`, Ob: `2`, AoE, Innate
-  * `≤ 1` Hit: `1` Pure
-  * `= 2` Hits: `3` Pure
-  * `≥ 3` Hits: `5` Pure
+  * `≤ 1`: `1` Pure
+  * `= 2`: `3` Pure
+  * `≥ 3`: `5` Pure
 
 #### Possessed Zombie
 This minor Demon has been forced into the body of a Zombie. It has deformed, as if multiple bodies were merged into one, with multiple heads growing out of each other and the torso, and multiple pairs of arms sticking out, grasping at nothing. 
@@ -2840,21 +2840,21 @@ This minor Demon has been forced into the body of a Zombie. It has deformed, as 
 * **Batter (Agi/Str)**:
   * Strike at two adjacent MST with your fists.
   * Level: `4`, AP: `3`, Ob: `Opposed`, Melee, MST, Innate
-  * `≤ 1` Hit: `5` Bludgeoning
-  * `= 2` Hits: `7` Bludgeoning
-  * `≥ 3` Hits: `10` Bludgeoning
+  * `≤ 1`: `5` Bludgeoning
+  * `= 2`: `7` Bludgeoning
+  * `≥ 3`: `10` Bludgeoning
 * **Spew Acid (Agi/Awar)**:
   * Spew acid in a `2` Field AoE cone.
   * Level: `3`, AP: `2`, Ob: `1`, AoE, Innate
-  * `≤ 1` Hit: `4` Acid
-  * `= 2` Hits: `6` Acid
-  * `≥ 3` Hits: `9` Acid
+  * `≤ 1`: `4` Acid
+  * `= 2`: `6` Acid
+  * `≥ 3`: `9` Acid
 * **Moldy Breath (Awar/Tough)**:
   * Cough a deathly mold in a `2` Field AoE cone.
   * Level: `3`, AP: `2`, Ob: `1`, AoE, Innate
-  * `≤ 1` Hit: `4` Poison
-  * `= 2` Hits: `6` Poison
-  * `≥ 3` Hits: `9` Poison
+  * `≤ 1`: `4` Poison
+  * `= 2`: `6` Poison
+  * `≥ 3`: `9` Poison
 
 **Legendary Actions**:
 * **Trample**:
@@ -2892,15 +2892,15 @@ This minor Demon resembles a raven, but is deformed - it lacks legs, its beak is
 * **Peck (Agi/Awar)**:
   * Peck at a ST. 
   * AP: `2`, Ob: `Opposed`, Melee, ST, Innate
-  * `≤ 1` Hit: `4` Piercing
-  * `= 2` Hits: `5` Piercing
-  * `≥ 3` Hits: `7` Piercing
+  * `≤ 1`: `4` Piercing
+  * `= 2`: `5` Piercing
+  * `≥ 3`: `7` Piercing
 * **CAW (Agi/Awar)**:
   * **Reaction**: Upon an adjacent ally being Attacked, throw yourself at the Attacker, and interrupt their Action, which never comes to pass. Cannot be used against [Counter-Attacks](./strive-core.md#counter-attack). 
   * AP: `2`, Ob: `1`, Melee, ST, Innate
-  * `≤ 1` Hit: `2` Piercing; Knock-back `1` Field
-  * `= 2` Hits: `4` Piercing; Knock-back `2` Fields
-  * `≥ 3` Hits: `7` Piercing; Knock-back `3` Fields
+  * `≤ 1`: `2` Piercing; Knock-back `1` Field
+  * `= 2`: `4` Piercing; Knock-back `2` Fields
+  * `≥ 3`: `7` Piercing; Knock-back `3` Fields
 
 #### Spineling
 This minor Demon is a canid-esque quadruped covered in countless bony spines, like a porcupine. It lacks fur, its skin is pallid and sunken, stretched taut across its bones. 
@@ -2930,9 +2930,9 @@ This minor Demon is a canid-esque quadruped covered in countless bony spines, li
 * **Shoot Spine (Agi/Awar)**:
   * Shoot a spine from your back at a ST, up to `10` Fields away. 
   * AP: `2`, Ob: `Opposed`, Ranged, ST, Innate
-  * `≤ 1` Hit: `4` Piercing
-  * `= 2` Hits: `5` Piercing
-  * `≥ 3` Hits: `6` Piercing
+  * `≤ 1`: `4` Piercing
+  * `= 2`: `5` Piercing
+  * `≥ 3`: `6` Piercing
 
 #### Taskmaster
 This minor Demon appears to be some sort of stone-golem. Molten lava drips from the ridges and cracks in is limbs.
@@ -2967,15 +2967,15 @@ This minor Demon appears to be some sort of stone-golem. Molten lava drips from 
 * **Serve Harder!**:
   * If dominating another creature's mind, bolster it, at the cost of its health.
   * AP: `3`, Ob: `1`, Ranged, ST, Innate
-  * `≤ 1` Hit: Your servant must immediately move towards a foe, up to `4` Fields far, which may provoke Opportunity Attacks, and also suffers `2` Psychic Damage.
-  * `= 2` Hits: Your servant gets an immediate Turn, and must fulfill your command, but also suffers `5` Psychic Damage.
-  * `≥ 3` Hits: Your servant gets an immediate Turn, with `+2` AP, and must fulfill your command, but also suffers `8` Psychic Damage.
+  * `≤ 1`: Your servant must immediately move towards a foe, up to `4` Fields far, which may provoke Opportunity Attacks, and also suffers `2` Psychic Damage.
+  * `= 2`: Your servant gets an immediate Turn, and must fulfill your command, but also suffers `5` Psychic Damage.
+  * `≥ 3`: Your servant gets an immediate Turn, with `+2` AP, and must fulfill your command, but also suffers `8` Psychic Damage.
 * **Whip Strike (Agi/Str)**:
   * Strike a ST, up to `3` Fields away, with your stone-whip. 
   * Level: `3`, AP: `2`, Ob: `Opposed`, Ranged, ST, Innate
-  * `≤ 1` Hit: `2` Bludgeoning
-  * `= 2` Hits: `4` Bludgeoning
-  * `≥ 3` Hits: `6` Bludgeoning
+  * `≤ 1`: `2` Bludgeoning
+  * `= 2`: `4` Bludgeoning
+  * `≥ 3`: `6` Bludgeoning
 
 ### Greater Demons
 Greater Demons are serious threats that will take an enormous effort to take down. They have multiple Legendary Actions, unfair abilities and are extremely resilient. They are designed to be end-game boss monsters. 
@@ -3012,27 +3012,27 @@ Flames dance across the Demon's obsidian skin and it roars with ferocity - yet a
 * **Breath Of Fire (Tough/Arc)**:
   * Breathe flame in a `5` Field AoE cone. 
   * Level: `8`, AP: `4`, Ob: `2`, AoE, Innate
-  * `≤ 1` Hit: `8` Burning
-  * `= 2` Hits: `9` Burning
-  * `≥ 3` Hits: `10` Burning
+  * `≤ 1`: `8` Burning
+  * `= 2`: `9` Burning
+  * `≥ 3`: `10` Burning
 * **Claw Strike (Agi/Str)**:
   * Strike with fiery claws at everything in a `3` Field AoE cone.
   * Level: `8`, AP: `2`, Ob: `2`, Melee, AoE, Innate
-  * `≤ 1` Hit: `10` Slashing + `4` Burning
-  * `= 2` Hits: `13` Slashing + `5` Burning
-  * `≥ 3` Hits: `18` Slashing + `6` Burning
+  * `≤ 1`: `10` Slashing + `4` Burning
+  * `= 2`: `13` Slashing + `5` Burning
+  * `≥ 3`: `18` Slashing + `6` Burning
 * **Fissure (Str/Arc)**:
   * Strike at the ground and cause molten earthen spikes to erupt in a straight AoE line, up to `8` Fields far, piercing foes and setting them on fire, before melting into harmless sludge. 
   * Level: `8`, AP: `4`, Ob: `2`, AoE, Innate
-  * `≤ 1` Hit: `8` Piercing + `4` Burning
-  * `= 2` Hits: `10` Piercing + `5` Burning
-  * `≥ 3` Hits: `12` Piercing + `6` Burning
+  * `≤ 1`: `8` Piercing + `4` Burning
+  * `= 2`: `10` Piercing + `5` Burning
+  * `≥ 3`: `12` Piercing + `6` Burning
 * **Eruption (Tough/Arc)**:
   * **Reaction**: Once per Round, upon being Attacked, flames erupt from your body, pushing back all in a `10` Field diameter around you and leaving a flame field in a `10` Field diameter around, that lasts `3` Rounds. The flame field deals `6` Burning Damage per Tick. 
   * Level: `6`, AP: `2`, Ob: `3`, AoE, Innate
-  * `≤ 1` Hit: Knock-Back `3` Fields; `4` Burning Damage
-  * `= 2` Hits: Knock-Back `5` Fields; `6` Burning Damage
-  * `≥ 3` Hits: Knock-Back `8` Fields; `9` Burning Damage
+  * `≤ 1`: Knock-Back `3` Fields; `4` Burning Damage
+  * `= 2`: Knock-Back `5` Fields; `6` Burning Damage
+  * `≥ 3`: Knock-Back `8` Fields; `9` Burning Damage
 
 **Legendary Actions**:
 * **Ignore Damage**:
@@ -3058,23 +3058,23 @@ The Demon's form vanishes in a sea of fire, which rages and roars with unbridled
 * **Breath Of Hate (Tough/Arc)**:
   * Breathe flame in a `3` Field AoE cone. 
   * Level: `8`, AP: `4`, Ob: `2`, AoE, Innate
-  * `≤ 1` Hit: `6` Burning; Knock-Back `2` Fields
-  * `= 2` Hits: `8` Burning; Knock-Back `3` Fields
-  * `≥ 3` Hits: `10` Burning; Knock-Back `4` Fields
+  * `≤ 1`: `6` Burning; Knock-Back `2` Fields
+  * `= 2`: `8` Burning; Knock-Back `3` Fields
+  * `≥ 3`: `10` Burning; Knock-Back `4` Fields
   * `Rage >= 3`: Increase the AoE to a `8` Field AoE cone. 
 * **Claw Strike (Agi/Str)**:
   * Strike with red-hot claws at everything in a `3` Field AoE cone.
   * Level: `8`, AP: `2`, Ob: `2`, Melee, AoE, Innate
-  * `≤ 1` Hit: `10` Slashing + `6` Burning; Knock-Back `3` Fields
-  * `= 2` Hits: `12` Slashing + `6` Burning; Knock-Back `4` Fields
-  * `≥ 3` Hits: `14` Slashing + `6` Burning; Knock-Back `5` Fields
+  * `≤ 1`: `10` Slashing + `6` Burning; Knock-Back `3` Fields
+  * `= 2`: `12` Slashing + `6` Burning; Knock-Back `4` Fields
+  * `≥ 3`: `14` Slashing + `6` Burning; Knock-Back `5` Fields
   * `Rage >= 3`: May now immediately and freely lunge toward one target after the Attack, up to `5` Fields far, provoking **no** Opportunity Attacks. 
 * **Flaming Whip (Tough/Arc)**:
   * Whip solid flame at a ST, up to `10` Fields away, and draw them closer.
   * Level: `6`, AP: `1`, Ob: `Opposed`, Ranged, ST, Innate
-  * `≤ 1` Hit: Pull `6`; `4` Burning Damage
-  * `= 2` Hits: Pull `7`; `6` Burning Damage
-  * `≥ 3` Hits: Pull `8`; `9` Burning Damage
+  * `≤ 1`: Pull `6`; `4` Burning Damage
+  * `= 2`: Pull `7`; `6` Burning Damage
+  * `≥ 3`: Pull `8`; `9` Burning Damage
   * `Rage >= 3`: The target is now also knocked [Prone](./strive-core.md#prone). 
 
 **Legendary Actions**:
@@ -3124,15 +3124,15 @@ This major Demon looks like a massive half-rotted and calcified, hunched bipedal
 * **Claw Strike (Agi/Str)**:
   * Strike at everything in a `3` Field AoE cone.
   * Level: `5`, AP: `2`, Ob: `2`, Melee, AoE, Innate
-  * `≤ 1` Hit: `4` Slashing
-  * `= 2` Hits: `8` Slashing
-  * `≥ 3` Hits: `12` Slashing
+  * `≤ 1`: `4` Slashing
+  * `= 2`: `8` Slashing
+  * `≥ 3`: `12` Slashing
 * **Breath Of Death (Tough/Tough)**:
   * Breathe darkness in a `5` Field AoE cone. 
   * Level: `5`, AP: `3`, Ob: `2`, AoE, Innate
-  * `≤ 1` Hit: `3` Psychic
-  * `= 2` Hits: `4` Psychic; All victims whose Self-Control is `≤ 2` become Terrified of you! 
-  * `≥ 3` Hits: `8` Psychic; All victims whose Self-Control is `≤ 3` become Terrified of you! 
+  * `≤ 1`: `3` Psychic
+  * `= 2`: `4` Psychic; All victims whose Self-Control is `≤ 2` become Terrified of you! 
+  * `≥ 3`: `8` Psychic; All victims whose Self-Control is `≤ 3` become Terrified of you! 
 * **Call Prey (Arc/Arc)**:
   * With a terrible inverted howl, Force-Move all others, in a `10` Field diameter AoE around you, towards you by `5` Fields, who suffer `2` Psychic Damage. You cannot suffer impact Damage from this. 
   * Level: `5`, AP: `2`, Ob: `2`, AoE, Innate
@@ -3186,24 +3186,24 @@ This major Demon is a a quadrupedal mass of swollen flesh, with a massive and to
 * **Chomp (Agi/Str)**:
   * Chomp down on up to `2` MST with your massive maw. 
   * Level: `5`, AP: `3`, Ob: `2`, AoE, Innate
-  * `≤ 1` Hit: `6` Piercing
-  * `= 2` Hits: `8` Piercing
-  * `≥ 3` Hits: `12` Piercing
+  * `≤ 1`: `6` Piercing
+  * `= 2`: `8` Piercing
+  * `≥ 3`: `12` Piercing
 * **Devour (Str/Tough)**:
   * Devour a ST whole, for `2` Rounds. They suffer `6` Acid Damage at the start of your Turn and are considered [Grappled](./strive-core.md#grappled), and untargetable. They cannot Attack you from within, but can attempt to break free with an opposed Strength Test. 
   * AP: `2`, ST, Melee, Innate
 * **Release Noxious Fumes (Tough/Arc)**:
   * Some half-digested *food's* rotting remains within you are emanating a noxious fume. All in a `5` Field AoE radius around you are affected.
   * Level: `5`, AP: `3`, Ob: `2`, AoE, Innate
-  * `≤ 1` Hit: `7` Poison; Knock-Back `3` Fields
-  * `= 2` Hits: `9` Poison; Knock-Back `4` Fields
-  * `≥ 3` Hits: `12` Poison; Knock-Back `5` Fields
+  * `≤ 1`: `7` Poison; Knock-Back `3` Fields
+  * `= 2`: `9` Poison; Knock-Back `4` Fields
+  * `≥ 3`: `12` Poison; Knock-Back `5` Fields
 * **Regurgitate (Awar/Tough)**:
   * Throw up some half-digested remains of some poor sap, up to `10` Fields far. 
   * Level: `5`, AP: `2`, Ob: `2`, Ranged, AoE, Innate
-  * `≤ 1` Hit: `8` Acid
-  * `= 2` Hits: `10` Acid
-  * `≥ 3` Hits: `13` Acid
+  * `≤ 1`: `8` Acid
+  * `= 2`: `10` Acid
+  * `≥ 3`: `13` Acid
 
 **Legendary Actions**:
 * **Did I Eat That?**:
@@ -3249,9 +3249,9 @@ This major Demon is a pale biped, without a head and many pairs of arms symmetri
 * Shake Ground (Arc/Arc):
   * Stomp the ground and make it tremble. All in a `10` Field radius around are knocked into a random direction. 
   * Level: `5`, AP: `4`, Ob: `2`, AoE, Innate
-  * `≤ 1` Hit: Knock-Back `3` Fields
-  * `= 2` Hits: Knock-Back `4` Fields
-  * `≥ 3` Hits: Knock-Back `5` Fields
+  * `≤ 1`: Knock-Back `3` Fields
+  * `= 2`: Knock-Back `4` Fields
+  * `≥ 3`: Knock-Back `5` Fields
 * **Prepare For Hell (Arc/Arc)**:
   * **Sustained**: Place up to `3` columns of flame, up to `20` Fields far away. Each is `2` Fields in diameter, `6` Fields tall and will deal `8` Burning Damage per Tick.
   * Level: `4`, AP: `3`, Innate
@@ -3423,15 +3423,15 @@ This variant is small and stunted. Its legs are too short and deformed to be use
 * **Bite (Agi/Str)**:
   * Chomp down on a ST. 
   * Level: `2`, AP: `2`, Ob: `Opposed`, Melee, ST, Innate
-  * `≤ 1` Hit: `2` Piercing
-  * `= 2` Hits: `3` Piercing
-  * `≥ 3` Hits: `4` Piercing
+  * `≤ 1`: `2` Piercing
+  * `= 2`: `3` Piercing
+  * `≥ 3`: `4` Piercing
 * **Putrid Vomit (Agi/Awar)**:
   * Throw up a projectile of lumpy stomach acid and 'shoot' it at a target. 
   * Level: `4`, AP: `2`, Ob: `Opposed`, Ranged: `10`, ST, [Prefer Range](strive-core.md#general-weapon-traits), Innate
-  * `≤ 1` Hit: `4` Acid
-  * `= 2` Hits: `6` Acid
-  * `≥ 3` Hits: `8` Acid
+  * `≤ 1`: `4` Acid
+  * `= 2`: `6` Acid
+  * `≥ 3`: `8` Acid
 
 ### Swine Champion
 This variant stands tall and proud, its wrinkled skin riddled with scars. Its tusks curl proudly, like a jaw-borne crest. 
@@ -3466,15 +3466,15 @@ This variant stands tall and proud, its wrinkled skin riddled with scars. Its tu
 * **Bite (Agi/Str)**:
   * Chomp down on a ST. 
   * Level: `3`, AP: `2`, Ob: `Opposed`, Melee, ST, Innate
-  * `≤ 1` Hit: `2` Piercing
-  * `= 2` Hits: `3` Piercing
-  * `≥ 3` Hits: `4` Piercing
+  * `≤ 1`: `2` Piercing
+  * `= 2`: `3` Piercing
+  * `≥ 3`: `4` Piercing
 * **Gore (Str/Tough)**:
   * Slam into a ST with your massive tusks. 
   * AP: `4`, Ob: `Opposed`, Melee, ST
-  * `≤ 1` Hit: `Str + 2 (= 6)` Bludgeoning; Force-move `1`
-  * `= 2` Hits: `Str + 4 (= 8)` Bludgeoning; Force-move `2`
-  * `≥ 3` Hits: `Str + 6 (= 10)` Bludgeoning; Force-move `3`
+  * `≤ 1`: `Str + 2 (= 6)` Bludgeoning; Force-move `1`
+  * `= 2`: `Str + 4 (= 8)` Bludgeoning; Force-move `2`
+  * `≥ 3`: `Str + 6 (= 10)` Bludgeoning; Force-move `3`
 * **Interrupt (Agi/Str)**:
   * **Reaction**: Upon an ally within `3` Fields of you being Attacked, jump in and take over the Defense Test, with `+1` [Edge](./strive-core.md#edge). 
   * AP: `2`, Ob: `Opposed`, ST, Innate
@@ -3524,15 +3524,15 @@ This variant is as almost as small as a Belcher, but with strong legs and arms, 
 * **Lunge (Agi/Agi)**:
   * Lunge up to `7` Fields far, dealing Damage to all foes in your path with your weapons. Does not provoke [Opportunity Attacks](strive-core.md#opportunity-Attacks). 
   * Level: `4`, AP: `3`, Ob: `3`, Melee, AoE (line), Innate
-  * `≤ 1` Hit: `2` Slashing
-  * `= 2` Hits: `4` Slashing
-  * `≥ 3` Hits: `6` Slashing
+  * `≤ 1`: `2` Slashing
+  * `= 2`: `4` Slashing
+  * `≥ 3`: `6` Slashing
 * **Vault & Jab (Agi/Agi)**:
   * Jump over an adjacent enemy, landing behind them, and Attack them. Does not provoke [Opportunity Attacks](strive-core.md#opportunity-Attacks). 
   * Level: `5`, AP: `2`, Ob: `Opposed`, Melee, ST, Innate
-  * `≤ 1` Hit: `Agi - 2 (= 4)` Slashing; Force-move `1`
-  * `= 2` Hits: `Agi (= 6)` Slashing; Force-move `2`
-  * `≥ 3` Hits: `Agi + 2 (= 8)` Slashing; Force-move `3`
+  * `≤ 1`: `Agi - 2 (= 4)` Slashing; Force-move `1`
+  * `= 2`: `Agi (= 6)` Slashing; Force-move `2`
+  * `≥ 3`: `Agi + 2 (= 8)` Slashing; Force-move `3`
 
 ### Swine Ogre
 A hulking mass of Swine and muscle, towering above its lesser brethren. Despite its imposing nature, it frequently looks to the other Swine for guidance. Outside moments of violence, it appears lethargic. 
@@ -3563,15 +3563,15 @@ A hulking mass of Swine and muscle, towering above its lesser brethren. Despite 
 * **Slam (Str/Tough)**:
   * Slam into a ST.
   * Level: `4`, AP: `2`, Ob: `Opposed`, Melee, ST, `Strength` Bludgeoning Damage, Innate
-  * `≤ 1` Hit: `Strength - 2 (= 6)` Bludgeoning; Force-move `1`
-  * `= 2` Hits: `Strength (= 8)` Bludgeoning; Force-move `2`
-  * `≥ 3` Hits: `Strength + 2 (= 10)` Bludgeoning; Force-move `3`
+  * `≤ 1`: `Strength - 2 (= 6)` Bludgeoning; Force-move `1`
+  * `= 2`: `Strength (= 8)` Bludgeoning; Force-move `2`
+  * `≥ 3`: `Strength + 2 (= 10)` Bludgeoning; Force-move `3`
 * **Tusk Thrust (Agi/Str)**:
   * Slam into a ST with your enormous tusks, imapling your victim upon them. 
   * Level: `3`, AP: `2`, Ob: `Opposed`, Melee, ST, Innate
-  * `≤ 1` Hit: `2` Piercing; Force-move `1`
-  * `= 2` Hits: `4` Piercing; Force-move `2`
-  * `≥ 3` Hits: `6` Piercing; Force-move `3`
+  * `≤ 1`: `2` Piercing; Force-move `1`
+  * `= 2`: `4` Piercing; Force-move `2`
+  * `≥ 3`: `6` Piercing; Force-move `3`
 
 ### Swine Shaman
 An intelligent and cruel leader among the Swine. Its gaze attentively surveys all, as it stands proudly, in relatively clean clothes and at the center of Swine society. The bright crimson in its surface-level veins glows faintly. Elaborate arrangements of bones sewn to its clothes lend it an air of dark majesty. 
@@ -3603,9 +3603,9 @@ An intelligent and cruel leader among the Swine. Its gaze attentively surveys al
 * **Bite (Str/Tough)**:
   * Chomp down on a ST. 
   * Level `2`, AP: `2`, Ob: `Opposed`, ST, Melee, Innate
-  * `≤ 1` Hit: `2` Piercing
-  * `= 2` Hits: `3` Piercing
-  * `≥ 3` Hits: `4` Piercing
+  * `≤ 1`: `2` Piercing
+  * `= 2`: `3` Piercing
+  * `≥ 3`: `4` Piercing
 * **A Leader Of Swine (Wit/Wit)**:
   * A shaman commands respect and terror.
   * Level: `5`, Innate
@@ -3649,9 +3649,9 @@ This variant has full dark-red fur and much shorter tusks. It moves deftly, albe
 * **Throw Javelin (Agi/Str)**:
   * Throw a javelin at a ST. 
   * Level: `4`, Ob: `Opposed`, Ranged: `10`, ST, Innate
-  * `≤ 1` Hit: `4` Piercing
-  * `= 2` Hits: `6` Piercing
-  * `≥ 3` Hits: `8` Piercing
+  * `≤ 1`: `4` Piercing
+  * `= 2`: `6` Piercing
+  * `≥ 3`: `8` Piercing
 
 ### Swine Slasher
 This variant is lanky, lacking much of the bulk of its brethren. 
@@ -3713,15 +3713,15 @@ Swine Armored Rags: Slashing `6`, Piercing `4`, Bludgeoning `3`, Acid `6`
 * **Bite (Agi/Str)**:
   * Chomp down on a ST. 
   * Level: `3`, AP: `2`, Ob: `Opposed`, Melee, ST, Innate
-  * `≤ 1` Hit: `2` Piercing
-  * `= 2` Hits: `3` Piercing
-  * `≥ 3` Hits: `4` Piercing
+  * `≤ 1`: `2` Piercing
+  * `= 2`: `3` Piercing
+  * `≥ 3`: `4` Piercing
 * **Gore (Str/Tough)**:
   * Slam into a ST with your massive tusks. 
   * Level: `3`, AP: `2`, Ob: `Opposed`, Melee, ST
-  * `≤ 1` Hit: `Str (= 6)` Bludgeoning; Force-move `1`
-  * `= 2` Hits: `Str + 2 (= 8)` Bludgeoning; Force-move `2`
-  * `≥ 3` Hits: `Str + 4 (= 10)` Bludgeoning; Force-move `3`
+  * `≤ 1`: `Str (= 6)` Bludgeoning; Force-move `1`
+  * `= 2`: `Str + 2 (= 8)` Bludgeoning; Force-move `2`
+  * `≥ 3`: `Str + 4 (= 10)` Bludgeoning; Force-move `3`
 
 ## Veil Entities
 Veil Entities are unlike any other. They are strange and unfathomable things from a dimension, or other form of existence unlike any we know. These entities aren't necessarily evil, nor are they particularly interested in causing harm, if indeed they are capable of sapience at all. It is their very nature that is harmful to ours. Fortunately, The Veil reclaims its denizens diligently. 
@@ -3762,15 +3762,15 @@ An abominable mound of misshapen flesh, with countless ragged tentacles of vario
 * **Slam (Str/Tough)**:
   * Slam down with your entire body, enveloping all within reach in a tentacled mass. They are rendered [Prone](./strive-core.md#prone) and [Grappled](./strive-core.md#grappled).
   * Level: `4`, AP: `2`, Ob: `4`, Ranged: `2`, AoE (radius): `2` Fields
-  * `≤ 1` Hit: `8` Bludgeoning
-  * `= 2` Hits: `10` Bludgeoning
-  * `≥ 3` Hits: `12` Bludgeoning
+  * `≤ 1`: `8` Bludgeoning
+  * `= 2`: `10` Bludgeoning
+  * `≥ 3`: `12` Bludgeoning
 * **Thrash (Agi/Str)**:
   * Everything in a `3` radius around you is thrown away from you as your tentacles flail about, wildly.
   * Level: `4`, AP: `3`, Ob: `4`, Ranged: `2`, AoE (radius): `2` Fields
-  * `≤ 1` Hit: Force-move `2`
-  * `= 2` Hits: Force-move `4`
-  * `≥ 3` Hits: Force-move `6`
+  * `≤ 1`: Force-move `2`
+  * `= 2`: Force-move `4`
+  * `≥ 3`: Force-move `6`
 * **Devour (Agi/Str)**:
   * Devour a ST creature in one swoop. As they enter your stomach, they are considered [Grappled](./strive-core.md#grappled) and cannot move on their own. They suffer `6` Acid Damage at the start of your every Turn. Only one creature may be devoured, at a time. You can spit out a creature you devoured, at no AP cost.
   * Level: `3` AP: `2`, Ob: `Opposed`
@@ -3831,9 +3831,9 @@ Alps are a fairly common occurence throughout the world. How they reproduce is a
 * **Rend (Agi/Str)**:
   * Tear a victim to shreds. 
   * Level: `3`, AP: `2`, Ob: `Opposed`, ST, Melee
-  * `≤ 1` Hit: `Str + 2 (= 4)` Slashing
-  * `= 2` Hits: `Str + 4 (= 6)` Slashing
-  * `≥ 3` Hits: `Str + 6 (= 8)` Slashing
+  * `≤ 1`: `Str + 2 (= 4)` Slashing
+  * `= 2`: `Str + 4 (= 6)` Slashing
+  * `≥ 3`: `Str + 6 (= 8)` Slashing
 
 ### Bloated Shambler
 Bloated shamblers are grotesque, hulking masses of bloated undead flesh. They're a type of flesh golem, comprised of multiple bodies sewn together and filled with noxious, rotten air. With a vacant gaze through dulled eyes they waddle towards their goal, struggling to stay on their swollen feet, yet unfaltering in their sinister purpose. 
@@ -3866,9 +3866,9 @@ Bloated shamblers are grotesque, hulking masses of bloated undead flesh. They're
 * **Choke (Str/Tough)**:
   * If grappling a ST, choke the life out of them. 
   * Level `3`, AP: `1`, Melee, ST, Innate
-  * `≤ 1` Hit: `4` Bludgeoning
-  * `= 2` Hits: `5` Bludgeoning
-  * `≥ 3` Hits: `6` Bludgeoning
+  * `≤ 1`: `4` Bludgeoning
+  * `= 2`: `5` Bludgeoning
+  * `≥ 3`: `6` Bludgeoning
 
 ### Bone Spider
 Bone spiders are a particularly nasty type of undead, often employed by necromancers as guardians or scouts. 
@@ -3904,9 +3904,9 @@ Eight very long and thin bony legs carry the creature's weight. Their ends are s
 * **Rend (Agi/str)**:
   * Strike at a ST with your claws, rending their flesh. 
   * Level `3`, AP: `1`, Melee, ST, Innate
-  * `≤ 1` Hit: `5` Slashing
-  * `= 2` Hits: `7` Slashing
-  * `≥ 3` Hits: `10` Slashing
+  * `≤ 1`: `5` Slashing
+  * `= 2`: `7` Slashing
+  * `≥ 3`: `10` Slashing
 
 ### Ghoul
 A lesser Undead that stalks graveyards and fresh battlefields, in search of carrion. 
@@ -3942,15 +3942,15 @@ They're squat creatures, with spotted pale skin. Their pathetic stature belies t
 * **Bite (Str/Tough)**:
   * Bite an adjacent ST with your huge split jaw and feast! 
   * Level `3`, AP: `2`, Ob: `Opposed`, Melee, ST, Innate
-  * `≤ 1` Hit: `2` Bludgeoning; Regain `+2` HP
-  * `= 2` Hits: `3` Bludgeoning; Regain `+4` HP
-  * `≥ 3` Hits: `4` Bludgeoning; Regain `+6` HP
+  * `≤ 1`: `2` Bludgeoning; Regain `+2` HP
+  * `= 2`: `3` Bludgeoning; Regain `+4` HP
+  * `≥ 3`: `4` Bludgeoning; Regain `+6` HP
 * **Rend (Agi/Str)**:
   * Strike at an adjacent ST with your claws. 
   * Level `4`, AP: `2`, Ob: `Opposed`, Melee, ST, Innate
-  * `≤ 1` Hit: `4` Slashing
-  * `= 2` Hits: `5` Slashing
-  * `≥ 3` Hits: `6` Slashing + `3` Piercing
+  * `≤ 1`: `4` Slashing
+  * `= 2`: `5` Slashing
+  * `≥ 3`: `6` Slashing + `3` Piercing
 
 ### Revenant
 A greater Undead with a limited capacity for independent thought. It retains much of its skill, even after death. 
@@ -4006,15 +4006,15 @@ A bone golem with long, rope-y arms made of spinal columns, lined with knife-lik
 * **Spinal Whip (Agi/Str)**:
   * Lash out at a ST with your spinal rope-arms, up to `5` Fields away.
   * Level `4`, AP: `2`, Ob: `Opposed`, Ranged, ST, Innate
-  * `≤ 1` Hit: `5` Bludgeoning + `5` Slashing
-  * `= 2` Hits: `6` Bludgeoning + `6` Slashing
-  * `≥ 3` Hits: `8` Bludgeoning + `8` Slashing
+  * `≤ 1`: `5` Bludgeoning + `5` Slashing
+  * `= 2`: `6` Bludgeoning + `6` Slashing
+  * `≥ 3`: `8` Bludgeoning + `8` Slashing
 * **Knockback (Agi/Str)**:
   * Lash out at all targets in a `5` Field AoE cone with your spinal rope-arms, knocking opponents away.
   * Level `4`, AP: `2`, Ob: `1`, Ranged, AoE, Innate
-  * `≤ 1` Hit: `4` Bludgeoning; Knocked back `2` Field
-  * `= 2` Hits: `6` Bludgeoning; Knocked back `3` Fields
-  * `≥ 3` Hits: `8` Bludgeoning; Knocked back `4` Fields
+  * `≤ 1`: `4` Bludgeoning; Knocked back `2` Field
+  * `= 2`: `6` Bludgeoning; Knocked back `3` Fields
+  * `≥ 3`: `8` Bludgeoning; Knocked back `4` Fields
 
 ### Terrorghast
 A huge flesh golem with proportions like a gorilla and a strong carapace of metal, wielding a giant sword. 
@@ -4049,15 +4049,15 @@ A huge flesh golem with proportions like a gorilla and a strong carapace of meta
 * **Cleave (Agi/Str)**:
   * Strike at all targets in an AoE cone, up to `3` Squares far, with your sword. 
   * Level `5`, AP: `2`, Ob: `Opposed`, Melee, ST, Innate
-  * `≤ 1` Hit: `8` Slashing
-  * `= 2` Hits: `10` Slashing; Target is knocked back `1` Field
-  * `≥ 3` Hits: `13` Slashing; Target is knocked back `2` Fields
+  * `≤ 1`: `8` Slashing
+  * `= 2`: `10` Slashing; Target is knocked back `1` Field
+  * `≥ 3`: `13` Slashing; Target is knocked back `2` Fields
 * **Slam (Agi/Str)**:
   * Slam into a ST with your massive arms.
   * Level `5`, AP: `2`, Ob: `Opposed`, Melee, ST, Innate
-  * `≤ 1` Hit: `6` Bludgeoning; Target is knocked back `3` Fields
-  * `= 2` Hits: `7` Bludgeoning; Target is knocked back `4` Fields
-  * `≥ 3` Hits: `8` Bludgeoning; Target is knocked back `5` Fields
+  * `≤ 1`: `6` Bludgeoning; Target is knocked back `3` Fields
+  * `= 2`: `7` Bludgeoning; Target is knocked back `4` Fields
+  * `≥ 3`: `8` Bludgeoning; Target is knocked back `5` Fields
 
 ### Zombie
 A lesser form of undeath, Zombies are mindless walking corpses in varying stages of decomposition, held together only by magic forces. 
@@ -4093,9 +4093,9 @@ A lesser form of undeath, Zombies are mindless walking corpses in varying stages
 * **Choke (Str/Tough)**: 
   * If grappling a ST, choke the life out of them. 
   * Level `3`, AP: `1`, Melee, ST, Innate
-  * `≤ 1` Hit: `2` Bludgeoning
-  * `= 2` Hits: `3` Bludgeoning
-  * `≥ 3` Hits: `4` Bludgeoning
+  * `≤ 1`: `2` Bludgeoning
+  * `= 2`: `3` Bludgeoning
+  * `≥ 3`: `4` Bludgeoning
 
 **Legendary Actions**: 
 
@@ -4137,15 +4137,15 @@ Traits:
 * **Breath Of The Void (Arc/Arc)**:
   * Draw the energy out of a `5` Field AoE cone in front of you. Every living creature also suffers `+1` stack of the **Voidchilled** Condition. Once it reaches `5` stacks on the victim, it resets zo `0` and spawns another Void's Breath. It decreases by `-1` automatically, at the end of the victim's Turn. 
   * Level: `5`, AP: `5`, AoE, Ranged
-  * `≤ 1` Hit: `4` Freezing; Foe Tough `≤ 1`: Heal self `+3` HP
-  * `= 2` Hits: `6` Freezing; Foe Tough `≤ 3`: Heal self `+3` HP
-  * `≥ 3` Hits: `8` Freezing; Foe Tough `≤ 5`: Heal self `+5` HP
+  * `≤ 1`: `4` Freezing; Foe Tough `≤ 1`: Heal self `+3` HP
+  * `= 2`: `6` Freezing; Foe Tough `≤ 3`: Heal self `+3` HP
+  * `≥ 3`: `8` Freezing; Foe Tough `≤ 5`: Heal self `+5` HP
 * **Cold Spike (Agi/Arc)**:
   * Strike at a ST with a spike of hardened shadow. 
   * Level: `4`, AP: `2`, Ob: `Opposed`, Melee, ST, Innate
-  * `≤ 1` Hit: `2` Piercing + `2` Freezing
-  * `= 2` Hits: `3` Piercing + `3` Freezing
-  * `≥ 3` Hits: `4` Piercing + `4` Freezing
+  * `≤ 1`: `2` Piercing + `2` Freezing
+  * `= 2`: `3` Piercing + `3` Freezing
+  * `≥ 3`: `4` Piercing + `4` Freezing
 * **Shadow Step (Arc/Arc)**:
   * Disappear into the shadows and re-appear in another shadowy location, up to `20` Fields away. 
   * AP: `1`
@@ -4176,15 +4176,15 @@ Traits:
 * **Devour Light (Arc/Arc)**:
   * Devours all light and flame in a `5` Field AoE cone. 
   * Level: `5`, AP: `3`, Ob: `1`, AoE, Ranged
-  * `≤ 1` Hit: `3` Freezing; Heal self `+2` HP, for each light or flame
-  * `= 2` Hits: `4` Freezing; Heal self `+3` HP, for each light or flame
-  * `≥ 3` Hits: `5` Freezing; Heal self `+4` HP, for each light or flame
+  * `≤ 1`: `3` Freezing; Heal self `+2` HP, for each light or flame
+  * `= 2`: `4` Freezing; Heal self `+3` HP, for each light or flame
+  * `≥ 3`: `5` Freezing; Heal self `+4` HP, for each light or flame
 * **Light Blast (Agi/Arc)**:
   * Regurgitate devoured light, blasting all in a `5` Field AoE cone. Can only be used if Devour Light was used prior. 
   * Level: `4`, AP: `3`, Ob: `1`, Ranged, AoE, Innate
-  * `≤ 1` Hit: `5` Burning
-  * `= 2` Hits: `7` Burning
-  * `≥ 3` Hits: `9` Burning
+  * `≤ 1`: `5` Burning
+  * `= 2`: `7` Burning
+  * `≥ 3`: `9` Burning
 
 ### Void's Lament
 This variant of Voidling is a floating ball of swirling shadow. Eyes regularly materialize and disintegrate on its body. 
@@ -4212,21 +4212,21 @@ Traits: [Glider + Floater (`10` Fields above the ground)](./strive-core.md#glide
 * **Chilling Gaze (Arc/Arc)**:
   * The Void calls, its gaze is cold and merciless. A ST is chilled to the bone. 
   * Level `5`, AP: `2`, Ob: `Opposed by Toughness`, Ranged, ST, Innate
-  * `≤ 1` Hit: `4` Freezing
-  * `= 2` Hits: `6` Freezing
-  * `≥ 3` Hits: `8` Freezing
+  * `≤ 1`: `4` Freezing
+  * `= 2`: `6` Freezing
+  * `≥ 3`: `8` Freezing
 * **Doubting Gaze (Arc/Arc)**:
   * Instill doubt into a ST, who begins to question their right to existence. If successful, the target is [Pacified](./strive-core.md#pacified) for `1` Round. 
   * Level: `5`, AP: `2`, Ob: `Opposed by Self-Control`, Ranged, ST, Innate
 * **Sickening Gaze (Arc/Arc)**:
   * A victim starts feeling incredibly sick, to the point they must throw up. 
   * Level: `5`, AP: `2`, Ob: `Opposed by Toughness`, Ranged, ST, Innate
-  * `≤ 1` Hit: `2` Poison; `+1` Strain
-  * `= 2` Hits: `3` Poison; `+1` Strain
-  * `≥ 3` Hits: `4` Poison; `+2` Strain
+  * `≤ 1`: `2` Poison; `+1` Strain
+  * `= 2`: `3` Poison; `+1` Strain
+  * `≥ 3`: `4` Poison; `+2` Strain
 * **Lamenting Gaze (Arc/Arc)**:
   * All targets in a `10` Field AoE cone are stricken with inconsolable emptiness, their soul is briefly drawn from their body, before it snaps back into place. Can only be used after all othr Gazes have been used at least once before. 
   * Level: `5`, AP: `3`, Ob: `1`, Ranged, AoE, Innate
-  * `≤ 1` Hit: `4` Psychic; Self `+10` HP
-  * `= 2` Hits: `6` Psychic; Self `+15` HP
-  * `≥ 3` Hits: `10` Psychic; Self `+20` HP
+  * `≤ 1`: `4` Psychic; Self `+10` HP
+  * `= 2`: `6` Psychic; Self `+15` HP
+  * `≥ 3`: `10` Psychic; Self `+20` HP

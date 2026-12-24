@@ -883,36 +883,36 @@ A large and heavy, but solid shield that can even stop bullets.
 ### Weapons
 | Tier | Weapon                   | Bulk | Supply Cost | Max. Stack Size | Skill                 | Properties                                                         | Damage & Effects   | Description        |
 | ---- | ------------------------ | ---- | ----------- | --------------- | --------------------- | ------------------------------------------------------------------ | ------------------ | ------------------ |
-| 0    | Burner Pistol            | 2    | 3           | 1               | Special Weapons       | Ranged: `5`, Ammo: `15` Fuel                                       | `≤ 2`: `3` Burning <br> `= 3` Hits: `5` Burning <br> `≥ 4` Hits: `7` Burning | A prototype flame-throwing weapon. Uses Fuel instead of Bullets as ammo. |
+| 0    | Burner Pistol            | 2    | 3           | 1               | Special Weapons       | Ranged: `5`, Ammo: `15` Fuel                                       | `≤ 2`: `3` Burning <br> `= 3`: `5` Burning <br> `≥ 4`: `7` Burning | A prototype flame-throwing weapon. Uses Fuel instead of Bullets as ammo. |
 | 0    | Fragmentation Grenade    | 1    | 3           | 3               | Throwing              | Thrown                                                             | `8` Piercing + `8` Bludgeoning + `3` Burning | A throwable fragmentation grenade and a staple of trench warfare - before the cataclysm. Simple, but effective. |
-| 0    | Krauser Semi-Auto Pistol | 1    | 3           | 1               | Firearms              | Ranged: `6`, Ammo: `6`, Semi-Auto                                  | `≤ 2`: `3` Piercing <br> `= 3` Hits: `6` Piercing <br> `≥ 4` Hits: `8` Piercing | The mass-produced Krauser semi-auto pistol is a reliable, though not particularly deadly personal defence weapon. |
-| 0    | Maksim Rifle             | 3    | 3           | 1               | Firearms              | Ranged: `10`, Ammo: `6`, Bolt-Action, Slow Reload                  | `≤ 2`: `5` Piercing <br> `= 3` Hits: `8` Piercing <br> `≥ 4` Hits: `12` Piercing | The mass-produced Maksim bolt-action rifle is reliable and powerful, but also bulky and slow. |
-| 0    | Trench Shovel            | 2    | 3           | 1               | Close Quarters Combat | Melee                                                              | `≤ 2`: `4` Slashing <br> `= 3` Hits: `7` Slashing <br> `≥ 4` Hits: `10` Slashing | A standard-issue digging implement with sharp edges. Trusty and reliable. |
-| 0    | Explosive Satchel        | 2    | 3           | 2               | Trapping              | Triggered                                                          | `≤ 2`: `3` Burning + `3` Bludgeoning <br> `= 3` Hits: `4` Burning + `4` Bludgeoning <br> `≥ 4` Hits: `6` Burning + `6` Bludgeoning | A remotely triggered explosive charge, affecting all in a `2` Square AoE radius. |
-| 1    | Flamethrower             | 3    | 5           | 1               | Special Weapons       | Ranged: `8`, Ammo: `10` Fuel                                       | `≤ 2`: `3` Burning <br> `= 3` Hits: `6` Burning <br> `≥ 4` Hits: `11` Burning | A flame-throwing weapon. Uses Fuel instead of Bullets as ammo. |
+| 0    | Krauser Semi-Auto Pistol | 1    | 3           | 1               | Firearms              | Ranged: `6`, Ammo: `6`, Semi-Auto                                  | `≤ 2`: `3` Piercing <br> `= 3`: `6` Piercing <br> `≥ 4`: `8` Piercing | The mass-produced Krauser semi-auto pistol is a reliable, though not particularly deadly personal defence weapon. |
+| 0    | Maksim Rifle             | 3    | 3           | 1               | Firearms              | Ranged: `10`, Ammo: `6`, Bolt-Action, Slow Reload                  | `≤ 2`: `5` Piercing <br> `= 3`: `8` Piercing <br> `≥ 4`: `12` Piercing | The mass-produced Maksim bolt-action rifle is reliable and powerful, but also bulky and slow. |
+| 0    | Trench Shovel            | 2    | 3           | 1               | Close Quarters Combat | Melee                                                              | `≤ 2`: `4` Slashing <br> `= 3`: `7` Slashing <br> `≥ 4`: `10` Slashing | A standard-issue digging implement with sharp edges. Trusty and reliable. |
+| 0    | Explosive Satchel        | 2    | 3           | 2               | Trapping              | Triggered                                                          | `≤ 2`: `3` Burning + `3` Bludgeoning <br> `= 3`: `4` Burning + `4` Bludgeoning <br> `≥ 4`: `6` Burning + `6` Bludgeoning | A remotely triggered explosive charge, affecting all in a `2` Square AoE radius. |
+| 1    | Flamethrower             | 3    | 5           | 1               | Special Weapons       | Ranged: `8`, Ammo: `10` Fuel                                       | `≤ 2`: `3` Burning <br> `= 3`: `6` Burning <br> `≥ 4`: `11` Burning | A flame-throwing weapon. Uses Fuel instead of Bullets as ammo. |
 | 1    | Flash Grenade            | 1    | 5           | 3               | Throwing              | Thrown                                                             | Blinds all creatures who look into the flash for `2` Rounds. They suffer `+1` Ob to all Tests. | A throwable flash grenade designed for the non-violent quelling of riots, which may also find use in the field. |
 | 1    | Gas Grenade              | 1    | 5           | 3               | Throwing              | Thrown                                                             | Releases a noxious cloud of gas, in a `3` Square diameter, which causes `10` Acid damage. its | A throwable gas grenade useful for area-denial. |
-| 1    | Hetzer Machine Gun       | 5    | 5           | 1               | Firearms              | Ranged: `10`, Ammo: `60`, Automatic, Very Slow Reload, Burst: `3`  | `≤ 2`: `2` Piercing <br> `= 3` Hits: `4` Piercing <br> `≥ 4` Hits: `8` Piercing | A bulky and heavy machine gun with a moderate rate of fire, but well suited to suppression fire. |
-| 1    | Maksim II Rifle          | 3    | 5           | 1               | Firearms              | Ranged: `10`, Ammo: `12`, Semi-Auto,                               | `≤ 2`: `5` Piercing <br> `= 3` Hits: `11` Piercing <br> `≥ 4` Hits: `12` Piercing | An innovation of the Maksim Rifle allows it to be magazine-fed and become semi-auto, at the cost of power. |
-| 1    | Standard Saber           | 2    | 5           | 1               | Close Quarters Combat | Melee                                                              | `≤ 2`: `7` Slashing <br> `= 3` Hits: `7` Slashing <br> `≥ 4` Hits: `8` Slashing | A simple officer's saber. A bit heavy in hand, but reliable. |
-| 2    | Artyar SMG               | 3    | 8           | 1               | Firearms              | Ranged: `10`, Ammo: `20`, Automatic, Slow Reload, Burst: `3`       | `≤ 2`: `6` Piercing <br> `= 3` Hits: `7` Piercing <br> `≥ 4` Hits: `8` Piercing | An innovative design, though somewhat clumsy, this submachine gun borrows pieces from the Maksim II rifle with an automatic feeder mechanism, enabling automatic fire. To support the higher magazine capacity, the ammo had to be down-sized. |
-| 2    | Assault Sword            | 2    | 8           | 1               | Close Quarters Combat | Melee                                                              | `≤ 2`: `8` Slashing <br> `= 3` Hits: `10` Slashing <br> `≥ 4` Hits: `13` Slashing | A well designed and finely crafted, sturdy blade to dominate close quarters combat. |
-| 2    | Cryogenic Satchel        | 2    | 3           | 2               | Trapping              | Triggered                                                          | `≤ 2`: `5` Freezing <br> `= 3` Hits: `12` Freezing <br> `≥ 4` Hits: `13` Freezing | A remotely triggered cryogenic charge, affecting all in a `2` Square AoE radius. |
-| 2    | Corrosion Satchel        | 2    | 3           | 2               | Trapping              | Triggered                                                          | `≤ 2`: `5` Acid <br> `= 3` Hits: `12` Acid <br> `≥ 4` Hits: `13` Acid | A remotely triggered corrosive charge, affecting all in a `2` Square AoE radius. |
+| 1    | Hetzer Machine Gun       | 5    | 5           | 1               | Firearms              | Ranged: `10`, Ammo: `60`, Automatic, Very Slow Reload, Burst: `3`  | `≤ 2`: `2` Piercing <br> `= 3`: `4` Piercing <br> `≥ 4`: `8` Piercing | A bulky and heavy machine gun with a moderate rate of fire, but well suited to suppression fire. |
+| 1    | Maksim II Rifle          | 3    | 5           | 1               | Firearms              | Ranged: `10`, Ammo: `12`, Semi-Auto,                               | `≤ 2`: `5` Piercing <br> `= 3`: `11` Piercing <br> `≥ 4`: `12` Piercing | An innovation of the Maksim Rifle allows it to be magazine-fed and become semi-auto, at the cost of power. |
+| 1    | Standard Saber           | 2    | 5           | 1               | Close Quarters Combat | Melee                                                              | `≤ 2`: `7` Slashing <br> `= 3`: `7` Slashing <br> `≥ 4`: `8` Slashing | A simple officer's saber. A bit heavy in hand, but reliable. |
+| 2    | Artyar SMG               | 3    | 8           | 1               | Firearms              | Ranged: `10`, Ammo: `20`, Automatic, Slow Reload, Burst: `3`       | `≤ 2`: `6` Piercing <br> `= 3`: `7` Piercing <br> `≥ 4`: `8` Piercing | An innovative design, though somewhat clumsy, this submachine gun borrows pieces from the Maksim II rifle with an automatic feeder mechanism, enabling automatic fire. To support the higher magazine capacity, the ammo had to be down-sized. |
+| 2    | Assault Sword            | 2    | 8           | 1               | Close Quarters Combat | Melee                                                              | `≤ 2`: `8` Slashing <br> `= 3`: `10` Slashing <br> `≥ 4`: `13` Slashing | A well designed and finely crafted, sturdy blade to dominate close quarters combat. |
+| 2    | Cryogenic Satchel        | 2    | 3           | 2               | Trapping              | Triggered                                                          | `≤ 2`: `5` Freezing <br> `= 3`: `12` Freezing <br> `≥ 4`: `13` Freezing | A remotely triggered cryogenic charge, affecting all in a `2` Square AoE radius. |
+| 2    | Corrosion Satchel        | 2    | 3           | 2               | Trapping              | Triggered                                                          | `≤ 2`: `5` Acid <br> `= 3`: `12` Acid <br> `≥ 4`: `13` Acid | A remotely triggered corrosive charge, affecting all in a `2` Square AoE radius. |
 | 2    | Corrosion Grenade        | 1    | 8           | 3               | Throwing              | Thrown                                                             | `8` Acid | A large, bulbous hand grenade. Contained within are two liquids that, when combined, become a strong but fleeting acid, capable of melting steel within seconds before becoming harmless. |
 | 3    | Cryogenic Grenade        | 1    | 10          | 3               | Throwing              | Thrown                                                             | `8` Freezing | An innovative application of liquid nitrogen, contained in a delicate shell, ready to be dispersed by a tiny explosive charge. In other words - a 'freeze grenade'. |
-| 3    | Cryogenitor              | 4    | 10          | 1               | Special Weapons       | Ranged: `10`, Ammo: `10` Fuel                                      | `≤ 2`: `4` Freezing <br> `= 3` Hits: `10` Freezing <br> `≥ 4` Hits: `12` Freezing | Spews liquid nitrogen at range, instantly freezing whatever it hits. Uses Fuel instead of Bullets as ammo. |
-| 3    | Hellgater                | 4    | 10          | 1               | Special Weapons       | Ranged: `15`, Ammo: `5` Fuel                                       | `≤ 2`: `4` Burning; `1` Square burns <br> `= 3` Hits: `10` Burning; `2` Squares burn <br> `≥ 4` Hits: `13` Burning; `3` Squares burn | A flame-throwing weapon that can leave Squares burning for `2` Rounds. Anyone who stands on those Squares suffers an additional `3` Burning Damage every Tick. Uses Fuel instead of Bullets as ammo. |
-| 3    | Maksim III Rifle         | 3    | 10          | 1               | Firearms              | Ranged: `20`, Ammo: `12`, Semi-Auto, Slow Reload                   | `≤ 2`: `6` Piercing <br> `= 3` Hits: `8` Piercing <br> `≥ 4` Hits: `14` Piercing | Outfitted with a powerful scope and a slightly lengthened barrel, this Maksim elevates the art of the sharpshooter. |
-| 4    | Kijser Assault Rifle     | 3    | 15          | 1               | Firearms              | Ranged: `20`, Ammo: `20`, Automatic, Burst: `3`                    | `≤ 2`: `5` Piercing <br> `= 3` Hits: `11` Piercing <br> `≥ 4` Hits: `12` Piercing | A powerful and ergonomic assault rifle and in fact the first of its kind. In skilled hands, it is a deadly weapon. |
-| 4    | Rahvalod Machine Gun     | 4    | 15          | 1               | Firearms              | Ranged: `10`, Ammo: `100`, Automatic, Very Slow Reload, Burst: `6` | `≤ 2`: `4` Piercing <br> `= 3` Hits: `10` Piercing <br> `≥ 4` Hits: `12` Piercing | A powerful, fast-firing machine gun.  |
+| 3    | Cryogenitor              | 4    | 10          | 1               | Special Weapons       | Ranged: `10`, Ammo: `10` Fuel                                      | `≤ 2`: `4` Freezing <br> `= 3`: `10` Freezing <br> `≥ 4`: `12` Freezing | Spews liquid nitrogen at range, instantly freezing whatever it hits. Uses Fuel instead of Bullets as ammo. |
+| 3    | Hellgater                | 4    | 10          | 1               | Special Weapons       | Ranged: `15`, Ammo: `5` Fuel                                       | `≤ 2`: `4` Burning; `1` Square burns <br> `= 3`: `10` Burning; `2` Squares burn <br> `≥ 4`: `13` Burning; `3` Squares burn | A flame-throwing weapon that can leave Squares burning for `2` Rounds. Anyone who stands on those Squares suffers an additional `3` Burning Damage every Tick. Uses Fuel instead of Bullets as ammo. |
+| 3    | Maksim III Rifle         | 3    | 10          | 1               | Firearms              | Ranged: `20`, Ammo: `12`, Semi-Auto, Slow Reload                   | `≤ 2`: `6` Piercing <br> `= 3`: `8` Piercing <br> `≥ 4`: `14` Piercing | Outfitted with a powerful scope and a slightly lengthened barrel, this Maksim elevates the art of the sharpshooter. |
+| 4    | Kijser Assault Rifle     | 3    | 15          | 1               | Firearms              | Ranged: `20`, Ammo: `20`, Automatic, Burst: `3`                    | `≤ 2`: `5` Piercing <br> `= 3`: `11` Piercing <br> `≥ 4`: `12` Piercing | A powerful and ergonomic assault rifle and in fact the first of its kind. In skilled hands, it is a deadly weapon. |
+| 4    | Rahvalod Machine Gun     | 4    | 15          | 1               | Firearms              | Ranged: `10`, Ammo: `100`, Automatic, Very Slow Reload, Burst: `6` | `≤ 2`: `4` Piercing <br> `= 3`: `10` Piercing <br> `≥ 4`: `12` Piercing | A powerful, fast-firing machine gun.  |
 
 ### Sky Ship Weapons
 | Tier | Weapon                   | Supply Cost | Properties                                                        | Damage & Effects   | Description        |
 | ---- | ------------------------ | ----------- | ----------------------------------------------------------------- | ------------------ | ------------------ |
-| 1    | Light Cannon             | 10          | Ranged: `2`, Ammo: `1`, Size: `1`                                 | `≤ 2`: `15` Piercing <br> `= 3` Hits: `18` Piercing <br> `≥ 4` Hits: `21` Piercing | A low-caliber ship cannon with a single barrel well suited to taking down smaller targets. |
-| 2    | Heavy Cannon             | 10          | Ranged: `6`, Ammo: `1`, Size: `3`, Very Slow Reload               | `≤ 2`: `20` Piercing <br> `= 3` Hits: `25` Piercing <br> `≥ 4` Hits: `30` Piercing | A massive turret with an oppressively large barrel. A mainstay of Sky Ship armament. |
-| 3    | Salvo Cannon             | 10          | Ranged: `5`, Ammo: `3`, Burst: `3`, Size: `3`, Slow Reload        | `≤ 2`: `17` Piercing <br> `= 3` Hits: `20` Piercing <br> `≥ 4` Hits: `23` Piercing | This turret boasts three larger caliber guns in place of a single, large one. It discharges in salvos, greatly increasing the chance to land devastating hits. Its Burst Damage is already pre-calculated here. |
+| 1    | Light Cannon             | 10          | Ranged: `2`, Ammo: `1`, Size: `1`                                 | `≤ 2`: `15` Piercing <br> `= 3`: `18` Piercing <br> `≥ 4`: `21` Piercing | A low-caliber ship cannon with a single barrel well suited to taking down smaller targets. |
+| 2    | Heavy Cannon             | 10          | Ranged: `6`, Ammo: `1`, Size: `3`, Very Slow Reload               | `≤ 2`: `20` Piercing <br> `= 3`: `25` Piercing <br> `≥ 4`: `30` Piercing | A massive turret with an oppressively large barrel. A mainstay of Sky Ship armament. |
+| 3    | Salvo Cannon             | 10          | Ranged: `5`, Ammo: `3`, Burst: `3`, Size: `3`, Slow Reload        | `≤ 2`: `17` Piercing <br> `= 3`: `20` Piercing <br> `≥ 4`: `23` Piercing | This turret boasts three larger caliber guns in place of a single, large one. It discharges in salvos, greatly increasing the chance to land devastating hits. Its Burst Damage is already pre-calculated here. |
 
 ## List of Skills
 
@@ -1558,14 +1558,14 @@ A large bird of prey that circles high above, with keen eyes searching for movem
   * Dive through the air toward a ST up to `6` Squares away, striking with its talons as it passes adjacent to the target.
   * Level: `4`, AP: `2`, Hit(s): `-1`, Ranged: `6`, ST, Innate
   * `≤ 2`: `3` Piercing
-  * `= 3` Hits: `6` Piercing; target becomes Prone.
-  * `≥ 4` Hits: `12` Piercing; target becomes Prone.
+  * `= 3`: `6` Piercing; target becomes Prone.
+  * `≥ 4`: `12` Piercing; target becomes Prone.
 * **Pinning Talons (Agi/Str)**:
   * Pin a Prone ST to the ground with its talons. The target must already be Prone before the Raptor's Turn begins.
   * Level: `4`, AP: `2`, Hit(s): unmodified, Melee, ST, Innate
   * `≤ 2`: `2` Piercing
-  * `= 3` Hits: `4` Piercing; target becomes Grappled.
-  * `≥ 4` Hits: `8` Piercing; target becomes Grappled.
+  * `= 3`: `4` Piercing; target becomes Grappled.
+  * `≥ 4`: `8` Piercing; target becomes Grappled.
 
 ### Aerial Jellyfish
 Translucent bells drift through the skies, trailing delicate tendrils that sway in the wind. Faint blue sparks pulse beneath their gelatinous skin before discharging in a sharp electrical bolt. Usually harmless unless approached, these creatures flee from danger and congregate in vast, drifting swarms. In sufficient numbers, they can turn an otherwise clear passage into a frustrating obstacle.
@@ -1595,8 +1595,8 @@ Translucent bells drift through the skies, trailing delicate tendrils that sway 
   * Discharge a bolt of electricity at a nearby ST, up to `2` Squares away. The Jellyfish uses this attack only when threatened or cornered.
   * Level: `3`, AP: `2`, Hit(s): unmodified, Ranged: `2`, ST, Innate
   * `≤ 2`: `2` Electrical
-  * `= 3` Hits: `3` Electrical
-  * `≥ 4` Hits: `6` Electrical
+  * `= 3`: `3` Electrical
+  * `≥ 4`: `6` Electrical
 
 #### Swarms
 Cloud Jellyfish occasionally congregate in dense swarms of hundreds or thousands. Treat a swarm as an environmental hazard occupying a contiguous area, rather than tracking every Jellyfish individually.
@@ -1636,8 +1636,8 @@ A flattened, leathery parasite with dozens of hooked limbs, the Hull Leech cling
   * **Personal Combat only.** Bite at a ST. 
   * Level: `3`, AP: `2`, Hit(s): unmodified, Melee, ST, Innate
   * `≤ 2`: `2` Piercing + `2` Electrical.
-  * `= 3` Hits: `4` Piercing + `4` Electrical.
-  * `≥ 4` Hits: `6` Piercing + `6` Electrical.
+  * `= 3`: `4` Piercing + `4` Electrical.
+  * `≥ 4`: `6` Piercing + `6` Electrical.
 
 ### Kraken
 One of the stranger and more dangerous denizens of the skies is the imposing Kraken - a giant, floating cephalopod, whose bulbous mantle is buoyed by vast sacs of gas that tends to drift in the upper skies. Long, muscular tentacles trail beneath it, like the cables of some colossal machine. When prey draws near, it unfolds its limbs, easily capable of destroying a Sky Ship. 
@@ -1666,26 +1666,26 @@ One of the stranger and more dangerous denizens of the skies is the imposing Kra
   * **Personal Combat only.** Sweep its tentacles through an `8` Square AoE cone in front of it, striking all creatures in the area.
   * Level: `5`, AP: `3`, Hit(s): `-1`, Ranged, AoE, Innate
   * `≤ 2`: `4` Bludgeoning; Knock-back `1` Square
-  * `= 3` Hits: `8` Bludgeoning; Knock-back `2` Squares
-  * `≥ 4` Hits: `15` Bludgeoning; Knock-back `3` Squares
+  * `= 3`: `8` Bludgeoning; Knock-back `2` Squares
+  * `≥ 4`: `15` Bludgeoning; Knock-back `3` Squares
 * **Tendril Snare (Agi/Awar)**:
   * **Personal Combat only.** Lash out with a tentacle at a ST up to `8` Squares away, dragging it toward the Kraken.
   * Level: `4`, AP: `2`, Hit(s): unmodified, Ranged: `8`, ST, Innate
   * `≤ 2`: `4` Bludgeoning; Pull `1` Square
-  * `= 3` Hits: `8` Bludgeoning; Pull `3` Squares
-  * `≥ 4` Hits: `12` Bludgeoning; Pull `5` Squares
+  * `= 3`: `8` Bludgeoning; Pull `3` Squares
+  * `≥ 4`: `12` Bludgeoning; Pull `5` Squares
 * **Beak Crush (Str/Str)**:
   * **Personal Combat only.** Bite down on an adjacent ST with its powerful beak. The Kraken may use this Skill only once per Round.
   * Level: `5`, AP: `2`, Hit(s): unmodified, Melee, ST, Innate
   * `≤ 2`: `4` Piercing
-  * `= 3` Hits: `8` Piercing
-  * `≥ 4` Hits: `16` Piercing
+  * `= 3`: `8` Piercing
+  * `≥ 4`: `16` Piercing
 * **Hull-Crushing Embrace (Str/Str)**:
   * **Sky Ship Combat only.** Lash out with multiple tentacles to seize a Sky Ship within `1` Square.
   * Level: `5`, AP: `2`, Hit(s): `-1`, Ranged: `1`, ST, Innate
   * `≤ 2`: `10` Bludgeoning
-  * `= 3` Hits: `18` Bludgeoning; the Sky Ship becomes Grappled
-  * `≥ 4` Hits: `28` Bludgeoning; the Sky Ship becomes Grappled
+  * `= 3`: `18` Bludgeoning; the Sky Ship becomes Grappled
+  * `≥ 4`: `28` Bludgeoning; the Sky Ship becomes Grappled
   * A Grappled Sky Ship cannot Move until it spends `1` AP to break free. Grappled also ends if the Kraken moves out of range on its own.
 
 ## Argentumites
@@ -1993,8 +1993,8 @@ A hunched Swine-Beast laden with scavenged explosives, rusted detonators and coi
   * Hurl a crude explosive at a location up to `10` Squares away. It explodes in a `2` Square AoE radius.
   * Level: `3`, AP: `2`, Hit(s): unmodified, Ranged: `10`, AoE, Innate
   * `≤ 2`: `2` Burning + `2` Bludgeoning
-  * `= 3` Hits: `4` Burning + `4` Bludgeoning
-  * `≥ 4` Hits: `8` Burning + `8` Bludgeoning
+  * `= 3`: `4` Burning + `4` Bludgeoning
+  * `≥ 4`: `8` Burning + `8` Bludgeoning
   * Consumes `1` Crude Explosive Charge.
 * **Tripwire Mine (Awar/Wit)**:
   * Plant a crude explosive trap in an unoccupied adjacent Square. The first non-Swine to enter that Square triggers the mine, which explodes in a `2` Square AoE radius, dealing `6` Burning and `6` Bludgeoning damage to all creatures in the area.
@@ -2034,15 +2034,15 @@ This Swine-Beast is quite small, and is carrying a rifle that seems far too larg
   * Fire a large-caliber rifle at a ST up to `15` Squares away.
   * Level: `4`, AP: `2`, Hit(s): unmodified, Ranged: `15`, ST, Innate, Prefer Range
   * `≤ 2`: `5` Piercing
-  * `= 3` Hits: `8` Piercing
-  * `≥ 4` Hits: `13` Piercing
+  * `= 3`: `8` Piercing
+  * `≥ 4`: `13` Piercing
   * Weapon properties: Ammo `6`, Bolt-Action, Slow Reload.
 * **Bite (Agi/Str)**:
   * Bite at an adjacent ST. 
   * Level: `3`, AP: `2`, Hit(s): unmodified, Melee, ST, Innate
   * `≤ 2`: `2` Piercing
-  * `= 3` Hits: `3` Piercing
-  * `≥ 4` Hits: `6` Piercing
+  * `= 3`: `3` Piercing
+  * `≥ 4`: `6` Piercing
 * **Stealth**: Level: `3`
 
 ### Swine Packlord
@@ -2084,8 +2084,8 @@ This Swine walks taller than the others, and surveys the battlefield with observ
   * Drive its tusks into an adjacent foe.
   * Level: `4`, AP: `2`, Hit(s): unmodified, Melee, ST, Innate
   * `≤ 2`: `3` Piercing
-  * `= 3` Hits: `6` Piercing
-  * `≥ 4` Hits: `12` Piercing
+  * `= 3`: `6` Piercing
+  * `≥ 4`: `12` Piercing
 
 ### Swine 'Rilla
 With arms too strong for its slender frame, this Swine has the looks of a Gorilla. It moves primarily by fist-pumping the ground, gently catapulting itself forward with every step.
@@ -2115,8 +2115,8 @@ With arms too strong for its slender frame, this Swine has the looks of a Gorill
   * Slam a powerful fist into an adjacent ST, sending them flying.
   * Level: `4`, AP: `2`, Hit(s): unmodified, Melee, ST, Innate
   * `≤ 2`: `3` Bludgeoning; Knock-back `2` Squares
-  * `= 3` Hits: `5` Bludgeoning; Knock-back `3` Squares
-  * `≥ 4` Hits: `10` Bludgeoning; Knock-back `4` Squares
+  * `= 3`: `5` Bludgeoning; Knock-back `3` Squares
+  * `≥ 4`: `10` Bludgeoning; Knock-back `4` Squares
 
 ### Swine Sky Ramship
 A crude Sky Ship built from mismatched scrap, salvaged engines, and the remains of vessels its crew has plundered. Its sides are a chaotic patchwork of bolted plates, exposed cables, and uneven timber, with little apparent concern for craftsmanship or aerodynamics. The front, however, is heavily reinforced with layers of metal, thick beams, and sharpened scrap. The Swine have built it for a single purpose: to smash into another Sky Ship, hold it in place, and board it before the enemy can escape.
@@ -2167,8 +2167,8 @@ A giant leech of undulating darkness that seeks out sources of light, to consume
   * Lash out at an adjacent ST, wrapping its body around the target and biting down with a maw of viscous darkness.
   * Level: `4`, AP: `2`, Hit(s): unmodified, Melee, ST, Innate
   * `≤ 2`: `2` Piercing
-  * `= 3` Hits: `4` Piercing; target becomes Grappled.
-  * `≥ 4` Hits: `8` Piercing; target becomes Grappled.
+  * `= 3`: `4` Piercing; target becomes Grappled.
+  * `≥ 4`: `8` Piercing; target becomes Grappled.
 * **Devour Light (Awar/Wit)**:
   * Consume an active light source within an adjacent Square. A light source carried by another creature can only be consumed if that creature is Grappled by the Tar Leech. The source is extinguished and destroyed as the Tar Leech absorbs its light.
   * Level: `3`, AP: `1`, Innate
@@ -2201,23 +2201,23 @@ Like a tidal wave of tar-like darkness, this entity seeks to trap all light and 
   * Sweep a wave of darkness through a `10` Square AoE cone in front of Tartarus, striking all creatures in the area and throwing them away from it.
   * Level: `5`, AP: `3`, Hit(s): `-1`, Ranged, AoE, Innate
   * `≤ 2`: `4` Bludgeoning; Knock-back `2` Squares. The target suffers `-1D` to its next Attack.
-  * `= 3` Hits: `8` Bludgeoning; Knock-back `4` Squares. The target suffers `-1D` to all Tests until the start of Tartarus's next Turn.
-  * `≥ 4` Hits: `16` Bludgeoning; Knock-back `6` Squares. The target suffers `-1D` to all Tests and cannot take Reactions until the start of Tartarus's next Turn.
+  * `= 3`: `8` Bludgeoning; Knock-back `4` Squares. The target suffers `-1D` to all Tests until the start of Tartarus's next Turn.
+  * `≥ 4`: `16` Bludgeoning; Knock-back `6` Squares. The target suffers `-1D` to all Tests and cannot take Reactions until the start of Tartarus's next Turn.
   * Tartarus's Forceful Trait increases the Knock-back distance by `2` Squares. These effects of disorientation represent the victims losing their sense of direction as the world seems to turn around them.
 * **Undertow (Agi/Awar)**:
   * Reach out with a tendril of darkness toward a ST up to `10` Squares away, dragging them toward Tartarus.
   * Level: `4`, AP: `2`, Hit(s): unmodified, Ranged: `10`, ST, Innate
   * `≤ 2`: `3` Bludgeoning; Pull `2` Squares.
-  * `= 3` Hits: `6` Bludgeoning; Pull `4` Squares.
-  * `≥ 4` Hits: `12` Bludgeoning; Pull `6` Squares.
+  * `= 3`: `6` Bludgeoning; Pull `4` Squares.
+  * `≥ 4`: `12` Bludgeoning; Pull `6` Squares.
   * Tartarus's Forceful Trait increases the Pull distance by `2` Squares.
   * If the target ends this movement adjacent to Tartarus, it becomes Grappled.
 * **Sensory Abyss (Str/Wit)**:
   * Fold its body around a creature already Grappled by Tartarus, swallowing it in a darkness that shuts out all sensory input.
   * Level: `5`, AP: `2`, Hit(s): unmodified, Melee, ST, Innate
   * `≤ 2`: `3` Bludgeoning. The target's senses are briefly overwhelmed, suffering `-1D` to all Tests until the start of Tartarus's next Turn.
-  * `= 3` Hits: `6` Bludgeoning. The target becomes **Engulfed**.
-  * `≥ 4` Hits: `12` Bludgeoning. The target becomes **Engulfed**, and Tests to escape it suffer `-1D` until the start of Tartarus's next Turn.
+  * `= 3`: `6` Bludgeoning. The target becomes **Engulfed**.
+  * `≥ 4`: `12` Bludgeoning. The target becomes **Engulfed**, and Tests to escape it suffer `-1D` until the start of Tartarus's next Turn.
 
 #### Engulfed
 A creature inside Tartarus's body remains Grappled and cannot see, hear, feel or determine its orientation relative to the outside world. It cannot perceive external creatures or objects, use items, coordinate with allies, or take Reactions. Tests that rely on external sensory input suffer `-2D`.
@@ -2253,8 +2253,8 @@ A hardened veteran who has survived countless raids through equal parts cunning,
   * Deliver a powerful cutlass strike against a ST in melee.
   * Level: `4`, AP: `2`, Hit(s): unmodified, Melee, ST, Innate
   * `≤ 2`: `5` Slashing
-  * `= 3` Hits: `9` Slashing
-  * `≥ 4` Hits: `18` Slashing
+  * `= 3`: `9` Slashing
+  * `≥ 4`: `18` Slashing
 * **Open Them Up! (Tough/Wit)**:
   * Bark an order at one allied Pirate within `20` Squares, directing them to exploit an opening. The target gains `+1` Edge on their next Attack roll before the start of the Captain's next Turn. This command can be used once per Round, and its benefit does not stack with itself.
   * Level: `4`, AP: `1`, Ranged, ST, Innate
@@ -2293,14 +2293,14 @@ A quick-footed pirate who favors a cutlass and dirty fighting over heavy armor. 
   * Strike a target in melee with a quick, forceful cut.
   * Level: `4`, AP: `2`, Hit(s): unmodified, Melee, ST, Innate
   * `≤ 2`: `3` Slashing
-  * `= 3` Hits: `8` Slashing
-  * `≥ 4` Hits: `14` Slashing
+  * `= 3`: `8` Slashing
+  * `≥ 4`: `14` Slashing
 * **Low Sweep (Agi/Str)**:
   * Hook the target's legs with a boot or the flat of the cutlass, attempting to break their footing.
   * Level: `3`, AP: `2`, Hit(s): unmodified, Melee, ST, Innate
   * `≤ 2`: `2` Bludgeoning
-  * `= 3` Hits: `4` Bludgeoning; target becomes Prone
-  * `≥ 4` Hits: `8` Bludgeoning; target becomes Prone
+  * `= 3`: `4` Bludgeoning; target becomes Prone
+  * `≥ 4`: `8` Bludgeoning; target becomes Prone
 
 ### Pirate One-Eye
 A crazed pirate sharpshooter with an eye patch, a battered Maksim Rifle and a grapnel gun slung across their back. Their pilfered rifle has been obviously tampered with, and it seems ill-maintained. The Pirate One-Eye surprises with unnerving accuracy and agile movement, making them a threat that cannot safely be left unattended.
@@ -2327,8 +2327,8 @@ A crazed pirate sharpshooter with an eye patch, a battered Maksim Rifle and a gr
   * Fire the One-Eye's pilfered Maksim Rifle at a target up to `20` Squares away.
   * Level: `4`, AP: `2`, Hit(s): `+1`, Ranged, ST, Innate
   * `≤ 2`: `5` Piercing
-  * `= 3` Hits: `8` Piercing
-  * `≥ 4` Hits: `13` Piercing
+  * `= 3`: `8` Piercing
+  * `≥ 4`: `13` Piercing
   * **Faulty Mechanism**: Whenever the Attack results in a Glancing Hit, roll `1D6`. On a `1–3`, the rifle misfires and deals no Damage. The shot still consumes `1` Ammo, and the rifle jams. Clearing the jam costs `1` AP. On a `4–6`, the Glancing Hit resolves normally.
   * **Weapon Properties**: Range `20`, Ammo `6`, Bolt-Action, Slow Reload.
 * **Grapnel Reposition (Agi/Awar)**:
@@ -2360,12 +2360,12 @@ A battered Sky Ship assembled from a stripped-down merchant vessel, reinforced w
 * `2` **Light Cannons**:
   * Range: `2` Squares; Ammo: `1` each
   * `≤ 2`: `5` Piercing
-  * `= 3` Hits: `10` Piercing
-  * `≥ 4` Hits: `20` Piercing
+  * `= 3`: `10` Piercing
+  * `≥ 4`: `20` Piercing
   * Reload: `1` AP per cannon.
 * `1` **Grapnel Launcher**:
   * Range: `1` Square; Ammo: `1`
-  * `≤ 2` Hits: The target becomes Grappled. It costs `1` AP to remove this Condition.
-  * `= 3` Hits: The target becomes Grappled. It costs `2` AP to remove this Condition.
-  * `≥ 4` Hits: The target becomes Grappled. It costs `3` AP to remove this Condition.
+  * `≤ 2`: The target becomes Grappled. It costs `1` AP to remove this Condition.
+  * `= 3`: The target becomes Grappled. It costs `2` AP to remove this Condition.
+  * `≥ 4`: The target becomes Grappled. It costs `3` AP to remove this Condition.
   * Reload: `1` AP.

@@ -873,10 +873,14 @@ It is possible to Fork into Skill Tests, granting more dice and raising the Hit 
 When considering Advancement, ignore all Boons and Penalties. The Level with Boond and Penalties is referred to as the Modified Level, whereas without those Modifiers, it is called the Raw Level. 
 
 ### Test Success Ratings
-Based on the number of Hits achieved, Tests of some Skills and Expertises may offer graded effects:
+Based on the number of Hits achieved, Tests of Skills and Expertises may offer graded effects:
 * **Glancing**: On `≤ 1` Hit. A fairly weak success.
 * **Solid**: On `= 2` Hits. A strong success.
 * **Masterful**: On `≥ 3` Hits. A masterful success with the strongest effects.
+
+By default, these graded effects are resolved based on the number of Hits you achieve in a particular Test, which **exceed the Ob**. 
+
+> Succeeding a Test at Ob `2` with `4` Hits results in the `= 2` graded effect to be applicable. 
 
 ### Types of Test
 There are the following types of Tests. The GM decides when to use which. 
@@ -2796,7 +2800,7 @@ Performing acrobatic feats, such as jumping, tumbling and climbing, without inju
 | Level | Name                 | AP | Ob      | Description        |
 | ----- | -------------------- | -- | ------- | ------------------ |
 | 1     | Deft Evasion         |    |         | **Passive**: While not wearing any [Armor](#armor) or wearing Armor whose Bulk is no more than `1`, and not wielding a shield of Bulk `2+`, gain `+1` [Edge](#edge) to any [Defense Test](#defending) made using this Skill and increase your [Stability](#stability-stabil) by `+1`! |
-| 2     | Wind Out Of It       | 2  | 2       | When hit by an Attack, lose `-1` [Stamina](#stamina--strain), wind out of the hit and... <br> `≤ 1` Hit: suffer `3` points of Damage less. <br> `= 2` Hits: suffer `5` points of Damage less <br> `≥ 3` Hits: suffer `8 or half (RU)` Damage less, picking whichever number is higher. |
+| 2     | Wind Out Of It       | 2  | 2       | When hit by an Attack, lose `-1` [Stamina](#stamina--strain), wind out of the hit and... <br> `≤ 1`: suffer `3` points of Damage less. <br> `= 2`: suffer `5` points of Damage less <br> `≥ 3`: suffer `8 or half (RU)` Damage less, picking whichever number is higher. |
 
 #### Berserking (Tough/Tough)
 Whether as a well-honed skill and way of life, or through a disappointing childhood of misery and pain, Berserking is a Skill for fighting angrily and recklessly. It allows a fighter to keep fighting at surprising strength, even when wounded. 
@@ -2807,7 +2811,7 @@ Whether as a well-honed skill and way of life, or through a disappointing childh
 | 1     | Grit Your Teeth      |    |         | **Reaction**: Upon suffering an [Injury](#injury), gain an *additional* [Grit Point](#grit-points), but at the cost of `+1` [Strain](#stamina--strain)! |
 | 1     | Hit me? Hit you!     | 1  |         | **Reaction**: Upon suffering Damage, immediately hit your Attacker back, dealing `Str` Bludgeoning Damage to them. Lose `-1` [Stamina](#stamina--strain)! |
 | 1     | The Blood Quickens!  | 1  |         | Increase your [Stamina](#stamina--strain) by `+1` for every point in [Bleeding](#bleeding) you currently have, but also increase your Bleeding by `+1`! |
-| 2     | Pain is Strength     | 2  |         | **Reaction** Upon successfully Attacking a foe, for every active [Injury](#injury) you currently have, deal <br> `≤ 1` Hit: `2` Bludgeoning <br> `= 2` Hits: `4` Bludgeoning <br> `≥ 3` Hits: `6` Bludgeoning <br> as additional Damage. You lose `-1` [Stamina](#stamina--strain). |
+| 2     | Pain is Strength     | 2  |         | **Reaction** Upon successfully Attacking a foe, for every active [Injury](#injury) you currently have, deal <br> `≤ 1`: `2` Bludgeoning <br> `= 2`: `4` Bludgeoning <br> `≥ 3`: `6` Bludgeoning <br> as additional Damage. You lose `-1` [Stamina](#stamina--strain). |
 | 3     | Injury Collector     | 0  | 2       | **Reaction**: Upon suffering an [Injury](#injury), suffer an **additional** Injury and its Grit Point, and immediately set both Injuries to Treated. |
 
 | Level | Heroic Act <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | Heroic Act Momentum Shift | Heroic Act Description | Desperate Measure Description | Desperate Measure Momentum Shift | Desperate Measure <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
@@ -2835,7 +2839,7 @@ Moving silently and performing actions undetected.
 
 | Level | Name                 | AP | Ob      | Description        |
 | ----- | -------------------- | -- | ------- | ------------------ |
-| 2     | Pocket-Sand          | 2  | Opposed | Disappear from a ST's sight, who is up to `2` Fields away and run up to... <br> `≤ 1` Hit: `1` AP worth of distance.  <br> `= 2` Hits: `2` AP worth of distance. <br> `≥ 3` Hits: `3` AP worth of distance. <br> This does not provoke Opportunity Attacks from that ST. Every time you use this Expertise, your next use is `+1` Ob harder, until the next scene. |
+| 2     | Pocket-Sand          | 2  | Opposed | Disappear from a ST's sight, who is up to `2` Fields away and run up to... <br> `≤ 1`: `1` AP worth of distance.  <br> `= 2`: `2` AP worth of distance. <br> `≥ 3`: `3` AP worth of distance. <br> This does not provoke Opportunity Attacks from that ST. Every time you use this Expertise, your next use is `+1` Ob harder, until the next scene. |
 
 #### Swimming (Agi/Tough)
 The ability to safely stay afloat and move around in water. 
@@ -2866,7 +2870,7 @@ For any ally next to you, who's also using a shield, you both gain `+1D` on your
 
 | Level | Name                 | AP | Ob      | Description        |
 | ----- | -------------------- | -- | ------- | ------------------ |
-| 2     | Shield Slam          | 2  | Opposed | When using a shield... `≤ 1` Hit: Push a ST back by `1` Field. <br> `= 2` Hits: `Str` Bludgeoning Damage; Push a ST back by `1` Field. <br> `≥ 3` Hits: `Str * 2` Bludgeoning Damage; Knock a ST [Prone](#prone) or push them `2` Fields back. |  |
+| 2     | Shield Slam          | 2  | Opposed | When using a shield... `≤ 1`: Push a ST back by `1` Field. <br> `= 2`: `Str` Bludgeoning Damage; Push a ST back by `1` Field. <br> `≥ 3`: `Str * 2` Bludgeoning Damage; Knock a ST [Prone](#prone) or push them `2` Fields back. |  |
 
 | Level | Heroic Act <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | Heroic Act Momentum Shift | Heroic Act Description | Desperate Measure Description | Desperate Measure Momentum Shift | Desperate Measure <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
 | ----- | ------------------------------------------------------------------------------------- | ------------------------- | ---------------------- | ----------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------- |
@@ -2889,9 +2893,9 @@ Traits: [Melee](#foundational-weapon-traits)
 
 | Level | Name                       | AP | Ob                                   | Description           |
 | ----- | -------------------------- | -- | ------------------------------------ | --------------------- |
-| 0     | Punch, Kick, Headbutt      | 2  | Opposed                              | `≤ 1` Hit: `Str` Bludgeoning <br> `= 2` Hits: `Str * 2` Bludgeoning <br> `≥ 3` Hits: `Str * 2` Bludgeoning; Knock your opponent [Prone](#prone) |
-| 0     | Shove                      | 2  | Opposed by [Strength](#strength-str) | `≤ 1` Hit: Push a target up to `2` Fields. <br> `= 2` Hits: Push a target up to `3` OR `Str - 1` Fields and take their place, if you desire. Does not provoke [Opportunity Attacks](#opportunity-Attacks). <br> `≥ 3` Hits: Push a target up to `4` OR `Str + 1` Fields and take their place, if you desire. Does not provoke [Opportunity Attacks](#opportunity-Attacks). |
-| 1     | Grapple                    | 2  | Opposed by Unarmed Combat            | [Grapple](#grappled) a target. You can not use at least one hand for as long as you're grappling. <br> `≤ 1` Hit: The target is [Grappled](#grappled). <br> `= 2` Hits: The target is [Grappled](#grappled) and knocked [Prone](#prone) or disarmed, if possible. <br> `≥ 3` Hits: The target is [Grappled](#grappled), knocked [Prone](#prone) and disarmed, if possible. |
+| 0     | Punch, Kick, Headbutt      | 2  | Opposed                              | `≤ 1`: `Str` Bludgeoning <br> `= 2`: `Str * 2` Bludgeoning <br> `≥ 3`: `Str * 2` Bludgeoning; Knock your opponent [Prone](#prone) |
+| 0     | Shove                      | 2  | Opposed by [Strength](#strength-str) | `≤ 1`: Push a target up to `2` Fields. <br> `= 2`: Push a target up to `3` OR `Str - 1` Fields and take their place, if you desire. Does not provoke [Opportunity Attacks](#opportunity-Attacks). <br> `≥ 3`: Push a target up to `4` OR `Str + 1` Fields and take their place, if you desire. Does not provoke [Opportunity Attacks](#opportunity-Attacks). |
+| 1     | Grapple                    | 2  | Opposed by Unarmed Combat            | [Grapple](#grappled) a target. You can not use at least one hand for as long as you're grappling. <br> `≤ 1`: The target is [Grappled](#grappled). <br> `= 2`: The target is [Grappled](#grappled) and knocked [Prone](#prone) or disarmed, if possible. <br> `≥ 3`: The target is [Grappled](#grappled), knocked [Prone](#prone) and disarmed, if possible. |
 | 3     | Be My Shield!              | 2  |                                      | **Reaction**: Once per Round, if grappling an enemy and being hit with an Attack, make *them* take the hit, instead. The grappled enemy gets **no chance** to defend themself. At the end of the Attack, switch places, so that the Grappled target stands in between you and your Attacker. |
 
 | Level | Heroic Act <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | Heroic Act Momentum Shift | Heroic Act Description | Desperate Measure Description | Desperate Measure Momentum Shift | Desperate Measure <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
@@ -2901,7 +2905,7 @@ Traits: [Melee](#foundational-weapon-traits)
 #### Weapon < Weapon-Family > (< Base Attributes >)
 Handling a weapon of a specific [Weapon-Family](#weapon-family). 
 
-Add Expertises to this Skill that define the available ways to use its respective weapon type. When doing so, keep in mind the normal structure for Damage-dealing Attacks, as outlined in [Attacking](#attacking). You may use the following as a template to define an [Attack's Profile](#damage--effects): `≤ 1` Hit: `X` Damage-Type <br> `= 2` Hits: `Y` Damage-Type <br> `≥ 3` Hits: `Z` Damage-Type<br>But also note that you are **not required** to add an Attack Profile to every Expertise! Some Expertises may have a constant, or simple effect, that doesn't require or benefit from gradings. 
+Add Expertises to this Skill that define the available ways to use its respective weapon type. When doing so, keep in mind the normal structure for Damage-dealing Attacks, as outlined in [Attacking](#attacking). You may use the following as a template to define an [Attack's Profile](#damage--effects): `≤ 1`: `X` Damage-Type <br> `= 2`: `Y` Damage-Type <br> `≥ 3`: `Z` Damage-Type<br>But also note that you are **not required** to add an Attack Profile to every Expertise! Some Expertises may have a constant, or simple effect, that doesn't require or benefit from gradings. 
 
 > For example: **Reaction**: Upon one of your allies attacking a foe, use the opportunity to move yourself `1` Field.
 > 
@@ -2932,11 +2936,11 @@ Speaking commands with booming authority.
 
 | Level | Name                   | AP | Ob      | Description        |
 | ----- | ---------------------- | -- | ------- | ------------------ |
-| 0     | Focus!                 | 1  | 1       | <br> `≤ 1` Hit: Grant another Character `+1D` for their next Test. <br> `= 2` Hits: Grant another Character `+2D` for their next Test. <br> `≥ 3` Hits: Grant another Character `+1` Edge for their next Test. <br> Suffer `-1` [Stamina](#stamina--strain). |
+| 0     | Focus!                 | 1  | 1       | <br> `≤ 1`: Grant another Character `+1D` for their next Test. <br> `= 2`: Grant another Character `+2D` for their next Test. <br> `≥ 3`: Grant another Character `+1` Edge for their next Test. <br> Suffer `-1` [Stamina](#stamina--strain). |
 | 0     | Shake It Off!          | 2  | 2       | Remove another Character's [Exhausted](#exhausted) or [Terrified](#terrified) [Condition](#condition). |
-| 0     | Taunt                  | 2  | Opposed by [Self-Control](#self-control-toughwit) | <br> `≤ 1` Hit: Force a designated target to Attack *you* on their next Turn. <br> `= 2` Hits: Force a designated target to Attack *you* on their next Turn, at Ob `+1`. <br> `≥ 3` Hits: Force up to two designated targets to Attack *you* on their next Turn, at Ob `+1`. |
+| 0     | Taunt                  | 2  | Opposed by [Self-Control](#self-control-toughwit) | <br> `≤ 1`: Force a designated target to Attack *you* on their next Turn. <br> `= 2`: Force a designated target to Attack *you* on their next Turn, at Ob `+1`. <br> `≥ 3`: Force up to two designated targets to Attack *you* on their next Turn, at Ob `+1`. |
 | 1     | Hit That One!          | 1  |         | [Mark](#marked) a ST of choice. Moving your Mark to a different target, clears it from the previous one. |
-| 1     | Back Off, Fool!        | 1  | Opposed by [Toughness](#toughness-tough) | <br> `≤ 1` Hit: Force a designated target to back away from you for `1` Field. <br> `= 2` Hits: Force a designated target to back away from you for `2` Fields. <br> `≥ 3` Hits: Force up to two designated targets to back away from you for `2` Fields. |
+| 1     | Back Off, Fool!        | 1  | Opposed by [Toughness](#toughness-tough) | <br> `≤ 1`: Force a designated target to back away from you for `1` Field. <br> `= 2`: Force a designated target to back away from you for `2` Fields. <br> `≥ 3`: Force up to two designated targets to back away from you for `2` Fields. |
 | 2     | Deep Lungs             |    | 2       | Once per Round, immediately grant yourself `+1` [AP](#action-points-ap), but suffer `-1` [Stamina](#stamina--strain). |
 
 ##### Commanding Specialization - Taskmaster
@@ -2982,7 +2986,7 @@ Riding and controling a mount. In and outside of [Combat](#combat), a rider will
 | Level | Name                 | AP | Ob     | Description        |
 | ----- | -------------------- | -- | ------ | ------------------ |
 | 1     | Spur                 | 1  | 1      | Your mount gains `+2` AP. You and your mount suffer `+1` [Strain](#stamina--strain). May only be used once per Round. |
-| 3     | Mounted Charge       | 3  | 3      | Perform a mounted charge Attack, moving up to `3` AP worth of distance, launch a free Attack on a ST along the path and deal an additional... <br> `≤ 1` Hit: `3` points of Bludgeoning Damage. <br> `= 2` Hits: `6` points of Bludgeoning Damage. <br> `≥ 3` Hits: `10` points of Bludgeoning Damage. |
+| 3     | Mounted Charge       | 3  | 3      | Perform a mounted charge Attack, moving up to `3` AP worth of distance, launch a free Attack on a ST along the path and deal an additional... <br> `≤ 1`: `3` points of Bludgeoning Damage. <br> `= 2`: `6` points of Bludgeoning Damage. <br> `≥ 3`: `10` points of Bludgeoning Damage. |
 
 #### Self-Control (Tough/Wit)
 Mastery of one's own impulses. Used to stay awake past the point of exhaustion and to not act on emotional impulse. 
@@ -2998,7 +3002,7 @@ An eye for historic detail, the ability to date such things and the capacity to 
 
 | Level | Name                 | AP | Ob      | Description        |
 | ----- | -------------------- | -- | ------- | ------------------ |
-| 2     | Look For Curios      | 1  | 2       | Once in a place lost to time, look around for curios - things from a bygone age. Your GM will determine the specifics in terms of money value and [Bulk](#bulk). <br> `≤ 1` Hit: You find a simple trinket, worth little. <br> `= 2` Hits: You find a significant trinket, worth a tidy sum. <br> `≥ 3` Hits: You find something extraordinary, easily valued at a small fortune. |
+| 2     | Look For Curios      | 1  | 2       | Once in a place lost to time, look around for curios - things from a bygone age. Your GM will determine the specifics in terms of money value and [Bulk](#bulk). <br> `≤ 1`: You find a simple trinket, worth little. <br> `= 2`: You find a significant trinket, worth a tidy sum. <br> `≥ 3`: You find something extraordinary, easily valued at a small fortune. |
 
 #### Creature-Lore < category > (Awar/Wit)
 Knowledge about a specific type/family of creature. You can recollect knowledge regarding the strengths and weaknesses, as well as behavior, origin and occurrence. 
@@ -3008,7 +3012,7 @@ Types/families are the broad terms that describe multiple specific creatures as 
 | Level | Name                 | AP | Ob      | Description        |
 | ----- | -------------------- | -- | ------- | ------------------ |
 | 1     | I Know Your Weakness | /  | /       | **Passive**: Every creature has weak-points. You know how to aim for them and deal `+4` points of Pure Damage on a successful Attack, *if* this is a creature of the category you are familar with. |
-| 2     | I Know Your Strength | 1  | 2       | **Reaction**: When you are hit by a creature you are familiar with, you suffer...<br> `≤ 1` Hit: `2` <br> `= 2` Hits: `3` <br> `≥ 3` Hits: `5` <br>...fewer points of Damage, *if* this is a creature of the category you are familar with. Their effective Damage against you cannot be reduced to less than `1` by this. |
+| 2     | I Know Your Strength | 1  | 2       | **Reaction**: When you are hit by a creature you are familiar with, you suffer...<br> `≤ 1`: `2` <br> `= 2`: `3` <br> `≥ 3`: `5` <br>...fewer points of Damage, *if* this is a creature of the category you are familar with. Their effective Damage against you cannot be reduced to less than `1` by this. |
 
 | Level | Heroic Act <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | Heroic Act Momentum Shift | Heroic Act Description | Desperate Measure Description | Desperate Measure Momentum Shift | Desperate Measure <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
 | ----- | ------------------------------------------------------------------------------------- | ------------------------- | ---------------------- | ----------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------- |
@@ -3213,9 +3217,9 @@ Adds the following Expertises to [Acrobatics](#acrobatics-agistr):
 
 | Name                 | AP | Ob          | Description        |
 | -------------------- | -- | ----------- | ------------------ |
-| Vault & Jab          | 2  | Opposed - 1 | Vault over an enemy, placing yourself directly behind them, launch a free Attack against them and push them away... <br> `≤ 1` Hit: `1` Field. <br> `= 2` Hits: `2` Fields. <br> `≥ 3` Hits: `3` Fields. |
+| Vault & Jab          | 2  | Opposed - 1 | Vault over an enemy, placing yourself directly behind them, launch a free Attack against them and push them away... <br> `≤ 1`: `1` Field. <br> `= 2`: `2` Fields. <br> `≥ 3`: `3` Fields. |
 | Bounce Back          |    |             | **Reaction**: When knocked down immediately get back up, at no [AP](#action-points-ap) cost. You must not be wearing armor. Can only be used once per Round. |
-| Area Evasion         | 1  | 1           | **Reaction**: Suffer... <br> `≤ 1` Hit: `2` fewer points of AoE Damage. <br> `= 2` Hits: `4` fewer points of AoE Damage. <br> `≥ 3` Hits: `6` fewer points of AoE Damage. |
+| Area Evasion         | 1  | 1           | **Reaction**: Suffer... <br> `≤ 1`: `2` fewer points of AoE Damage. <br> `= 2`: `4` fewer points of AoE Damage. <br> `≥ 3`: `6` fewer points of AoE Damage. |
 | Shield Breaker       |    |             | **Passive**: You know to exploit the lethargy of shields and can circumvent their defensive bonuses. Against you, shields always count as `+1` degree of [Flanked](#flanking)! |
 
 ### Wordsmith
