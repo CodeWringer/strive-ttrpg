@@ -412,7 +412,6 @@ By using STRIVE (that includes but is not limited to viewing, reading, referenci
     - [Zealot](#zealot)
   - [List of Conditions](#list-of-conditions)
     - [Berserk](#berserk)
-    - [Immolated](#immolated)
     - [Bleeding](#bleeding)
     - [Crippled](#crippled)
     - [Death's Door](#deaths-door)
@@ -424,6 +423,8 @@ By using STRIVE (that includes but is not limited to viewing, reading, referenci
     - [Grappled](#grappled)
     - [Guarded](#guarded)
     - [Hasted](#hasted)
+    - [Immolated](#immolated)
+    - [Invisible](#invisible)
     - [Jealous](#jealous)
     - [Marked](#marked)
     - [Pacified](#pacified)
@@ -3312,30 +3313,18 @@ The following is a list of all [Conditions](#condition) of the core rules.
 ### Berserk
 <img src="../../img/health-condition-berserk.svg" style="width: 3rem; height: 3rem;"></img>
 
-A Character who is in **Berserk** Condition, **must** Attack the creature nearest to them, regardless of whether it is friend or foe, until it is either dead or unconscious. The Berserked Character **must** then move on to the next available and closest victim. 
+A creature who is in **Berserk** Condition, **must** Attack the creature nearest to them, regardless of whether it is friend or foe, until it is either dead or unconscious. The Berserked creature **must** then move on to the next available and closest victim. 
 
 * Graded
 * Shrug Off: `-1` point with a [Self-Control](#self-control-toughwit) [Test](#tests) with Ob `2`. 
 * Automatic Shrug-Off: `-1` point at the end of the Turn. 
-* Immediate Cancel: When the Character is made [Unconscious](#unconscious) or no other creatures remain alive and/or conscious.
+* Immediate Cancel: When the creature is made [Unconscious](#unconscious) or no other creatures remain alive and/or conscious.
 * Difficult Repeats: Whenever shrugging off this Condition, you become **guarded** against it until the start of your next Turn, making any Attack or effect enacted against you that would cause you to suffer it again `+1` Ob harder for your foes. 
-
-### Immolated
-<img src="../../img/health-condition-burning.svg" style="width: 3rem; height: 3rem;"></img>
-
-For every point in the **Immolated** Condition, a Character suffers `2` points of [Burning](#damage-types) Damage every [Tick](#ticks). 
-
-* Graded
-* Greedy: automatically increases by `+1` point **after** every [Tick](#ticks). 
-* Shrug Off: `-1` point per [AP](#action-points-ap) spent actively patting out flames, rolling on the floor and so on. 
-* Immediate Cancel: When the flames are extinguished through external means. 
-
-Adjacent allies can also help pat out the flames, by spending an [AP](#action-points-ap) for every point reduction of Immolated. 
 
 ### Bleeding
 <img src="../../img/health-condition-bleeding.svg" style="width: 3rem; height: 3rem;"></img>
 
-For every point in the **Bleeding** Condition, a Character suffers `2` points of [Pure](#damage-types) Damage every [Tick](#ticks). 
+For every point in the **Bleeding** Condition, a creature suffers `2` points of [Pure](#damage-types) Damage every [Tick](#ticks). 
 
 * Graded
 * Shrug Off: `-2` points with a [Toughness](#toughness-tough) [Test](#tests) with Ob `1`. 
@@ -3345,21 +3334,21 @@ For every point in the **Bleeding** Condition, a Character suffers `2` points of
 ### Crippled
 <img src="../../img/health-condition-crippled.svg" style="width: 3rem; height: 3rem;"></img>
 
-A **Crippled** Character suffers `+1` Ob to **all** Tests, for each [Injury](#injury) more than their [Toughness](#toughness-tough). 
+A **Crippled** creature suffers `+1` Ob to **all** Tests, for each [Injury](#injury) more than their [Toughness](#toughness-tough). 
 
 * Immediate Cancel: Reducing the number of Injuries to equal or less than the Toughness Level. 
 
 ### Death's Door
 **Death's Door** is a Condition only a PC can have and represents their final battle with death. 
 
-A PC at **Death's Door** must succeed at least one [Toughness](#toughness-tough) Test out of a possible of three. If they never succeed, they perish, irrevocably. The Ob is determined as half of the Character's [Toughness](#toughness-tough), rounded up. Such a Test must be made once at the end of every Round. 
+A PC at **Death's Door** must succeed at least one [Toughness](#toughness-tough) Test out of a possible of three. If they never succeed, they perish, irrevocably. The Ob is determined as half of the creature's [Toughness](#toughness-tough), rounded up. Such a Test must be made once at the end of every Round. 
 
-A Character can be helped out of the **Death's Door** Condition, if their [HP](#health-points-hp) are brought back up to at least `1`. When granted Temporary HP, a Character is also back up on their feet, but their Death's Door Condition is **frozen**, **not removed**. Once they go down the next time, they immediately lose one of their Death's Door Tests! 
+A creature can be helped out of the **Death's Door** Condition, if their [HP](#health-points-hp) are brought back up to at least `1`. When granted Temporary HP, a creature is also back up on their feet, but their Death's Door Condition is **frozen**, **not removed**. Once they go down the next time, they immediately lose one of their Death's Door Tests! 
 
 ### Dissolving
 <img src="../../img/health-condition-dissolving.svg" style="width: 3rem; height: 3rem;"></img>
 
-For every point in the **Dissolving** Condition, a Character suffers `2` points of [Acid](#damage-types) Damage every [Tick](#ticks). 
+For every point in the **Dissolving** Condition, a creature suffers `2` points of [Acid](#damage-types) Damage every [Tick](#ticks). 
 
 * Graded
 * Automatic Shrug-Off: `-2` points at the end of the Turn. 
@@ -3368,30 +3357,30 @@ For every point in the **Dissolving** Condition, a Character suffers `2` points 
 ### Drug-Addicted
 <img src="../../img/health-condition-drug-addicted.svg" style="width: 3rem; height: 3rem;"></img>
 
-A **Drug-Addicted** Character must take their drug once every day, or else enter **withdrawal**. While in **withdrawal**, they suffer `-1D` to **all** Tests and once per QoD they have to pass a [Toughness](#toughness-tough) Test at Ob `2`, or else be forced to *dedicate all their strength* into acquiring and taking a new dose of the drug. 
+A **Drug-Addicted** creature must take their drug once every day, or else enter **withdrawal**. While in **withdrawal**, they suffer `-1D` to **all** Tests and once per QoD they have to pass a [Toughness](#toughness-tough) Test at Ob `2`, or else be forced to *dedicate all their strength* into acquiring and taking a new dose of the drug. 
 
-* Immediate Cancel: After `3` consecutive days of having being in **withdrawal**, the Character breaks free from their addiction, removing this Condition.
+* Immediate Cancel: After `3` consecutive days of having being in **withdrawal**, the creature breaks free from their addiction, removing this Condition.
 
 ### Electrified
 <img src="../../img/health-condition-electrified.svg" style="width: 3rem; height: 3rem;"></img>
 
-An **Electrified** Character spasms, uncontrollably. They are force-moved in a [random direction](#random-direction) by `1` Field, which may trigger [Opportunity Attacks](#opportunity-Attacks). 
+An **Electrified** creature spasms, uncontrollably. They are force-moved in a [random direction](#random-direction) by `1` Field, which may trigger [Opportunity Attacks](#opportunity-Attacks). 
 
 * Automatic Shrug-Off: At the end of the Turn. 
 
 ### Exhausted
 <img src="../../img/health-condition-exhausted.svg" style="width: 3rem; height: 3rem;"></img>
 
-An **Exhausted** Character begins their Turn with `-2` AP and can no longer [Sprint](#combat-movement) or perform any Action or Reaction that would cost Stamina. 
+An **Exhausted** creature begins their Turn with `-2` AP and can no longer [Sprint](#combat-movement) or perform any Action or Reaction that would cost Stamina. 
 
-While Exhausted, a Character losing further [Stamina](#stamina--strain), must succeed a [Self-Control](#self-control-toughwit) [Test](#tests) at Ob equal to their current [negative Stamina](#stamina--strain), or else fall [Unconscious](#unconscious).
+While Exhausted, a creature losing further [Stamina](#stamina--strain), must succeed a [Self-Control](#self-control-toughwit) [Test](#tests) at Ob equal to their current [negative Stamina](#stamina--strain), or else fall [Unconscious](#unconscious).
 
 * Immediate Cancel: When clearing all [negative Stamina](#stamina--strain). 
 
 ### Frostbitten
 <img src="../../img/health-condition-frostbitten.svg" style="width: 3rem; height: 3rem;"></img>
 
-For every point in **Frostbitten**, a Character suffers `-1D` to all [Tests](#tests). 
+For every point in **Frostbitten**, a creature suffers `-1D` to all [Tests](#tests). 
 
 * Graded
 * Automatic Shrug-Off: `-1` point at the end of the Turn. 
@@ -3400,12 +3389,12 @@ For every point in **Frostbitten**, a Character suffers `-1D` to all [Tests](#te
 ### Grappled
 <img src="../../img/health-condition-grappled.svg" style="width: 3rem; height: 3rem;"></img>
 
-A **Grappled** Character is unable to move freely, counts as `+1` degree of [Flanked](#flanking), can no longer contribute to Flanking themselves, and can no longer perform [Opportunity Attacks](#opportunity-Attacks)!
+A **Grappled** creature is unable to move freely, counts as `+1` degree of [Flanked](#flanking), can no longer contribute to Flanking themselves, and can no longer perform [Opportunity Attacks](#opportunity-Attacks)!
 
 * Immediate Cancel: By winning an [Opposed](#opposed-test) [Unarmed Combat](#unarmed-combat-agistr) [Test](#tests) against the grappler. 
 
 ### Guarded
-A **Guarded** Character may [Defend](#defending) against the next Attack that would affect them with `1` [Edge](#edge). 
+A **Guarded** creature may [Defend](#defending) against the next Attack that would affect them with `1` [Edge](#edge). 
 
 * Graded; Limit: `2`
 * Automatic Shrug-Off: `-1` point at the start of the Turn. 
@@ -3413,39 +3402,56 @@ A **Guarded** Character may [Defend](#defending) against the next Attack that wo
 ### Hasted
 <img src="../../img/health-condition-hasted.svg" style="width: 3rem; height: 3rem;"></img>
 
-A **Hasted** Character gets `+1` [AP](#action-points-ap) per Turn and can, once per Turn, move at `-1` AP cost, down to no less than `0` (Stamina and Strain costs, and difficult terrain still apply). This can also reduce the AP cost of movement Actions, such as [Disengage](#disengage).
+A **Hasted** creature gets `+1` [AP](#action-points-ap) per Turn and can, once per Turn, move at `-1` AP cost, down to no less than `0` (Stamina and Strain costs, and difficult terrain still apply). This can also reduce the AP cost of movement Actions, such as [Disengage](#disengage).
+
+### Immolated
+<img src="../../img/health-condition-burning.svg" style="width: 3rem; height: 3rem;"></img>
+
+For every point in the **Immolated** Condition, a creature suffers `2` points of [Burning](#damage-types) Damage every [Tick](#ticks). 
+
+* Graded
+* Greedy: automatically increases by `+1` point **after** every [Tick](#ticks). 
+* Shrug Off: `-1` point per [AP](#action-points-ap) spent actively patting out flames, rolling on the floor and so on. 
+* Immediate Cancel: When the flames are extinguished through external means. 
+
+Adjacent allies can also help pat out the flames, by spending an [AP](#action-points-ap) for every point reduction of Immolated. 
+
+### Invisible
+An **Invisible** creature can move unseen, does not provoke [Opportunity Attacks](#opportunity-attacks) and is `+2` Ob harder to Attack with abilities that rely on sight. 
+
+This Condition is usually a maintained ability that has its own specific cancel conditions. 
 
 ### Jealous
 <img src="../../img/health-condition-jealous.svg" style="width: 3rem; height: 3rem;"></img>
 
-A Character who has been made unnaturally **Jealous**, will do anything in their power to gain possession of something, whatever *it* may be, from whoever might have *it*. 
+A creature who has been made unnaturally **Jealous**, will do anything in their power to gain possession of something, whatever *it* may be, from whoever might have *it*. 
 
 * Graded
 * Shrug Off: `-1` point with a [Self-Control](#self-control-toughwit) [Test](#tests) with Ob `2`. 
-* Immediate Cancel: When the Character is made [Unconscious](#unconscious), the source of the jealousy is removed or the Character acquires that which they covet. 
+* Immediate Cancel: When the creature is made [Unconscious](#unconscious), the source of the jealousy is removed or the creature acquires that which they covet. 
 * Difficult Repeats: Whenever shrugging off this Condition, you become **guarded** against it until the start of your next Turn, making any Attack or effect enacted against you that would cause you to suffer it again `+1` Ob harder for your foes. 
 
 ### Marked
 <img src="../../img/health-condition-marked.svg" style="width: 3rem; height: 3rem;"></img>
 
-A **Marked** Character suffers `+5` Pure Damage from all [Direct Sources](#damage--effects), but only once per Attack, or if that is unapplicable, only once per Source. 
+A **Marked** creature suffers `+5` Pure Damage from all [Direct Sources](#damage--effects), but only once per Attack, or if that is unapplicable, only once per Source. 
 
 * Automatic Shrug-Off: After `1` Round.
 
 ### Pacified
 <img src="../../img/health-condition-pacified.svg" style="width: 3rem; height: 3rem;"></img>
 
-A Character who is **Pacified**, is unable to *willingly* take any action that would directly or indirectly harm any other creature. Note, the Character is not physically unable to cause harm, but they **really** don't want to. 
+A creature who is **Pacified**, is unable to *willingly* take any action that would directly or indirectly harm any other creature. Note, the creature is not physically unable to cause harm, but they **really** don't want to. 
 
 * Graded
 * Shrug Off: `-1` point with a [Self-Control](#self-control-toughwit) [Test](#tests) with Ob `1`. 
-* Immediate Cancel: When the Character is made [Unconscious](#unconscious) or the source of the pacification is removed.
+* Immediate Cancel: When the creature is made [Unconscious](#unconscious) or the source of the pacification is removed.
 * Difficult Repeats: Whenever shrugging off this Condition, you become **guarded** against it until the start of your next Turn, making any Attack or effect enacted against you that would cause you to suffer it again `+1` Ob harder for your foes. 
 
 ### Poisoned
 <img src="../../img/health-condition-poisoned.svg" style="width: 3rem; height: 3rem;"></img>
 
-A **Poisoned** Character suffers `2` points of [Poison](#damage-types) Damage every [Tick](#ticks). 
+A **Poisoned** creature suffers `2` points of [Poison](#damage-types) Damage every [Tick](#ticks). 
 
 * Graded
 * Shrug Off: `-2` points with a [Toughness](#toughness-tough) [Test](#tests) with Ob `1`. 
@@ -3454,14 +3460,14 @@ A **Poisoned** Character suffers `2` points of [Poison](#damage-types) Damage ev
 ### Prone
 <img src="../../img/health-condition-prone.svg" style="width: 3rem; height: 3rem;"></img>
 
-A Character who is **Prone**, is `+1` Ob harder to hit with ranged Attacks, but counts as `+1` degree of [Flanked](#flanking), in melee. 
+A creature who is **Prone**, is `+1` Ob harder to hit with ranged Attacks, but counts as `+1` degree of [Flanked](#flanking), in melee. 
 
 * Immediate Cancel: It costs `1` [AP](#action-points-ap) to stand up. 
 
 ### Rooted
 <img src="../../img/health-condition-rooted.svg" style="width: 3rem; height: 3rem;"></img>
 
-A **Rooted** Character can no longer move their legs. They cannot move from the spot, but can still move their upper body freely. 
+A **Rooted** creature can no longer move their legs. They cannot move from the spot, but can still move their upper body freely. 
 
 * Automatic Shrug-Off: At the end of the Turn, *if* there is no other condition. 
 * Immediate Cancel: This Condition is usually tied to some condition, before it is removed. 
@@ -3469,7 +3475,7 @@ A **Rooted** Character can no longer move their legs. They cannot move from the 
 ### Stunned
 <img src="../../img/health-condition-stunned.svg" style="width: 3rem; height: 3rem;"></img>
 
-A **Stunned** Character is unable to act, at all. During combat, their Turn is skipped. [Tick](#ticks) and Turn effects still apply. 
+A **Stunned** creature is unable to act, at all. During combat, their Turn is skipped. [Tick](#ticks) and Turn effects still apply. 
 
 * Automatic Shrug-Off: At the end of the Turn. 
 * Difficult Repeats: Whenever shrugging off this Condition, you become **guarded** against it until the start of your next Turn, making any Attack or effect enacted against you that would cause you to suffer it again `+1` Ob harder for your foes. 
@@ -3477,19 +3483,19 @@ A **Stunned** Character is unable to act, at all. During combat, their Turn is s
 ### Terrified
 <img src="../../img/health-condition-terrified.svg" style="width: 3rem; height: 3rem;"></img>
 
-A **Terrified** Character **must** flee from whatever it is that terrified them, until they can no longer perceive it, for at least one Round. 
+A **Terrified** creature **must** flee from whatever it is that terrified them, until they can no longer perceive it, for at least one Round. 
 
 * Graded
 * Shrug Off: `-1` point with a [Self-Control](#self-control-toughwit) [Test](#tests) with Ob `1`. 
-* Immediate Cancel: When the Character is made [Unconscious](#unconscious), the source of terror is removed or the Character can no longer perceive the source of terror in any way for a short time (`2` Turns or half a minute).
+* Immediate Cancel: When the creature is made [Unconscious](#unconscious), the source of terror is removed or the creature can no longer perceive the source of terror in any way for a short time (`2` Turns or half a minute).
 * Difficult Repeats: Whenever shrugging off this Condition, you become **guarded** against it until the start of your next Turn, making any Attack or effect enacted against you that would cause you to suffer it again `+1` Ob harder for your foes. 
 
 ### Unconscious
 <img src="../../img/health-condition-unconscious.svg" style="width: 3rem; height: 3rem;"></img>
 
-An **Unconscious** Character is unable to act and is mostly unaware of their surroundings. 
+An **Unconscious** creature is unable to act and is mostly unaware of their surroundings. 
 
-* Immediate Cancel: If the Character is woken up through external stimulus. 
+* Immediate Cancel: If the creature is woken up through external stimulus. 
 * Shrug Off: Ob `2` Test of Awareness.
 * Difficult Repeats: Whenever shrugging off this Condition, you become **guarded** against it until the start of your next Turn, making any Attack or effect enacted against you that would cause you to suffer it again `+1` Ob harder for your foes. 
 
@@ -4349,16 +4355,16 @@ Suitable for: Legendary villains
 You may choose any number from the following [Legendary Actions](#legendary-actions) to bolster a NPC's capabilities. Keep the number as low as possible, to prevent a creature too powerful or tedious to beat and less tiresome for you to manage. 
 
 ### Ignore Damage (-8 Points; +8 CR)
-Ignore an [Instance of Damage](#damage--effects), up to `2` times per Round. 
+Once a Round, ignore an [Instance of Damage](./strive-core.md#damage--effects). 
 
 ### Shrug It All Off (-3 Points; +3 CR)
-Remove all Health Conditions, once a day. 
+Once per Combat, if you have a combined total of at least `6` points of Health Conditions, remove all of them. 
 
 ### Action Surge (-5 Points; +6 CR)
-Gain `5` AP, once a day. 
+Once per Combat, gain `5` AP. 
 
 ### Stop Heroism (-10 Points; +8 CR)
-Prevent or end a Heroic Act's effects, once every other Round. 
+Once per Combat, prevent or end a Heroic Act's effects. 
 
 # Combat Encounter Builder
 Preparing a combat encounter is not a simple matter, though it will get easier, as your *sense* for the *right* amount of challenge develops. This chapter aims to get you started down that road. 

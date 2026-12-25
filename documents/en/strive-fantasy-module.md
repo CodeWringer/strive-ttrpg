@@ -204,7 +204,12 @@ There is a [compendium document](./strive-fantasy-game-masters-resource.md) rese
     - [Threaded Terror](#threaded-terror)
     - [Time-Eater](#time-eater)
   - [Dragons](#dragons)
+    - [Faery Dragon](#faery-dragon)
+    - [Primal Dragon](#primal-dragon)
+    - [Salamander](#salamander)
     - [Wyvern](#wyvern)
+  - [Insectoid](#insectoid)
+    - [Land Shark](#land-shark)
   - [Demons](#demons)
     - [Demon Hostility](#demon-hostility)
       - [Consuming Rage](#consuming-rage)
@@ -233,6 +238,9 @@ There is a [compendium document](./strive-fantasy-game-masters-resource.md) rese
       - [Doom Bringer](#doom-bringer)
       - [Hollow Gazer](#hollow-gazer)
       - [Preacher](#preacher)
+  - [Reptilian](#reptilian)
+    - [Basilisk](#basilisk)
+    - [Centeel](#centeel)
   - [Swine-Beasts](#swine-beasts)
     - [Swine Do Not Negotiate](#swine-do-not-negotiate)
     - [Swine Tactics](#swine-tactics)
@@ -2209,7 +2217,7 @@ Innate Traits:
 # Creature Compendium
 A by no means exhaustive list of medieval-fantasy themed creatures for the GM to draw from. 
 
-In the Characteristics blocks below, when armor is concerned, it may be noted in the form `U/F/S/O`, which are simply the pre-calculated values the armor provides under consideration of the degrees of [Flanking](./strive-core.md#flanking). The order is always: Unthreatened, Flanked, Surrounded and Overwhelmed. However, armor may also be noted as a plain value, e. g. `5`, which implies the creature does not suffer [Flanking](./strive-core.md#flanking).
+In the Characteristics blocks below, when armor is concerned, it may be noted in the form `U/F/S`, which are simply the pre-calculated values the armor provides under consideration of the degrees of [Flanking](./strive-core.md#flanking). The order is always: Unthreatened, Flanked and Surrounded. However, armor may also be noted as a plain value, e. g. `5`, which implies the creature does not suffer [Flanking](./strive-core.md#flanking) and enjoys a flat resistance. Inversely, a negative number implies a particular weakness. E.g. `-5 Freezing` implies a creatures always takes an additional `5` points of Freezing Damage whenever it suffers any amount of Freezing Damage, **before** armor and resistances are applied. 
 
 ## Aquatic
 Creatures to be found at sea or in deep lakes. 
@@ -2673,6 +2681,184 @@ A massive, monstrous mass of bare flesh and bone. Its skin is like fish's mail, 
 ## Dragons
 Dragons are formidable and lonesome creatures and often the stuff of legends. 
 
+### Faery Dragon
+These smaller variant of dragon, no larger than a house-cat, possess a high intellect and natural aptitude for magic, able to stay invisible and force all violent thought from nearby minds. They can be reasoned with and have a high disdain for violence. 
+
+Their scales shine iridescently, in a multitude of colors. Their eyes are just as colorful and shine softly. With much shorter snouts and more rounded faces, their features are soft and gentle. Instead of the typical draconic wings they have butterfly-wings that run the entire length of their back and tail. They possess the ability to grasp and finely manipulate objects with their front claws. 
+
+In general, Faery Dragons are very playful and gentle creatures, although also very shy. They often play harmless pranks on other creatures, preferably to those that are smart enough to notice. They will often leave a piece of their hoard as an apology for the inconvenience they caused for their own amusement. They are generally very curious, enjoy watching people living their lives and love hearing stories. 
+
+Like all draconics, they're enthralled by shiny things, like gold and jewelry, but respect others' property and won't knowingly steal. Even so, they will assemble a treasure hoard, hidden with powerful illusion magics - sometimes even in the most ridiculous places, as they don't fear discovery of their illusions. 
+
+* Power: Elite, CR: `15`
+* Roles: Disruptor, Guardian
+  * Will always prefer to flee from combat, rather than stay and fight. 
+  * A very difficult to pin-down creature. It has a high BI, good amount of defence dice and can turn invisible. 
+  * It will use its Elemental Breath only at the utmost need, and only in the hopes of scaring off its foes. 
+* Behavior:
+  * Roams the fringes of civilization, playing harmless pranks on its populace. Will often leave a present as an apology for the prank. 
+  * Collects shiny things, ideally from travelers, but without stealing them. Instead, it prefers to trade wisdom and secrets for gold and jewels. 
+  * Enjoys watching mortals go about their business and loves hearing fairy-tales. 
+
+| Agi | Awar | Str | Tough | Wit | Arc |
+| --- | ---- | --- | ----- | --- | --- |
+| 6   | 4    | 3   | 5     | 5   | 6   |
+
+| BI | Sprint | Stabil | HP  | Stamina | Def | Armor |
+| -- | ------ | ------ | --- | ------- | --- | ----- |
+| 15 | 5      | 0      | 50  | 10      | 4D  |       |
+
+**Traits**:
+* [Glider + Flyer](./strive-core.md#glider--1-points-1-cr)
+
+**Assets**: None
+
+**Skills**:
+* **Pacify (Arc/Arc)**:
+  * Breathe a sparkling dust that stills all violent thoughts. 
+  * Level: `6`, AP: `2`, Ob: `1`, Ranged, AoE `5` cone, Innate
+  * `≤ 1`: `8` Piercing
+  * `= 2`: `11` Piercing
+  * `≥ 3`: `14` Piercing
+* **Turn Invisible (Arc/Arc)**:
+  * **Concentration**: Become [Invisible](./strive-core.md#invisible).
+  * Level: `6`, AP: `1`, Innate
+* **Elemental Breath (Tough/Arc)**:
+  * Unleash a devastating torrent of elemental energy (based on Elemental Affinity) from your maw, engulfing everything caught in its path.
+  * Level: `6`, AP: `4`, Ob: `2`, AoE `8` cone, Innate
+  * `≤ 1`: `8` Acid, Burning, Freezing or Electrical
+  * `= 2`: `10` Acid, Burning, Freezing or Electrical
+  * `≥ 3`: `12` Acid, Burning, Freezing or Electrical
+* **Healing Breath (Arc/Arc)**:
+  * Unleash a colorful torrent that heals wounds and soothes pain. 
+  * Level: `6`, AP: `4`, Ob: `2`, AoE `3` cone, Innate
+  * `≤ 1`: `8` HP regain
+  * `= 2`: `10` HP regain
+  * `≥ 3`: `12` HP regain; Set `1` Active Injury to Treated
+
+### Primal Dragon
+Primal Dragons are the classic representatives of the draconic family. Large and proud, yet ultimately feral beasts, they are formidable predators capable of unleashing devastating elemental breath. Their massive bodies are covered in tough, dull-colored scales, while large leathery wings allow them to remain airborne for prolonged periods. Their forelimbs are remarkably versatile, ending in powerful, hand-like claws capable of grasping objects and tearing apart their prey.
+
+Despite their imposing appearance, Primal Dragons are not particularly intelligent. They are driven primarily by instinct, territoriality and an insatiable desire to accumulate shiny objects. To that end, they gather hoards of treasures, although they make little distinction between something genuinely valuable and an otherwise worthless object that happens to catch their eye. Their hoards often contain considerable amounts of gold, silver and jewelry, but may also include all manner of peculiar trinkets.
+
+Fiercely territorial, they defend their hoards with terrible ferocity. They prefer mountainous and otherwise inaccessible locations for their lairs, usually choosing territories that provide ready access to both prey and treasure. They may travel considerable distances to satisfy either desire.
+
+* Power: Legendary, CR: `30`
+* Roles: Artillery, Brawler, Tank
+  * A formidable opponent capable of challenging an entire group of PCs on its own.
+  * Its greatest strength lies in its combination of considerable durability, devastating elemental attacks and the ability to fly.
+  * Its elemental breath can devastate tightly grouped opponents, while its powerful jaws and claws make it equally dangerous in close combat.
+  * Best employed as a major boss encounter. Its hoard and territorial nature provide natural motivations for the PCs to confront it.
+* Behavior:
+  * Fiercely territorial. Will attack intruders who approach its territory or attempt to steal from its hoard.
+  * Constantly patrols its territory, often circling high above the surrounding landscape.
+  * Prefers to engage opponents from the air, using its elemental breath to punish groups before descending to attack vulnerable individuals.
+  * Uses its claws to seize prey and its jaws to deliver devastating attacks against individual opponents.
+  * Will pursue fleeing intruders for considerable distances, especially when they carry something from its hoard.
+  * Has little interest in negotiation, although shiny objects may distract it or temporarily appease its aggression.
+
+| Agi | Awar | Str | Tough | Wit | Arc |
+| --- | ---- | --- | ----- | --- | --- |
+| 6   | 4    | 10  | 8     | 3   | 0   |
+
+| BI | Sprint | Stabil | HP  | Stamina | Def | Armor |
+| -- | ------ | ------ | --- | ------- | --- | ----- |
+| 12 | 7      | 4      | 80  | 16      | 2D  | 8/6/4 Slashing <br> 8/6/4 Piercing <br> 6/4/2 Bludgeoning <br> Immune to chosen Elemental Affinity |
+
+**Traits**:
+* [Armored](./strive-core.md#armored--2-points-3-cr)
+* [Glider + Flyer](./strive-core.md#glider--1-points-1-cr)
+* [Hyperactive + Multi-Initiative](./strive-core.md#hyperactive--7-points-4-cr)
+* **Elemental Affinity**:
+  * Each Primal Dragon has one elemental affinity. Choose one when creating the creature: Acid, Burning, Freezing or Electrical. Its Elemental Breath will use this Damage type. Also, the dragon is naturally immune to suffering this Damage type itself. 
+
+**Assets**: None
+
+**Skills**:
+* **Bite (Agi/Str)**:
+  * Bite down on a ST with your massive jaws, capable of crushing even the strongest armor.
+  * Level: `6`, AP: `2`, Ob: `Opposed`, Melee, ST, Innate
+  * `≤ 1`: `8` Piercing
+  * `= 2`: `11` Piercing
+  * `≥ 3`: `14` Piercing
+* **Claw Sweep (Agi/Str)**:
+  * Swing your enormous forelimbs in a wide arc, striking everything caught within reach.
+  * Level: `6`, AP: `3`, Ob: `2`, Melee, AoE `5` cone, Innate
+  * `≤ 1`: `8` Slashing
+  * `= 2`: `10` Slashing
+  * `≥ 3`: `12` Slashing
+* **Elemental Breath (Tough/Awar)**:
+  * Unleash a devastating torrent of elemental energy (based on Elemental Affinity) from your maw, engulfing everything caught in its path.
+  * Level: `6`, AP: `4`, Ob: `2`, AoE `8` cone, Innate
+  * `≤ 1`: `8` Acid, Burning, Freezing or Electrical
+  * `= 2`: `10` Acid, Burning, Freezing or Electrical
+  * `≥ 3`: `12` Acid, Burning, Freezing or Electrical
+
+### Salamander
+Salamanders are a more primitive variant of dragons, driven almost entirely by instinct rather than wit. Smaller than Wyverns, they nevertheless pose an even greater threat due to their ability to unleash torrents of flame. They are horse-sized, white-colored lizards with large frills running along the entirety of their backs. The cracks between the thick scales covering their bellies glow with a faint orange light, betraying the intense heat emanating from within.
+
+Salamanders prefer colder climates, where their inner fire is less likely to cause them to overheat. They avoid open plains and instead favor mountainous terrain, where they can hide among rocks or in snow and ambush unsuspecting prey. They claim vast territories, which they constantly patrol, but unlike most dragons, they never establish permanent lairs or accumulate treasure hoards. Despite their lack of interest in material possessions, Salamanders are enamored with gold and silver. They swallow precious metals and allow their bodies to melt them down, later regurgitating the molten material as dangerous projectiles.
+
+They tend to reproduce in sporadic bursts, causing them to become dangerous pests in certain years. 
+
+* Power: Elite, CR: `15`
+* Roles: Artillery, Brawler, Tank
+  * A dangerous opponent that combines considerable durability with devastating area damage.
+  * Its short legs prevent it from effectively employing its claws in combat. Instead, it relies on its powerful jaws and fiery breath.
+  * Its ability to spew fire makes approaching it particularly dangerous, while its molten projectiles allow it to threaten opponents at range.
+  * Particularly dangerous in confined environments, where avoiding its fiery breath becomes difficult.
+  * It has one particular weakness - it can overheat, if exposed to sources of extreme heat. Overheat causes it ever escalating Penalties. 
+* Behavior:
+  * Territorial and aggressive. Will attack intruders that venture into its hunting grounds.
+  * Constantly patrols its territory, usually staying close to mountainous terrain.
+  * Prefers colder climates and avoids particularly hot environments.
+  * Attempts to engulf groups of opponents in flames whenever possible.
+  * Uses its molten projectiles against distant or otherwise inaccessible opponents.
+  * Will aggressively defend itself but may retreat if severely wounded.
+
+| Agi | Awar | Str | Tough | Wit | Arc |
+| --- | ---- | --- | ----- | --- | --- |
+| 4   | 4    | 6   | 5     | 2   | 0   |
+
+| BI | Sprint | Stabil | HP | Stamina | Def | Armor |
+| -- | ------ | ------ | -- | ------- | --- | ----- |
+| 9  | 4      | 2      | 50 | 10      | 2D  | Burning Immune <br> `5` Freezing <br> `6/4/2/0` Slashing <br> `6/4/2/0` Piercing <br> `4/3/1/0` Bludgeoning |
+
+**Traits**:
+* [Armored](./strive-core.md#armored--2-points-3-cr)
+* **Overheatable**:
+  * Burning Damage doesn't cause the Salamander harm, but every time Burning Damage is inflicted upon it, it suffers `1` point of **Overheat**. Every Turn, it automatically shrugs off `1` point of Overheat.
+  * `3+ Overheat`: The Salamander slows down, noticeably. It now only regains `3` AP every Turn, instead of `4`.
+  * `6+ Overheat`: The Salamander's Breath Of Fire and Molten Spit cool down, dealing `3` points of Burning Damage less.
+  * `9+ Overheat`: The Salamander's Breath Of Fire becomes unavailable. It now only regains `2` AP every Turn. The Salamander will now attempt to flee the battle. 
+  * `12+ Overheat`: The Salamander shuts down. It can no longer use its Breath of Fire, or Molten Spit. It now only regains `1` AP every Turn, but can use its AP to vent heat. Every AP it spends venting, reduces its Overheat by `2` points.
+
+**Assets**: None
+
+**Skills**:
+* **Bite (Agi/Str)**:
+  * Bite down on a ST with your powerful jaws.
+  * Level: `5`, AP: `2`, Ob: `Opposed`, Melee, ST, Innate
+  * `≤ 1`: `6` Piercing
+  * `= 2`: `9` Piercing
+  * `≥ 3`: `12` Piercing
+* **Breath Of Fire (Tough/Str)**:
+  * Spew a torrent of flames from your maw, engulfing everything caught in an AoE cone in front of you.
+  * Level: `5`, AP: `3`, Ob: `2`, AoE `4` cone, Innate
+  * `≤ 1`: `5` Burning
+  * `= 2`: `8` Burning
+  * `≥ 3`: `12` Burning
+  * `6+ Overheat`: `-3` Burning Damage.
+  * `9+ Overheat`: This ability becomes unavailable.
+* **Molten Spit (Tough/Str)**:
+  * Regurgitate a glob of molten gold or silver and spit it at a ST, up to `10` Fields away. The projectile is extremely hot and splashes molten metal upon impact.
+  * Level: `5`, AP: `2`, Ob: `Opposed`, Ranged: `10`, ST, Innate
+  * `≤ 1`: `4` Bludgeoning + `4` Burning
+  * `= 2`: `6` Bludgeoning + `6` Burning
+  * `≥ 3`: `8` Bludgeoning + `8` Burning
+  * `6+ Overheat`: `-3` Burning Damage.
+  * `12+ Overheat`: This ability becomes unavailable.
+
 ### Wyvern
 Wyverns are a more primitive variant of dragons. Unlike their more intelligent kin, they are driven almost entirely by instinct, possessing little more than the cunning necessary to hunt and defend their territory. Their bodies are covered in thick, overlapping scales, and their powerful wings allow them to traverse vast distances with ease. Their jaws are lined with sharp teeth, while their hind legs end in formidable claws capable of tearing through flesh and armor alike. Unlike true dragons, Wyverns cannot breathe fire. Instead, they possess venom glands that allow them to spit poisonous secretions at nearby prey.
 
@@ -2692,7 +2878,7 @@ Wyverns are territorial predators, and will fiercely defend their hunting ground
 
 | Agi | Awar | Str | Tough | Wit | Arc |
 | --- | ---- | --- | ----- | --- | --- |
-| 6   | 4    | 7   | 6     | 1   | 0   |
+| 6   | 4    | 7   | 6     | 2   | 0   |
 
 | BI | Sprint | Stabil | HP | Stamina | Def | Armor |
 | -- | ------ | ------ | -- | ------- | --- | ----- |
@@ -2724,6 +2910,50 @@ Wyverns are territorial predators, and will fiercely defend their hunting ground
   * `≤ 1`: `4` Poison
   * `= 2`: `6` Poison
   * `≥ 3`: `8` Poison; `+1` [Poisoned](./strive-core.md#poisoned)
+
+## Insectoid
+
+### Land Shark
+Land Sharks are enormous, worm-like creatures with segmented bodies covered in tough chitin. Their most distinctive feature is a set of three large mandibles, capable of crushing rock and bone with tremendous force.
+
+These creatures are migratory predators, constantly travelling in search of prey. They burrow through soil and relatively soft stone, creating vast networks of tunnels that can extend across considerable distances. Their powerful mandibles allow them to break through harder obstacles when necessary.
+
+Land Sharks usually spend most of their time underground, where they are difficult to detect and even harder to pursue. When prey approaches, they suddenly emerge from the ground and attack with their formidable mandibles. They rarely remain above ground for long, preferring to retreat underground when confronted by serious resistance.
+
+* Power: Regular, CR: `10`
+* Roles: Ambusher
+  * A dangerous predator whose primary strength is its ability to strike and disappear.
+  * Its powerful mandibles can inflict considerable Damage, but it is not particularly agile or tactically sophisticated.
+  * Its tough chitin protects it from physical harm, while its ability to burrow makes it difficult to pin down.
+* Behavior:
+  * Migratory and constantly searching for new hunting grounds.
+  * Creates extensive tunnel networks beneath the surface.
+  * Prefers to attack from underground, emerging suddenly to catch prey off guard.
+  * Uses its mandibles to crush and consume its prey.
+  * Will readily retreat underground when outnumbered or seriously threatened.
+  * Does not usually pursue prey over long distances above ground.
+
+| Agi | Awar | Str | Tough | Wit | Arc |
+| --- | ---- | --- | ----- | --- | --- |
+| 3   | 3    | 8   | 6     | 1   | 0   |
+
+| BI | Sprint | Stabil | HP | Stamina | Def | Armor |
+| -- | ------ | ------ | -- | ------- | --- | ----- |
+| 7  | 4      | 2      | 60 | 12      | 2D  | 6/3/0 Slashing <br> 5/3/0 Piercing <br> 2/1/0 Bludgeoning |
+
+**Traits**:
+* [Armored](./strive-core.md#armored--2-points-3-cr)
+* [Burrower](./strive-core.md#burrower--2-points-2-cr) (`4` Fields per AP)
+
+**Assets**: None
+
+**Skills**:
+* **Mandible Crush (Str/Tough)**:
+  * Snap your three massive mandibles shut around an adjacent ST, crushing it with tremendous force.
+  * Level: `3`, AP: `2`, Ob: `Opposed`, Melee, ST, Innate
+  * `≤ 1`: `6` Bludgeoning
+  * `= 2`: `9` Bludgeoning
+  * `≥ 3`: `12` Bludgeoning
 
 ## Demons
 Beings from a hostile world that exists in parallel to our own, Demons are as vile and cruel as their home. These are some of the worst monsters any adventurer may have to face and represent an end-game level threat. 
@@ -3476,6 +3706,102 @@ This major Demon appears as little more than a horned skull attached by chains t
 * **Embrace The Flock (Arc/Arc)**:
   * Draw the life from one of the victims to your Sinister Sermon or Come To Me, up to `20` Fields away. They suffer `10` Pure Damage and you heal for the same amount. 
   * AP: `2`, Innate
+
+## Reptilian
+Groups all non-draconic reptilian creatures. 
+
+### Basilisk
+The Basilisk is a large, four-legged, carnivorous reptilian, feared for its ability to paralyze its victims. Many tales tell of its petrifying gaze, though this is little more than superstition. In truth, it is the Basilisk's saliva that causes paralysis, a secret not widely known. They have tough, dark-brown or obsidian-colored scales. Their powerful bodies are well adapted to sudden bursts of movement, allowing them to emerge from hiding with surprising speed.
+
+Basilisks are territorial ambush predators. They often lie in wait along well-traveled paths, burying themselves in loose sand, dirt or mud until only a small portion of their snout remains visible. Once suitable prey approaches, they burst forth and aggressively pursue their victims. Basilisks prefer non-rocky terrain, where sand, dirt and mud are plentiful, but have also been seen in marshes, where they employ similar ambush tactics while remaining submerged underwater.
+
+Their primary weapon is a particularly potent saliva, which they spit at their prey with remarkable precision and at surprising distances. The substance immediately numbs the skin and gradually interferes with the victim's ability to control their muscles. Sufficient exposure eventually causes complete paralysis.
+
+* Power: Elite, CR: `12`
+* Roles: Ambusher, Disruptor, Brawler
+  * A dangerous predator whose primary strength lies in gradually incapacitating its opponents.
+  * Its saliva is particularly troublesome when allowed to affect the same victim repeatedly. Even a single successful hit can impair a PC's ability to respond effectively.
+  * While its saliva is its preferred weapon, its powerful jaws make it a considerable threat in close combat.
+* Behavior:
+  * Territorial and aggressive. Will defend its hunting grounds against intruders.
+  * Prefers to lie in wait, concealing itself beneath sand, loose earth or mud.
+  * Often positions itself along well-traveled paths, waiting for unsuspecting prey.
+  * Attempts to incapacitate a single victim with repeated applications of its saliva before closing in to bite.
+  * Will aggressively pursue fleeing prey once it has revealed itself.
+  * Prefers to remain close to its preferred hiding grounds and may retreat when severely threatened.
+
+| Agi | Awar | Str | Tough | Wit | Arc |
+| --- | ---- | --- | ----- | --- | --- |
+| 5   | 5    | 7   | 6     | 2   | 0   |
+
+| BI | Sprint | Stabil | HP | Stamina | Def | Armor |
+| -- | ------ | ------ | -- | ------- | --- | ----- |
+| 11 | 5      | 2      | 60 | 12      | 3D  | 6/4/2 Slashing <br> 5/3/1 Piercing <br> 4/2/0 Bludgeoning |
+
+**Traits**:
+* [Camouflage](./strive-core.md#camouflage--3-points-3-cr)
+
+**Assets**: None
+
+**Skills**:
+* **Paralyzing Spit (Agi/Awar)**:
+  * Spit a strand of highly potent saliva at a ST, up to `10` Fields away. The toxin progressively interferes with the victim's muscular control.
+  * Each successful Attack applies `+1` Saliva Exposure to the victim. This effect is cumulative. `1` point of it can be shrugged off with a successful Toughness Test at Ob `3`. Saliva Exposure has the following stages:
+    * `1` Exposure: The victim's AP regain is reduced by `1`.
+    * `2` Exposure: The victim's movement is reduced to `2` Fields per AP spent. Sprinting still adds Sprinting Speed, but only half (RD).
+    * `3` Exposure: The victim becomes [Stunned](./strive-core.md#stunned) for `1` Round.
+  * Upon reaching `3` Exposure, all Saliva Exposure is removed. While Stunned, further applications of this Ability cannot build up additional Exposure.
+  * Level: `5`, AP: `2`, Ob: `Opposed`, Ranged: `10`, ST, Innate
+* **Bite (Agi/Str)**:
+  * Bite down on a ST with your powerful jaws, tearing into flesh with your sharp teeth.
+  * Level: `5`, AP: `2`, Ob: `Opposed`, Melee, ST, Innate
+  * `≤ 1`: `7` Piercing
+  * `= 2`: `9` Piercing
+  * `≥ 3`: `12` Piercing
+
+### Centeel
+Centeels are large, snake-like reptiles with countless pairs of small, clawed legs running along the length of their bodies. Each leg ends in a single, oversized claw, which the creature uses to cling to rough surfaces and to seize its prey. Their bodies are covered in a layer of tough, chitinous scales, providing considerable protection against physical harm.
+
+Centeels are ambush predators, commonly found in underground caverns, abandoned structures, along rough cliffs and among the larger trees of dense forests. They are not particularly intelligent or agile, relying instead on patience, physical strength and their ability to approach prey from unexpected angles.
+
+Their hunting strategy is unusual. Rather than attempting to kill their prey outright, a Centeel wraps part of its body around its victim and digs its many claws into their flesh. It then drags the helpless creature away, preferably to a secluded location where it can be subdued without interference. Centeels are particularly fond of dropping their prey into deep chasms, letting gravity do the work.
+
+* Power: Regular, CR: `9`
+* Roles: Ambusher, Disruptor
+  * A specialized ambush predator that excels at isolating and abducting individual targets.
+  * Its chitinous armor allows it to withstand the initial retaliation after an ambush, giving it time to retreat with its prey.
+  * It is not particularly dangerous in a prolonged fight, but can become extremely dangerous when fighting near cliffs, chasms or other significant drops.
+* Behavior:
+  * Prefers to lie in wait on walls, ceilings, tree trunks or other elevated surfaces.
+  * Targets isolated individuals, preferably those who have strayed away from their companions.
+  * Attempts to Grapple a victim and immediately drag them away from the others.
+  * Prefers to retreat towards elevated terrain or deep chasms, where it can drop its prey.
+  * Avoids prolonged engagements and will retreat if it cannot secure a victim or escape with one.
+
+| Agi | Awar | Str | Tough | Wit | Arc |
+| --- | ---- | --- | ----- | --- | --- |
+| 3   | 4    | 6   | 5     | 1   | 0   |
+
+| BI | Sprint | Stabil | HP | Stamina | Def | Armor |
+| -- | ------ | ------ | -- | ------- | --- | ----- |
+| 8  | 4      | 2      | 50 | 12      | 2D  | 6/3/0 Slashing <br> 6/3/0 Piercing <br> 4/2/0 Bludgeoning |
+
+**Traits**:
+* [Armored](./strive-core.md#armored--2-points-3-cr)
+* [Climber](./strive-core.md#climber--2-points-1-cr)
+
+**Assets**: None
+
+**Skills**:
+* **Coiling Grapple (Str/Tough)**:
+  * Wrap around a ST with your sinuous body, digging the numerous claws along your underside into its flesh. On a successful Attack, the target becomes [Grappled](./strive-core.md#grappled).
+  * The Centeel can hold only one target at a time. While holding a target Grappled, it may drag them along as it moves. Its movement is reduced to `3` Fields per AP spent while dragging, including when climbing. It cannot Sprint while doing so.
+  * A target may escape by winning an Opposed Unarmed Combat Test against the Centeel, as normal.
+  * The Centeel may release a Grappled target for `1` AP. It often does this while positioned above a deep chasm or other significant drop. Resolve any resulting fall using [Gravity Hurts](./strive-core.md#gravity-hurts).
+  * Level: `4`, AP: `2`, Ob: `Opposed by Unarmed Combat`, Melee, ST, Innate
+  * `≤ 1`: `3` Piercing
+  * `= 2`: `4` Piercing
+  * `≥ 3`: `6` Piercing
 
 ## Swine-Beasts
 Created in a vain and immoral conjuring of demons from another place, the Swine-Beasts themselves represent a cruel parody of man, molded from the flesh of pigs. All the worst properties of humanity are manifested in these unsavory creatures. 
