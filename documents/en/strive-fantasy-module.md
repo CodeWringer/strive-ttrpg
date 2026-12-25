@@ -190,6 +190,7 @@ There is a [compendium document](./strive-fantasy-game-masters-resource.md) rese
     - [Wolf-Folk](#wolf-folk)
 - [Creature Compendium](#creature-compendium)
   - [Aquatic](#aquatic)
+    - [Bog-Monster](#bog-monster)
     - [Fishman](#fishman)
     - [Fishman Champion](#fishman-champion)
     - [Flying Carpet](#flying-carpet)
@@ -202,6 +203,8 @@ There is a [compendium document](./strive-fantasy-game-masters-resource.md) rese
       - [The Flesh is Malleable](#the-flesh-is-malleable)
     - [Threaded Terror](#threaded-terror)
     - [Time-Eater](#time-eater)
+  - [Dragons](#dragons)
+    - [Wyvern](#wyvern)
   - [Demons](#demons)
     - [Demon Hostility](#demon-hostility)
       - [Consuming Rage](#consuming-rage)
@@ -2211,6 +2214,67 @@ In the Characteristics blocks below, when armor is concerned, it may be noted in
 ## Aquatic
 Creatures to be found at sea or in deep lakes. 
 
+### Bog-Monster
+A Bog-Monster is a hulking aquatic predator whose body loosely resembles that of an enormous octopus. Several massive tentacles extend from its central body, each lined with fleshy suckers and tipped with a crown of dangerous spikes. At its center lies a gaping maw, lined with countless sharp teeth, eagerly awaiting whatever its tentacles deliver. The maw is flanked by two large, motionless eyes that stare aimlessly into the void. Its skin is rough and dark green, covered in irregular black speckles, and often coated in mud and algae.
+
+Bog-Monsters are ambush predators, spending most of their time submerged in murky waters. They are surprisingly patient hunters, waiting for unsuspecting prey to approach before ensnaring several victims at once.
+
+* Power: Elite, CR: `15`
+* Roles: Disruptor, Artillery, Tank
+  * A formidable opponent capable of controlling several victims simultaneously. Its tentacles prevent enemies from freely repositioning, while its poisonous attacks punish those who keep their distance or gather too closely.
+  * Particularly dangerous in confined spaces or environments where water limits the victims' mobility.
+* Behavior:
+  * Lies partially submerged in muddy or stagnant water, often with only its eyes and upper tentacles visible.
+  * Prefers to ambush prey rather than actively pursue it.
+  * Attempts to ensnare several opponents with its tentacles before releasing its poisonous cloud.
+  * Uses its poisonous spines against distant opponents or those who manage to escape its grasp.
+  * Will retreat into deeper water when severely wounded.
+
+| Agi | Awar | Str | Tough | Wit | Arc |
+| --- | ---- | --- | ----- | --- | --- |
+| 4   | 4    | 8   | 8     | 1   | 0   |
+
+| BI | Sprint | Stabil | HP | Stamina | Def | Armor |
+| -- | ------ | ------ | -- | ------- | --- | ----- |
+| 9  | 6      | 4      | 80 | 16      | 2D  | Poison 8 |
+
+**Traits**:
+- [Swimmer + Aquatic](./strive-core.md#swimmer--1-point-1-cr)
+
+**Assets**: None
+
+**Skills**:
+* **Many-Armed Grasp (Agi/Str)**:
+  * Sweep up to `3` targets within reach with your enormous tentacles. Each target caught is [Grappled](./strive-core.md#grappled) by you.
+  * Level: `5`, AP: `2`, Ob: `Opposed`, Ranged: `5`, Innate
+  * `≤ 1`: `2` Piercing; targets are Grappled.
+  * `= 2`: `5` Piercing; targets are Grappled.
+  * `≥ 3`: `8` Piercing; targets are Grappled.
+* **Pull (Str/Str)**:
+  * Pull all targets you're currently Grappling towards your gaping maw. 
+  * Level: `6`, AP: `1`, Ob: `1`, Innate
+  * `≤ 1`: Pull `2`.
+  * `= 2`: Pull `3`.
+  * `≥ 3`: Pull `5`.
+* **Bite (Str/Str)**:
+  * Bite an adjacent ST creature with your teeth-lined maw. 
+  * Level: `6`, AP: `1`, Ob: `1`, Innate
+  * `≤ 1`: `5` Piercing + `2` Poison
+  * `= 2`: `8` Piercing + `3` Poison
+  * `≥ 3`: `12` Piercing + `4` Poison
+* **Toxic Cloud (Tough/Str)**:
+  * Expel a cloud of poisonous gas from your maw, filling the surrounding area. All targets caught within the cloud suffer Poison Damage.
+  * Level: `5`, AP: `3`, Ob: `1`, AoE `4` radius, Innate
+  * `≤ 1`: `5` Poison
+  * `= 2`: `7` Poison
+  * `≥ 3`: `9` Poison; `+1` [Poisoned](./strive-core.md#poisoned)
+* **Venom Spines (Agi/Awar)**:
+  * Spit a poisonous spine at a target, up to `10` Fields away. The spine is barbed and carries a potent toxin.
+  * Level: `4`, AP: `1`, Ob: `Opposed`, Ranged: `10`, ST, Innate
+  * `≤ 1`: `3` Piercing + `2` Poison
+  * `= 2`: `5` Piercing + `3` Poison
+  * `≥ 3`: `8` Piercing + `4` Poison
+
 ### Fishman
 A stunted, bipedal fish-creature with a large maw lined with countless crooked shark-teeth. 
 
@@ -2605,6 +2669,61 @@ A massive, monstrous mass of bare flesh and bone. Its skin is like fish's mail, 
 **Legendary Actions**:
 * **Bend Light**:
   * Cause one ability that targets you to be re-directed to another Character, closest to you, picked on [random direction](./strive-core.md#random-direction). 
+
+## Dragons
+Dragons are formidable and lonesome creatures and often the stuff of legends. 
+
+### Wyvern
+Wyverns are a more primitive variant of dragons. Unlike their more intelligent kin, they are driven almost entirely by instinct, possessing little more than the cunning necessary to hunt and defend their territory. Their bodies are covered in thick, overlapping scales, and their powerful wings allow them to traverse vast distances with ease. Their jaws are lined with sharp teeth, while their hind legs end in formidable claws capable of tearing through flesh and armor alike. Unlike true dragons, Wyverns cannot breathe fire. Instead, they possess venom glands that allow them to spit poisonous secretions at nearby prey.
+
+Wyverns are territorial predators, and will fiercely defend their hunting grounds against intruders. They prefer to attack from above, using their superior mobility to harass opponents and strike from unexpected angles.
+
+* Power: Elite, CR: `15`
+* Roles: Ambusher, Brawler, Shock-Trooper
+  * A highly mobile aerial predator. Its ability to fly allows it to dictate the engagement, choosing when and where to attack.
+  * Its thick scales provide considerable protection, while its powerful jaws and claws make it dangerous in close combat.
+  * Particularly effective in open environments where it can make full use of its flight.
+* Behavior:
+  * Fiercely territorial. Will attack intruders that venture too close to its lair or hunting grounds.
+  * Circles above potential prey, looking for vulnerable or isolated targets.
+  * Prefers swooping attacks, using its mobility to strike and then retreat beyond the reach of its victims.
+  * Uses its venom against groups of opponents or those who manage to keep their distance.
+  * Will pursue fleeing prey relentlessly, but may abandon a fight if seriously wounded.
+
+| Agi | Awar | Str | Tough | Wit | Arc |
+| --- | ---- | --- | ----- | --- | --- |
+| 6   | 4    | 7   | 6     | 1   | 0   |
+
+| BI | Sprint | Stabil | HP | Stamina | Def | Armor |
+| -- | ------ | ------ | -- | ------- | --- | ----- |
+| 11 | 6      | 2      | 60 | 12      | 3D  | 6/4/2/0 Slashing <br> 6/4/2/0 Piercing <br> 4/3/1/0 Bludgeoning |
+
+**Traits**:
+* [Fast](./strive-core.md#fast--2-points-1-cr)
+* [Glider + Flyer](./strive-core.md#glider--1-points-1-cr)
+* [Armored](./strive-core.md#armored--2-points-3-cr)
+
+**Assets**: None
+
+**Skills**:
+* **Bite (Agi/Str)**:
+  * Bite down on a ST with your powerful jaws.
+  * Level: `5`, AP: `2`, Ob: `Opposed`, Melee, ST, Innate
+  * `≤ 1`: `6` Piercing
+  * `= 2`: `9` Piercing
+  * `≥ 3`: `13` Piercing
+* **Rending Talons (Agi/Str)**:
+  * Sweep your hind legs forward, tearing into anything caught by your enormous claws.
+  * Level: `5`, AP: `3`, Ob: `2`, Melee, AoE `2` cone, Innate
+  * `≤ 1`: `5` Slashing
+  * `= 2`: `10` Slashing
+  * `≥ 3`: `15` Slashing
+* **Venom Spit (Agi/Str)**:
+  * Spit a glob of poisonous venom in a short, forward arc at a ST.
+  * Level: `5`, AP: `2`, Ob: `2`, Ranged: `5`, ST, Innate
+  * `≤ 1`: `4` Poison
+  * `= 2`: `6` Poison
+  * `≥ 3`: `8` Poison; `+1` [Poisoned](./strive-core.md#poisoned)
 
 ## Demons
 Beings from a hostile world that exists in parallel to our own, Demons are as vile and cruel as their home. These are some of the worst monsters any adventurer may have to face and represent an end-game level threat. 
@@ -3862,13 +3981,15 @@ Bloated shamblers are grotesque, hulking masses of bloated undead flesh. They're
 **Assets**: None
 
 **Skills**: 
-* **Unarmed Combat**: Level `3`
+* **Grapple (Str/Str)**: 
+  * Wrap your swollen hands around a ST's neck, Grappling them. 
+  * Level `5`, AP: `2`, Melee, ST, Innate
 * **Choke (Str/Tough)**:
   * If grappling a ST, choke the life out of them. 
   * Level `3`, AP: `1`, Melee, ST, Innate
   * `≤ 1`: `4` Bludgeoning
-  * `= 2`: `5` Bludgeoning
-  * `≥ 3`: `6` Bludgeoning
+  * `= 2`: `6` Bludgeoning
+  * `≥ 3`: `8` Bludgeoning
 
 ### Bone Spider
 Bone spiders are a particularly nasty type of undead, often employed by necromancers as guardians or scouts. 
