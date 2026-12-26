@@ -255,6 +255,13 @@ There is a [compendium document](./strive-fantasy-game-masters-resource.md) rese
     - [Swine Skewerer](#swine-skewerer)
     - [Swine Slasher](#swine-slasher)
     - [Swine Stomper](#swine-stomper)
+  - [Terronid Swarm](#terronid-swarm)
+    - [Terronid Elder](#terronid-elder)
+    - [Terronid Floater](#terronid-floater)
+    - [Terronid Queen](#terronid-queen)
+    - [Terronid Sentinel](#terronid-sentinel)
+    - [Terronid Warrior](#terronid-warrior)
+    - [Terronid Worker](#terronid-worker)
   - [Veil Entities](#veil-entities)
     - [The Monolith](#the-monolith)
     - [Perfection](#perfection)
@@ -2227,11 +2234,11 @@ A Bog-Monster is a hulking aquatic predator whose body loosely resembles that of
 
 Bog-Monsters are ambush predators, spending most of their time submerged in murky waters. They are surprisingly patient hunters, waiting for unsuspecting prey to approach before ensnaring several victims at once.
 
-* Power: Elite, CR: `15`
-* Roles: Disruptor, Artillery, Tank
+* **Power**: Elite, CR: `15`
+* **Roles**: Disruptor, Artillery, Tank
   * A formidable opponent capable of controlling several victims simultaneously. Its tentacles prevent enemies from freely repositioning, while its poisonous attacks punish those who keep their distance or gather too closely.
   * Particularly dangerous in confined spaces or environments where water limits the victims' mobility.
-* Behavior:
+* **Behavior**:
   * Lies partially submerged in muddy or stagnant water, often with only its eyes and upper tentacles visible.
   * Prefers to ambush prey rather than actively pursue it.
   * Attempts to ensnare several opponents with its tentacles before releasing its poisonous cloud.
@@ -2286,10 +2293,10 @@ Bog-Monsters are ambush predators, spending most of their time submerged in murk
 ### Fishman
 A stunted, bipedal fish-creature with a large maw lined with countless crooked shark-teeth. 
 
-* Power: Regular, CR: `4`
-* Roles: Brawler, Disruptor
+* **Power**: Regular, CR: `4`
+* **Roles**: Brawler, Disruptor
   * Fairly versatile, and can engage foes in melee and at range. 
-* Behavior: 
+* **Behavior**: 
   * Travels the sea in small groups, looking for easy prey and the occasional trading vessel to board and pillage. 
   * Low morale - will not fight to the death and will flee if the fight goes poorly. 
 
@@ -2330,10 +2337,10 @@ A stunted, bipedal fish-creature with a large maw lined with countless crooked s
 ### Fishman Champion
 A broad, bipedal fish-creature with a large maw lined with countless crooked shark-teeth. This variant is much taller and more muscular, with two pairs of finned arms. It holds a trident in one of its hands, around which arcs of electricity jump to its hands. 
 
-* Power: Elite, CR: `10`
-* Roles: Brawler, Commander
+* **Power**: Elite, CR: `10`
+* **Roles**: Brawler, Commander
   * Fairly versatile, and can engage foes in melee and at range. 
-* Behavior: 
+* **Behavior**: 
   * Often the leader of a Fishman raiding party. 
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
@@ -2379,11 +2386,11 @@ While they prefer the water, they can also be found on land, where they'll keep 
 
 Anything they catch on their hooks eventually gets absorbed into their underside, where it is digested.
 
-* Power: Legendary, CR: `20`
-* Roles: Ambusher, Tank
+* **Power**: Legendary, CR: `20`
+* **Roles**: Ambusher, Tank
   * Best employed as a narrative challenge, rather than a Combat challenge. This thing is quite capable of repeatedly smashing into ships with its massive body, causing considerable damage. 
   * If you really need it in a Combat challenge, have its attacks grow fiercer over time, so the PCs have time to adjust to this foe. Keep in mind that it will take bigger ordnance to actually injure it. 
-* Behavior: 
+* **Behavior**: 
   * Mostly hunts by sweeping its massive body through schools of fish, hoping to catch some. 
   * Mostly ambushes ships at night, trying to pick off sailors or to straight up break the ship down, to then hunt the drifting sailors in the water. 
 
@@ -2424,10 +2431,10 @@ Beings that suffer some terrible curse, both reversible and irreversible.
 ### Werewolf
 Whether through the bite, or blood, a Werewolf's curse transforms its victim into a horribly twisted fusion of man and beast - a fierce predator driven by insatiable hunger. 
 
-* Power: Legendary, CR: `20`
-* Roles: Ambusher, Brawler, Shock-Trooper
+* **Power**: Legendary, CR: `20`
+* **Roles**: Ambusher, Brawler, Shock-Trooper
   * An extremely dificult to hit, mobile brawler that benefits from moon lit battlefields. 
-* Behavior: 
+* **Behavior**: 
   * Constantly stalks the land in search of prey. 
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
@@ -2452,21 +2459,15 @@ Whether through the bite, or blood, a Werewolf's curse transforms its victim int
 * **Bite (Agi/Str)**:
   * Bite down hard at a ST with strong and sharp teeth. 
   * Level: `4`, AP: `2`, Ob: Opposed, Melee, ST, Innate
-  * `≤ 1`: `6` Piercing
+  * `≤ 1`: `5` Piercing
   * `= 2`: `8` Piercing
-  * `≥ 3`: `10` Piercing
+  * `≥ 3`: `12` Piercing
 * **Rend (Agi/Str)**:
   * Strike at a ST with sharp claws. 
   * Level: `5`, AP: `2`, Ob: Opposed, Melee, ST, Innate
-  * `≤ 1`: `7` Slashing
+  * `≤ 1`: `6` Slashing
   * `= 2`: `9` Slashing; `+1` [Bleeding](./strive-core.md#bleeding)
-  * `≥ 3`: `11` Slashing; `+2` [Bleeding](./strive-core.md#bleeding)
-* **Shoot Spine (Agi/Awar)**:
-  * Shoot a spine from your back at a ST, up to `10` Fields away. 
-  * Level: `4`, AP: `2`, Ob: `Opposed`, Ranged, ST, Innate
-  * `≤ 1`: `4` Piercing
-  * `= 2`: `5` Piercing
-  * `≥ 3`: `6` Piercing
+  * `≥ 3`: `12` Slashing; `+2` [Bleeding](./strive-core.md#bleeding)
 
 ## Corruptions
 Wherever powerful magic is cast, the Arcanosphere is disturbed, its winds accelerated unnaturally. If the torrents become too great, they begin warping reality unpredictably. Things caught in the storm become affected. If exposure is too long, they morph and transform into Corruption monsters - nightmarish things that don't follow the rules of this reality. While some of these abominations may be relatively feeble, others would challenge armies. 
@@ -2474,10 +2475,10 @@ Wherever powerful magic is cast, the Arcanosphere is disturbed, its winds accele
 ### Hunched Dread
 Warped bones are held together by sinew and parched remnants of skin. The heavily hunched creature moves with uncanny precision, although the tangle of malformed extremities forbid any elegance. The skull is laid bare, tentacle-esque boney protrusions dangle and deviously curl from it. Although it lacks eyes, its gaze is straight and filled with dark intent. 
 
-* Power: Elite, CR: `10`
-* Roles: Ambusher, Disruptor
+* **Power**: Elite, CR: `10`
+* **Roles**: Ambusher, Disruptor
   * A tricky and annoying foe, that will kidnap victims and drag them off to dark places, where it cages them, left to rot. 
-* Behavior: 
+* **Behavior**: 
   * Stalking the darkness, or waiting patiently for victims to draw near. 
   * Will attempt to drag off a single victim and then erect a Twisted Cage around them. 
   * If surrounded by foes, tries to Twisted Cage as many of them as possible, before attempting a daring escape. 
@@ -2509,11 +2510,11 @@ Warped bones are held together by sinew and parched remnants of skin. The heavil
 ### Huskfallen
 Muscle and bone are laid bare and mutated, as the monster's skin is akin to a tree's bark. It is heavily hunched over and low to the ground. Its double-jointed arms jut out above the shoulders and at the ends of its overgrown hands bony claws curve outward like daggers. 
 
-* Power: Feeble, CR: `6`
-* Roles: Tank
+* **Power**: Feeble, CR: `6`
+* **Roles**: Tank
   * On its own, barely a challenge. Employ it with more of its kind as a mobile meat shield for higher value targets. 
   * Will also grapple enemies, keeping them in place and an easier target for its larger allies. 
-* Behavior: 
+* **Behavior**: 
   * Often accompanies greater Corruption monsters, like an escort. 
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
@@ -2542,10 +2543,10 @@ Muscle and bone are laid bare and mutated, as the monster's skin is akin to a tr
 ### Tentacled Tarbeast
 A massive, bipedal abomination. Its thin limbs are too long for its proportions, feet and hands larger than they should be and always with at least a slight bend, like the creature simply cannot straighten itself. Nasty crooked claws tip the ends of its elongated fingers. The upper body is one amorphous shape, housing multiple eyes randomly breaking through the skin. Multiple tentacles curve from its hunched back, writhing like seaweed. Its skin is a matte purple and amorphous, like the ripples in the surface of a lake, always moving.
 
-* Power: Legendary, CR: `20`
-* Roles: Shock-Trooper, Tank
+* **Power**: Legendary, CR: `20`
+* **Roles**: Shock-Trooper, Tank
   * A considerable challenge and a **deadly** foe, that will Spew Taint to create more of its wicked kind. 
-* Behavior: 
+* **Behavior**: 
   * Roams the more heavily corrupted regions of the world, where the Arcanosphere's torrents are rampant. 
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
@@ -2593,10 +2594,10 @@ Upon the start of your turn, regain `6` HP and remove one Injury!
 ### Threaded Terror
 Stilted legs hold aloft a large body comprised of tendrils pulsating with light. Its abstract form is vaguely humanoid, though it lacks any natural features. The air around it crackles with energy. 
 
-* Power: Elite, CR: `10`
-* Roles: Disruptor
+* **Power**: Elite, CR: `10`
+* **Roles**: Disruptor
   * A considerable challenge that turns foes against their former allies. May prove deadly to singular enemies who have no allies to bust them out of trouble. 
-* Behavior: 
+* **Behavior**: 
   * Roams the more heavily corrupted regions of the world, where the Arcanosphere's torrents are rampant. 
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
@@ -2627,11 +2628,11 @@ Stilted legs hold aloft a large body comprised of tendrils pulsating with light.
 ### Time-Eater
 A massive, monstrous mass of bare flesh and bone. Its skin is like fish's mail, made of screaming eyeless faces, forever contorted in horror. Reality warps oddly around it, like around a black hole, but with it remaining clearly visible at the center. 
 
-* Power: Legendary, CR: `30`
-* Roles: Disruptor, Multiplier, Tank
+* **Power**: Legendary, CR: `30`
+* **Roles**: Disruptor, Multiplier, Tank
   * A legendary foe that warps reality around it, displacing foes and creating more of its kind. 
   * This thing could easily rival the greatest of Demons without breaking a sweat. It cannot sweat. 
-* Behavior: 
+* **Behavior**: 
   * Roams the most heavily corrupted regions of the world, where the Arcanosphere's torrents are cataclysmic. 
   * Uses "Corrupt Reality" when enemies come within `5` Fields of it. 
   * Uses "I Remember..." whenever possible, but no more than twice in a Turn. 
@@ -2690,12 +2691,12 @@ In general, Faery Dragons are very playful and gentle creatures, although also v
 
 Like all draconics, they're enthralled by shiny things, like gold and jewelry, but respect others' property and won't knowingly steal. Even so, they will assemble a treasure hoard, hidden with powerful illusion magics - sometimes even in the most ridiculous places, as they don't fear discovery of their illusions. 
 
-* Power: Elite, CR: `15`
-* Roles: Disruptor, Guardian
+* **Power**: Elite, CR: `15`
+* **Roles**: Disruptor, Guardian
   * Will always prefer to flee from combat, rather than stay and fight. 
   * A very difficult to pin-down creature. It has a high BI, good amount of defence dice and can turn invisible. 
   * It will use its Elemental Breath only at the utmost need, and only in the hopes of scaring off its foes. 
-* Behavior:
+* **Behavior**:
   * Roams the fringes of civilization, playing harmless pranks on its populace. Will often leave a present as an apology for the prank. 
   * Collects shiny things, ideally from travelers, but without stealing them. Instead, it prefers to trade wisdom and secrets for gold and jewels. 
   * Enjoys watching mortals go about their business and loves hearing fairy-tales. 
@@ -2743,13 +2744,13 @@ Despite their imposing appearance, Primal Dragons are not particularly intellige
 
 Fiercely territorial, they defend their hoards with terrible ferocity. They prefer mountainous and otherwise inaccessible locations for their lairs, usually choosing territories that provide ready access to both prey and treasure. They may travel considerable distances to satisfy either desire.
 
-* Power: Legendary, CR: `30`
-* Roles: Artillery, Brawler, Tank
+* **Power**: Legendary, CR: `30`
+* **Roles**: Artillery, Brawler, Tank
   * A formidable opponent capable of challenging an entire group of PCs on its own.
   * Its greatest strength lies in its combination of considerable durability, devastating elemental attacks and the ability to fly.
   * Its elemental breath can devastate tightly grouped opponents, while its powerful jaws and claws make it equally dangerous in close combat.
   * Best employed as a major boss encounter. Its hoard and territorial nature provide natural motivations for the PCs to confront it.
-* Behavior:
+* **Behavior**:
   * Fiercely territorial. Will attack intruders who approach its territory or attempt to steal from its hoard.
   * Constantly patrols its territory, often circling high above the surrounding landscape.
   * Prefers to engage opponents from the air, using its elemental breath to punish groups before descending to attack vulnerable individuals.
@@ -2801,14 +2802,14 @@ Salamanders prefer colder climates, where their inner fire is less likely to cau
 
 They tend to reproduce in sporadic bursts, causing them to become dangerous pests in certain years. 
 
-* Power: Elite, CR: `15`
-* Roles: Artillery, Brawler, Tank
+* **Power**: Elite, CR: `15`
+* **Roles**: Artillery, Brawler, Tank
   * A dangerous opponent that combines considerable durability with devastating area damage.
   * Its short legs prevent it from effectively employing its claws in combat. Instead, it relies on its powerful jaws and fiery breath.
   * Its ability to spew fire makes approaching it particularly dangerous, while its molten projectiles allow it to threaten opponents at range.
   * Particularly dangerous in confined environments, where avoiding its fiery breath becomes difficult.
   * It has one particular weakness - it can overheat, if exposed to sources of extreme heat. Overheat causes it ever escalating Penalties. 
-* Behavior:
+* **Behavior**:
   * Territorial and aggressive. Will attack intruders that venture into its hunting grounds.
   * Constantly patrols its territory, usually staying close to mountainous terrain.
   * Prefers colder climates and avoids particularly hot environments.
@@ -2864,12 +2865,12 @@ Wyverns are a more primitive variant of dragons. Unlike their more intelligent k
 
 Wyverns are territorial predators, and will fiercely defend their hunting grounds against intruders. They prefer to attack from above, using their superior mobility to harass opponents and strike from unexpected angles.
 
-* Power: Elite, CR: `15`
-* Roles: Ambusher, Brawler, Shock-Trooper
+* **Power**: Elite, CR: `15`
+* **Roles**: Ambusher, Brawler, Shock-Trooper
   * A highly mobile aerial predator. Its ability to fly allows it to dictate the engagement, choosing when and where to attack.
   * Its thick scales provide considerable protection, while its powerful jaws and claws make it dangerous in close combat.
   * Particularly effective in open environments where it can make full use of its flight.
-* Behavior:
+* **Behavior**:
   * Fiercely territorial. Will attack intruders that venture too close to its lair or hunting grounds.
   * Circles above potential prey, looking for vulnerable or isolated targets.
   * Prefers swooping attacks, using its mobility to strike and then retreat beyond the reach of its victims.
@@ -2920,12 +2921,12 @@ These creatures are migratory predators, constantly travelling in search of prey
 
 Land Sharks usually spend most of their time underground, where they are difficult to detect and even harder to pursue. When prey approaches, they suddenly emerge from the ground and attack with their formidable mandibles. They rarely remain above ground for long, preferring to retreat underground when confronted by serious resistance.
 
-* Power: Regular, CR: `10`
-* Roles: Ambusher
+* **Power**: Regular, CR: `10`
+* **Roles**: Ambusher
   * A dangerous predator whose primary strength is its ability to strike and disappear.
   * Its powerful mandibles can inflict considerable Damage, but it is not particularly agile or tactically sophisticated.
   * Its tough chitin protects it from physical harm, while its ability to burrow makes it difficult to pin down.
-* Behavior:
+* **Behavior**:
   * Migratory and constantly searching for new hunting grounds.
   * Creates extensive tunnel networks beneath the surface.
   * Prefers to attack from underground, emerging suddenly to catch prey off guard.
@@ -2990,12 +2991,12 @@ All non-Demonic creatures are set on fire and suffer `4` Burning Damage every Tu
 #### Lesser Demon of Hatred
 This minor Demon is a horned mass of bulging muscle and covered in eternal flame. It is bipedal, with large claws and obsidian, scaly skin.
 
-* Power: Elite, CR: `20`
+* **Power**: Elite, CR: `20`
 * Summoning Ob: `3`, `3` Rounds, Requirements: `3` Bulk worth of [Abyssalite](#abyssalite)
-* Roles: Brawler, Shock-Trooper, Tank
+* **Roles**: Brawler, Shock-Trooper, Tank
   * Lesser Demons of Hatred often accompany or are summoned by a loose Greater Demon of Hatred.
   * These lesser demons have great staying-power and single-target Damage. 
-* Behavior: 
+* **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and inconsolable. 
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
@@ -3035,13 +3036,13 @@ This minor Demon is a horned mass of bulging muscle and covered in eternal flame
 #### Dread Guard
 This minor Demon towers above and punishes foes with reckless abandon. One of its bony arms morphs into a shield of bone, the other into a wicked blade.
 
-* Power: Regular, CR: `10`
+* **Power**: Regular, CR: `10`
 * Summoning Ob: `3`, Requirements: `3` Bulk worth of [Abyssalite](#abyssalite)
-* Roles: Shock-Trooper, Tank
+* **Roles**: Shock-Trooper, Tank
   * Capable of defending itself with its bone shield, it retaliates against any and all foes who attempt to strike it, with astonishing force.
   * When hurt, its blood will harm its Attacker.
   * Even when defeated, this Demon's Death Rattle lets them remain a threat, one final time. 
-* Behavior: 
+* **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and irredeemable. 
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
@@ -3078,13 +3079,13 @@ This minor Demon towers above and punishes foes with reckless abandon. One of it
 #### Faceless Hunter
 This minor Demon looks similar to a pale, muscular man, but its head is elongated, lacks any facial features, save a teeth-lined maw and reptilian nostrils. The upper head is covered by a blood-stained wicker mask. Each hand holds a rusty sickle and trophies taken from its victims adorn its body. When it moves, it does so more like a beast, than man. 
 
-* Power: Regular, CR: `12`
+* **Power**: Regular, CR: `12`
 * Summoning Ob: `3`, Requirements: `8` Bulk worth of [Abyssalite](#abyssalite)
-* Roles: Ambusher, Sentry, Shock-Trooper, Disruptor
+* **Roles**: Ambusher, Sentry, Shock-Trooper, Disruptor
   * Though blind, it has excellent senses of smell and hearing. Avoiding it will require clever maneuvering. 
   * Its ability to hide makes it a dangerous foe to be surprised by. 
   * It is very agile and fast, can jump over foes and Damage them, Leg Sweep them or Drop Kick them. 
-* Behavior: 
+* **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and irredeemable. 
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
@@ -3122,11 +3123,11 @@ This minor Demon looks similar to a pale, muscular man, but its head is elongate
 #### Lesser Wendigo
 This minor Demon appears like a half-rotted and calcified, large, bipedal Deer. Red eyes and vicious claws plainly demonstrate its rage-filled nature. 
 
-* Power: Regular, CR: `10`
+* **Power**: Regular, CR: `10`
 * Summoning Ob: `3`, Requirements: `6` Bulk worth of [Abyssalite](#abyssalite)
-* Roles: Ambusher, Shock-Trooper
+* **Roles**: Ambusher, Shock-Trooper
   * As it can jump through the shadows, this can be a very unpredictable and dangerous foe. In a moment, it can appear behind a victim and tear into them with its claws. 
-* Behavior: 
+* **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and inconsolable. 
   * This variant in particular stalks the shadows and prefers to strike from the deepest, darkest reaches of their environment. 
 
@@ -3163,11 +3164,11 @@ This minor Demon appears like a half-rotted and calcified, large, bipedal Deer. 
 #### Possessed Zombie
 This minor Demon has been forced into the body of a Zombie. It has deformed, as if multiple bodies were merged into one, with multiple heads growing out of each other and the torso, and multiple pairs of arms sticking out, grasping at nothing. 
 
-* Power: Regular, CR: `8`
+* **Power**: Regular, CR: `8`
 * Summoning Ob: `2`, Requirements: `3` Bulk worth of [Abyssalite](#abyssalite)
-* Roles: Brawler, Multiplier
+* **Roles**: Brawler, Multiplier
   * Stronger and more dangerous than a regular Zombie, with a few tricks to surprise foes with. 
-* Behavior: 
+* **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and inconsolable. 
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
@@ -3216,12 +3217,12 @@ This minor Demon has been forced into the body of a Zombie. It has deformed, as 
 #### Ravenling
 This minor Demon resembles a raven, but is deformed - it lacks legs, its beak is much too large and it has dozens of black eyes randomly dotting its skull. Its spotty plumage is wild and ungroomed. 
 
-* Power: Feeble, CR: `3`
+* **Power**: Feeble, CR: `3`
 * Summoning Ob: `1`, Requirements: `3` Bulk worth of [Abyssalite](#abyssalite)
-* Roles: Disruptor, Guardian
+* **Roles**: Disruptor, Guardian
   * It is slow and will mostly stay close to an ally it can guard.
   * Will use CAW whenever possible to interrupt Attacks on an adjacent ally. 
-* Behavior: 
+* **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and inconsolable. 
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
@@ -3254,11 +3255,11 @@ This minor Demon resembles a raven, but is deformed - it lacks legs, its beak is
 #### Spineling
 This minor Demon is a canid-esque quadruped covered in countless bony spines, like a porcupine. It lacks fur, its skin is pallid and sunken, stretched taut across its bones. 
 
-* Power: Regular, CR: `8`
+* **Power**: Regular, CR: `8`
 * Summoning Ob: `1`, Requirements: `3` Bulk worth of [Abyssalite](#abyssalite)
-* Roles: Artillery
+* **Roles**: Artillery
   * A Damage dealer that stays out of melee as best it can. Besides its ranged Attack, it lacks any utility, but it is hard to hit and has great mobility as it can leap. 
-* Behavior: 
+* **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and inconsolable. 
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
@@ -3286,12 +3287,12 @@ This minor Demon is a canid-esque quadruped covered in countless bony spines, li
 #### Taskmaster
 This minor Demon appears to be some sort of stone-golem. Molten lava drips from the ridges and cracks in is limbs.
 
-* Power: Regular, CR: `12`
+* **Power**: Regular, CR: `12`
 * Summoning Ob: `3`, Requirements: `8` Bulk worth of [Abyssalite](#abyssalite)
-* Roles: Commander, Supporter, Tank
+* **Roles**: Commander, Supporter, Tank
   * Its commands are absolute and it *will* have dominion over all it can. 
   * Thanks to its stone-form it is naturally armored against all but Bludgeoning Damage. It does not suffer Flanking. 
-* Behavior: 
+* **Behavior**: 
   * This peculiar variant seems more interested in dominating its foes, than destroying them. There is a strange, calculating cunning in its actions. 
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
@@ -3332,14 +3333,14 @@ Greater Demons are serious threats that will take an enormous effort to take dow
 #### Greater Demon Of Hatred
 This major Demon is a horned hulking mass of bulging muscle and covered in eternal flame. It is bipedal, with large claws and obsidian, scaly skin.
 
-* Power: Legendary, CR: `40`
+* **Power**: Legendary, CR: `40`
   * Intended as a boss encounter, this creature has two phases. When its HP are depleted for the first time, it enters its second stage. In the second stage, it regains all HP, becomes enraged and starts burning up.
   * This legendary monster is an **end-game level threat** - unprepared PCs **will perish**. 
 * Summoning Ob: `6`, Requirements: [Swirly Malevite Orb](#malevite) or greater
-* Roles: Brawler, Disruptor, Tank
+* **Roles**: Brawler, Disruptor, Tank
   * The Greater Demon Of Hatred is a legendary Demon. It does not yield and shows no quarter.
   * It is great at crowd control, and has several AoE Damage abilities. 
-* Behavior: 
+* **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and inconsolable. 
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
@@ -3443,12 +3444,12 @@ Nothing will stop the Demon's fire, and it *will* have ***revenge***.
 #### Greater Wendigo
 This major Demon looks like a massive half-rotted and calcified, hunched bipedal Deer. Multiple pairs of red eyes and vicious claws twitch hungrily, as bony wings contrast the eerily majestic antlers.
 
-* Power: Legendary, CR: `25`
+* **Power**: Legendary, CR: `25`
 * Summoning Ob: `5`, Requirements: [Swirly Malevite Orb](#malevite) or greater
-* Roles: Ambusher, Shock-Trooper
+* **Roles**: Ambusher, Shock-Trooper
   * The Greater Wendigo is a legendary Demon. It does not yield and shows no quarter.
   * As it can jump through the shadows, this can be a very unpredictable and dangerous foe. In a moment, it can appear behind a victim and tear into them with its claws. 
-* Behavior: 
+* **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and inconsolable. 
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
@@ -3505,13 +3506,13 @@ The Demon grows ever more elusive, as the darkness around it thickens. Linger to
 #### Greater Demon of Engorgement
 This major Demon is a a quadrupedal mass of swollen flesh, with a massive and tooth-lined maw with an insatiable appetite for flesh. 
 
-* Power: Legendary, CR: `30`
+* **Power**: Legendary, CR: `30`
 * Summoning Ob: `6`, Requirements: [Swirly Malevite Orb](#malevite) or greater
-* Roles: Disruptor, Shock-Trooper, Tank
+* **Roles**: Disruptor, Shock-Trooper, Tank
   * This is a legendary Demon that will inexorably devour anything it can get its grubby hands on. 
   * Its particular deviousness stems from the ability to scoff a single foe whole. 
   * Deadly Poison and Acid Attacks.
-* Behavior: 
+* **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and inconsolable. 
   * Always in search of *more* food.
 * Combat:
@@ -3566,12 +3567,12 @@ This major Demon is a a quadrupedal mass of swollen flesh, with a massive and to
 #### Doom Bringer
 This major Demon is a pale biped, without a head and many pairs of arms symmetrically sticking out of its body. When it unfolds the last arm, doom is upon us all. 
 
-* Power: Legendary, CR: `30`
+* **Power**: Legendary, CR: `30`
 * Summoning Ob: `6`, Requirements: [Swirly Malevite Orb](#malevite) or greater
-* Roles: Disruptor, Tank, Trapper
+* **Roles**: Disruptor, Tank, Trapper
   * This is a legendary Demon that must be stopped before it can finish its Ritual. For if you don't, it will enact a terrible vengeance. This is essentially a timed encounter. If it is not stopped in time, it will cause great harm. 
   * It can Force-Move foes and litter the battlefield with hazards, which is a deadly combination. 
-* Behavior: 
+* **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and inconsolable. 
   * When not agitated, it always keeps its `12` pairs of arms folded. 
   * In Combat, prepares the battlefield with Prepare For Hell and when enemies get too close, uses Shake Ground to knock them away. Otherwise, always tries to use Count Down or Terrible Reprisal when it is available. 
@@ -3629,13 +3630,13 @@ This major Demon is a pale biped, without a head and many pairs of arms symmetri
 #### Hollow Gazer
 This major Demon is but a husk of a creature. Its decrepit form of a naked, deformed raven can barely stand upright. Yet its burning red gaze is unwavering and merciless. 
 
-* Power: Elite, CR: `15`
+* **Power**: Elite, CR: `15`
 * Summoning Ob: `4`, Requirements: [Murky Malevite Orb](#malevite) or greater
-* Roles: Artillery, Shock-Trooper
+* **Roles**: Artillery, Shock-Trooper
   * This Demon is particularly deadly. It lacks utility, but makes up for that with its evil gaze, which can threaten foes even behind cover. 
   * Will summon Ravenlings to defend it, while it is the damage-dealer. 
   * It is immovable, meaning Force-Moving it around won't work. Its foes will have to come up with smarter solutions.
-* Behavior: 
+* **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and inconsolable. 
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
@@ -3670,12 +3671,12 @@ This major Demon is but a husk of a creature. Its decrepit form of a naked, defo
 #### Preacher
 This major Demon appears as little more than a horned skull attached by chains to a torso of stone. Dark wings and brightly glowing arcane symbols flank the torso, almost giving it a divine appearance. It seems harmless, but this is part of its devious scheme. 
 
-* Power: Elite, CR: `15`
+* **Power**: Elite, CR: `15`
 * Summoning Ob: `5`, Requirements: [Murky Malevite Orb](#malevite) or greater
-* Roles: Commander, Disruptor
+* **Roles**: Commander, Disruptor
   * One can only endure so much fear and doubt before they break. The Preacher knows this and can look into the heads of its victims. It will drive them mad, drive them to destroy themselves and each other. 
   * This Demon is very hard to reach, as it can freely float wherever it wishes and is difficult to Force-Move.
-* Behavior: 
+* **Behavior**: 
   * This peculiar variant floats calmly, often placing itself amidst and above settlements, whence its sinister words are carried far by the Arcane winds. And yet, its victims view it as some sort of savior, come to bring them salvation from sin and death. 
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
@@ -3717,12 +3718,12 @@ Basilisks are territorial ambush predators. They often lie in wait along well-tr
 
 Their primary weapon is a particularly potent saliva, which they spit at their prey with remarkable precision and at surprising distances. The substance immediately numbs the skin and gradually interferes with the victim's ability to control their muscles. Sufficient exposure eventually causes complete paralysis.
 
-* Power: Elite, CR: `12`
-* Roles: Ambusher, Disruptor, Brawler
+* **Power**: Elite, CR: `12`
+* **Roles**: Ambusher, Disruptor, Brawler
   * A dangerous predator whose primary strength lies in gradually incapacitating its opponents.
   * Its saliva is particularly troublesome when allowed to affect the same victim repeatedly. Even a single successful hit can impair a PC's ability to respond effectively.
   * While its saliva is its preferred weapon, its powerful jaws make it a considerable threat in close combat.
-* Behavior:
+* **Behavior**:
   * Territorial and aggressive. Will defend its hunting grounds against intruders.
   * Prefers to lie in wait, concealing itself beneath sand, loose earth or mud.
   * Often positions itself along well-traveled paths, waiting for unsuspecting prey.
@@ -3766,12 +3767,12 @@ Centeels are ambush predators, commonly found in underground caverns, abandoned 
 
 Their hunting strategy is unusual. Rather than attempting to kill their prey outright, a Centeel wraps part of its body around its victim and digs its many claws into their flesh. It then drags the helpless creature away, preferably to a secluded location where it can be subdued without interference. Centeels are particularly fond of dropping their prey into deep chasms, letting gravity do the work.
 
-* Power: Regular, CR: `9`
-* Roles: Ambusher, Disruptor
+* **Power**: Regular, CR: `9`
+* **Roles**: Ambusher, Disruptor
   * A specialized ambush predator that excels at isolating and abducting individual targets.
   * Its chitinous armor allows it to withstand the initial retaliation after an ambush, giving it time to retreat with its prey.
   * It is not particularly dangerous in a prolonged fight, but can become extremely dangerous when fighting near cliffs, chasms or other significant drops.
-* Behavior:
+* **Behavior**:
   * Prefers to lie in wait on walls, ceilings, tree trunks or other elevated surfaces.
   * Targets isolated individuals, preferably those who have strayed away from their companions.
   * Attempts to Grapple a victim and immediately drag them away from the others.
@@ -3839,11 +3840,11 @@ The following [Hostility Actions](./strive-core.md#hostility) are available to a
 ### Swine Belcher
 This variant is small and stunted. Its legs are too short and deformed to be useful, so it stands on and walks with its hands, instead. But don't be fooled, this creature is not defenceless. Vile residue runs down its maw, hinting at its repugnant weaponry. 
 
-* Power: Feeble, CR: `2`
-* Roles: Sentry, Artillery
+* **Power**: Feeble, CR: `2`
+* **Roles**: Sentry, Artillery
   * These disgusting little things are the sentries of the den. They are the ones who watch out for approaching enemies and will cause a terrible noise when they notice anything out of the ordinary, calling allies over to come take a look. 
   * By itself, this creature is a very low challenge. Employ it with allies nearby who it can alert, should the PCs fail to eliminate it quickly. 
-* Behavior: 
+* **Behavior**: 
   * Curious and investigative. 
   * Noisy - squeals and grunts to itself frequently. 
   * Underdog - avoids other Swine and tends to get pushed around by them. 
@@ -3881,11 +3882,11 @@ This variant is small and stunted. Its legs are too short and deformed to be use
 ### Swine Champion
 This variant stands tall and proud, its wrinkled skin riddled with scars. Its tusks curl proudly, like a jaw-borne crest. 
 
-* Power: Elite, CR: `7`
-* Roles: Commander, Guardian
+* **Power**: Elite, CR: `7`
+* **Roles**: Commander, Guardian
   * The strongest and toughest of the swine. A defender and conqueror. It has grit and wit at its disposal. Very rare and a very dangerous creature that will defend allies and inspire confidence in them. 
   * Employ this enemy to guard high value allies, like a shaman. 
-* Behavior: 
+* **Behavior**: 
   * Roams around whomever it is protecting, which is usually expected to be a shaman. 
   * Noisy - squeals and grunts to itself frequently. 
   * Usually the second in command, it demands respect from its lesser brethren, and will enforce its will if necessary. 
@@ -3942,11 +3943,11 @@ This variant stands tall and proud, its wrinkled skin riddled with scars. Its tu
 ### Swine Lunger
 This variant is as almost as small as a Belcher, but with strong legs and arms, with atypically short tusks. Perhaps a youngling? It moves with uncanny precision, for a Swine. 
 
-* Power: Regular, CR: `3`
-* Roles: Ambusher, Disruptor, Shock-Trooper
+* **Power**: Regular, CR: `3`
+* **Roles**: Ambusher, Disruptor, Shock-Trooper
   * A reckless fighter who will happily leap into a group of enemies and begin causing chaos amidst their ranks. 
   * Employ as a disruptor of tight formations. 
-* Behavior: 
+* **Behavior**: 
   * Tends to stick to the shadows, from which to jump enemies. 
   * Noisy - squeals and grunts to itself frequently. 
   * Dislikes bright light and can see well in the dark.
@@ -3982,11 +3983,11 @@ This variant is as almost as small as a Belcher, but with strong legs and arms, 
 ### Swine Ogre
 A hulking mass of Swine and muscle, towering above its lesser brethren. Despite its imposing nature, it frequently looks to the other Swine for guidance. Outside moments of violence, it appears lethargic. 
 
-* Power: Regular, CR: `5`
-* Roles: Disruptor, Tank
+* **Power**: Regular, CR: `5`
+* **Roles**: Disruptor, Tank
   * Too dumb to realize any peril it might be in, it will happily stride straight into the middle of an enemy formation and is quite capable of staying there for a while. 
   * Employ as a distraction - a meat shield to draw the fire of enemies. 
-* Behavior: 
+* **Behavior**: 
   * Tends to sit around lazily, almost absent-mindedly. A dullard only excited by the prospects of violence. 
   * Noisy - squeals and grunts to itself frequently. 
   * Dislikes bright light and can see well in the dark.
@@ -4021,11 +4022,11 @@ A hulking mass of Swine and muscle, towering above its lesser brethren. Despite 
 ### Swine Shaman
 An intelligent and cruel leader among the Swine. Its gaze attentively surveys all, as it stands proudly, in relatively clean clothes and at the center of Swine society. The bright crimson in its surface-level veins glows faintly. Elaborate arrangements of bones sewn to its clothes lend it an air of dark majesty. 
 
-* Power: Regular, CR: `7`
-* Roles: Commander, Supporter
+* **Power**: Regular, CR: `7`
+* **Roles**: Commander, Supporter
   * It hangs back and lets its lesser brethren do the dirty work for it. But it will also ensure they succeed, as you cannot trust those buffoons with anything on their own.
   * Employ as a boss encounter, coupled with several other Swine, most notably at least one Swine Champion. 
-* Behavior: 
+* **Behavior**: 
   * Can usually be found in its den, scheming and plotting, mistreating 'life-stock' and making clothes from 'people-skin'. Or, found leading raids on the territories of 'civilized' folk. 
   * Noisy - squeals and grunts to itself frequently. 
   * Dislikes bright light and can see well in the dark.
@@ -4067,11 +4068,11 @@ An intelligent and cruel leader among the Swine. Its gaze attentively surveys al
 ### Swine Skewerer
 This variant has full dark-red fur and much shorter tusks. It moves deftly, albeit sloppily. 
 
-* Power: Regular, CR: `5`
-* Roles: Artillery, Trapper
+* **Power**: Regular, CR: `5`
+* **Roles**: Artillery, Trapper
   * A hunter and trapper, it tends to prefer indirect confrontation. 
   * Employ as a back-liner and ambusher, who will prepare the battlefield with dangerous traps ahead of time. 
-* Behavior: 
+* **Behavior**: 
   * Usually looking for and stalking prey, until finally striking from concealment. 
   * Dislikes bright light and can see well in the dark.
 
@@ -4101,10 +4102,10 @@ This variant has full dark-red fur and much shorter tusks. It moves deftly, albe
 ### Swine Slasher
 This variant is lanky, lacking much of the bulk of its brethren. 
 
-* Power: Regular, CR: `4`
-* Roles: Brawler, Shock-Trooper
+* **Power**: Regular, CR: `4`
+* **Roles**: Brawler, Shock-Trooper
   * Employ as a front line fighter and cannon-fodder. Not meant to be particularly challenging, but rather as a wall of flesh in the way of high value targets. 
-* Behavior: 
+* **Behavior**: 
   * Noisy - squeals and grunts to itself frequently. 
   * Dislikes bright light and can see well in the dark.
 
@@ -4127,11 +4128,11 @@ This variant is lanky, lacking much of the bulk of its brethren. 
 ### Swine Stomper
 This variant is massive and strong. Most of its body is covered in dark, dirty clumped up fur. The tusks are menacing weapons of their own. 
 
-* Power: Regular, CR: `5`
-* Roles: Brawler, Disruptor
+* **Power**: Regular, CR: `5`
+* **Roles**: Brawler, Disruptor
   * These hulking beasts represent the swine-folks front line fighters. They protect the squalid den and impede intruders who threaten the shaman. 
   * Employ as a front line fighter. May be taken down quickly, as it will not dodge, so consider using more than one in a fight. Intended to be a wall of flesh in the way toward high value targets. 
-* Behavior: 
+* **Behavior**: 
   * Very aggressively pushes enemies around. 
   * Bullies other Swine who aren't champions or shamans. 
   * Noisy - squeals and grunts to itself frequently. 
@@ -4168,6 +4169,272 @@ Swine Armored Rags: Slashing `6`, Piercing `4`, Bludgeoning `3`, Acid `6`
   * `= 2`: `Str + 2 (= 8)` Bludgeoning; Force-move `2`
   * `≥ 3`: `Str + 4 (= 10)` Bludgeoning; Force-move `3`
 
+## Terronid Swarm
+The Terronid Swarm is a hive-mind of territorial insects, headed by a Terronid Queen. Hives tend to grow deep underground, sometimes even right below a city, but by no means too far to cause trouble. Their tunnels will break surface in multiple locations, whence they stage regular raids from. 
+
+### Terronid Elder
+Terronid Elders are rare psionic specialists whose minds are deeply attuned to the Terronid brood. They are physically unimpressive and possess no direct means of attacking their foes. Instead, they channel their psychic abilities into a single Terronid, greatly enhancing its combat capabilities.
+
+The death of an Elder causes a violent psychic backlash throughout the brood. Nearby Terronids are overwhelmed by the sudden disruption of their shared consciousness, leaving them momentarily incapacitated.
+
+* **Power**: Regular, CR: `5`
+* **Roles**: Commander, Supporter
+  * Empowers a single Terronid, usually the most dangerous member of the brood.
+  * Remains behind other Terronids to avoid direct confrontation and maintain its concentration.
+  * Its death causes a psychic shock that incapacitates nearby Terronids.
+* **Behavior**:
+  * Elders are cautious and rarely approach their enemies. They remain close enough to their brood to support its strongest members.
+  * They prioritize maintaining their psychic connection over defending themselves.
+
+| Agi | Awar | Str | Tough | Wit | Arc |
+| --- | ---- | --- | ----- | --- | --- |
+| 2   | 3    | 2   | 3     | 5   | 8   |
+
+| BI | Sprint | Stabil | HP | Stamina | Def | Armor  |
+| -- | ------ | ------ | -- | ------- | --- | ------ |
+| 10 | 2      | 0      | 30 | 6       | 1D  |        |
+
+**Traits**:
+* **Psionic Collapse**: Upon dying, all other Terronids within an AoE `10` radius become **Stunned** for `2` Rounds. This duration overrides the Condition's normal Automatic Shrug-Off at the end of the Turn.
+
+**Assets**: None
+
+**Skills**:
+* **Brood Empowerment (Arc/Wit)**:
+  * **Concentration (2)**: An allied Terronid gains `+2` Damage on all Attacks, `+2` Fields to Forced Movement caused by its Attacks, and `+2` Damage Resistance against all Damage types except Pure. 
+  * **Level**: `5`, AP: `2`, Ob: `2`, Ranged: `20`, ST, Innate
+
+### Terronid Floater
+Terronid Floaters are unusual insectoids whose bodies consist almost entirely of a large, gas-filled sac. The highly combustible gas within provides buoyancy, allowing them to hover above the ground and drift through the air. Their sack is covered in countless small, hardened spikes, which they can detach and launch at considerable speed.
+
+Floaters are specialized ranged combatants. They typically maintain their distance from intruders, peppering them with volleys of their sharp projectiles while remaining out of reach of melee fighters. Their ability to hover gives them access to elevated positions from which they can attack with relative safety.
+
+However, their peculiar physiology comes with a considerable weakness. The gas within their bodies is highly combustible, making them exceptionally vulnerable to fire. When a Floater dies, its gas sac often ignites and bursts violently, releasing a wave of burning gas.
+
+* **Power**: Regular, CR: `7`
+* **Roles**: Artillery
+  * A dedicated ranged combatant that attacks from a distance using its detachable spikes.
+  * Its ability to hover allows it to attack from elevated positions and makes it difficult for melee combatants to reach.
+  * Its gas sac is highly combustible, making Burning Damage particularly dangerous. When killed, it may explode and harm nearby creatures.
+* **Behavior**:
+  * Prefers to remain airborne and maintain distance from its opponents.
+  * Uses elevated positions to gain advantageous firing angles.
+  * Launches repeated volleys of spikes at approaching enemies.
+  * Attempts to retreat when enemies get too close.
+  * Does not willingly engage in melee combat.
+  * Its explosive death can be dangerous to nearby Terronids as well as intruders.
+
+| Agi | Awar | Str | Tough | Wit   | Arc |
+| --- | ---- | --- | ----- | ----- | --- |
+| 4   | 4    | 2   | 2     | 1     | 0   |
+
+| BI | Sprint | Stabil | HP | Stamina | Def | Armor |
+| -- | ------ | ------ | -- | ------- | --- | ----- |
+| 9  | 3      | 0      | 20 | 4       | 1D  |       |
+
+**Traits**:
+* [Glider + Floater](./strive-core.md#glider--1-point-1-cr)
+* [Death Rattle](./strive-core.md#death-rattle--2-points-2-cr) (Explode: `2D4` Burning to all adjacent creatures)
+  * This Death Rattle only triggers through Burning or Electrical Damage. 
+* [Vulnerable](./strive-core.md#vulnerable-2-points--1-cr) (Burning)
+
+**Assets**: None
+
+**Skills**:
+* **Spine Volley (Agi/Awar)**:
+  * Detach and launch a volley of hardened spikes at a ST, up to `10` Fields away.
+  * Level: `4`, AP: `2`, Ob: `Opposed`, Ranged: `10`, Range Only, ST, Innate
+  * `≤ 1`: `4` Piercing
+  * `= 2`: `6` Piercing
+  * `≥ 3`: `9` Piercing
+
+### Terronid Queen
+The Terronid Queen is the central figure of a Terronid swarm. Larger and more imposing than the other members of her kind, she possesses formidable psionic abilities that allow her to influence and coordinate the creatures under her command.
+
+Her mind is closely connected to those of her Terronids, allowing her to communicate with them over considerable distances without uttering a sound. She can also extend this connection to other creatures, establishing direct mental communication regardless of language.
+
+More importantly, the Queen can channel her psionic power into individual members of her swarm, temporarily enhancing their physical capabilities. Those empowered become considerably more dangerous, striking with greater force and resisting attacks that would otherwise incapacitate them.
+
+Although capable of attacking the minds of her enemies directly, the Queen generally avoids physical confrontation. Her only conventional weapon is a corrosive secretion that she can spit over a wide area, punishing anyone who approaches too closely.
+
+* **Power**: Elite, CR: `9`
+* **Roles**: Commander, Supporter
+  * A powerful support creature that strengthens other Terronids and coordinates their actions.
+  * Her presence makes an entire swarm more dangerous, particularly when she empowers a strong individual such as a Terronid Warrior.
+  * While capable of attacking directly, she prefers to remain protected by her swarm.
+* **Behavior**:
+  * Remains close to the center of her swarm, usually surrounded by Warriors and Workers.
+  * Uses telepathy to coordinate the actions of her Terronids and direct them towards intruders.
+  * Empowers the most dangerous available minion, preferably a Warrior engaged in close combat.
+  * Uses her psychic assault against particularly dangerous opponents or those attempting to reach her.
+  * Uses her acid spit when several enemies approach her or threaten her immediate surroundings.
+  * Will attempt to escape if her swarm is defeated and she is left exposed.
+
+| Agi | Awar | Str | Tough | Wit | Arc |
+| --- | ---- | --- | ----- | --- | --- |
+| 3   | 5    | 4   | 6     | 5   | 8   |
+
+| BI | Sprint | Stabil | HP | Stamina | Def | Armor |
+| -- | ------ | ------ | -- | ------- | --- | ----- |
+| 13 | 4      | 2      | 60 | 12      | 3D  |       |
+
+**Traits**: None
+
+**Assets**: None
+
+**Skills**:
+* **Psionics (Arc/Wit)**:
+  * **Brood Empowerment**:
+    * Establish a powerful psionic connection with a single Terronid minion, strengthening its physical capabilities.
+    * The target gains `+2` Damage on all its Attacks, increases the distance of any Forced Movement it causes by `+2` Fields and gains `+2` Damage Resistance against all Damage types except Pure.
+    * Only one minion may be empowered at a time. The effect ends when the Queen breaks Concentration or the target leaves her range.
+    * Level: `5`, AP: `2`, Ob: `2`, Ranged: `20`, ST, Innate, Concentration (2)
+  * **Telepathic Communication**:
+    * Communicate mentally with any number of creatures within an AoE `20` radius around you. Communication is two-way, and language barriers do not apply.
+    * The Queen may selectively address individual creatures or broadcast a message to everyone within range.
+    * Passive, Innate
+  * **Psychic Assault**:
+    * Assault the mind of a single creature, inflicting severe psychic pain.
+    * Level: `4`, AP: `2`, Ob: `Opposed by Self-Control`, Ranged: `20`, ST, Innate
+    * `≤ 1`: `4` Psychic
+    * `= 2`: `6` Psychic
+    * `≥ 3`: `8` Psychic
+* **Acid Spit (Agi/Tough)**:
+  * Expel a glob of highly corrosive acid over a wide area in front of you.
+  * Level: `4`, AP: `3`, Ob: `3`, AoE `3` cone, Ranged, Innate
+  * `≤ 1`: `4` Acid
+  * `= 2`: `6` Acid
+  * `≥ 3`: `8` Acid
+
+### Terronid Sentinel
+Terronid Sentinels are small, comparatively frail insectoids specialized for reconnaissance and early warning. Their lightweight bodies are equipped with a pair of wings, allowing them to make short flights between elevated vantage points. Their prominent antennae are particularly sensitive to movement and vibrations, making them well suited to detecting approaching intruders.
+
+Although not particularly dangerous in combat, Sentinels possess glands that allow them to spit small quantities of highly corrosive acid at potential threats. This is primarily a defensive measure, intended to discourage pursuers long enough for the Sentinel to escape.
+
+Their most important function, however, is to alert other Terronids to the presence of intruders. Upon detecting a threat, a Sentinel emits a distinctive, piercing call that can be recognized by others of its kind. This signal can alert an entire swarm and cause nearby Terronids to converge on the intruders.
+
+* **Power**: Feeble, CR: `7`
+* **Roles**: Sentry, Supporter
+  * A reconnaissance creature that serves as an early warning system for its swarm.
+  * Not particularly dangerous on its own, but can turn an otherwise manageable encounter into a much larger threat by alerting nearby Terronids.
+  * Its ability to fly short distances allows it to reach elevated vantage points and escape ground-bound pursuers.
+* **Behavior**:
+  * Prefers to remain at elevated vantage points, surveying its surroundings.
+  * Actively investigates unfamiliar movements and disturbances.
+  * Attempts to avoid combat, using its flight to escape when threatened.
+  * When detecting intruders, immediately emits an alarm call to alert other Terronids.
+  * Uses its acid spit only when cornered or pursued.
+
+| Agi | Awar | Str | Tough | Wit   | Arc |
+| --- | ---- | --- | ----- | ----- | --- |
+| 3   | 5    | 1   | 1     | 2     | 0   |
+
+| BI | Sprint | Stabil | HP | Stamina | Def | Armor |
+| -- | ------ | ------ | -- | ------- | --- | ----- |
+| 10 | 2      | 0      | 10 | 2       | 2D  |       |
+
+**Traits**:
+* **Short Flight**: The Sentinel can fly at its normal movement speed of `4` Fields per AP spent. It can spend at most `2` AP per Turn flying and must end its Turn on a surface. It cannot Sprint while flying.
+
+**Assets**: None
+
+**Skills**:
+* **Acid Spit (Agi/Awar)**:
+  * Spit a small glob of corrosive acid at a ST, up to `6` Fields away.
+  * Level: `3`, AP: `2`, Ob: `Opposed`, Ranged: `6`, ST, Innate
+  * `≤ 1`: `2` Acid
+  * `= 2`: `3` Acid
+  * `≥ 3`: `4` Acid
+* **Alarm Call (Awar/Wit)**:
+  * Emit a piercing, characteristic call to alert other Terronids to the presence of intruders.
+  * All Terronids within `20` Fields who can hear the call are alerted. They know the general direction of the intruders and that their territory has been breached. The GM determines how quickly they can respond, based on their distance and circumstances.
+  * Can be used once per encounter.
+  * Level: `1`, AP: `1`, Innate
+
+### Terronid Warrior
+A Terronid Warrior is a fearsome insectoid combatant, characterized by its imposing stature and two enormous, pointed forelimbs. These appendages are powerful weapons, capable of smashing opponents aside or piercing through even substantial armor. The Warrior can also use them to seize and pin down a single victim, holding them in place with tremendous force.
+
+Terronid Warriors are naturally suited to front-line combat. Their sturdy exoskeleton provides substantial protection, allowing them to withstand considerable punishment while engaging their enemies at close range. They are particularly dangerous when supported by other members of their swarm, as they can keep individual opponents occupied while their allies close in.
+
+* **Power**: Elite, CR: `12`
+* **Roles**: Brawler, Disruptor, Tank
+  * A formidable front-liner capable of dealing considerable Damage and disrupting enemy formations.
+  * Its two forelimbs provide different tactical options: it can push enemies away, puncture them with devastating attacks or pin one opponent down.
+  * While its exoskeleton provides good protection, its reliance on its forelimbs means that grappling an opponent significantly limits its offensive capabilities.
+* **Behavior**:
+  * Aggressively advances towards the enemy front line.
+  * Uses its Slam attack to push opponents away from vulnerable allies or disrupt enemy formations.
+  * Prefers its Impale attack against particularly dangerous or vulnerable opponents.
+  * May seize an opponent with both forelimbs, pinning them in place while its swarm attacks the remaining enemies.
+  * Rarely retreats while other members of its swarm remain engaged in combat.
+
+| Agi | Awar | Str | Tough | Wit | Arc |
+| --- | ---- | --- | ----- | --- | --- |
+| 5   | 4    | 8   | 8     | 1   | 0   |
+
+| BI | Sprint | Stabil | HP | Stamina | Def | Armor |
+| -- | ------ | ------ | -- | ------- | --- | ----- |
+| 10 | 6      | 3      | 80 | 16      | 3D  | 8/4/0 Slashing <br> 6/3/0 Piercing <br> 4/2/0 Bludgeoning |
+
+**Traits**:
+* [Armored](./strive-core.md#armored--2-points-3-cr)
+
+**Assets**: None
+
+**Skills**:
+* **Slam (Str/Tough)**:
+  * Bring both forelimbs down upon your opponent, striking with tremendous force and sending them flying backwards.
+  * Level: `5`, AP: `2`, Ob: `Opposed`, Melee, ST, Innate
+  * `≤ 1`: `6` Bludgeoning; Force-move `2`
+  * `= 2`: `8` Bludgeoning; Force-move `3`
+  * `≥ 3`: `10` Bludgeoning; Force-move `4`
+* **Impale (Str/Tough)**:
+  * Drive a pointed forelimb into your opponent, attempting to pierce through their defenses.
+  * Level: `5`, AP: `2`, Ob: `Opposed`, Melee, ST, Innate
+  * `≤ 1`: `8` Piercing
+  * `= 2`: `10` Piercing
+  * `≥ 3`: `13` Piercing
+* **Forelimb Grapple (Str/Tough)**:
+  * Seize a single opponent with both forelimbs, wrapping around the victim and holding them firmly in place. The target becomes [Grappled](./strive-core.md#grappled).
+  * While maintaining this Grapple, both forelimbs are occupied. The Terronid Warrior cannot use Slam or Impale or initiate another Forelimb Grapple until it releases its victim or the victim escapes.
+  * The Terronid Warrior may release its victim at the cost of `1` AP. A Grappled victim may escape by winning an Opposed Unarmed Combat Test against the Warrior, as normal.
+  * Level: `5`, AP: `2`, Ob: `Opposed by Unarmed Combat`, Melee, ST, Innate
+
+### Terronid Worker
+Terronid Workers are the most common members of a Terronid swarm. Although considerably less imposing than their Warrior counterparts, they are still dangerous when encountered in sufficient numbers.
+
+Workers are primarily responsible for maintaining the swarm's tunnels, gathering resources and tending to its young. They are not particularly strong or resilient, and possess no specialized means of attacking their enemies. When threatened, however, they will readily swarm intruders and bite at them with their mandibles.
+
+* **Power**: Feeble, CR: `4`
+* **Roles**: Brawler
+  * A weak melee combatant that relies on numbers to overwhelm its opponents.
+  * Individually poses little threat, but a large group can quickly become troublesome.
+* **Behavior**:
+  * Usually found in groups, carrying out various tasks for the swarm.
+  * Will aggressively defend themselves and nearby members of their swarm.
+  * Attempts to overwhelm isolated opponents through sheer numbers.
+  * Rarely fights to the death and may scatter when its situation becomes desperate.
+
+| Agi | Awar | Str | Tough | Wit | Arc |
+| --- | ---- | --- | ----- | --- | --- |
+| 3   | 2    | 3   | 1     | 1   | 0   |
+
+| BI | Sprint | Stabil | HP | Stamina | Def | Armor |
+| -- | ------ | ------ | -- | ------- | --- | ----- |
+| 6  | 2      | 0      | 10 | 2       | 1D  |       |
+
+**Traits**: None
+
+**Assets**: None
+
+**Skills**:
+* **Bite (Agi/Str)**:
+  * Snap your mandibles shut around an adjacent ST.
+  * Level: `2`, AP: `2`, Ob: `Opposed`, Melee, ST, Innate
+  * `≤ 1`: `2` Piercing
+  * `= 2`: `3` Piercing
+  * `≥ 3`: `4` Piercing
+
 ## Veil Entities
 Veil Entities are unlike any other. They are strange and unfathomable things from a dimension, or other form of existence unlike any we know. These entities aren't necessarily evil, nor are they particularly interested in causing harm, if indeed they are capable of sapience at all. It is their very nature that is harmful to ours. Fortunately, The Veil reclaims its denizens diligently. 
 
@@ -4185,10 +4452,10 @@ The mycelium dissipates into black smoke after `3` Rounds.
 ### Cacophony of Flesh
 An abominable mound of misshapen flesh, with countless ragged tentacles of various sizes protruding from it. As soon as it is able, it will violently thrash about, trying *desperately* to inflict vengeful violence upon all in its path. Lasts for `5` Rounds or `5` minutes, before it melts away gruesomely. 
 
-* Power: Regular, CR: `20`
-* Roles: Tank, Brawler
+* **Power**: Regular, CR: `20`
+* **Roles**: Tank, Brawler
   * This aberration is not your average foe. It is not to be engaged, as trying to slay it would be far too perilous.
-* Behavior: 
+* **Behavior**: 
   * Hungrily seeks and lurches towards victims to devour. 
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
@@ -4240,14 +4507,14 @@ This hunched humanoid is pale and haggard. Its face is featureless, devoid of ey
 
 Alps are a fairly common occurence throughout the world. How they reproduce is a bit of a mystery, though it is assumed to be related victims taking their own lives. In a way, the Alp's condition might be carried like a self-perpetuating curse. Fact is that the graves of suicides often end up empty just a few days later. Although such graves are often regarded as sacrilegious and are ill-favored by the locals, which may simply have decided they have a better use for the space or valuables the victim was buried with. 
 
-* Power: Elite, CR: `14`
-* Roles: Ambusher
+* **Power**: Elite, CR: `14`
+* **Roles**: Ambusher
   * Employ as an investigation and moderate combat challenge. 
   * If you want to ramp up the challenge, have the encounter begin near a civilian victim which the Alp is about to or already has put to sleep, so it can immediately use "Induce Nightmare". 
   * Will try to Induce Sleep as often as it can and then Induce Nightmare. 
   * Will Rend singular nearby foes if given the chance. Tries to avoid being surrounded. 
   * Has a sense of self preservation and will try to flee Combat when things go awry. 
-* Behavior: 
+* **Behavior**: 
   * Stays close to civilization. May sometimes even hide inside towns and cities. 
   * Only active at night. Tends to hibernate during the day, in a well hidden location. 
 
@@ -4283,12 +4550,12 @@ Alps are a fairly common occurence throughout the world. How they reproduce is a
 ### Bloated Shambler
 Bloated shamblers are grotesque, hulking masses of bloated undead flesh. They're a type of flesh golem, comprised of multiple bodies sewn together and filled with noxious, rotten air. With a vacant gaze through dulled eyes they waddle towards their goal, struggling to stay on their swollen feet, yet unfaltering in their sinister purpose. 
 
-* Power: Regular, CR: `4`
-* Roles: Disruptor, Tank
+* **Power**: Regular, CR: `4`
+* **Roles**: Disruptor, Tank
   * Employ as a priority target, that will punish foes who neglect it. It tries to get as close to as many enemies as possible and then attempts to grapple and choke the life out of whoever is most accessible. 
   * If left alive for too long, it will explode in a gory and nauseating display, that will Force-Move foes and deal Damage to them.
   * Will attempt to grapple and then Choke a foe. 
-* Behavior: 
+* **Behavior**: 
   * When [bound](#soul-binding-arctough), will only follow its master's commands. Otherwise, wanders aimlessly or stands still, staring into space. But may become hostile if agitated. 
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
@@ -4326,10 +4593,10 @@ Three skulls sit on its blobby body's front and two large fangs protrude from th
 
 Eight very long and thin bony legs carry the creature's weight. Their ends are sharpened, with little "hooks" of bone protruding from the side, which allows the bone spider to stick to any surface.
 
-* Power: Regular, CR: `10`
-* Roles: Ambusher, Shock-Trooper
+* **Power**: Regular, CR: `10`
+* **Roles**: Ambusher, Shock-Trooper
   * Employ 
-* Behavior: 
+* **Behavior**: 
   * When [bound](#soul-binding-arctough), will only follow its master's commands. Otherwise, wanders aimlessly or stands still, staring into space. But may become hostile if agitated. 
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
@@ -4362,11 +4629,11 @@ They're generally seen as nuisances that defile places of supposed eternal rest.
 
 They're squat creatures, with spotted pale skin. Their pathetic stature belies the threat they represent. Their long, gorilla-like arms are lined with bony spikes, which can cause nasty wounds. Their deformed hands end in long claws of bone, while their large split jaw can easily crush bone. 
 
-* Power: Regular, CR: `8`
-* Roles: Brawler
+* **Power**: Regular, CR: `8`
+* **Roles**: Brawler
   * While not particularly threatening on their own, they become deadly en masse, as they can heal themselves. 
   * Will use Rend whenever at `10+` HP, otherwise attempts to Bite, in order to heal. 
-* Behavior: 
+* **Behavior**: 
   * When [bound](#soul-binding-arctough), will only follow its master's commands. Otherwise, stalks battlefields and graveyards, or any other place of death. 
   * Their bite and their excrements can pass on their condition, which only manifests a long time after death. As such, there is always a steady influx of Ghouls, as it is impossible to tell where they've been and near impossible to detect the latent curse. 
   * Too stupid to flee Combat when things go awry. 
@@ -4402,11 +4669,11 @@ They're squat creatures, with spotted pale skin. Their pathetic stature belies t
 ### Revenant
 A greater Undead with a limited capacity for independent thought. It retains much of its skill, even after death. 
 
-* Power: Regular, CR: `6`
-* Roles: Brawler
+* **Power**: Regular, CR: `6`
+* **Roles**: Brawler
   * A greater threat than a [Zombie](#zombie), but still one of the more manageable Undead foes. Intended for use in greater numbers. 
   * Will Attack and defend with its weapon. 
-* Behavior: 
+* **Behavior**: 
   * When [bound](#soul-binding-arctough), will only follow its master's commands. Otherwise, wanders aimlessly or stands still, staring into space. But may become hostile if agitated. 
   * May also occur naturally, when the Arcanosphere's winds are agitated near graveyards and fresh battlefields. 
 
@@ -4429,11 +4696,11 @@ A greater Undead with a limited capacity for independent thought. It retains muc
 ### Spine Thresher
 A bone golem with long, rope-y arms made of spinal columns, lined with knife-like bones and tipped with sharp spikes. And they have a tail with a mace-head at the end. 
 
-* Power: Regular, CR: `8`
-* Roles: Artillery
+* **Power**: Regular, CR: `8`
+* **Roles**: Artillery
   * A deadly foe that stays out of melee. 
   * Uses Tail Slam to knock nearby enemies back. Otherwise, uses Spinal Whip. 
-* Behavior: 
+* **Behavior**: 
   * When [bound](#soul-binding-arctough), will only follow its master's commands. Otherwise, wanders aimlessly or stands still, staring into space. But may become hostile if agitated. 
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
@@ -4466,12 +4733,12 @@ A bone golem with long, rope-y arms made of spinal columns, lined with knife-lik
 ### Terrorghast
 A huge flesh golem with proportions like a gorilla and a strong carapace of metal, wielding a giant sword. 
 
-* Power: Elite, CR: `15`
-* Roles: Disruptor, Shock-Trooper, Tank
+* **Power**: Elite, CR: `15`
+* **Roles**: Disruptor, Shock-Trooper, Tank
   * A tanky foe that is difficult to bring down. Its main weakness is its slow regular movement speed. 
   * Uses Charge when surrounded, or when foes are neatly alined. But may also Charge at random. This thing isn't very tactically minded. 
   * Uses Slam on nearby singular foes, or at random. 
-* Behavior: 
+* **Behavior**: 
   * When [bound](#soul-binding-arctough), will only follow its master's commands. Otherwise, wanders aimlessly or stands still, staring into space. But may become hostile if agitated. 
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
@@ -4509,12 +4776,12 @@ A huge flesh golem with proportions like a gorilla and a strong carapace of meta
 ### Zombie
 A lesser form of undeath, Zombies are mindless walking corpses in varying stages of decomposition, held together only by magic forces. 
 
-* Power: Feeble, CR: `2`
-* Roles: Tank
+* **Power**: Feeble, CR: `2`
+* **Roles**: Tank
   * Zombies aren't dangerous on their own, but en masse, can serve as a mobile meat shield. 
   * Will try to grapple and then Choke a foe. 
   * May also occasionally punch a foe. 
-* Behavior: 
+* **Behavior**: 
   * When [bound](#soul-binding-arctough), will only follow its master's commands. Otherwise, wanders aimlessly or stands still, staring into space. But may become hostile if agitated. 
   * May also occur naturally, when the Arcanosphere's winds are agitated near graveyards and fresh battlefields. 
 
@@ -4563,10 +4830,10 @@ A Voidling does not speak and is neither sapient, nor sentient. It cannot reason
 ### Void's Breath
 This variant of Voidling is vaguely humanoid, its amorphous face stretched out like a beak and its arms ending in spikes of hardened darkness. 
 
-* Power: Regular, CR: `8`
-* Roles: Ambusher, Multiplier
+* **Power**: Regular, CR: `8`
+* **Roles**: Ambusher, Multiplier
   * A simple, yet tricky foe, which is difficult to harm with mundane means and which will try to spawn more of its own kind, by inflicting Damage to its victims. A challenge for the careless. Employ as a challenge that can increase its own intensity if left alive too long. 
-* Behavior: 
+* **Behavior**: 
   * Lurks the darkest shadows it can find, but hops between them frequently to find victims quickly. 
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
@@ -4600,12 +4867,12 @@ Traits:
 ### Void's Hunger
 This variant of Voidling loosely resembles an eel, with thin arms with which it drags its incorporeal form across the floor. The bloated upper body glows in spots. 
 
-* Power: Regular, CR: `10`
-* Roles: Artillery
+* **Power**: Regular, CR: `10`
+* **Roles**: Artillery
   * A dangerous foe that may blast multiple foes with its AoE Damage, but dies easy enough. 
   * Always prefers using Devour Light on light sources, but will also use it if none can be found, as a last-ditch defense. 
   * Will always try to use Light Blast as often as it may. 
-* Behavior: 
+* **Behavior**: 
   * Always drawn to light and flame, seeking to devour them. And always migrating towards new light sources, and may disintegrate and fade, if it cannot find any. 
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
@@ -4636,12 +4903,12 @@ Traits:
 ### Void's Lament
 This variant of Voidling is a floating ball of swirling shadow. Eyes regularly materialize and disintegrate on its body. 
 
-* Power: Elite, CR: `12`
-* Roles: Artillery, Brawler
+* **Power**: Elite, CR: `12`
+* **Roles**: Artillery, Brawler
   * A particularly tricky foe, that floats just out of melee reach, keeping its distance and using a variety of Gazes to deadly effect. 
   * Will use every Gaze it has, one after another, except Lamenting Gaze, which it uses only after all other Gazes. 
   * Lamenting Gaze allows it to heal, increasing its staying power considerably, as it also has significant armor.
-* Behavior: 
+* **Behavior**: 
   * Always floats towards minds that it can sense, seeking to oppose them. 
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
