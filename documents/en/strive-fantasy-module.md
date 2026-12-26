@@ -189,6 +189,8 @@ There is a [compendium document](./strive-fantasy-game-masters-resource.md) rese
       - [Jungle Rodent-Folk](#jungle-rodent-folk)
     - [Wolf-Folk](#wolf-folk)
 - [Creature Compendium](#creature-compendium)
+  - [Abyssal](#abyssal)
+    - [Foggart](#foggart)
   - [Aquatic](#aquatic)
     - [Bog-Monster](#bog-monster)
     - [Fishman](#fishman)
@@ -2226,6 +2228,45 @@ A by no means exhaustive list of medieval-fantasy themed creatures for the GM to
 
 In the Characteristics blocks below, when armor is concerned, it may be noted in the form `U/F/S`, which are simply the pre-calculated values the armor provides under consideration of the degrees of [Flanking](./strive-core.md#flanking). The order is always: Unthreatened, Flanked and Surrounded. However, armor may also be noted as a plain value, e. g. `5`, which implies the creature does not suffer [Flanking](./strive-core.md#flanking) and enjoys a flat resistance. Inversely, a negative number implies a particular weakness. E.g. `-5 Freezing` implies a creatures always takes an additional `5` points of Freezing Damage whenever it suffers any amount of Freezing Damage, **before** armor and resistances are applied. 
 
+## Abyssal
+Home to the most nightmarish monsters is the abyss, deep underground - a microcosm of horrors at war. 
+
+### Foggart
+The Foggart is a peculiar creature that hides in a miasma of its own making. 
+
+* **Power**: Regular, CR: `8`
+* **Roles**: 
+  * Artillery, Trapper
+* **Behavior**:
+  * Will always try to create a miasma to then hide in. 
+  * Will Spew Poison from within the miasma. 
+
+| Agi | Awar | Str | Tough | Wit | Arc |
+| --- | ---- | --- | ----- | --- | --- |
+| 3   | 5    | 3   | 3     | 2   | 0   |
+
+| BI | Sprint | Stabil | HP | Stamina | Def | Armor |
+| -- | ------ | ------ | -- | ------- | --- | ----- |
+| 9  | 3      | 0      | 30 | 9       | 2D  | Poison 8 |
+
+**Traits**:
+* Obscured Malice: While obscured by your miasma, you become [Invisible](./strive-core.md#invisible) and gain `+1` Edge on all Tests.
+
+**Assets**: None
+
+**Skills**:
+* **Spray Miasma (Awar/Tough)**:
+  * Level: `5`, AP: `2`, AoE `5` radius, Innate
+  * **Concentration**: Spray a miasma of faintly sparkling dark, faintly green fog that covers an area of up to `10` Fields in diameter, immediately around you. It is impossible to see through and all Actions within or through it relying on sight suffer a `+2` Ob Penalty. 
+  * Any other creature caught in the miasma starts coughing uncontrollably, loses `1` AP upon entering the cloud and regains `1` AP less every Turn. 
+  * The fog burns well! If set aflame, the entire miasma cloud turns into a fire cloud, that causes `4` Burning Damage every Tick.
+* **Spew Poison (Awar/Tough)**:
+  * Level: `5`, AP: `2`, AoE `5` cone, Innate
+  * Spew poison at up to `3` targets. 
+  * `≤ 1`: `2` Poison
+  * `= 2`: `4` Poison
+  * `≥ 3`: `8` Poison
+
 ## Aquatic
 Creatures to be found at sea or in deep lakes. 
 
@@ -2254,7 +2295,7 @@ Bog-Monsters are ambush predators, spending most of their time submerged in murk
 | 9  | 6      | 4      | 80 | 16      | 2D  | Poison 8 |
 
 **Traits**:
-- [Swimmer + Aquatic](./strive-core.md#swimmer--1-point-1-cr)
+* [Swimmer + Aquatic](./strive-core.md#swimmer--1-point-1-cr)
 
 **Assets**: None
 
