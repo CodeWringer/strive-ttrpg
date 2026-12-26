@@ -191,6 +191,7 @@ There is a [compendium document](./strive-fantasy-game-masters-resource.md) rese
 - [Creature Compendium](#creature-compendium)
   - [Abyssal](#abyssal)
     - [Foggart](#foggart)
+    - [Mycoslug](#mycoslug)
   - [Aquatic](#aquatic)
     - [Bog-Monster](#bog-monster)
     - [Fishman](#fishman)
@@ -203,7 +204,7 @@ There is a [compendium document](./strive-fantasy-game-masters-resource.md) rese
     - [Huskfallen](#huskfallen)
     - [Tentacled Tarbeast](#tentacled-tarbeast)
       - [The Flesh is Malleable](#the-flesh-is-malleable)
-    - [Threaded Terror](#threaded-terror)
+    - [Threaded Puppeteer](#threaded-puppeteer)
     - [Time-Eater](#time-eater)
   - [Dragons](#dragons)
     - [Faery Dragon](#faery-dragon)
@@ -212,6 +213,7 @@ There is a [compendium document](./strive-fantasy-game-masters-resource.md) rese
     - [Wyvern](#wyvern)
   - [Insectoid](#insectoid)
     - [Land Shark](#land-shark)
+    - [Winged Scolopendra](#winged-scolopendra)
   - [Demons](#demons)
     - [Demon Hostility](#demon-hostility)
       - [Consuming Rage](#consuming-rage)
@@ -2267,6 +2269,39 @@ The Foggart is a peculiar creature that hides in a miasma of its own making.
   * `= 2`: `4` Poison
   * `≥ 3`: `8` Poison
 
+### Mycoslug
+The Mycoslug is a massive slug, its body overgrown with pink-hued fungus. It moves sluggishly and leaves behind a foul-smelling trail. Its mere presence fills the surrounding air with noxious fumes that irritate the lungs and may cause serious illness.
+
+* **Power**: Regular, CR: `3`
+* **Roles**: Trapper, Tank
+  * Its presence alone makes an area dangerous to inhabit.
+  * When threatened, it releases poisonous spores to further contaminate its surroundings.
+  * It is slow and unarmored, but its considerable bulk and Toughness make it difficult to eliminate quickly.
+* **Behavior**:
+  * Mycoslugs are generally passive, slowly traversing their habitats while spreading fungal growth.
+  * They rarely pursue fleeing creatures, preferring to remain in their territory.
+  * When threatened, they shake their bodies violently, releasing clouds of poisonous spores.
+
+| Agi | Awar | Str | Tough | Wit  | Arc |
+| --- | ---- | --- | ----- | ---- | --- |
+| 1   | 2    | 3   | 5     | 1    | 0   |
+
+| BI | Sprint | Stabil | HP | Stamina | Def | Armor |
+| -- | ------ | ------ | -- | ------- | --- | ----- |
+| 4  | 3      | 2      | 50 | 10      | 1D  |       |
+
+**Traits**:
+* [Sluggish](./strive-core.md#sluggish-4-points-2-cr): The creature starts its Turn with only `+2` AP, instead of the default.
+* **Foul Presence**:
+  * A constant cloud of foul fumes surrounds the Mycoslug in an AoE `3` radius. Other creatures within this area suffer `-1` AP regain per Turn due to uncontrollable coughing. Whenever a creature enters this area, it must succeed a Toughness Test at Ob `2`, or contract a random Illness. A creature can only ever suffer one Illness from this source.
+
+**Assets**: None
+
+**Skills**:
+* **Poisonous Spores (Tough/Tough)**:
+  * The Mycoslug violently shakes its body, releasing poisonous spores into its surrounding fumes. The spores contaminate its entire AoE `3` radius until the start of its next Turn. Other creatures inside the area when the spores are released, or that enter it while the spores remain, must succeed a Toughness Test at Ob `2`, or suffer `1` point of [Poisoned](./strive-core.md#poisoned). The Mycoslug is unaffected by its own spores.
+  * Level: `1`, AP: `1`, Innate
+
 ## Aquatic
 Creatures to be found at sea or in deep lakes. 
 
@@ -2632,7 +2667,7 @@ Upon the start of your turn, regain `6` HP and remove one Injury!
 * **Split**:
   * Once a day, upon reaching half HP, split and duplicate yourself. Each half now has `50` current and maximum HP, but also half Toughness and `4` Strength. 
 
-### Threaded Terror
+### Threaded Puppeteer
 Stilted legs hold aloft a large body comprised of tendrils pulsating with light. Its abstract form is vaguely humanoid, though it lacks any natural features. The air around it crackles with energy. 
 
 * **Power**: Elite, CR: `10`
@@ -2697,7 +2732,7 @@ A massive, monstrous mass of bare flesh and bone. Its skin is like fish's mail, 
   * Level: `6`, AP: `2`, ST, Innate
   * Roll `1D6`, on `1`: We Were More, `2`: You Were Not There, `3`: You Were Weaker, `4`: A Cage, `5`: You Were Slower, `6`: Being Alive
   * **We Were More**:
-    * `1D4`, Spawn up to... 1: `5` [Huskfallen](#huskfallen), 2: `3` [Hunched Dread](#hunched-dread), 3: `2` [Threaded Terror](#threaded-terror), 4: `1` [Tentacled Tarbeast](#tentacled-tarbeast)
+    * `1D4`, Spawn up to... 1: `5` [Huskfallen](#huskfallen), 2: `3` [Hunched Dread](#hunched-dread), 3: `2` [Threaded Terror](#threaded-puppeteer), 4: `1` [Tentacled Tarbeast](#tentacled-tarbeast)
     * Only fills up the numbers of allies, but does not exceed them. For example, through this Ability, no more than `5` Huskfallen can exist at a time. 
   * **You Were Not There**:
     * Displace up to `3` foes randomly (see [Random Direction](./strive-core.md#random-direction)), up to `6` Fields far.
@@ -2996,6 +3031,54 @@ Land Sharks usually spend most of their time underground, where they are difficu
   * `≤ 1`: `6` Bludgeoning
   * `= 2`: `9` Bludgeoning
   * `≥ 3`: `12` Bludgeoning
+
+### Winged Scolopendra
+A Winged Scolopendra is a very large predacious arthropod, resembling a centipede with a pair of frassled, butterfly-like wings. Its face is covered in countless finger-sized holes, from which lightly glowing blue feelers emerge and curl through the air. These feelers are highly prehensile and can seize prey, while the creature's many spiny legs make for formidable weapons.
+
+Winged Scolopendrae are completely blind. Instead, they rely on an exceptionally acute sense of smell and hearing to locate their prey and navigate their environment. They are primarily found underground and rarely, if ever, venture above ground.
+
+* **Power**: Regular, CR: `7`
+* **Roles**: Ambusher, Brawler, Disruptor
+  * Relies on its sense of smell and hearing to locate prey, often lying in wait before striking.
+  * Uses its feelers to seize a target and dissolve it with acid.
+  * Can glide down from elevated positions to reach prey or reposition.
+  * Is easily evaded by creatures that stay beyond its olfactory range or successfully mask their scent, while staying silent.
+* **Behavior**:
+  * Predatory and territorial, usually inhabiting dark underground environments.
+  * Hunts by detecting the scent of nearby creatures and pursuing them relentlessly.
+  * Does not distinguish between prey and other creatures by sight, instead relying entirely on scent and other sensory cues.
+
+| Agi | Awar | Str | Tough | Wit | Arc |
+| --- | ---- | --- | ----- | --- | --- |
+| 4   | 4    | 6   | 5     | 1   | 0   |
+
+| BI | Sprint | Stabil | HP | Stamina | Def | Armor |
+| -- | ------ | ------ | -- | ------- | --- | ----- |
+| 9  | 4      | 0      | 50 | 10      | 2D  |       |
+
+**Traits**:
+* **Blind**: The creature is completely blind and cannot perceive visual stimuli. It instead relies on its sense of smell and hearing to detect other creatures:
+  * It automatically detects and pinpoints all creatures within `5` Fields, regardless of attempts to remain hidden.
+  * Creatures within `10` Fields, but farther than `5` Fields away, must succeed at a Stealth Test at Ob `3` to remain undetected.
+  * Creatures beyond `10` Fields cannot be detected by smell, but by hearing, and must succeed a Stealth Test at Ob `2` to remain undetected. The maximum range of its hearing is up to the environment you find it in. 
+* [Glider](./strive-core.md#glider--1-points-1-cr): The creature can glide at its normal movement speed, but only from higher to lower elevation. It does not suffer Damage from falling.
+
+**Assets**: None
+
+**Skills**:
+* **Spiny Leg Assault (Agi/Str)**:
+  * Drive the creature's many spiny legs into a target, piercing through flesh and armor.
+  * Level: `3`, AP: `2`, Ob: `Opposed`, Melee, ST, Innate
+  * `≤ 1`: `4` Piercing
+  * `= 2`: `8` Piercing
+  * `≥ 3`: `12` Piercing
+* **Caustic Feelers (Agi/Str)**:
+  * Seize a target with the creature's prehensile feelers, enveloping it in a corrosive secretion. The target suffers Acid Damage and becomes [Grappled](./strive-core.md#grappled). Only one target may be held at a time. The creature can still use Spiny Leg Assault while maintaining its grip.
+  * The target can escape by winning an Opposed Unarmed Combat Test against the Scolopendra, which it opposes with *this* ability.
+  * Level: `5`, AP: `2`, Ob: `Opposed by Unarmed Combat`, Melee, ST, Innate
+  * `≤ 1`: `4` Acid
+  * `= 2`: `6` Acid
+  * `≥ 3`: `8` Acid
 
 ## Demons
 Beings from a hostile world that exists in parallel to our own, Demons are as vile and cruel as their home. These are some of the worst monsters any adventurer may have to face and represent an end-game level threat. 

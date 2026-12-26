@@ -527,8 +527,8 @@ By using STRIVE (that includes but is not limited to viewing, reading, referenci
     - [Weakness Traits](#weakness-traits)
       - [Drowner (+1 point; -1 CR)](#drowner-1-point--1-cr)
       - [Light-weight (+2 points; -1 CR)](#light-weight-2-points--1-cr)
-      - [Shambler (+2 points; -2 CR)](#shambler-2-points--2-cr)
-      - [Sluggish (+4 points; -2 CR)](#sluggish-4-points--2-cr)
+      - [Shambler (+2 points; -1 CR)](#shambler-2-points--1-cr)
+      - [Sluggish (+4 points; -3 CR)](#sluggish-4-points--3-cr)
       - [Vulnerable (+2 points; -1 CR)](#vulnerable-2-points--1-cr)
     - [Legendary Traits](#legendary-traits)
       - [Gritty (-5 points; +4 CR)](#gritty--5-points-4-cr)
@@ -4240,12 +4240,12 @@ If thrown in the water, the creature will drop like a rock. If it can drown, it 
 #### Light-weight (+2 points; -1 CR)
 The creature is easier to force move and can be pushed an additional `2` Fields per instance of being moved. 
 
-#### Shambler (+2 points; -2 CR)
+#### Shambler (+2 points; -1 CR)
 The creature lacks finer motor skill and can move at most `2` Fields per AP spent. Exclusive with [Fast](#fast--2-points). 
 
 Suitable for: Zombies, heavy robots, primitive armored vehicles (e.g. very early tanks)
 
-#### Sluggish (+4 points; -2 CR)
+#### Sluggish (+4 points; -3 CR)
 The creature is slow to think, move and act. It starts its Turn with only `+2` AP, instead of the default. Exclusive with [Hyperactive](#hyperactive--7-points). 
 
 Suitable for: Creatures you wish to employ en masse, such as zombies, or powerful creatures whose action economy you wish to limit
