@@ -3180,7 +3180,7 @@ This minor Demon is a horned mass of bulging muscle and covered in eternal flame
 This minor Demon towers above and punishes foes with reckless abandon. One of its bony arms morphs into a shield of bone, the other into a wicked blade.
 
 * **Power**: Regular, CR: `10`
-* Summoning Ob: `3`, Requirements: `3` Bulk worth of [Abyssalite](#abyssalite)
+* Summoning Ob: `3`, `3` Rounds, Requirements: `3` Bulk worth of [Abyssalite](#abyssalite)
 * **Roles**: Shock-Trooper, Tank
   * Capable of defending itself with its bone shield, it retaliates against any and all foes who attempt to strike it, with astonishing force.
   * When hurt, its blood will harm its Attacker.
@@ -3224,7 +3224,7 @@ This minor Demon towers above and punishes foes with reckless abandon. One of it
 This minor Demon looks similar to a pale, muscular man, but its head is elongated, lacks any facial features, save a teeth-lined maw and reptilian nostrils. The upper head is covered by a blood-stained wicker mask. Each hand holds a rusty sickle and trophies taken from its victims adorn its body. When it moves, it does so more like a beast, than man. 
 
 * **Power**: Regular, CR: `12`
-* Summoning Ob: `3`, Requirements: `8` Bulk worth of [Abyssalite](#abyssalite)
+* Summoning Ob: `3`, `3` Rounds, Requirements: `8` Bulk worth of [Abyssalite](#abyssalite)
 * **Roles**: Ambusher, Sentry, Shock-Trooper, Disruptor
   * Though blind, it has excellent senses of smell and hearing. Avoiding it will require clever maneuvering. 
   * Its ability to hide makes it a dangerous foe to be surprised by. 
@@ -3269,7 +3269,7 @@ This minor Demon looks similar to a pale, muscular man, but its head is elongate
 This minor Demon appears like a half-rotted and calcified, large, bipedal Deer. Red eyes and vicious claws plainly demonstrate its rage-filled nature. 
 
 * **Power**: Regular, CR: `10`
-* Summoning Ob: `3`, Requirements: `6` Bulk worth of [Abyssalite](#abyssalite)
+* Summoning Ob: `3`, `3` Rounds, Requirements: `6` Bulk worth of [Abyssalite](#abyssalite)
 * **Roles**: Ambusher, Shock-Trooper
   * As it can jump through the shadows, this can be a very unpredictable and dangerous foe. In a moment, it can appear behind a victim and tear into them with its claws. 
 * **Behavior**: 
@@ -3311,7 +3311,7 @@ This minor Demon appears like a half-rotted and calcified, large, bipedal Deer. 
 This minor Demon has been forced into the body of a Zombie. It has deformed, as if multiple bodies were merged into one, with multiple heads growing out of each other and the torso, and multiple pairs of arms sticking out, grasping at nothing. 
 
 * **Power**: Regular, CR: `8`
-* Summoning Ob: `2`, Requirements: `3` Bulk worth of [Abyssalite](#abyssalite)
+* Summoning Ob: `2`, `2` Rounds, Requirements: `3` Bulk worth of [Abyssalite](#abyssalite), a [Zombie](#zombie)
 * **Roles**: Brawler, Multiplier
   * Stronger and more dangerous than a regular Zombie, with a few tricks to surprise foes with. 
 * **Behavior**: 
@@ -3365,7 +3365,7 @@ This minor Demon has been forced into the body of a Zombie. It has deformed, as 
 This minor Demon resembles a raven, but is deformed - it lacks legs, its beak is much too large and it has dozens of black eyes randomly dotting its skull. Its spotty plumage is wild and ungroomed. 
 
 * **Power**: Feeble, CR: `3`
-* Summoning Ob: `1`, Requirements: `3` Bulk worth of [Abyssalite](#abyssalite)
+* Summoning Ob: `1`, `2` Rounds, Requirements: `3` Bulk worth of [Abyssalite](#abyssalite)
 * **Roles**: Disruptor, Guardian
   * It is slow and will mostly stay close to an ally it can guard.
   * Will use CAW whenever possible to interrupt Attacks on an adjacent ally. 
@@ -3404,7 +3404,7 @@ This minor Demon resembles a raven, but is deformed - it lacks legs, its beak is
 This minor Demon is a canid-esque quadruped covered in countless bony spines, like a porcupine. It lacks fur, its skin is pallid and sunken, stretched taut across its bones. 
 
 * **Power**: Regular, CR: `8`
-* Summoning Ob: `1`, Requirements: `3` Bulk worth of [Abyssalite](#abyssalite)
+* Summoning Ob: `1`, `2` Rounds, Requirements: `3` Bulk worth of [Abyssalite](#abyssalite)
 * **Roles**: Artillery
   * A Damage dealer that stays out of melee as best it can. Besides its ranged Attack, it lacks any utility, but it is hard to hit and has great mobility as it can leap. 
 * **Behavior**: 
@@ -3437,7 +3437,7 @@ This minor Demon is a canid-esque quadruped covered in countless bony spines, li
 This minor Demon appears to be some sort of stone-golem. Molten lava drips from the ridges and cracks in is limbs.
 
 * **Power**: Regular, CR: `12`
-* Summoning Ob: `3`, Requirements: `8` Bulk worth of [Abyssalite](#abyssalite)
+* Summoning Ob: `3`, `3` Rounds, Requirements: `8` Bulk worth of [Abyssalite](#abyssalite)
 * **Roles**: Commander, Supporter, Tank
   * Its commands are absolute and it *will* have dominion over all it can. 
   * Thanks to its stone-form it is naturally armored against all but Bludgeoning Damage. It does not suffer Flanking. 
@@ -3486,7 +3486,7 @@ This major Demon is a horned hulking mass of bulging muscle and covered in etern
 * **Power**: Legendary, CR: `40`
   * Intended as a boss encounter, this creature has two phases. When its HP are depleted for the first time, it enters its second stage. In the second stage, it regains all HP, becomes enraged and starts burning up.
   * This legendary monster is an **end-game level threat** - unprepared PCs **will perish**. 
-* Summoning Ob: `6`, Requirements: [Swirly Malevite Orb](#malevite) or greater
+* Summoning Ob: `6`, `6` Rounds, Requirements: [Swirly Malevite Orb](#malevite) or greater
 * **Roles**: Brawler, Disruptor, Tank
   * The Greater Demon Of Hatred is a legendary Demon. It does not yield and shows no quarter.
   * It is great at crowd control, and has several AoE Damage abilities. 
@@ -3596,7 +3596,7 @@ Nothing will stop the Demon's fire, and it *will* have ***revenge***.
 This major Demon looks like a massive half-rotted and calcified, hunched bipedal Deer. Multiple pairs of red eyes and vicious claws twitch hungrily, as bony wings contrast the eerily majestic antlers.
 
 * **Power**: Legendary, CR: `25`
-* Summoning Ob: `5`, Requirements: [Swirly Malevite Orb](#malevite) or greater
+* Summoning Ob: `5`, `6` Rounds, Requirements: [Swirly Malevite Orb](#malevite) or greater
 * **Roles**: Ambusher, Shock-Trooper
   * The Greater Wendigo is a legendary Demon. It does not yield and shows no quarter.
   * As it can jump through the shadows, this can be a very unpredictable and dangerous foe. In a moment, it can appear behind a victim and tear into them with its claws. 
@@ -3659,7 +3659,7 @@ The Demon grows ever more elusive, as the darkness around it thickens. Linger to
 This major Demon is a a quadrupedal mass of swollen flesh, with a massive and tooth-lined maw with an insatiable appetite for flesh. 
 
 * **Power**: Legendary, CR: `30`
-* Summoning Ob: `6`, Requirements: [Swirly Malevite Orb](#malevite) or greater
+* Summoning Ob: `6`, `6` Rounds, Requirements: [Swirly Malevite Orb](#malevite) or greater
 * **Roles**: Disruptor, Shock-Trooper, Tank
   * This is a legendary Demon that will inexorably devour anything it can get its grubby hands on. 
   * Its particular deviousness stems from the ability to scoff a single foe whole. 
@@ -3721,7 +3721,7 @@ This major Demon is a a quadrupedal mass of swollen flesh, with a massive and to
 This major Demon is a pale biped, without a head and many pairs of arms symmetrically sticking out of its body. When it unfolds the last arm, doom is upon us all. 
 
 * **Power**: Legendary, CR: `30`
-* Summoning Ob: `6`, Requirements: [Swirly Malevite Orb](#malevite) or greater
+* Summoning Ob: `6`, `6` Rounds, Requirements: [Swirly Malevite Orb](#malevite) or greater
 * **Roles**: Disruptor, Tank, Trapper
   * This is a legendary Demon that must be stopped before it can finish its Ritual. For if you don't, it will enact a terrible vengeance. This is essentially a timed encounter. If it is not stopped in time, it will cause great harm. 
   * It can Force-Move foes and litter the battlefield with hazards, which is a deadly combination. 
@@ -3785,7 +3785,7 @@ This major Demon is a pale biped, without a head and many pairs of arms symmetri
 This major Demon is but a husk of a creature. Its decrepit form of a naked, deformed raven can barely stand upright. Yet its burning red gaze is unwavering and merciless. 
 
 * **Power**: Elite, CR: `15`
-* Summoning Ob: `4`, Requirements: [Murky Malevite Orb](#malevite) or greater
+* Summoning Ob: `4`, `4` Rounds, Requirements: [Murky Malevite Orb](#malevite) or greater
 * **Roles**: Artillery, Shock-Trooper
   * This Demon is particularly deadly. It lacks utility, but makes up for that with its evil gaze, which can threaten foes even behind cover. 
   * Will summon Ravenlings to defend it, while it is the damage-dealer. 
@@ -3827,7 +3827,7 @@ This major Demon is but a husk of a creature. Its decrepit form of a naked, defo
 This major Demon appears as little more than a horned skull attached by chains to a torso of stone. Dark wings and brightly glowing arcane symbols flank the torso, almost giving it a divine appearance. It seems harmless, but this is part of its devious scheme. 
 
 * **Power**: Elite, CR: `15`
-* Summoning Ob: `5`, Requirements: [Murky Malevite Orb](#malevite) or greater
+* Summoning Ob: `5`, `6` Rounds, Requirements: [Murky Malevite Orb](#malevite) or greater
 * **Roles**: Commander, Disruptor
   * One can only endure so much fear and doubt before they break. The Preacher knows this and can look into the heads of its victims. It will drive them mad, drive them to destroy themselves and each other. 
   * This Demon is very hard to reach, as it can freely float wherever it wishes and is difficult to Force-Move.
