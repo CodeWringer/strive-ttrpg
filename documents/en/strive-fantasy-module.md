@@ -1032,7 +1032,7 @@ A medium-sized, round or kite-shaped shield made from tough wood and leather or 
 | `+1` [Edge](./strive-core.md#edge) for any Defense. | `+1D` for any Defense. |  |
 
 #### Heavy Shield
-A large, kite-shaped or rectangular shield, which can protect every part of the fighter, from the shoulder down to the feet, but also encumbering the wielder greatly. 
+A large, kite-shaped or rectangular shield, which can protect every part of the fighter, from the shoulder down to the feet and can passively help defend adjacent allies, but also encumbers the wielder greatly. 
 
 * `+4` [Strain](./strive-core.md#stamina--strain) while wielded.
 * `+2` [Stability](./strive-core.md#stability-stabil) while wielded.
@@ -1041,7 +1041,8 @@ A large, kite-shaped or rectangular shield, which can protect every part of the 
 
 | Unthreatened           | Flanked           | Surrounded           |
 | ---------------------- | ----------------- | -------------------- |
-| `+1` [Edge](./strive-core.md#edge) and `+1D` for any Defense. | `+1D` for any Defense. |  |
+| `+1` [Edge](./strive-core.md#edge). | `+1D` for any Defense. |  |
+| `+1D` for any adjacent ally's Defense. | `+1D` for any adjacent ally's Defense. |  |
 
 ### Weapon Families
 Following are fantasy-themed [Weapon-Families](./strive-core.md#weapon-family). These are broad abstractions for that kind of weapon. For example "Axe" makes no distinction between a hatchet or a huge double-bladed axe. 
@@ -1217,9 +1218,9 @@ Traits: [Melee](./strive-core.md#foundational-weapon-traits)
 
 | Level | Name                 | AP | Ob          | Description <br> Damage                   |
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
-| 0     | Basic Attack         | 2  | Opposed     | Strike a ST. <br> `≤ 1`: `4` Slashing + `2` Bludgeoning <br> `= 2`: `5` Slashing + `3` Bludgeoning <br> `≥ 3`: `6` Slashing + `2 + Str` Bludgeoning |
-| 0     | Savage Slash         | 2  | Opposed + 1 | Strike a ST. <br> `≤ 1`: `3` Slashing; `+1` [Bleeding](./strive-core.md#bleeding) to the target (if it can bleed) <br> `= 2`: `3` Slashing; `+2` [Bleeding](./strive-core.md#bleeding) to the target (if it can bleed) <br> `≥ 3`:  `4` Slashing; `+3` [Bleeding](./strive-core.md#bleeding) to the target (if it can bleed) |
-| 2     | Cleave               | 3  | 2           | Attack up to `3` targets at once, in a `2` Field AoE cone in front of you. <br> `≤ 1`: `4` Slashing <br> `= 2`: `5` Slashing <br> `≥ 3`:  `6` Slashing |
+| 0     | Basic Attack         | 2  | Opposed     | Strike a ST. <br> `≤ 1`: `5` Slashing OR `5` Bludgeoning <br> `= 2`: `7` Slashing OR `6` Bludgeoning <br> `≥ 3`: `10` Slashing OR `8` Bludgeoning |
+| 0     | Savage Slash         | 2  | Opposed + 1 | Strike a ST, focusing on a precise cut. <br> `≤ 1`: `5` Slashing; `+1` [Bleeding](./strive-core.md#bleeding) <br> `= 2`: `6` Slashing; `+2` [Bleeding](./strive-core.md#bleeding) <br> `≥ 3`:  `7` Slashing; `+3` [Bleeding](./strive-core.md#bleeding) |
+| 2     | Cleave               | 3  | 2           | Attack up to `2` targets at once, in a `2` Field AoE cone in front of you. <br> `≤ 1`: `5` Slashing <br> `= 2`: `5` Slashing; `+1` [Bleeding](./strive-core.md#bleeding) <br> `≥ 3`: `7` Slashing; `+1` [Bleeding](./strive-core.md#bleeding) |
 
 #### Weapon \<Light Blade\> (Agi/Str)
 Skill for any [Light Blade](#light-blade) type weapons, such as daggers and one-handed swords. Versatile, but best used against inconvenienced foes, with an emphasis on Piercing Damage. 
@@ -1228,10 +1229,10 @@ Traits: [Melee](./strive-core.md#foundational-weapon-traits)
 
 | Level | Name                 | AP | Ob          | Description <br> Damage                   |
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
-| 0     | Basic Attack         | 2  | Opposed     | Strike a ST. <br> `≤ 1`: `5` Piercing OR `4` Slashing <br> `= 2`: `6` Piercing OR `5` Slashing <br> `≥ 3`: `8` Piercing OR `6` Slashing |
-| 1     | Artery Cut           | 2  | Opposed + 1 | Strike a ST. <br> `≤ 1`: `2` Slashing; `+1` [Bleeding](./strive-core.md#bleeding) to the target (if it can bleed). <br> `= 2`: `3` Slashing; `+2` [Bleeding](./strive-core.md#bleeding) to the target (if it can bleed). <br> `≥ 3`: `5` Slashing; `+2` [Bleeding](./strive-core.md#bleeding) to the target (if it can bleed). |
+| 0     | Basic Attack         | 2  | Opposed     | Strike a ST. <br> `≤ 1`: `6` Piercing OR `3` Slashing <br> `= 2`: `7` Piercing OR `4` Slashing <br> `≥ 3`: `9` Piercing OR `6` Slashing |
+| 1     | Artery Cut           | 2  | Opposed + 1 | Target a ST's arteries. `-1 Ob` against [Proned](./strive-core.md#prone) or [Grappled](./strive-core.md#grappled) targets. <br> `≤ 1`: `1` Pure; `+1` [Bleeding](./strive-core.md#bleeding) <br> `= 2`: `2` Pure; `+2` [Bleeding](./strive-core.md#bleeding) <br> `≥ 3`: `3` Pure; `+3` [Bleeding](./strive-core.md#bleeding) |
 | 1     | Grappling Feint      | 2  | Opposed - 1 | Attack a ST with a feint, immediately close the distance and [Grapple](./strive-core.md#grappled) them. |
-| 2     | Target Weak-Spot     | 2  | Opposed + 2 | Strike a ST. `-2 Ob` against [Proned](./strive-core.md#prone) and/or [Grappled](./strive-core.md#grappled) targets. <br> `≤ 1`: `5` Pure <br> `= 2`: `6` Pure <br> `≥ 3`: `8` Pure |
+| 2     | Target Weak-Spot     | 2  | Opposed + 2 | Strike a ST. `-2 Ob` against [Proned](./strive-core.md#prone) or [Grappled](./strive-core.md#grappled) targets. <br> `≤ 1`: `5` Pure <br> `= 2`: `6` Pure <br> `≥ 3`: `8` Pure |
 
 #### Weapon \<Long Blade\> (Agi/Str)
 Skill for any [Long Blade](#long-blade) type weapons, such as longswords and great-swords. Versatile and powerful, with an emphasis on Slashing Damage. 
@@ -1240,10 +1241,10 @@ Traits: [Melee](./strive-core.md#foundational-weapon-traits), [Long Reach](./str
 
 | Level | Name                 | AP | Ob          | Description <br> Damage                   |
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
-| 0     | Basic Attack         | 2  | Opposed     | Strike or stab a ST. <br> `≤ 1`: `6` Slashing OR `4` Piercing <br> `= 2`: `9` Slashing OR `6` Piercing<br> `≥ 3`: `12` Slashing OR `9` Piercing |
-| 1     | Cleave               | 3  | 2           | Attack up to `2` targets at once, in a `2` Field AoE cone in front of you. <br> `≤ 1`: `4` Slashing <br> `= 2`: `5` Slashing <br> `≥ 3`:  `6` Slashing |
-| 2     | Mord-Strike          | 2  | Opposed + 1 | Flip your weapon around and strike a ST on the head with the weight of the pommel. <br> `≤ 1`: `3` Bludgeoning <br> `= 2`: `4` Bludgeoning <br> `≥ 3`: `3 + Str` Bludgeoning |
-| 3     | Whirlwind            | 3  | 2           | With far reaching swings of your weapon, let yourself be turned around by the flying blade, spinning like a carroussel and moving in a direction of your choosing, up to `4` Fields far. All other Characters are forced back by your onslaught. This does not provoke Opportunity Attacks. <br> `≤ 1`: `1` Field <br> `= 2`: `2` Fields <br> `≥ 3`: `3` Fields |
+| 0     | Basic Attack         | 2  | Opposed     | Strike or stab a ST. <br> `≤ 1`: `7` Slashing OR `4` Piercing OR `3` Bludgeoning <br> `= 2`: `9` Slashing OR `6` Piercing OR `4` Bludgeoning <br> `≥ 3`: `12` Slashing OR `9` Piercing OR `6` Bludgeoning |
+| 1     | Helping Blade        | 1  |             | **Reaction**: When an adjacent ally Attacks a foe, grant them `+1D` for their Attack, as you attempt to bind the enemy's weapon with your own, granting your ally a brief opening. |
+| 2     | Half-Sword           | 2  | Opposed + 1 | **Reaction**: When being Attacked, parry the Attack in the half-sword grip and attempt to apply it as a lever on your foe. `-2` Ob if you are wearing medium or heavy armor. Throw your enemy to the ground, rendering them [Prone](./strive-core.md#prone) OR disarm them OR attack a weak spot and deal `5` Pure Damage. |
+| 3     | Whirlwind            | 3  | 2           | With energetic swings of your weapon, let yourself be turned around by the flying blade, spinning like a carroussel and moving in a direction of your choosing, up to `3` Fields far. All other creatures, including allies, immediately adjacent to you, are forced back by your onslaught. This does not provoke Opportunity Attacks against you but may provoke them for everyone you force back. <br> `≤ 1`: `4` Slashing; Knock-Back `1` Field <br> `= 2`: `5` Slashing; Knock-Back `2` Fields <br> `≥ 3`: `6` Slashing; Knock-Back `3` Fields |
 
 #### Weapon \<Chained Blade\> (Agi/Agi)
 Skill for [Chained Blade](#chained-blade) type weapons, an exotic and fantastical weapon type that uses an angled blade at the end of a light chain. A very versatile weapon that can be used to move yourself and foes around and to support an ally's Attacks. 
@@ -1266,7 +1267,7 @@ Traits: [Melee](./strive-core.md#foundational-weapon-traits)
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
 | 0     | Basic Attack         | 2  | Opposed     | Strike a ST. <br> `≤ 1`: `4` Bludgeoning <br> `= 2`: `5` Bludgeoning <br> `≥ 3`: `5 + Str` Bludgeoning |
 | 0     | Knockout Blow        | 2  | Oppose      | Strike a ST. <br> `≤ 1`: `3` Bludgeoning; `-2` [Stamina](./strive-core.md#stamina--strain) to the target. <br> `= 2`: `4` Bludgeoning; `-2` [Stamina](./strive-core.md#stamina--strain) to the target. <br> `≥ 3`: `5` Bludgeoning; `-3` [Stamina](./strive-core.md#stamina--strain) to the target. |
-| 0     | Mighty Smash         | 2  | Opposed + 1 | Strike a ST. Costs `2` AP to Defend against! <br> `≤ 1`: `4 + Str` Bludgeoning <br> `= 2`: `5 + Str` Bludgeoning <br> `≥ 3`: `6 + Str` Bludgeoning |
+| 0     | Mighty Smash         | 3  | Opposed + 1 | Strike a ST. Costs `2` AP/Guarded to Defend against! <br> `≤ 1`: `2 + Str` Bludgeoning; Knock-Back `1` Field <br> `= 2`: `3 + Str` Bludgeoning; Knock-Back `2` Fields <br> `≥ 3`: `5 + Str` Bludgeoning; Knock-Back `3` Fields |
 
 #### Weapon \<Polearm\> (Str/Tough)
 Skill for [Polearm](#polearm) type weapons, like halberds, voulges, bardiches and pollaxes. An ideal support weapon, that can be used from the back-row. 
@@ -1276,8 +1277,8 @@ Traits: [Melee](./strive-core.md#foundational-weapon-traits), [Long Reach](./str
 | Level | Name                 | AP | Ob          | Description <br> Damage                   |
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
 | 0     | Basic Attack         | 2  | Opposed     | Strike or stab a ST. <br> `≤ 1`: `5` Slashing OR `6` Piercing <br> `= 2`: `7` Slashing OR `7` Piercing <br> `≥ 3`: `10` Slashing OR `8` Piercing |
-| 1     | Blade Barrier        | 1  |             | **Concentration (2)**: Until the start of your next Turn, you can freely Attack, with a Basic Attack, any Character that moves into a spot within reach at Ob `+1` and if successful, force them back `1` Field. |
-| 2     | Cleave               | 3  | 2           | Attack up to `3` targets at once, in a `3` Field AoE cone in front of you. <br> `≤ 1`: `4` Slashing <br> `= 2`: `5` Slashing <br> `≥ 3`:  `7` Slashing |
+| 1     | Blade Barrier        | 1  |             | **Concentration (2)**: Until the start of your next Turn, you can freely Attack, with a Basic Attack, any creature that moves into a spot within reach at Ob `+1` and if successful, force them back `1` Field. However, you can do so only once per creature, per Round. |
+| 2     | Snatch               | 3  | 2           | Attack up to `2` targets at once, in a `3` Field AoE line in front of you and drive them back, or pull them closer. <br> `≤ 1`: `4` Piercing; Pull `1` OR Knock-Back `1` <br> `= 2`: `5` Piercing; Pull `2` OR Knock-Back `2` <br> `≥ 3`: `7` Piercing; Pull `3` OR Knock-Back `3` |
 
 #### Weapon \<Short-Bow\> (Agi/Awar)
 Skill for [Short-Bow](#short-bow) type weapons. Versatile, but light on Damage and short-ranged. 
@@ -4939,7 +4940,7 @@ A huge flesh golem with proportions like a gorilla and a strong carapace of meta
 * [Fast](./strive-core.md#fast--2-points-2-cr)
 * **Deadly Power**:
   * A metal barrel containing a highly deadly gas is strapped to the Terrorghast's back. While it has the barrel, it emits a deadly, ghostly miasma, in a `3` AoE radius around. All other creatures caught in the miasma suffer `1D6` Pure Damage every Round. 
-  * The barrel has `30` HP and can only be attacked from immediately behind the Terrorghast. If the barrel is destroyed, the Terrorghast powers down, losing the ability to knock enemies around and only regains `-1` AP every Round. 
+  * The barrel has `30` HP and can only be attacked from immediately behind the Terrorghast. If the barrel is destroyed, the Terrorghast powers down, losing the ability to knock enemies around and regains `-1` AP every Round. 
 
 **Assets**: None
 
