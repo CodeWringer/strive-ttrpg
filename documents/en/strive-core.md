@@ -2423,7 +2423,9 @@ Defense is classified as follows:
 * If you have `0` AP left, you may make an **Emergency Defense**, which borrows `1` AP from your next Turn. You will start that future Turn with `1` AP less. You may make an Emergency Defense **only twice per Round**. 
 * If you have no Guarded, nor AP left *and* have already spent all Emergency Defenses, you can no longer Defend! In this case, the Attacker's Ob is always `1`. 
 
-*Wherever* Defense is concerned, you may either spend `1` AP or `1` Guarded to Defend, but not both at the same time. 
+*Wherever* Defense is concerned, you may either spend `1` AP or `1` Guarded to Defend, but not both at the same time. An exception to this applies only when a particular Defense costs more. 
+
+> An Attack that is noted as costing "`2` AP/Guarded" allows spending either `2` AP, OR `2` Guarded OR `1` AP and `1` Guarded to Defend. But in either case, to be allowed to even attempt the Defense, you must spend `2` points, in total. 
 
 ### AoE Defense
 Defending against [Area Of Effect](#area-of-effect) Attacks has the same Ob as the AoE Attack, plus one. If successful, you suffer only half (RD) of the AoE's Damage and effects. If effects cannot be reasonably halved, they can instead be avoided, altogether. If the AoE Attack has no Ob, treat it as if it has Ob `2`. This Defense works on a per-Character basis. Everyone affected must Defend themselves, although they may also [Defended by an ally](#defending-an-ally) to the same effect. 

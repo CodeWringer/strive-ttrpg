@@ -1041,8 +1041,8 @@ A large, kite-shaped or rectangular shield, which can protect every part of the 
 
 | Unthreatened           | Flanked           | Surrounded           |
 | ---------------------- | ----------------- | -------------------- |
-| `+1` [Edge](./strive-core.md#edge). | `+1D` for any Defense. |  |
-| `+1D` for any adjacent ally's Defense. | `+1D` for any adjacent ally's Defense. |  |
+| `+1` [Edge](./strive-core.md#edge) for any Defense. | `+1D` for any Defense. |  |
+| `+1D` for any adjacent ally's Defense, but only if the enemy is adjacent both to you and your ally. <br> May stack with the same Boon from adjacent allies. | `+1D` for any adjacent ally's Defense, but only if the enemy is adjacent both to you and your ally. <br> May stack with the same Boon from adjacent allies. |  |
 
 ### Weapon Families
 Following are fantasy-themed [Weapon-Families](./strive-core.md#weapon-family). These are broad abstractions for that kind of weapon. For example "Axe" makes no distinction between a hatchet or a huge double-bladed axe. 
@@ -1244,19 +1244,19 @@ Traits: [Melee](./strive-core.md#foundational-weapon-traits), [Long Reach](./str
 | 0     | Basic Attack         | 2  | Opposed     | Strike or stab a ST. <br> `≤ 1`: `7` Slashing OR `4` Piercing OR `3` Bludgeoning <br> `= 2`: `9` Slashing OR `6` Piercing OR `4` Bludgeoning <br> `≥ 3`: `12` Slashing OR `9` Piercing OR `6` Bludgeoning |
 | 1     | Helping Blade        | 1  |             | **Reaction**: When an adjacent ally Attacks a foe, grant them `+1D` for their Attack, as you attempt to bind the enemy's weapon with your own, granting your ally a brief opening. |
 | 2     | Half-Sword           | 2  | Opposed + 1 | **Reaction**: When being Attacked, parry the Attack in the half-sword grip and attempt to apply it as a lever on your foe. `-2` Ob if you are wearing medium or heavy armor. Throw your enemy to the ground, rendering them [Prone](./strive-core.md#prone) OR disarm them OR attack a weak spot and deal `5` Pure Damage. |
-| 3     | Whirlwind            | 3  | 2           | With energetic swings of your weapon, let yourself be turned around by the flying blade, spinning like a carroussel and moving in a direction of your choosing, up to `3` Fields far. All other creatures, including allies, immediately adjacent to you, are forced back by your onslaught. This does not provoke Opportunity Attacks against you but may provoke them for everyone you force back. <br> `≤ 1`: `4` Slashing; Knock-Back `1` Field <br> `= 2`: `5` Slashing; Knock-Back `2` Fields <br> `≥ 3`: `6` Slashing; Knock-Back `3` Fields |
+| 3     | Whirlwind            | 3  | 2           | With energetic swings of your weapon, let yourself be turned around by the flying blade, spinning like a carroussel and moving in a direction of your choosing, up to `3` Fields far. All other creatures, including allies, immediately adjacent to you, are forced back by your onslaught. This counts as an AoE `1` radius Attack. This does not provoke Opportunity Attacks against you but may provoke them for everyone you force back. <br> `≤ 1`: `4` Slashing; Knock-Back `1` Field <br> `= 2`: `5` Slashing; Knock-Back `2` Fields <br> `≥ 3`: `6` Slashing; Knock-Back `3` Fields |
 
 #### Weapon \<Chained Blade\> (Agi/Agi)
-Skill for [Chained Blade](#chained-blade) type weapons, an exotic and fantastical weapon type that uses an angled blade at the end of a light chain. A very versatile weapon that can be used to move yourself and foes around and to support an ally's Attacks. 
+Skill for [Chained Blade](#chained-blade) type weapons, an exotic and fantastical weapon type that uses an angled blade at the end of a light chain. A very versatile support weapon that rewards a high degree of mastery. 
 
-Traits: [Melee](./strive-core.md#foundational-weapon-traits), [Ranged (max. `8`)](./strive-core.md#foundational-weapon-traits), [Prefer Range](./strive-core.md#general-weapon-traits)
+Traits: [Melee](./strive-core.md#foundational-weapon-traits), [Ranged (max. `6`)](./strive-core.md#foundational-weapon-traits), [Prefer Range](./strive-core.md#general-weapon-traits)
 
 | Level | Name                 | AP | Ob          | Description <br> Damage                   |
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
 | 0     | Basic Attack         | 2  | Opposed     | Throw the weapon just past a ST and then with a flick, make it jump at their back. <br> `≤ 1`: `4` Slashing <br> `= 2`: `7` Slashing <br> `≥ 3`: `10` Slashing |
 | 0     | Come Closer          | 2  | Opposed     | Throw the weapon just past a ST and then yank it back, catching them with it and pulling them closer to you. If the target is much larger and/or heavier than you, then you may pull *yourself* closer to them, for the same distance. <br> `≤ 1`: `2` Fields; `2` Slashing <br> `= 2`: `3` Fields; `3` Slashing <br> `≥ 3`: `4` Fields; `4` Slashing |
-| 2     | Leg Sweep            | 2  | Opposed     | Swing the weapon at length and low, to sweep for an opponent's legs. Upon impact, yank the chain to sweep them off their feet, rendering them [Prone](./strive-core.md#prone). |
-| 4     | Think Twice          | 1  |             | **Reaction**: Upon one of your allies Attacking an enemy, you also throw your weapon straight at that enemy. Your ally's Attack is `-1` Ob easier as the enemy is confused by the two simultaneous Attacks! Your Attack does **not** cost the enemy any additional AP to Defend against and deals no Damage. Only possible once per Round. |
+| 2     | Leg Sweep            | 2  | Opposed - 1 | Swing the weapon at length and low, to sweep for an opponent's legs. Upon impact, yank the chain to sweep them off their feet, rendering them [Prone](./strive-core.md#prone). |
+| 4     | Think Twice          | 1  |             | **Reaction**: Once per Round, when an ally Attacks a foe, and the foe is in your weapon's reach, grant your ally `+1` [Edge](./strive-core.md#edge) for their Attack, as you throw your weapon in a feint at the same enemy, to confuse and distract them! |
 
 #### Weapon \<Crusher\> (Str/Tough)
 Skill for [Crusher](#crusher) type weapons, with a dedicated *impact zone*, such as clubs and maces. Benefits from your Strength and is good for tiring out foes. 
@@ -1266,8 +1266,8 @@ Traits: [Melee](./strive-core.md#foundational-weapon-traits)
 | Level | Name                 | AP | Ob          | Description <br> Damage                   |
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
 | 0     | Basic Attack         | 2  | Opposed     | Strike a ST. <br> `≤ 1`: `4` Bludgeoning <br> `= 2`: `5` Bludgeoning <br> `≥ 3`: `5 + Str` Bludgeoning |
-| 0     | Knockout Blow        | 2  | Oppose      | Strike a ST. <br> `≤ 1`: `3` Bludgeoning; `-2` [Stamina](./strive-core.md#stamina--strain) to the target. <br> `= 2`: `4` Bludgeoning; `-2` [Stamina](./strive-core.md#stamina--strain) to the target. <br> `≥ 3`: `5` Bludgeoning; `-3` [Stamina](./strive-core.md#stamina--strain) to the target. |
-| 0     | Mighty Smash         | 3  | Opposed + 1 | Strike a ST. Costs `2` AP/Guarded to Defend against! <br> `≤ 1`: `2 + Str` Bludgeoning; Knock-Back `1` Field <br> `= 2`: `3 + Str` Bludgeoning; Knock-Back `2` Fields <br> `≥ 3`: `5 + Str` Bludgeoning; Knock-Back `3` Fields |
+| 0     | Knockout Blow        | 2  | Opposed     | Strike a ST. <br> `≤ 1`: `3` Bludgeoning; `-2` [Stamina](./strive-core.md#stamina--strain) to the target. <br> `= 2`: `4` Bludgeoning; `-2` [Stamina](./strive-core.md#stamina--strain) to the target. <br> `≥ 3`: `5` Bludgeoning; `-3` [Stamina](./strive-core.md#stamina--strain) to the target. |
+| 1     | Mighty Smash         | 3  | Opposed + 1 | Strike a ST. Costs `2` AP/Guarded to Defend against! <br> `≤ 1`: `2 + Str` Bludgeoning; Knock-Back `1` Field <br> `= 2`: `3 + Str` Bludgeoning; Knock-Back `2` Fields <br> `≥ 3`: `5 + Str` Bludgeoning; Knock-Back `3` Fields |
 
 #### Weapon \<Polearm\> (Str/Tough)
 Skill for [Polearm](#polearm) type weapons, like halberds, voulges, bardiches and pollaxes. An ideal support weapon, that can be used from the back-row. 
