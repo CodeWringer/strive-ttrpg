@@ -549,7 +549,7 @@ Commands can be given to it verbally or non-verbally, via an input terminal acce
 | ------ | ------ | ------ | --- | ------------- | ------ | ----------------- |
 | 9      | 4      | 3      | 60  | Does not tire |        | `10/5/0` Slashing; `8/4/0` Piercing; `8/4/0` Bludgeoning; Poison immune; |
 
-**Traits**: [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr); 
+**Traits**: [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr); 
 
 **Skills**:
 * Shoot (Awar/Wit):
@@ -1551,7 +1551,7 @@ A large bird of prey that circles high above, with keen eyes searching for movem
 | ------ | ------ | ------ | --- | ---------- | --- | ----------- |
 | 11     | 4      | 0      | 30  | 6          |     |             |
 
-**Traits**: [Glider + Flyer](./strive-core.md#glider--1-points-1-cr)
+**Traits**: [Glider + Flyer](./strive-core.md#glider--2-points-2-cr)
 
 **Skills**:
 * **Raking Dive (Agi/Str)**:
@@ -1587,7 +1587,7 @@ Translucent bells drift through the skies, trailing delicate tendrils that sway 
 | ------ | ------ | ------ | --- | ---------- | --- | ----- |
 | 7      | 1      | 0      | 10  | 2          |     |       |
 
-**Traits**: [Glider + Flyer + Floater](./strive-core.md#glider--1-points-1-cr)
+**Traits**: [Glider + Flyer + Floater](./strive-core.md#glider--2-points-2-cr)
 
 **Skills**:
 
@@ -1624,7 +1624,7 @@ A flattened, leathery parasite with dozens of hooked limbs, the Hull Leech cling
 | ------ | ------ | ------ | --- | ---------- | --- | ----- |
 | 8      | 2      | 0      | 10  | 2          |     |       |
 
-**Traits**: [Climber + Sticky](./strive-core.md#climber--2-points-1-cr)
+**Traits**: [Climber + Sticky](./strive-core.md#climber--2-points-2-cr)
 
 **Skills**:
 * **Latch and Siphon (Agi/Str)**:
@@ -1659,7 +1659,7 @@ One of the stranger and more dangerous denizens of the skies is the imposing Kra
 | ------ | ------ | ------ | --- | ---------- | ------ | ---------------------------------------------------------------------- |
 | 21     | 9      | 3      | 100 | 20         | Edge   | `8/4/0` Slashing; `8/4/0` Piercing; `6/3/0` Bludgeoning;               |
 
-**Traits**: [Glider + Flyer + Floater](./strive-core.md#glider--1-points-1-cr)
+**Traits**: [Glider + Flyer + Floater](./strive-core.md#glider--2-points-2-cr)
 
 **Skills**:
 * **Tentacle Sweep (Str/Str)**:
@@ -1711,7 +1711,7 @@ A cyclopean, white and floating sphere that is often seen roaming islands in adv
 | ------ | ------ | ------ | --- | ---------- | ----------- | ----------------- |
 | 7      | 2      | 0      | 20  | 4          |             | `8` Slashing; `8` Piercing; `8` Bludgeoning; `8` Burning; Poison immune |
 
-**Traits**: Always floating; [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr); 
+**Traits**: Always floating; [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr); 
 
 **Assets**: `3` bulk salvageable Silversteel
 
@@ -1743,7 +1743,7 @@ Two tethered, elongated octahedrons, each with a central, beaming eye, float eff
 | ------ | ------ | ------ | --- | ---------- | ----------- | ----------------- |
 | 13     | 4      | 0      | 30  | 6          |             | `8` Slashing; `8` Piercing; `8` Bludgeoning; `8` Burning; Poison immune |
 
-**Traits**: Always floating; [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr); 
+**Traits**: Always floating; [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr); 
 
 **Assets**: `5` bulk salvageable Silversteel
 
@@ -1772,7 +1772,7 @@ A large bipedal Argentumite with a sword and a shield. One of the few that don't
 | ------ | ------ | ------ | --- | ---------- | ----------- | ----------------- |
 | 11     | 4      | 2      | 30  | 6          | Edge        | `8` Slashing; `8` Piercing; `8` Bludgeoning; `8` Burning; Poison immune |
 
-**Traits**: [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr); 
+**Traits**: [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr); 
 
 **Assets**: `5` bulk salvageable Silversteel
 
@@ -1807,7 +1807,7 @@ A multi-legged Pegasus-esque Argentumite. It would almost look friendly, if not 
 | ------ | ------ | ------ | --- | ---------- | ----------- | ----------------- |
 | 14     | 5      | 0      | 40  | 8          | Double Edge | `8` Slashing; `8` Piercing; `8` Bludgeoning; `8` Burning; Poison immune |
 
-**Traits**: Always floating; [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr); 
+**Traits**: Always floating; [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr); 
 
 **Assets**: `8` bulk salvageable Silversteel
 
@@ -1842,7 +1842,7 @@ This one looks like a diver in one of those bulky diving suits, covered in ether
 | ------ | ------ | ------ | --- | ---------- | ----------- | ----------------- |
 | 10     | 4      | 0      | 30  | 6          | Edge        | `8` Slashing; `8` Piercing; `8` Bludgeoning; `8` Burning; Poison immune |
 
-**Traits**: Always floating; [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr); 
+**Traits**: Always floating; [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr); 
 
 **Assets**: `6` bulk salvageable Silversteel
 
@@ -1874,7 +1874,7 @@ Giant and authoritative, this Argentumite commands respect, even from its enemie
 | ------ | ------ | ------ | --- | ---------- | ----------- | ----------------- |
 | 21     | 9      | 3      | 100 | 20         | Double Edge | `12` Slashing; `12` Piercing; `12` Bludgeoning; `12` Burning; `6` Freezing; Poison immune |
 
-**Traits**: Always floating; [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr); [Aura of Death](#aura-of-death)
+**Traits**: Always floating; [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr); [Aura of Death](#aura-of-death)
 
 **Assets**: `15` bulk salvageable Silversteel
 
@@ -2160,7 +2160,7 @@ A giant leech of undulating darkness that seeks out sources of light, to consume
 | --- | ------ | ------ | --- | ------- | --- | ----- |
 | 10  | 3      | 0      | 30  | 6       |     |       |
 
-**Traits**: [Climber + Sticky](./strive-core.md#climber--2-points-1-cr)
+**Traits**: [Climber + Sticky](./strive-core.md#climber--2-points-2-cr)
 
 **Skills**:
 * **Siphoning Maw (Agi/Str)**:
@@ -2194,7 +2194,7 @@ Like a tidal wave of tar-like darkness, this entity seeks to trap all light and 
 | -- | ------ | ------ | --- | ------- | ---- | ----- |
 | 24 | 9      | 4      | 100 | 20      | Edge |       |
 
-**Traits**: [Forceful](./strive-core.md#forceful--2-points-1-cr)
+**Traits**: [Forceful](./strive-core.md#forceful--1-points-1-cr)
 
 **Skills**:
 * **Black Tide (Str/Str)**:

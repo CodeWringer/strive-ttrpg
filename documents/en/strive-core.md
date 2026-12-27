@@ -501,39 +501,39 @@ By using STRIVE (that includes but is not limited to viewing, reading, referenci
   - [Combat Roles](#combat-roles)
   - [NPC Traits](#npc-traits)
     - [Mobility Traits](#mobility-traits)
-      - [Burrower (-2 points; +2 CR)](#burrower--2-points-2-cr)
-      - [Climber (-2 points; +1 CR)](#climber--2-points-1-cr)
-      - [Fast (-2 points; +1 CR)](#fast--2-points-1-cr)
-      - [Glider (-1 points; +1 CR)](#glider--1-points-1-cr)
-      - [Leaper (-3 points; +2 CR)](#leaper--3-points-2-cr)
+      - [Burrower (-3 points; +3 CR)](#burrower--3-points-3-cr)
+      - [Climber (-2 points; +2 CR)](#climber--2-points-2-cr)
+      - [Fast (-2 points; +2 CR)](#fast--2-points-2-cr)
+      - [Glider (-2 points; +2 CR)](#glider--2-points-2-cr)
+      - [Leaper (-3 points; +3 CR)](#leaper--3-points-3-cr)
       - [Swimmer (-1 point; +1 CR)](#swimmer--1-point-1-cr)
     - [Defensive Traits](#defensive-traits)
-      - [Armored (-2 points; +3 CR)](#armored--2-points-3-cr)
-      - [Camouflage (-3 points; +3 CR)](#camouflage--3-points-3-cr)
-      - [Danger Blood (-1 point; +1 CR)](#danger-blood--1-point-1-cr)
-      - [Danger-Touch (-3 points; +2 CR)](#danger-touch--3-points-2-cr)
-      - [Death Rattle (-2 points; +2 CR)](#death-rattle--2-points-2-cr)
-      - [Fortified Mind (-4 points; +1 CR)](#fortified-mind--4-points-1-cr)
-      - [Immovable (-2 points; +1 CR)](#immovable--2-points-1-cr)
-      - [Insurmountable (-4 points; +3 CR)](#insurmountable--4-points-3-cr)
-      - [Unstoppable (-2 points; +1 CR)](#unstoppable--2-points-1-cr)
-      - [Unstunnable (-3 points; +1 CR)](#unstunnable--3-points-1-cr)
+      - [Armored (-3 points; +4 CR)](#armored--3-points-4-cr)
+      - [Camouflage (-2 points; +3 CR)](#camouflage--2-points-3-cr)
+      - [Danger Blood (-1 point; +2 CR)](#danger-blood--1-point-2-cr)
+      - [Danger-Touch (-3 points; +3 CR)](#danger-touch--3-points-3-cr)
+      - [Death Rattle (-2 points; +3 CR)](#death-rattle--2-points-3-cr)
+      - [Fortified Mind (-1 points; +1 CR)](#fortified-mind--1-points-1-cr)
+      - [Immovable (-2 points; +2 CR)](#immovable--2-points-2-cr)
+      - [Insurmountable (-3 points; +4 CR)](#insurmountable--3-points-4-cr)
+      - [Unstoppable (-1 points; +1 CR)](#unstoppable--1-points-1-cr)
+      - [Unstunnable (-1 points; +2 CR)](#unstunnable--1-points-2-cr)
       - [Regenerator (-5 points; +3 CR)](#regenerator--5-points-3-cr)
     - [Offensive Traits](#offensive-traits)
       - [Cannot Miss (-3 points; +3 CR)](#cannot-miss--3-points-3-cr)
       - [Disease-Ridden (-1 point; +1 CR)](#disease-ridden--1-point-1-cr)
-      - [Forceful (-2 points; +1 CR)](#forceful--2-points-1-cr)
-      - [Poisoner (-4 points; +2 CR)](#poisoner--4-points-2-cr)
+      - [Forceful (-1 points; +1 CR)](#forceful--1-points-1-cr)
+      - [Poisoner (-2 points; +2 CR)](#poisoner--2-points-2-cr)
     - [Weakness Traits](#weakness-traits)
       - [Drowner (+1 point; -1 CR)](#drowner-1-point--1-cr)
-      - [Light-weight (+2 points; -1 CR)](#light-weight-2-points--1-cr)
-      - [Shambler (+2 points; -1 CR)](#shambler-2-points--1-cr)
+      - [Light-weight (+2 points; -2 CR)](#light-weight-2-points--2-cr)
+      - [Shambler (+3 points; -3 CR)](#shambler-3-points--3-cr)
       - [Sluggish (+4 points; -3 CR)](#sluggish-4-points--3-cr)
-      - [Vulnerable (+2 points; -1 CR)](#vulnerable-2-points--1-cr)
+      - [Vulnerable (+2 points; -2 CR)](#vulnerable-2-points--2-cr)
     - [Legendary Traits](#legendary-traits)
-      - [Gritty (-5 points; +4 CR)](#gritty--5-points-4-cr)
-      - [Hyperactive (-7 points; +4 CR)](#hyperactive--7-points-4-cr)
-      - [Inexorable (-5 points; +4 CR)](#inexorable--5-points-4-cr)
+      - [Gritty (-5 points; +6 CR)](#gritty--5-points-6-cr)
+      - [Hyperactive (-1 points; +1 CR)](#hyperactive--1-points-1-cr)
+      - [Inexorable (-3 points; +3 CR)](#inexorable--3-points-3-cr)
       - [Moon Affinity (-7 points; +4 CR)](#moon-affinity--7-points-4-cr)
       - [Hardened Spine (-10 points; +8 CR)](#hardened-spine--10-points-8-cr)
       - [Perfect Defense (-10 points; +8 CR)](#perfect-defense--10-points-8-cr)
@@ -4130,32 +4130,32 @@ However, you are not limited to creating balanced creatures. You can also design
 ### Mobility Traits
 These Traits can change up how a creature may engage the PCs, may allow them to circumvent hazards, quickly flee an encounter or reposition around the PCs. 
 
-#### Burrower (-2 points; +2 CR)
+#### Burrower (-3 points; +3 CR)
 The creature can burrow, moving up to `2` Fields, at a depth of up to `3` Fields, per AP spent. While burrowed, it cannot be targeted or make Attacks. 
 
 Additions:
 * `-N` points: Can burrow an additional `N * 2` Fields, per AP spent. 
 
-#### Climber (-2 points; +1 CR)
+#### Climber (-2 points; +2 CR)
 The creature is a natural climber, and can move at full speed while climbing, without Tests required. But this only applies to easily climbable surfaces that provide some actual grip, like a tree's bark, a rough cliff face or rope. It cannot climb perfectly flat surfaces or 
 
 Additions:
 * `-1` point: **Sticky**: The creature can cling to any surface, without restriction. 
 
-#### Fast (-2 points; +1 CR)
+#### Fast (-2 points; +2 CR)
 This creature moves an additional `+2` Fields, per AP spent. Exclusive with [Shambler](#shambler-2-points). 
 
 Additions:
 * `-N` points: Can move an additional `N * 2` Fields per AP spent. 
 
-#### Glider (-1 points; +1 CR)
+#### Glider (-2 points; +2 CR)
 The creature can glide at its normal movement speed, but only from higher to lower elevation. It does not suffer Damage from falling. 
 
 Additions:
 * `-1` point: **Floater**: Can also hover in mid-air. 
 * `-3` point: **Flyer**: Can move at full speed mid-air, as far and as long as it wants and at any elevation. 
 
-#### Leaper (-3 points; +2 CR)
+#### Leaper (-3 points; +3 CR)
 The creature can jump up to `6` Fields far, in a high arc, without provoking [Attacks of Opportunity](#opportunity-Attacks), over the heads of its foes. This costs `-1` [AP](./strive-core.md#action-points-ap) and `-1` [Stamina](#stamina--strain). 
 
 Additions:
@@ -4171,41 +4171,41 @@ Additions:
 ### Defensive Traits
 These Traits help a creature survive longer or at least deter certain forms of Attack against it. 
 
-#### Armored (-2 points; +3 CR)
+#### Armored (-3 points; +4 CR)
 The creature is naturally armored. You can spend up to `8` points on a Damage type it protects against. Cannot be armored against a Damage type it is also [Vulnerable](#vulnerable-2-points) against. 
 
 Additions:
 * `-N` points: **Heavily Armored**: You can spend an additional `N * 4` points on Damage protections. 
 
-#### Camouflage (-3 points; +3 CR)
+#### Camouflage (-2 points; +3 CR)
 The creature can become invisible, even in plain sight, at the cost of `3` AP. It will stay invisible for as long as it takes no offensive action. It can be detected with a successful [Observation](#observation-awarawar) or [Path-Finding](#path-finding-awarwit) Test, at Ob `3`. 
 
-#### Danger Blood (-1 point; +1 CR)
-When Damaged, strange-colored blood squirts out of the wound, causing `4` Acid/Poison/Burning/Freezing (choose one) Damage to all other, adjacent creatures. 
+#### Danger Blood (-1 point; +2 CR)
+When Damaged, strange-colored blood squirts out of the wound, causing `5` Acid/Poison/Burning/Freezing (choose one) Damage to all other, adjacent creatures. 
 
-#### Danger-Touch (-3 points; +2 CR)
-All melee Attackers against this creature suffer `6` points of a chosen type of Damage, even if they miss. 
+#### Danger-Touch (-3 points; +3 CR)
+All melee Attackers against this creature suffer `5` points of a chosen type of Damage, even if they miss. 
 
-#### Death Rattle (-2 points; +2 CR)
+#### Death Rattle (-2 points; +3 CR)
 Upon dying, the creature can invoke one of the following effects (you must choose one now):
 * **Explode**: Cause Damage to all adjacent creatures. Choose one: `2D4 + 2` of a chosen Damage type. 
 * **Terrifying** Screech: All foes in a `10` Field AoE radius around the creature must succeed a [Self-Control](#self-control-toughwit) Test at Ob `3`, or else become [Terrified](strive-core.md#terrified) for one Round. 
-* **Reprisal**: Move up to `8` and launch a final, desperate and free Attack against a foe, with Ob `-1`. 
-* **Splitter**: Split into two halves, which each reform to a whole shape. They retain half of your Attributes and half your maximum HP and with current HP set to their new maximum. This split can only occur once. 
+* **Reprisal**: Move up to `8` Fields and launch a final, desperate and free Attack against a foe, with Ob `-1`. After the Attack, regardless of its outcome, you expire. 
+* **Splitter**: Split into two halves, each of which reform to a whole shape. They retain half of your Attributes and half your maximum HP and with current HP set to their new maximum. This split can only occur once and your lesser halves cannot split again. 
 
-#### Fortified Mind (-4 points; +1 CR)
+#### Fortified Mind (-1 points; +1 CR)
 The creature cannot be [Terrified](#terrified), [Berserked](#berserk), made [Jealous](#jealous) or [Pacified](#pacified). 
 
-#### Immovable (-2 points; +1 CR)
+#### Immovable (-2 points; +2 CR)
 This creature cannot be [Force-Moved](strive-core.md#forced-movement). 
 
-#### Insurmountable (-4 points; +3 CR)
+#### Insurmountable (-3 points; +4 CR)
 This creature suffers `-1` degree of [Flanking](strive-core.md#flanking). It cannot become Surrounded.
 
-#### Unstoppable (-2 points; +1 CR)
+#### Unstoppable (-1 points; +1 CR)
 The creature cannot be stopped by [Opportunity Attacks](strive-core.md#opportunity-Attacks). 
 
-#### Unstunnable (-3 points; +1 CR)
+#### Unstunnable (-1 points; +2 CR)
 The creature cannot be [Stunned](strive-core.md#stunned). 
 
 #### Regenerator (-5 points; +3 CR)
@@ -4225,10 +4225,10 @@ The first Damage this creature deals on another that can contract diseases, will
 
 Suitable for: Any type of undead, rats and swamp creatures.
 
-#### Forceful (-2 points; +1 CR)
+#### Forceful (-1 points; +1 CR)
 Attacks that cause [Forced Movement](#forced-movement), have increased moving-distance by `+2` Fields. 
 
-#### Poisoner (-4 points; +2 CR)
+#### Poisoner (-2 points; +2 CR)
 Successful Attacks deal an additional `5` points of poison Damage. 
 
 ### Weakness Traits
@@ -4237,20 +4237,20 @@ These Traits grant a creature weaknesses that make it easier to defeat.
 #### Drowner (+1 point; -1 CR)
 If thrown in the water, the creature will drop like a rock. If it can drown, it will, unless rescued from such a horrible demise. Exclusive with [Swimmer](#swimmer--2-points)
 
-#### Light-weight (+2 points; -1 CR)
+#### Light-weight (+2 points; -2 CR)
 The creature is easier to force move and can be pushed an additional `2` Fields per instance of being moved. 
 
-#### Shambler (+2 points; -1 CR)
+#### Shambler (+3 points; -3 CR)
 The creature lacks finer motor skill and can move at most `2` Fields per AP spent. Exclusive with [Fast](#fast--2-points). 
 
 Suitable for: Zombies, heavy robots, primitive armored vehicles (e.g. very early tanks)
 
 #### Sluggish (+4 points; -3 CR)
-The creature is slow to think, move and act. It starts its Turn with only `+2` AP, instead of the default. Exclusive with [Hyperactive](#hyperactive--7-points). 
+The creature is slow to think, move and act. It starts its Turn with only `+3` AP, instead of the default. Exclusive with [Hyperactive](#hyperactive--7-points). 
 
 Suitable for: Creatures you wish to employ en masse, such as zombies, or powerful creatures whose action economy you wish to limit
 
-#### Vulnerable (+2 points; -1 CR)
+#### Vulnerable (+2 points; -2 CR)
 The creature is especially susceptible to a specific type of Damage, and will suffer an additional `5` points thereof, whenever it is suffered. Whatever Damage type it is vulnerable to, it cannot be [Armored](#armored--2-points) against. 
 
 This weakness Trait can be picked multiple times. 
@@ -4258,27 +4258,27 @@ This weakness Trait can be picked multiple times.
 ### Legendary Traits
 These are very powerful Traits that should be reserved for special creatures who should pose a considerable challenge. 
 
-#### Gritty (-5 points; +4 CR)
-This creature starts with and can use `5` [Grit Points](#grit-points), regains `+1` Grit Point at the start of its Turn and gains `+1` Grit Point whenever it suffers an [Injury](#injury). 
+#### Gritty (-5 points; +6 CR)
+This creature starts with and can use `3` [Grit Points](#grit-points), regains `+1` Grit Point at the start of its Turn and gains `+1` Grit Point whenever it suffers an [Injury](#injury). 
 
-#### Hyperactive (-7 points; +4 CR)
+#### Hyperactive (-1 points; +1 CR)
 This creature regains `+5` AP per Turn, instead of the default. Exclusive with [Sluggish](#sluggish-4-points). 
 
 Additions:
-* `-3` points: **Disruptive**: Gets to act once after every foe's Turn and regains `1` AP each time.
-* `-3` points: **Multi-Initiative**: Gets to act twice in a Round. The second initiative roll's result must be halved (rounded down). 
+* `-3` points, `+4` CR: **Disruptive**: Gets to act once after every foe's Turn and regains `1` AP each time.
+* `-3` points, `+4` CR: **Multi-Initiative**: Gets to act twice in a Round. The second initiative roll's result must be halved (rounded down). 
 
 Suitable for: Elites and boss enemies who typically face many enemies at once. This balances out the action economy. 
 
-#### Inexorable (-5 points; +4 CR)
+#### Inexorable (-3 points; +3 CR)
 This creature cannot lose [Stamina](#stamina--strain) through its own actions (i. e. Sprinting, Skills or Expertises). 
 
 Suitable for: Creatures that would *break* and be uninteresting to deal with, if they tired. Zombies, for example. Particularly suitable for foes that make heavy use of Stamina costing abilities. 
 
 #### Moon Affinity (-7 points; +4 CR)
-When basking in a full moon, the creature regains `6` HP at the start of its Turn and all its Attacks deal an additional `+4` points of Pure Damage.
+When basking in a full moon, the creature regains `5` HP at the start of its Turn and all its Attacks deal an additional `+5` points of Pure Damage.
 
-Gain the ability: **Moon Step**: At the cost of `1` AP, the creature can vanish into the moon light and re-appear in a spot also basked in moon light, up to `15` Fields away. It does not need line of sight to that spot. 
+Gain the ability: **Moon Step**: At the cost of `1` AP, the creature can vanish into the moon light and re-appear in a spot also basked in moon light, up to `10` Fields away. It does not need line of sight to that spot. 
 
 Suitable for: Creatures of the night, such as werewolves, vampires and ghosts. 
 
