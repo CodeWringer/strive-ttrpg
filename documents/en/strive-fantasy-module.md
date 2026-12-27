@@ -945,31 +945,34 @@ Additions to the [Core Armor Traits](./strive-core.md#armor-traits).
 #### Light Armor
 A set of light armor that doesn't impede the wearer much. Example: cloth armor like a gambeson. Might also be leather armor, if the leather comes from a creature whose skin is particularly tough and well suited to being used as armor. 
 
-* `+2` [Strain](./strive-core.md#stamina--strain) while worn. 
+Offers the best Bludgeoning protection, while virtually no Slashing protection. 
+
+* `+1` [Strain](./strive-core.md#stamina--strain) while worn. 
 * Bulk: `2`
 * Work-Rate: `3 / QoD`, PI: `18`
 
 | Protections          | Unthreatened | Flanked | Surrounded | 
 | -------------------- | ------------ | ------- | ---------- | 
-| **Slashing**         | 5            | 3       | 0          | 
-| **Piercing**         | 4            | 2       | 0          | 
-| **Bludgeoning**      | 4            | 2       | 0          | 
-| **Acid**             | 6            | 3       | 0          | 
+| **Slashing**         | 3            | 1       | 0          | 
+| **Piercing**         | 5            | 2       | 0          | 
+| **Bludgeoning**      | 7            | 3       | 0          | 
+| **Acid**             | 4            | 2       | 0          | 
 
 #### Medium Armor
-A set of medium armor with a good balance of protection and weight. Example: full chain mail armor, with or without a helmet. 
+A set of medium armor with a good balance of protection and encumbrance. Example: full chain mail armor, with or without a helmet. 
 
-* `+4` [Strain](./strive-core.md#stamina--strain) while worn. 
+Offers excellent Slashing protection, but little else. 
+
+* `+3` [Strain](./strive-core.md#stamina--strain) while worn. 
 * `+1` [Stability](./strive-core.md#stability-stabil) while worn.
 * `-1D` to [Stealth](./strive-core.md#stealth-agiawar) while worn. 
-* `-1D` to any Defense Tests while worn. 
 * Bulk: `3`
 * Work-Rate: `2 / QoD`, PI: `24`
 
 | Protections          | Unthreatened | Flanked | Surrounded | 
 | -------------------- | ------------ | ------- | ---------- | 
-| **Slashing**         | 6            | 3       | 0          | 
-| **Piercing**         | 6            | 3       | 0          | 
+| **Slashing**         | 8            | 2       | 0          | 
+| **Piercing**         | 4            | 2       | 0          | 
 | **Bludgeoning**      | 4            | 2       | 0          | 
 | **Acid**             | 4            | 2       | 0          | 
 | **Electrical**       | 6            | 3       | 0          |
@@ -977,10 +980,11 @@ A set of medium armor with a good balance of protection and weight. Example: ful
 #### Heavy Armor
 A set of heavy armor with excellent protection, at the cost of encumbering the wearer greatly. Example: full plate armor. 
 
-* `+6` [Strain](./strive-core.md#stamina--strain) while worn.
+Offers the best all-round protection, but has a particular weakness with Bludgeoning Damage - an armour's joints are its weakness and can deform when struck with force. 
+
+* `+5` [Strain](./strive-core.md#stamina--strain) while worn.
 * `+2` [Stability](./strive-core.md#stability-stabil) while worn.
-* `-3D` to [Stealth](./strive-core.md#stealth-agiawar) while worn. 
-* `-2D` to any Defense Tests while worn. 
+* `-2D` to [Stealth](./strive-core.md#stealth-agiawar) while worn. 
 * Bulk: `4`
 * Work-Rate: `2 / QoD`, PI: `24`
 
@@ -988,7 +992,7 @@ A set of heavy armor with excellent protection, at the cost of encumbering the w
 | -------------------- | ------------ | ------- | ---------- | 
 | **Slashing**         | 8            | 4       | 0          | 
 | **Piercing**         | 8            | 4       | 0          | 
-| **Bludgeoning**      | 6            | 3       | 0          | 
+| **Bludgeoning**      | 4            | 2       | 0          | 
 | **Acid**             | 6            | 3       | 0          | 
 | **Electrical**       | 6            | 3       | 0          | 
 
@@ -1013,12 +1017,10 @@ A small round or oblong shield commonly held as far from the body as possible, t
 
 | Unthreatened           | Flanked           | Surrounded           |
 | ---------------------- | ----------------- | -------------------- |
-| `+1D` for melee Defense. | `+1D` for melee Defense. |  |
-| `+1` [Edge](./strive-core.md#edge) for melee Defense against Piercing Attacks. | `+1D` for melee Defense against Piercing Attacks. | |
-| `-1D` for ranged Defense. | `-2D` for ranged Defense. | `-2D` for ranged Defense. |
+| `+1D` for any Melee Defense and `+1` [Edge](./strive-core.md#edge) against Melee Piercing Attacks. | `+1D` for Melee Defense. |  |
 
 #### Medium Shield
-A medium-sized, round or kite-shaped shield made from tough wood and leather or even metal, which offers good protection against most Attacks, while not encumbering the wielder too much. 
+A medium-sized, round or kite-shaped shield made from tough wood and leather or metal, which offers good protection against most Attacks, but also encumbering the wielder significantly. 
 
 * `+3` [Strain](./strive-core.md#stamina--strain) while wielded. 
 * `+1` [Stability](./strive-core.md#stability-stabil) while wielded.
@@ -1030,16 +1032,16 @@ A medium-sized, round or kite-shaped shield made from tough wood and leather or 
 | `+1` [Edge](./strive-core.md#edge) for any Defense. | `+1D` for any Defense. |  |
 
 #### Heavy Shield
-A large, kite-shaped or rectangular shield, which can protect every part of the fighter, from the shoulder down to the feet. Its weight is very tiring. 
+A large, kite-shaped or rectangular shield, which can protect every part of the fighter, from the shoulder down to the feet, but also encumbering the wielder greatly. 
 
-* `+6` [Strain](./strive-core.md#stamina--strain) while wielded.
+* `+4` [Strain](./strive-core.md#stamina--strain) while wielded.
 * `+2` [Stability](./strive-core.md#stability-stabil) while wielded.
 * Bulk: `4`
 * Work-Rate: `2 / QoD`, PI: `18`
 
 | Unthreatened           | Flanked           | Surrounded           |
 | ---------------------- | ----------------- | -------------------- |
-| `+2` [Edge](./strive-core.md#edge) for any Defense. | `+1` [Edge](./strive-core.md#edge) for any Defense. |  |
+| `+1` [Edge](./strive-core.md#edge) and `+1D` for any Defense. | `+1D` for any Defense. |  |
 
 ### Weapon Families
 Following are fantasy-themed [Weapon-Families](./strive-core.md#weapon-family). These are broad abstractions for that kind of weapon. For example "Axe" makes no distinction between a hatchet or a huge double-bladed axe. 
@@ -1215,7 +1217,7 @@ Traits: [Melee](./strive-core.md#foundational-weapon-traits)
 
 | Level | Name                 | AP | Ob          | Description <br> Damage                   |
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
-| 0     | Hack                 | 2  | Opposed     | Strike a ST. <br> `≤ 1`: `4` Slashing + `2` Bludgeoning <br> `= 2`: `5` Slashing + `3` Bludgeoning <br> `≥ 3`: `6` Slashing + `2 + Str` Bludgeoning |
+| 0     | Basic Attack         | 2  | Opposed     | Strike a ST. <br> `≤ 1`: `4` Slashing + `2` Bludgeoning <br> `= 2`: `5` Slashing + `3` Bludgeoning <br> `≥ 3`: `6` Slashing + `2 + Str` Bludgeoning |
 | 0     | Savage Slash         | 2  | Opposed + 1 | Strike a ST. <br> `≤ 1`: `3` Slashing; `+1` [Bleeding](./strive-core.md#bleeding) to the target (if it can bleed) <br> `= 2`: `3` Slashing; `+2` [Bleeding](./strive-core.md#bleeding) to the target (if it can bleed) <br> `≥ 3`:  `4` Slashing; `+3` [Bleeding](./strive-core.md#bleeding) to the target (if it can bleed) |
 | 2     | Cleave               | 3  | 2           | Attack up to `3` targets at once, in a `2` Field AoE cone in front of you. <br> `≤ 1`: `4` Slashing <br> `= 2`: `5` Slashing <br> `≥ 3`:  `6` Slashing |
 
@@ -1226,36 +1228,34 @@ Traits: [Melee](./strive-core.md#foundational-weapon-traits)
 
 | Level | Name                 | AP | Ob          | Description <br> Damage                   |
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
-| 0     | Slash                | 2  | Opposed     | Strike a ST. <br> `≤ 1`: `4` Slashing <br> `= 2`: `6` Slashing <br> `≥ 3`: `7` Slashing |
-| 0     | Stab                 | 2  | Opposed     | Strike a ST. <br> `≤ 1`: `5` Piercing <br> `= 2`: `6` Piercing <br> `≥ 3`: `8` Piercing |
+| 0     | Basic Attack         | 2  | Opposed     | Strike a ST. <br> `≤ 1`: `5` Piercing OR `4` Slashing <br> `= 2`: `6` Piercing OR `5` Slashing <br> `≥ 3`: `8` Piercing OR `6` Slashing |
 | 1     | Artery Cut           | 2  | Opposed + 1 | Strike a ST. <br> `≤ 1`: `2` Slashing; `+1` [Bleeding](./strive-core.md#bleeding) to the target (if it can bleed). <br> `= 2`: `3` Slashing; `+2` [Bleeding](./strive-core.md#bleeding) to the target (if it can bleed). <br> `≥ 3`: `5` Slashing; `+2` [Bleeding](./strive-core.md#bleeding) to the target (if it can bleed). |
 | 1     | Grappling Feint      | 2  | Opposed - 1 | Attack a ST with a feint, immediately close the distance and [Grapple](./strive-core.md#grappled) them. |
 | 2     | Target Weak-Spot     | 2  | Opposed + 2 | Strike a ST. `-2 Ob` against [Proned](./strive-core.md#prone) and/or [Grappled](./strive-core.md#grappled) targets. <br> `≤ 1`: `5` Pure <br> `= 2`: `6` Pure <br> `≥ 3`: `8` Pure |
 
 #### Weapon \<Long Blade\> (Agi/Str)
-Skill for any [Long Blade](#long-blade) type weapons, such as longswords and great-swords. Versatile and powerful with an emphasis on Slashing Damage. 
+Skill for any [Long Blade](#long-blade) type weapons, such as longswords and great-swords. Versatile and powerful, with an emphasis on Slashing Damage. 
 
 Traits: [Melee](./strive-core.md#foundational-weapon-traits), [Long Reach](./strive-core.md#general-weapon-traits)
 
 | Level | Name                 | AP | Ob          | Description <br> Damage                   |
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
-| 0     | Slash                | 2  | Opposed     | `≤ 1`: `5` Slashing <br> `= 2`: `8` Slashing <br> `≥ 3`: `12` Slashing |
-| 0     | Stab                 | 2  | Opposed     | `≤ 1`: `4` Piercing <br> `= 2`: `6` Piercing <br> `≥ 3`: `9` Piercing |
-| 1     | Cleave               | 3  | 2           | Attack up to `2` targets at once, in a `2` Field AoE cone in front of you. <br> `≤ 1`: `3` Slashing <br> `= 2`: `4` Slashing <br> `≥ 3`:  `6` Slashing |
+| 0     | Basic Attack         | 2  | Opposed     | Strike or stab a ST. <br> `≤ 1`: `6` Slashing OR `4` Piercing <br> `= 2`: `9` Slashing OR `6` Piercing<br> `≥ 3`: `12` Slashing OR `9` Piercing |
+| 1     | Cleave               | 3  | 2           | Attack up to `2` targets at once, in a `2` Field AoE cone in front of you. <br> `≤ 1`: `4` Slashing <br> `= 2`: `5` Slashing <br> `≥ 3`:  `6` Slashing |
 | 2     | Mord-Strike          | 2  | Opposed + 1 | Flip your weapon around and strike a ST on the head with the weight of the pommel. <br> `≤ 1`: `3` Bludgeoning <br> `= 2`: `4` Bludgeoning <br> `≥ 3`: `3 + Str` Bludgeoning |
 | 3     | Whirlwind            | 3  | 2           | With far reaching swings of your weapon, let yourself be turned around by the flying blade, spinning like a carroussel and moving in a direction of your choosing, up to `4` Fields far. All other Characters are forced back by your onslaught. This does not provoke Opportunity Attacks. <br> `≤ 1`: `1` Field <br> `= 2`: `2` Fields <br> `≥ 3`: `3` Fields |
 
 #### Weapon \<Chained Blade\> (Agi/Agi)
-Skill for [Chained Blade](#chained-blade) type weapons, an exotic and fantastical weapon type that uses an angled blade at the end of a light chain. A very versatile weapon that can move yourself and foes around and support an ally's Attacks. 
+Skill for [Chained Blade](#chained-blade) type weapons, an exotic and fantastical weapon type that uses an angled blade at the end of a light chain. A very versatile weapon that can be used to move yourself and foes around and to support an ally's Attacks. 
 
 Traits: [Melee](./strive-core.md#foundational-weapon-traits), [Ranged (max. `8`)](./strive-core.md#foundational-weapon-traits), [Prefer Range](./strive-core.md#general-weapon-traits)
 
 | Level | Name                 | AP | Ob          | Description <br> Damage                   |
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
-| 0     | Curved Toss          | 2  | Opposed     | Throw the weapon just past a ST and then with a flick, make it jump at their back. <br> `≤ 1`: `4` Slashing <br> `= 2`: `7` Slashing <br> `≥ 3`: `10` Slashing |
+| 0     | Basic Attack         | 2  | Opposed     | Throw the weapon just past a ST and then with a flick, make it jump at their back. <br> `≤ 1`: `4` Slashing <br> `= 2`: `7` Slashing <br> `≥ 3`: `10` Slashing |
 | 0     | Come Closer          | 2  | Opposed     | Throw the weapon just past a ST and then yank it back, catching them with it and pulling them closer to you. If the target is much larger and/or heavier than you, then you may pull *yourself* closer to them, for the same distance. <br> `≤ 1`: `2` Fields; `2` Slashing <br> `= 2`: `3` Fields; `3` Slashing <br> `≥ 3`: `4` Fields; `4` Slashing |
 | 2     | Leg Sweep            | 2  | Opposed     | Swing the weapon at length and low, to sweep for an opponent's legs. Upon impact, yank the chain to sweep them off their feet, rendering them [Prone](./strive-core.md#prone). |
-| 4     | Think Twice          | 1  |             | **Reaction**: Upon one of your allies Attacking an enemy, you also throw your weapon straight at that enemy. Your ally's Attack is `-1` Ob easier as the enemy is confused by the two simultaneous Attacks! Your Attack does **not** cost the enemy any additional AP to defend against and is successful only if your ally's Attack is successful. Only possible once per Round. |
+| 4     | Think Twice          | 1  |             | **Reaction**: Upon one of your allies Attacking an enemy, you also throw your weapon straight at that enemy. Your ally's Attack is `-1` Ob easier as the enemy is confused by the two simultaneous Attacks! Your Attack does **not** cost the enemy any additional AP to Defend against and deals no Damage. Only possible once per Round. |
 
 #### Weapon \<Crusher\> (Str/Tough)
 Skill for [Crusher](#crusher) type weapons, with a dedicated *impact zone*, such as clubs and maces. Benefits from your Strength and is good for tiring out foes. 
@@ -1264,9 +1264,9 @@ Traits: [Melee](./strive-core.md#foundational-weapon-traits)
 
 | Level | Name                 | AP | Ob          | Description <br> Damage                   |
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
-| 0     | Smash                | 2  | Opposed     | Strike a ST. <br> `≤ 1`: `4` Bludgeoning <br> `= 2`: `5` Bludgeoning <br> `≥ 3`: `5 + Str` Bludgeoning |
+| 0     | Basic Attack         | 2  | Opposed     | Strike a ST. <br> `≤ 1`: `4` Bludgeoning <br> `= 2`: `5` Bludgeoning <br> `≥ 3`: `5 + Str` Bludgeoning |
 | 0     | Knockout Blow        | 2  | Oppose      | Strike a ST. <br> `≤ 1`: `3` Bludgeoning; `-2` [Stamina](./strive-core.md#stamina--strain) to the target. <br> `= 2`: `4` Bludgeoning; `-2` [Stamina](./strive-core.md#stamina--strain) to the target. <br> `≥ 3`: `5` Bludgeoning; `-3` [Stamina](./strive-core.md#stamina--strain) to the target. |
-| 0     | Mighty Smash         | 2  | Opposed + 1 | Strike a ST. Costs `2` AP to defend against! <br> `≤ 1`: `5 + Str` Bludgeoning <br> `= 2`: `6 + Str` Bludgeoning <br> `≥ 3`: `7 + Str` Bludgeoning |
+| 0     | Mighty Smash         | 2  | Opposed + 1 | Strike a ST. Costs `2` AP to Defend against! <br> `≤ 1`: `4 + Str` Bludgeoning <br> `= 2`: `5 + Str` Bludgeoning <br> `≥ 3`: `6 + Str` Bludgeoning |
 
 #### Weapon \<Polearm\> (Str/Tough)
 Skill for [Polearm](#polearm) type weapons, like halberds, voulges, bardiches and pollaxes. An ideal support weapon, that can be used from the back-row. 
@@ -1275,14 +1275,12 @@ Traits: [Melee](./strive-core.md#foundational-weapon-traits), [Long Reach](./str
 
 | Level | Name                 | AP | Ob          | Description <br> Damage                   |
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
-| 0     | Slash                | 2  | Opposed     | Strike a ST. <br> `≤ 1`: `6` Slashing <br> `= 2`: `8` Slashing <br> `≥ 3`: `10` Slashing |
-| 0     | Stab                 | 2  | Opposed     | Strike a ST. <br> `≤ 1`: `6` Piercing <br> `= 2`: `7` Piercing <br> `≥ 3`: `8` Piercing |
-| 2     | Blade Barrier        | 3  |             | Until the start of your next Turn, whenever any Character moves **into** a spot within reach, can **freely** Attack that Character with a **Stab** at Ob `+1` and if successful, force them back `1` Field. |
-| 2     | Breakthrough         | 3  | Opposed     | Charge at a ST, up to `4` Fields away. <br> `≤ 1`: `4` Piercing; Knock-Back `1` Field <br> `= 2`: `4` Piercing; Knock-Back `2` Fields <br> `≥ 3`:  `5` Piercing; Knock-Back `3` Fields |
-| 2     | Cleave               | 3  | 2           | Attack up to `4` targets at once, in a `3` Field AoE cone in front of you. <br> `≤ 1`: `3` Slashing <br> `= 2`: `4` Slashing <br> `≥ 3`:  `5` Slashing |
+| 0     | Basic Attack         | 2  | Opposed     | Strike or stab a ST. <br> `≤ 1`: `5` Slashing OR `6` Piercing <br> `= 2`: `7` Slashing OR `7` Piercing <br> `≥ 3`: `10` Slashing OR `8` Piercing |
+| 1     | Blade Barrier        | 1  |             | **Concentration (2)**: Until the start of your next Turn, you can freely Attack, with a Basic Attack, any Character that moves into a spot within reach at Ob `+1` and if successful, force them back `1` Field. |
+| 2     | Cleave               | 3  | 2           | Attack up to `3` targets at once, in a `3` Field AoE cone in front of you. <br> `≤ 1`: `4` Slashing <br> `= 2`: `5` Slashing <br> `≥ 3`:  `7` Slashing |
 
 #### Weapon \<Short-Bow\> (Agi/Awar)
-Skill for [Short-Bow](#short-bow) type weapons. Versatile, but light on Damage. 
+Skill for [Short-Bow](#short-bow) type weapons. Versatile, but light on Damage and short-ranged. 
 
 Traits: [Ranged (10 DI)](./strive-core.md#foundational-weapon-traits), [Range Only](./strive-core.md#general-weapon-traits)
 
@@ -1290,12 +1288,12 @@ Traits: [Ranged (10 DI)](./strive-core.md#foundational-weapon-traits), [Range On
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
 | 0     | Loose                | 2  | Opposed     | Shoot a ST. <br> `≤ 1`: `4` Piercing <br> `= 2`: `5` Piercing <br> `≥ 3`: `6 + Awar` Piercing  |
 | 1     | Double Pin           | 2  | Opposed     | Shoot `2` MST in their foot, [Rooting](./strive-core.md#rooted) them in-place until the end of their next Turn. <br> `≤ 1`: `2` Piercing <br> `= 2`: `3` Piercing <br> `≥ 3`: `4` Piercing |
-| 2     | Double Shot          | 2  | Opposed + 1 | Shoot up to `2` MST at once. <br> `≤ 1`: `3` Piercing <br> `= 2`: `4` Piercing <br> `≥ 3`: `5` Piercing |
+| 2     | Double Shot          | 2  | Opposed + 1 | Shoot up to `2` MST at once. <br> `≤ 1`: `3` Piercing <br> `= 2`: `4` Piercing <br> `≥ 3`: `5 + Awar` Piercing |
 
 #### Weapon \<Longbow\> (Awar/Str)
-Skill for [Longbow](#longbow) type weapons. Great Damage, but no utility. 
+Skill for [Longbow](#longbow) type weapons. Great Damage and range, but no utility. 
 
-Traits: [Ranged (20 DI)](./strive-core.md#foundational-weapon-traits), [Range Only](./strive-core.md#general-weapon-traits)
+Traits: [Ranged (15 DI)](./strive-core.md#foundational-weapon-traits), [Range Only](./strive-core.md#general-weapon-traits)
 
 | Level | Name                 | AP | Ob          | Description <br> Damage                   |
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
@@ -1303,7 +1301,7 @@ Traits: [Ranged (20 DI)](./strive-core.md#foundational-weapon-traits), [Range On
 | 2     | Heavy Shot           | 2  | Opposed + 1 | Shoot a ST. `+1` [Strain](./strive-core.md#strain) to self. <br> `≤ 1`: `5 + Str` Piercing <br> `= 2`: `6 + Str` Piercing <br> `≥ 3`: `8 + Str` Piercing   |
 
 #### Weapon \<Crossbow\> (Awar/Awar)
-Skill for [Crossbow](#crossbow) type weapons. Deadly, but slow to reload and offering only little utility. 
+Skill for [Crossbow](#crossbow) type weapons. Deadly, with good range, but slow to reload and offering only little utility. 
 
 Traits: [Ranged (15 DI)](./strive-core.md#foundational-weapon-traits), [Prefer Range](./strive-core.md#general-weapon-traits), [Slow Reload](./strive-core.md#general-weapon-traits)
 
