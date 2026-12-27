@@ -945,31 +945,34 @@ Additions to the [Core Armor Traits](./strive-core.md#armor-traits).
 #### Light Armor
 A set of light armor that doesn't impede the wearer much. Example: cloth armor like a gambeson. Might also be leather armor, if the leather comes from a creature whose skin is particularly tough and well suited to being used as armor. 
 
-* `+2` [Strain](./strive-core.md#stamina--strain) while worn. 
+Offers the best Bludgeoning protection, while virtually no Slashing protection. 
+
+* `+1` [Strain](./strive-core.md#stamina--strain) while worn. 
 * Bulk: `2`
 * Work-Rate: `3 / QoD`, PI: `18`
 
 | Protections          | Unthreatened | Flanked | Surrounded | 
 | -------------------- | ------------ | ------- | ---------- | 
-| **Slashing**         | 5            | 3       | 0          | 
-| **Piercing**         | 4            | 2       | 0          | 
-| **Bludgeoning**      | 4            | 2       | 0          | 
-| **Acid**             | 6            | 3       | 0          | 
+| **Slashing**         | 3            | 2       | 0          | 
+| **Piercing**         | 5            | 3       | 0          | 
+| **Bludgeoning**      | 7            | 4       | 0          | 
+| **Acid**             | 4            | 2       | 0          | 
 
 #### Medium Armor
-A set of medium armor with a good balance of protection and weight. Example: full chain mail armor, with or without a helmet. 
+A set of medium armor with a good balance of protection and encumbrance. Example: full chain mail armor, with or without a helmet. 
 
-* `+4` [Strain](./strive-core.md#stamina--strain) while worn. 
+Offers excellent Slashing protection, but little else. 
+
+* `+3` [Strain](./strive-core.md#stamina--strain) while worn. 
 * `+1` [Stability](./strive-core.md#stability-stabil) while worn.
 * `-1D` to [Stealth](./strive-core.md#stealth-agiawar) while worn. 
-* `-1D` to any Defense Tests while worn. 
 * Bulk: `3`
 * Work-Rate: `2 / QoD`, PI: `24`
 
 | Protections          | Unthreatened | Flanked | Surrounded | 
 | -------------------- | ------------ | ------- | ---------- | 
-| **Slashing**         | 6            | 3       | 0          | 
-| **Piercing**         | 6            | 3       | 0          | 
+| **Slashing**         | 8            | 4       | 0          | 
+| **Piercing**         | 4            | 2       | 0          | 
 | **Bludgeoning**      | 4            | 2       | 0          | 
 | **Acid**             | 4            | 2       | 0          | 
 | **Electrical**       | 6            | 3       | 0          |
@@ -977,10 +980,11 @@ A set of medium armor with a good balance of protection and weight. Example: ful
 #### Heavy Armor
 A set of heavy armor with excellent protection, at the cost of encumbering the wearer greatly. Example: full plate armor. 
 
-* `+6` [Strain](./strive-core.md#stamina--strain) while worn.
+Offers the best all-round protection, but has a particular weakness with Bludgeoning Damage - an armour's joints are its weakness and can deform when struck with force. 
+
+* `+5` [Strain](./strive-core.md#stamina--strain) while worn.
 * `+2` [Stability](./strive-core.md#stability-stabil) while worn.
-* `-3D` to [Stealth](./strive-core.md#stealth-agiawar) while worn. 
-* `-2D` to any Defense Tests while worn. 
+* `-2D` to [Stealth](./strive-core.md#stealth-agiawar) while worn. 
 * Bulk: `4`
 * Work-Rate: `2 / QoD`, PI: `24`
 
@@ -988,7 +992,7 @@ A set of heavy armor with excellent protection, at the cost of encumbering the w
 | -------------------- | ------------ | ------- | ---------- | 
 | **Slashing**         | 8            | 4       | 0          | 
 | **Piercing**         | 8            | 4       | 0          | 
-| **Bludgeoning**      | 6            | 3       | 0          | 
+| **Bludgeoning**      | 4            | 2       | 0          | 
 | **Acid**             | 6            | 3       | 0          | 
 | **Electrical**       | 6            | 3       | 0          | 
 
@@ -1013,12 +1017,10 @@ A small round or oblong shield commonly held as far from the body as possible, t
 
 | Unthreatened           | Flanked           | Surrounded           |
 | ---------------------- | ----------------- | -------------------- |
-| `+1D` for melee Defense. | `+1D` for melee Defense. |  |
-| `+1` [Edge](./strive-core.md#edge) for melee Defense against Piercing Attacks. | `+1D` for melee Defense against Piercing Attacks. | |
-| `-1D` for ranged Defense. | `-2D` for ranged Defense. | `-2D` for ranged Defense. |
+| `+1D` for any Melee Defense and `+1` [Edge](./strive-core.md#edge) against Melee Piercing Attacks. | `+1D` for Melee Defense. |  |
 
 #### Medium Shield
-A medium-sized, round or kite-shaped shield made from tough wood and leather or even metal, which offers good protection against most Attacks, while not encumbering the wielder too much. 
+A medium-sized, round or kite-shaped shield made from tough wood and leather or metal, which offers good protection against most Attacks, but also encumbering the wielder significantly. 
 
 * `+3` [Strain](./strive-core.md#stamina--strain) while wielded. 
 * `+1` [Stability](./strive-core.md#stability-stabil) while wielded.
@@ -1030,16 +1032,17 @@ A medium-sized, round or kite-shaped shield made from tough wood and leather or 
 | `+1` [Edge](./strive-core.md#edge) for any Defense. | `+1D` for any Defense. |  |
 
 #### Heavy Shield
-A large, kite-shaped or rectangular shield, which can protect every part of the fighter, from the shoulder down to the feet. Its weight is very tiring. 
+A large, kite-shaped or rectangular shield, which can protect every part of the fighter, from the shoulder down to the feet and can passively help defend adjacent allies, but also encumbers the wielder greatly. 
 
-* `+6` [Strain](./strive-core.md#stamina--strain) while wielded.
+* `+4` [Strain](./strive-core.md#stamina--strain) while wielded.
 * `+2` [Stability](./strive-core.md#stability-stabil) while wielded.
 * Bulk: `4`
 * Work-Rate: `2 / QoD`, PI: `18`
 
 | Unthreatened           | Flanked           | Surrounded           |
 | ---------------------- | ----------------- | -------------------- |
-| `+2` [Edge](./strive-core.md#edge) for any Defense. | `+1` [Edge](./strive-core.md#edge) for any Defense. |  |
+| `+1` [Edge](./strive-core.md#edge) for any Defense. | `+1D` for any Defense. |  |
+| `+1D` for any adjacent ally's Defense, but only if the enemy is adjacent both to you and your ally. <br> May stack with the same Boon from adjacent allies. | `+1D` for any adjacent ally's Defense, but only if the enemy is adjacent both to you and your ally. <br> May stack with the same Boon from adjacent allies. |  |
 
 ### Weapon Families
 Following are fantasy-themed [Weapon-Families](./strive-core.md#weapon-family). These are broad abstractions for that kind of weapon. For example "Axe" makes no distinction between a hatchet or a huge double-bladed axe. 
@@ -1215,9 +1218,9 @@ Traits: [Melee](./strive-core.md#foundational-weapon-traits)
 
 | Level | Name                 | AP | Ob          | Description <br> Damage                   |
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
-| 0     | Hack                 | 2  | Opposed     | Strike a ST. <br> `≤ 1`: `4` Slashing + `2` Bludgeoning <br> `= 2`: `5` Slashing + `3` Bludgeoning <br> `≥ 3`: `6` Slashing + `2 + Str` Bludgeoning |
-| 0     | Savage Slash         | 2  | Opposed + 1 | Strike a ST. <br> `≤ 1`: `3` Slashing; `+1` [Bleeding](./strive-core.md#bleeding) to the target (if it can bleed) <br> `= 2`: `3` Slashing; `+2` [Bleeding](./strive-core.md#bleeding) to the target (if it can bleed) <br> `≥ 3`:  `4` Slashing; `+3` [Bleeding](./strive-core.md#bleeding) to the target (if it can bleed) |
-| 2     | Cleave               | 3  | 2           | Attack up to `3` targets at once, in a `2` Field AoE cone in front of you. <br> `≤ 1`: `4` Slashing <br> `= 2`: `5` Slashing <br> `≥ 3`:  `6` Slashing |
+| 0     | Basic Attack         | 2  | Opposed     | Strike a ST. <br> `≤ 1`: `5` Slashing OR `5` Bludgeoning <br> `= 2`: `7` Slashing OR `6` Bludgeoning <br> `≥ 3`: `10` Slashing OR `8` Bludgeoning |
+| 0     | Savage Slash         | 2  | Opposed + 1 | Strike a ST, focusing on a precise cut. <br> `≤ 1`: `5` Slashing; `+1` [Bleeding](./strive-core.md#bleeding) <br> `= 2`: `6` Slashing; `+2` [Bleeding](./strive-core.md#bleeding) <br> `≥ 3`:  `7` Slashing; `+3` [Bleeding](./strive-core.md#bleeding) |
+| 2     | Cleave               | 3  | 2           | Attack up to `2` targets at once, in a `2` Field AoE cone in front of you. <br> `≤ 1`: `5` Slashing <br> `= 2`: `5` Slashing; `+1` [Bleeding](./strive-core.md#bleeding) <br> `≥ 3`: `7` Slashing; `+1` [Bleeding](./strive-core.md#bleeding) |
 
 #### Weapon \<Light Blade\> (Agi/Str)
 Skill for any [Light Blade](#light-blade) type weapons, such as daggers and one-handed swords. Versatile, but best used against inconvenienced foes, with an emphasis on Piercing Damage. 
@@ -1226,36 +1229,34 @@ Traits: [Melee](./strive-core.md#foundational-weapon-traits)
 
 | Level | Name                 | AP | Ob          | Description <br> Damage                   |
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
-| 0     | Slash                | 2  | Opposed     | Strike a ST. <br> `≤ 1`: `4` Slashing <br> `= 2`: `6` Slashing <br> `≥ 3`: `7` Slashing |
-| 0     | Stab                 | 2  | Opposed     | Strike a ST. <br> `≤ 1`: `5` Piercing <br> `= 2`: `6` Piercing <br> `≥ 3`: `8` Piercing |
-| 1     | Artery Cut           | 2  | Opposed + 1 | Strike a ST. <br> `≤ 1`: `2` Slashing; `+1` [Bleeding](./strive-core.md#bleeding) to the target (if it can bleed). <br> `= 2`: `3` Slashing; `+2` [Bleeding](./strive-core.md#bleeding) to the target (if it can bleed). <br> `≥ 3`: `5` Slashing; `+2` [Bleeding](./strive-core.md#bleeding) to the target (if it can bleed). |
+| 0     | Basic Attack         | 2  | Opposed     | Strike a ST. <br> `≤ 1`: `6` Piercing OR `3` Slashing <br> `= 2`: `7` Piercing OR `4` Slashing <br> `≥ 3`: `9` Piercing OR `6` Slashing |
+| 1     | Artery Cut           | 2  | Opposed + 1 | Target a ST's arteries. `-1 Ob` against [Proned](./strive-core.md#prone) or [Grappled](./strive-core.md#grappled) targets. <br> `≤ 1`: `1` Pure; `+1` [Bleeding](./strive-core.md#bleeding) <br> `= 2`: `2` Pure; `+2` [Bleeding](./strive-core.md#bleeding) <br> `≥ 3`: `3` Pure; `+3` [Bleeding](./strive-core.md#bleeding) |
 | 1     | Grappling Feint      | 2  | Opposed - 1 | Attack a ST with a feint, immediately close the distance and [Grapple](./strive-core.md#grappled) them. |
-| 2     | Target Weak-Spot     | 2  | Opposed + 2 | Strike a ST. `-2 Ob` against [Proned](./strive-core.md#prone) and/or [Grappled](./strive-core.md#grappled) targets. <br> `≤ 1`: `5` Pure <br> `= 2`: `6` Pure <br> `≥ 3`: `8` Pure |
+| 2     | Target Weak-Spot     | 2  | Opposed + 2 | Strike a ST. `-2 Ob` against [Proned](./strive-core.md#prone) or [Grappled](./strive-core.md#grappled) targets. <br> `≤ 1`: `5` Pure <br> `= 2`: `6` Pure <br> `≥ 3`: `8` Pure |
 
 #### Weapon \<Long Blade\> (Agi/Str)
-Skill for any [Long Blade](#long-blade) type weapons, such as longswords and great-swords. Versatile and powerful with an emphasis on Slashing Damage. 
+Skill for any [Long Blade](#long-blade) type weapons, such as longswords and great-swords. Versatile and powerful, with an emphasis on Slashing Damage. 
 
 Traits: [Melee](./strive-core.md#foundational-weapon-traits), [Long Reach](./strive-core.md#general-weapon-traits)
 
 | Level | Name                 | AP | Ob          | Description <br> Damage                   |
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
-| 0     | Slash                | 2  | Opposed     | `≤ 1`: `5` Slashing <br> `= 2`: `8` Slashing <br> `≥ 3`: `12` Slashing |
-| 0     | Stab                 | 2  | Opposed     | `≤ 1`: `4` Piercing <br> `= 2`: `6` Piercing <br> `≥ 3`: `9` Piercing |
-| 1     | Cleave               | 3  | 2           | Attack up to `2` targets at once, in a `2` Field AoE cone in front of you. <br> `≤ 1`: `3` Slashing <br> `= 2`: `4` Slashing <br> `≥ 3`:  `6` Slashing |
-| 2     | Mord-Strike          | 2  | Opposed + 1 | Flip your weapon around and strike a ST on the head with the weight of the pommel. <br> `≤ 1`: `3` Bludgeoning <br> `= 2`: `4` Bludgeoning <br> `≥ 3`: `3 + Str` Bludgeoning |
-| 3     | Whirlwind            | 3  | 2           | With far reaching swings of your weapon, let yourself be turned around by the flying blade, spinning like a carroussel and moving in a direction of your choosing, up to `4` Fields far. All other Characters are forced back by your onslaught. This does not provoke Opportunity Attacks. <br> `≤ 1`: `1` Field <br> `= 2`: `2` Fields <br> `≥ 3`: `3` Fields |
+| 0     | Basic Attack         | 2  | Opposed     | Strike or stab a ST. <br> `≤ 1`: `7` Slashing OR `4` Piercing OR `3` Bludgeoning <br> `= 2`: `9` Slashing OR `6` Piercing OR `4` Bludgeoning <br> `≥ 3`: `12` Slashing OR `9` Piercing OR `6` Bludgeoning |
+| 1     | Helping Blade        | 1  |             | **Reaction**: When an adjacent ally Attacks a foe, grant them `+1D` for their Attack, as you attempt to bind the enemy's weapon with your own, granting your ally a brief opening. |
+| 2     | Half-Sword           | 2  | Opposed + 1 | **Reaction**: When being Attacked, parry the Attack in the half-sword grip and attempt to apply it as a lever on your foe. `-2` Ob if you are wearing medium or heavy armor. Throw your enemy to the ground, rendering them [Prone](./strive-core.md#prone) OR disarm them OR attack a weak spot and deal `5` Pure Damage. |
+| 3     | Whirlwind            | 3  | 2           | With energetic swings of your weapon, let yourself be turned around by the flying blade, spinning like a carroussel and moving in a direction of your choosing, up to `3` Fields far. All other creatures, including allies, immediately adjacent to you, are forced back by your onslaught. This counts as an AoE `1` radius Attack. This does not provoke Opportunity Attacks against you but may provoke them for everyone you force back. <br> `≤ 1`: `4` Slashing; Knock-Back `1` Field <br> `= 2`: `5` Slashing; Knock-Back `2` Fields <br> `≥ 3`: `6` Slashing; Knock-Back `3` Fields |
 
 #### Weapon \<Chained Blade\> (Agi/Agi)
-Skill for [Chained Blade](#chained-blade) type weapons, an exotic and fantastical weapon type that uses an angled blade at the end of a light chain. A very versatile weapon that can move yourself and foes around and support an ally's Attacks. 
+Skill for [Chained Blade](#chained-blade) type weapons, an exotic and fantastical weapon type that uses an angled blade at the end of a light chain. A very versatile support weapon that rewards a high degree of mastery. 
 
-Traits: [Melee](./strive-core.md#foundational-weapon-traits), [Ranged (max. `8`)](./strive-core.md#foundational-weapon-traits), [Prefer Range](./strive-core.md#general-weapon-traits)
+Traits: [Melee](./strive-core.md#foundational-weapon-traits), [Ranged (max. `6`)](./strive-core.md#foundational-weapon-traits), [Prefer Range](./strive-core.md#general-weapon-traits)
 
 | Level | Name                 | AP | Ob          | Description <br> Damage                   |
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
-| 0     | Curved Toss          | 2  | Opposed     | Throw the weapon just past a ST and then with a flick, make it jump at their back. <br> `≤ 1`: `4` Slashing <br> `= 2`: `7` Slashing <br> `≥ 3`: `10` Slashing |
+| 0     | Basic Attack         | 2  | Opposed     | Throw the weapon just past a ST and then with a flick, make it jump at their back. <br> `≤ 1`: `4` Slashing <br> `= 2`: `7` Slashing <br> `≥ 3`: `10` Slashing |
 | 0     | Come Closer          | 2  | Opposed     | Throw the weapon just past a ST and then yank it back, catching them with it and pulling them closer to you. If the target is much larger and/or heavier than you, then you may pull *yourself* closer to them, for the same distance. <br> `≤ 1`: `2` Fields; `2` Slashing <br> `= 2`: `3` Fields; `3` Slashing <br> `≥ 3`: `4` Fields; `4` Slashing |
-| 2     | Leg Sweep            | 2  | Opposed     | Swing the weapon at length and low, to sweep for an opponent's legs. Upon impact, yank the chain to sweep them off their feet, rendering them [Prone](./strive-core.md#prone). |
-| 4     | Think Twice          | 1  |             | **Reaction**: Upon one of your allies Attacking an enemy, you also throw your weapon straight at that enemy. Your ally's Attack is `-1` Ob easier as the enemy is confused by the two simultaneous Attacks! Your Attack does **not** cost the enemy any additional AP to defend against and is successful only if your ally's Attack is successful. Only possible once per Round. |
+| 2     | Leg Sweep            | 2  | Opposed - 1 | Swing the weapon at length and low, to sweep for an opponent's legs. Upon impact, yank the chain to sweep them off their feet, rendering them [Prone](./strive-core.md#prone). |
+| 4     | Think Twice          | 1  |             | **Reaction**: Once per Round, when an ally Attacks a foe, and the foe is in your weapon's reach, grant your ally `+1` [Edge](./strive-core.md#edge) for their Attack, as you throw your weapon in a feint at the same enemy, to confuse and distract them! |
 
 #### Weapon \<Crusher\> (Str/Tough)
 Skill for [Crusher](#crusher) type weapons, with a dedicated *impact zone*, such as clubs and maces. Benefits from your Strength and is good for tiring out foes. 
@@ -1264,9 +1265,9 @@ Traits: [Melee](./strive-core.md#foundational-weapon-traits)
 
 | Level | Name                 | AP | Ob          | Description <br> Damage                   |
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
-| 0     | Smash                | 2  | Opposed     | Strike a ST. <br> `≤ 1`: `4` Bludgeoning <br> `= 2`: `5` Bludgeoning <br> `≥ 3`: `5 + Str` Bludgeoning |
-| 0     | Knockout Blow        | 2  | Oppose      | Strike a ST. <br> `≤ 1`: `3` Bludgeoning; `-2` [Stamina](./strive-core.md#stamina--strain) to the target. <br> `= 2`: `4` Bludgeoning; `-2` [Stamina](./strive-core.md#stamina--strain) to the target. <br> `≥ 3`: `5` Bludgeoning; `-3` [Stamina](./strive-core.md#stamina--strain) to the target. |
-| 0     | Mighty Smash         | 2  | Opposed + 1 | Strike a ST. Costs `2` AP to defend against! <br> `≤ 1`: `5 + Str` Bludgeoning <br> `= 2`: `6 + Str` Bludgeoning <br> `≥ 3`: `7 + Str` Bludgeoning |
+| 0     | Basic Attack         | 2  | Opposed     | Strike a ST. <br> `≤ 1`: `4` Bludgeoning <br> `= 2`: `5` Bludgeoning <br> `≥ 3`: `5 + Str` Bludgeoning |
+| 0     | Knockout Blow        | 2  | Opposed     | Strike a ST. <br> `≤ 1`: `3` Bludgeoning; `-2` [Stamina](./strive-core.md#stamina--strain) to the target. <br> `= 2`: `4` Bludgeoning; `-2` [Stamina](./strive-core.md#stamina--strain) to the target. <br> `≥ 3`: `5` Bludgeoning; `-3` [Stamina](./strive-core.md#stamina--strain) to the target. |
+| 1     | Mighty Smash         | 3  | Opposed + 1 | Strike a ST. Costs `2` AP/Guarded to Defend against! <br> `≤ 1`: `2 + Str` Bludgeoning; Knock-Back `1` Field <br> `= 2`: `3 + Str` Bludgeoning; Knock-Back `2` Fields <br> `≥ 3`: `5 + Str` Bludgeoning; Knock-Back `3` Fields |
 
 #### Weapon \<Polearm\> (Str/Tough)
 Skill for [Polearm](#polearm) type weapons, like halberds, voulges, bardiches and pollaxes. An ideal support weapon, that can be used from the back-row. 
@@ -1275,14 +1276,12 @@ Traits: [Melee](./strive-core.md#foundational-weapon-traits), [Long Reach](./str
 
 | Level | Name                 | AP | Ob          | Description <br> Damage                   |
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
-| 0     | Slash                | 2  | Opposed     | Strike a ST. <br> `≤ 1`: `6` Slashing <br> `= 2`: `8` Slashing <br> `≥ 3`: `10` Slashing |
-| 0     | Stab                 | 2  | Opposed     | Strike a ST. <br> `≤ 1`: `6` Piercing <br> `= 2`: `7` Piercing <br> `≥ 3`: `8` Piercing |
-| 2     | Blade Barrier        | 3  |             | Until the start of your next Turn, whenever any Character moves **into** a spot within reach, can **freely** Attack that Character with a **Stab** at Ob `+1` and if successful, force them back `1` Field. |
-| 2     | Breakthrough         | 3  | Opposed     | Charge at a ST, up to `4` Fields away. <br> `≤ 1`: `4` Piercing; Knock-Back `1` Field <br> `= 2`: `4` Piercing; Knock-Back `2` Fields <br> `≥ 3`:  `5` Piercing; Knock-Back `3` Fields |
-| 2     | Cleave               | 3  | 2           | Attack up to `4` targets at once, in a `3` Field AoE cone in front of you. <br> `≤ 1`: `3` Slashing <br> `= 2`: `4` Slashing <br> `≥ 3`:  `5` Slashing |
+| 0     | Basic Attack         | 2  | Opposed     | Strike or stab a ST. <br> `≤ 1`: `5` Slashing OR `6` Piercing <br> `= 2`: `7` Slashing OR `7` Piercing <br> `≥ 3`: `10` Slashing OR `8` Piercing |
+| 1     | Blade Barrier        | 1  |             | **Concentration (2)**: Until the start of your next Turn, you can freely Attack, with a Basic Attack, any creature that moves into a spot within reach at Ob `+1` and if successful, force them back `1` Field. However, you can do so only once per creature, per Round. |
+| 2     | Snatch               | 3  | 2           | Attack up to `2` targets at once, in a `3` Field AoE line in front of you and drive them back, or pull them closer. <br> `≤ 1`: `4` Piercing; Pull `1` OR Knock-Back `1` <br> `= 2`: `5` Piercing; Pull `2` OR Knock-Back `2` <br> `≥ 3`: `7` Piercing; Pull `3` OR Knock-Back `3` |
 
 #### Weapon \<Short-Bow\> (Agi/Awar)
-Skill for [Short-Bow](#short-bow) type weapons. Versatile, but light on Damage. 
+Skill for [Short-Bow](#short-bow) type weapons. Versatile, but light on Damage and short-ranged. 
 
 Traits: [Ranged (10 DI)](./strive-core.md#foundational-weapon-traits), [Range Only](./strive-core.md#general-weapon-traits)
 
@@ -1290,12 +1289,12 @@ Traits: [Ranged (10 DI)](./strive-core.md#foundational-weapon-traits), [Range On
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
 | 0     | Loose                | 2  | Opposed     | Shoot a ST. <br> `≤ 1`: `4` Piercing <br> `= 2`: `5` Piercing <br> `≥ 3`: `6 + Awar` Piercing  |
 | 1     | Double Pin           | 2  | Opposed     | Shoot `2` MST in their foot, [Rooting](./strive-core.md#rooted) them in-place until the end of their next Turn. <br> `≤ 1`: `2` Piercing <br> `= 2`: `3` Piercing <br> `≥ 3`: `4` Piercing |
-| 2     | Double Shot          | 2  | Opposed + 1 | Shoot up to `2` MST at once. <br> `≤ 1`: `3` Piercing <br> `= 2`: `4` Piercing <br> `≥ 3`: `5` Piercing |
+| 2     | Double Shot          | 2  | Opposed + 1 | Shoot up to `2` MST at once. <br> `≤ 1`: `3` Piercing <br> `= 2`: `4` Piercing <br> `≥ 3`: `5 + Awar` Piercing |
 
 #### Weapon \<Longbow\> (Awar/Str)
-Skill for [Longbow](#longbow) type weapons. Great Damage, but no utility. 
+Skill for [Longbow](#longbow) type weapons. Great Damage and range, but no utility. 
 
-Traits: [Ranged (20 DI)](./strive-core.md#foundational-weapon-traits), [Range Only](./strive-core.md#general-weapon-traits)
+Traits: [Ranged (15 DI)](./strive-core.md#foundational-weapon-traits), [Range Only](./strive-core.md#general-weapon-traits)
 
 | Level | Name                 | AP | Ob          | Description <br> Damage                   |
 | ----- | -------------------- | -- | ----------- | ----------------------------------------- |
@@ -1303,7 +1302,7 @@ Traits: [Ranged (20 DI)](./strive-core.md#foundational-weapon-traits), [Range On
 | 2     | Heavy Shot           | 2  | Opposed + 1 | Shoot a ST. `+1` [Strain](./strive-core.md#strain) to self. <br> `≤ 1`: `5 + Str` Piercing <br> `= 2`: `6 + Str` Piercing <br> `≥ 3`: `8 + Str` Piercing   |
 
 #### Weapon \<Crossbow\> (Awar/Awar)
-Skill for [Crossbow](#crossbow) type weapons. Deadly, but slow to reload and offering only little utility. 
+Skill for [Crossbow](#crossbow) type weapons. Deadly, with good range, but slow to reload and offering only little utility. 
 
 Traits: [Ranged (15 DI)](./strive-core.md#foundational-weapon-traits), [Prefer Range](./strive-core.md#general-weapon-traits), [Slow Reload](./strive-core.md#general-weapon-traits)
 
@@ -2529,10 +2528,10 @@ Whether through the bite, or blood, a Werewolf's curse transforms its victim int
 | 13     | 4      | 0      | 30  | 6          | 5D     |                   |
 
 **Traits**:
-* [Fast](./strive-core.md#fast--2-points-1-cr)
-* [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr)
-* [Hyperactive + Multi-Initiative](./strive-core.md#hyperactive--7-points-4-cr)
-* [Gritty](./strive-core.md#gritty--5-points-4-cr)
+* [Fast](./strive-core.md#fast--2-points-2-cr)
+* [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr)
+* [Hyperactive + Multi-Initiative](./strive-core.md#hyperactive--1-points-1-cr)
+* [Gritty](./strive-core.md#gritty--5-points-6-cr)
 * [Moon Affinity](./strive-core.md#moon-affinity--7-points-4-cr);
 
 **Assets**: None
@@ -2577,9 +2576,9 @@ Warped bones are held together by sinew and parched remnants of skin. The heavil
 | 12     | 6      | 0      | 30  | 6          | 3D     |                   |
 
 **Traits**:
-* [Fast](./strive-core.md#fast--2-points-1-cr)
-* [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr)
-* [Climber + Sticky](./strive-core.md#climber--2-points-1-cr)
+* [Fast](./strive-core.md#fast--2-points-2-cr)
+* [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr)
+* [Climber + Sticky](./strive-core.md#climber--2-points-2-cr)
 
 **Assets**: None
 
@@ -2645,8 +2644,8 @@ A massive, bipedal abomination. Its thin limbs are too long for its proportions,
 
 **Traits**:
 * [The Flesh is Malleable](#the-flesh-is-malleable)
-* [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr)
-* [Hyperactive + Multi-Initiative](./strive-core.md#hyperactive--7-points-4-cr)
+* [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr)
+* [Hyperactive + Multi-Initiative](./strive-core.md#hyperactive--1-points-1-cr)
 
 **Assets**: None
 
@@ -2696,7 +2695,7 @@ Stilted legs hold aloft a large body comprised of tendrils pulsating with light.
 | 9      | 3      | 0      | 20  | 20         | 2D     |                   |
 
 **Traits**:
-* [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr)
+* [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr)
 
 **Assets**: None
 
@@ -2734,7 +2733,7 @@ A massive, monstrous mass of bare flesh and bone. Its skin is like fish's mail, 
 | 7      | 0      | 0      | 200 | 40         | 2D     |                   |
 
 **Traits**:
-* [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr)
+* [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr)
 * [Shambler](./strive-core.md#shambler-2-points--2-cr)
 
 **Assets**: None
@@ -2799,7 +2798,7 @@ Like all draconics, they're enthralled by shiny things, like gold and jewelry, b
 | 15 | 5      | 0      | 50  | 10      | 4D  |       |
 
 **Traits**:
-* [Glider + Flyer](./strive-core.md#glider--1-points-1-cr)
+* [Glider + Flyer](./strive-core.md#glider--2-points-2-cr)
 
 **Assets**: None
 
@@ -2854,12 +2853,12 @@ Fiercely territorial, they defend their hoards with terrible ferocity. They pref
 
 | BI | Sprint | Stabil | HP  | Stamina | Def | Armor |
 | -- | ------ | ------ | --- | ------- | --- | ----- |
-| 12 | 7      | 4      | 80  | 16      | 2D  | 8/6/4 Slashing <br> 8/6/4 Piercing <br> 6/4/2 Bludgeoning <br> Immune to chosen Elemental Affinity |
+| 12 | 7      | 4      | 80  | 16      | 2D  | `8/4/0` Slashing <br> `8/4/0` Piercing <br> `6/3/0` Bludgeoning <br> Immune to chosen Elemental Affinity |
 
 **Traits**:
-* [Armored](./strive-core.md#armored--2-points-3-cr)
-* [Glider + Flyer](./strive-core.md#glider--1-points-1-cr)
-* [Hyperactive + Multi-Initiative](./strive-core.md#hyperactive--7-points-4-cr)
+* [Armored](./strive-core.md#armored--3-points-4-cr)
+* [Glider + Flyer](./strive-core.md#glider--2-points-2-cr)
+* [Hyperactive + Multi-Initiative](./strive-core.md#hyperactive--1-points-1-cr)
 * **Elemental Affinity**:
   * Each Primal Dragon has one elemental affinity. Choose one when creating the creature: Acid, Burning, Freezing or Electrical. Its Elemental Breath will use this Damage type. Also, the dragon is naturally immune to suffering this Damage type itself. 
 
@@ -2914,10 +2913,10 @@ They tend to reproduce in sporadic bursts, causing them to become dangerous pest
 
 | BI | Sprint | Stabil | HP | Stamina | Def | Armor |
 | -- | ------ | ------ | -- | ------- | --- | ----- |
-| 9  | 4      | 2      | 50 | 10      | 2D  | Burning Immune <br> `5` Freezing <br> `6/4/2/0` Slashing <br> `6/4/2/0` Piercing <br> `4/3/1/0` Bludgeoning |
+| 9  | 4      | 2      | 50 | 10      | 2D  | Burning Immune <br> `5` Freezing <br> `6/3/0` Slashing <br> `6/3/0` Piercing <br> `4/2/0` Bludgeoning |
 
 **Traits**:
-* [Armored](./strive-core.md#armored--2-points-3-cr)
+* [Armored](./strive-core.md#armored--3-points-4-cr)
 * **Overheatable**:
   * Burning Damage doesn't cause the Salamander harm, but every time Burning Damage is inflicted upon it, it suffers `1` point of **Overheat**. Every Turn, it automatically shrugs off `1` point of Overheat.
   * `3+ Overheat`: The Salamander slows down, noticeably. It now only regains `3` AP every Turn, instead of `4`.
@@ -2975,12 +2974,12 @@ Wyverns are territorial predators, and will fiercely defend their hunting ground
 
 | BI | Sprint | Stabil | HP | Stamina | Def | Armor |
 | -- | ------ | ------ | -- | ------- | --- | ----- |
-| 11 | 6      | 2      | 60 | 12      | 3D  | 6/4/2/0 Slashing <br> 6/4/2/0 Piercing <br> 4/3/1/0 Bludgeoning |
+| 11 | 6      | 2      | 60 | 12      | 3D  | `6/3/0` Slashing <br> `6/3/0` Piercing <br> `4/2/0` Bludgeoning |
 
 **Traits**:
-* [Fast](./strive-core.md#fast--2-points-1-cr)
-* [Glider + Flyer](./strive-core.md#glider--1-points-1-cr)
-* [Armored](./strive-core.md#armored--2-points-3-cr)
+* [Fast](./strive-core.md#fast--2-points-2-cr)
+* [Glider + Flyer](./strive-core.md#glider--2-points-2-cr)
+* [Armored](./strive-core.md#armored--3-points-4-cr)
 
 **Assets**: None
 
@@ -3033,11 +3032,11 @@ Land Sharks usually spend most of their time underground, where they are difficu
 
 | BI | Sprint | Stabil | HP | Stamina | Def | Armor |
 | -- | ------ | ------ | -- | ------- | --- | ----- |
-| 7  | 4      | 2      | 60 | 12      | 2D  | 6/3/0 Slashing <br> 5/3/0 Piercing <br> 2/1/0 Bludgeoning |
+| 7  | 4      | 2      | 60 | 12      | 2D  | `8/4/0` Slashing <br> `5/3/0` Piercing |
 
 **Traits**:
-* [Armored](./strive-core.md#armored--2-points-3-cr)
-* [Burrower](./strive-core.md#burrower--2-points-2-cr) (`4` Fields per AP)
+* [Armored](./strive-core.md#armored--3-points-4-cr)
+* [Burrower](./strive-core.md#burrower--3-points-3-cr) (`4` Fields per AP)
 
 **Assets**: None
 
@@ -3079,7 +3078,7 @@ Winged Scolopendrae are completely blind. Instead, they rely on an exceptionally
   * It automatically detects and pinpoints all creatures within `5` Fields, regardless of attempts to remain hidden.
   * Creatures within `10` Fields, but farther than `5` Fields away, must succeed at a Stealth Test at Ob `3` to remain undetected.
   * Creatures beyond `10` Fields cannot be detected by smell, but by hearing, and must succeed a Stealth Test at Ob `2` to remain undetected. The maximum range of its hearing is up to the environment you find it in. 
-* [Glider](./strive-core.md#glider--1-points-1-cr): The creature can glide at its normal movement speed, but only from higher to lower elevation. It does not suffer Damage from falling.
+* [Glider](./strive-core.md#glider--2-points-2-cr): The creature can glide at its normal movement speed, but only from higher to lower elevation. It does not suffer Damage from falling.
 
 **Assets**: None
 
@@ -3148,11 +3147,11 @@ This minor Demon is a horned mass of bulging muscle and covered in eternal flame
 
 | BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
 | ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
-| 8      | 5      | 3      | 60  | 12         | 1      | Burning Immune <br> Double Damage from Freezing <br> 8/4/0 Slashing <br> 6/3/0 Piercing <br> 4/2/0 Bludgeoning <br> 4/2/0 Acid |
+| 8      | 5      | 3      | 60  | 12         | 1      | Burning Immune <br> `-5` Freezing <br> `8/4/0` Slashing <br> `6/3/0` Piercing <br> `4/2/0` Bludgeoning <br> `4/2/0` Acid |
 
 **Traits**:
-* [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr)
-* [Leaper](./strive-core.md#leaper--3-points-2-cr)
+* [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr)
+* [Leaper](./strive-core.md#leaper--3-points-3-cr)
 
 **Assets**: None
 
@@ -3198,9 +3197,9 @@ This minor Demon towers above and punishes foes with reckless abandon. One of it
 | 8      | 4      | 3      | 50  | 10         | 3      |                   |
 
 **Traits**:
-* [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr)
-* [Danger Blood (1D6 Burning)](./strive-core.md#danger-blood--1-point-1-cr)
-* [Death Rattle (Reprisal)](./strive-core.md#death-rattle--2-points-2-cr)
+* [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr)
+* [Danger Blood (1D6 Burning)](./strive-core.md#danger-blood--1-point-2-cr)
+* [Death Rattle (Reprisal)](./strive-core.md#death-rattle--2-points-3-cr)
 
 **Assets**: None
 
@@ -3242,10 +3241,10 @@ This minor Demon looks similar to a pale, muscular man, but its head is elongate
 | 15     | 5      | 0      | 40  | 8          | 3      |                   |
 
 **Traits**:
-* [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr)
-* [Fast (+2)](./strive-core.md#fast--2-points-1-cr)
-* [Hyperactive + Multi-Initiative](./strive-core.md#hyperactive--7-points-4-cr)
-* [Leaper + Dervish](./strive-core.md#leaper--3-points-2-cr)
+* [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr)
+* [Fast (+2)](./strive-core.md#fast--2-points-2-cr)
+* [Hyperactive + Multi-Initiative](./strive-core.md#hyperactive--1-points-1-cr)
+* [Leaper + Dervish](./strive-core.md#leaper--3-points-3-cr)
 
 **Assets**: It may have the odd trinket - still attached to the remains of its former host. 
 
@@ -3286,7 +3285,7 @@ This minor Demon appears like a half-rotted and calcified, large, bipedal Deer. 
 | 10     | 4      | 0      | 30  | 6          | 3      |                   |
 
 **Traits**:
-* [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr)
+* [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr)
 
 **Assets**: None
 
@@ -3327,9 +3326,9 @@ This minor Demon has been forced into the body of a Zombie. It has deformed, as 
 | 7      | 3      | 0      | 50  | 10         | 1      |                   |
 
 **Traits**:
-* [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr)
+* [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr)
 * [Regenerator](./strive-core.md#regenerator--5-points-3-cr)
-* [Death Rattle (Splitter)](./strive-core.md#death-rattle--2-points-2-cr)
+* [Death Rattle (Splitter)](./strive-core.md#death-rattle--2-points-3-cr)
 
 **Assets**: None
 
@@ -3420,8 +3419,8 @@ This minor Demon is a canid-esque quadruped covered in countless bony spines, li
 | 12     | 4      | 0      | 30  | 6          | 3      |                   |
 
 **Traits**:
-* [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr)
-* [Leaper](./strive-core.md#leaper--3-points-2-cr)
+* [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr)
+* [Leaper](./strive-core.md#leaper--3-points-3-cr)
 
 **Assets**: None
 
@@ -3451,11 +3450,11 @@ This minor Demon appears to be some sort of stone-golem. Molten lava drips from 
 
 | BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
 | ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
-| 10     | 3      | 2      | 40  | 8          | 1      | 8 against all **except** Bludgeoning |
+| 10     | 3      | 2      | 40  | 8          | 1      | `8` against all **except** Bludgeoning; `-5` Bludgeoning |
 
 **Traits**: 
-* [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr)
-* [Insurmountable](./strive-core.md#insurmountable--4-points-3-cr)
+* [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr)
+* [Insurmountable](./strive-core.md#insurmountable--3-points-4-cr)
 
 **Assets**: None
 
@@ -3505,9 +3504,9 @@ Flames dance across the Demon's obsidian skin and it roars with ferocity - yet a
 
 | BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
 | ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
-| 8      | 5      | 6      | 100 | 20         |        | Burning Immune <br> -5 Freezing <br> 8 Slashing <br> 6 Piercing <br> 6 Bludgeoning <br> 6 Acid |
+| 8      | 5      | 6      | 100 | 20         |        | Burning Immune <br> `-5` Freezing <br> `8` Slashing <br> `6` Piercing <br> `6` Bludgeoning <br> `6` Acid |
 
-**Traits**: [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr); [Leaper](./strive-core.md#leaper--3-points-2-cr); [Danger Blood (Burning)](./strive-core.md#danger-blood--1-point-1-cr); [Hyperactive + Multi-Initiative](./strive-core.md#hyperactive--7-points-4-cr)
+**Traits**: [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr); [Leaper](./strive-core.md#leaper--3-points-3-cr); [Danger Blood (Burning)](./strive-core.md#danger-blood--1-point-2-cr); [Hyperactive + Multi-Initiative](./strive-core.md#hyperactive--1-points-1-cr)
 
 **Skills**:
 * **Breath Of Fire (Tough/Arc)**:
@@ -3548,11 +3547,11 @@ The Demon's form vanishes in a sea of fire, which rages and roars with unbridled
 
 | BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
 | ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
-| 8      | 5      | 6      | 100 | 20         |        | Burning Immune <br> 8 Slashing <br> 6 Piercing <br> 6 Bludgeoning <br> 6 Acid |
+| 8      | 5      | 6      | 100 | 20         |        | Burning Immune <br> `8` Slashing <br> `6` Piercing <br> `6` Bludgeoning <br> `6` Acid |
 
 **Traits**: 
-* [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr)
-* [Leaper](./strive-core.md#leaper--3-points-2-cr)
+* [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr)
+* [Leaper](./strive-core.md#leaper--3-points-3-cr)
 * [Unstoppable Hatred](#unstoppable-hatred)
 
 **Skills**:
@@ -3613,11 +3612,11 @@ This major Demon looks like a massive half-rotted and calcified, hunched bipedal
 | 10     | 6      | 3      | 80  | 16         | 3D     |                   |
 
 **Traits**: 
-* [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr)
-* [Glider](./strive-core.md#glider--1-points-1-cr)
-* [Leaper](./strive-core.md#leaper--3-points-2-cr)
-* [Forceful](./strive-core.md#forceful--2-points-1-cr)
-* [Hyperactive + Multi-Initiative](./strive-core.md#hyperactive--7-points-4-cr)
+* [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr)
+* [Glider](./strive-core.md#glider--2-points-2-cr)
+* [Leaper](./strive-core.md#leaper--3-points-3-cr)
+* [Forceful](./strive-core.md#forceful--1-points-1-cr)
+* [Hyperactive + Multi-Initiative](./strive-core.md#hyperactive--1-points-1-cr)
 * [Growing Darkness](#growing-darkness)
 
 **Assets**: None
@@ -3681,7 +3680,7 @@ This major Demon is a a quadrupedal mass of swollen flesh, with a massive and to
 | 9      | 6      | 3      | 200 | 20         | 2D     |                   |
 
 **Traits**: 
-* [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr); 
+* [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr); 
 
 **Assets**: None
 
@@ -3740,8 +3739,8 @@ This major Demon is a pale biped, without a head and many pairs of arms symmetri
 | 6      | 6      | 3      | 100 | 20         | 2D     | Half to all       |
 
 **Traits**: 
-* [Hyperactive + Multi-Initiative](./strive-core.md#hyperactive--7-points-4-cr)
-* [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr)
+* [Hyperactive + Multi-Initiative](./strive-core.md#hyperactive--1-points-1-cr)
+* [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr)
 * [Shambler](./strive-core.md#shambler-2-points--2-cr)
 
 **Assets**: None
@@ -3803,9 +3802,9 @@ This major Demon is but a husk of a creature. Its decrepit form of a naked, defo
 | 9      | 3      | 0      | 60  | 12         |        | Half to all       |
 
 **Traits**:
-* [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr)
+* [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr)
 * [Shambler](./strive-core.md#shambler-2-points--2-cr)
-* [Immovable](./strive-core.md#immovable--2-points-1-cr);
+* [Immovable](./strive-core.md#immovable--2-points-2-cr);
 
 **Assets**: None
 
@@ -3844,8 +3843,8 @@ This major Demon appears as little more than a horned skull attached by chains t
 | 14     | 2      | 4      | 40  | 8          | 1      |                   |
 
 **Traits**:
-* [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr)
-* [Glider + Floater + Flyer](./strive-core.md#glider--1-points-1-cr)
+* [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr)
+* [Glider + Floater + Flyer](./strive-core.md#glider--2-points-2-cr)
 * [Shambler](./strive-core.md#shambler-2-points--2-cr)
 
 **Assets**: None
@@ -3894,10 +3893,10 @@ Their primary weapon is a particularly potent saliva, which they spit at their p
 
 | BI | Sprint | Stabil | HP | Stamina | Def | Armor |
 | -- | ------ | ------ | -- | ------- | --- | ----- |
-| 11 | 5      | 2      | 60 | 12      | 3D  | 6/4/2 Slashing <br> 5/3/1 Piercing <br> 4/2/0 Bludgeoning |
+| 11 | 5      | 2      | 60 | 12      | 3D  | `6/3/0` Slashing <br> `5/3/0` Piercing <br> `4/2/0` Bludgeoning |
 
 **Traits**:
-* [Camouflage](./strive-core.md#camouflage--3-points-3-cr)
+* [Camouflage](./strive-core.md#camouflage--2-points-3-cr)
 
 **Assets**: None
 
@@ -3943,11 +3942,11 @@ Their hunting strategy is unusual. Rather than attempting to kill their prey out
 
 | BI | Sprint | Stabil | HP | Stamina | Def | Armor |
 | -- | ------ | ------ | -- | ------- | --- | ----- |
-| 8  | 4      | 2      | 50 | 12      | 2D  | 6/3/0 Slashing <br> 6/3/0 Piercing <br> 4/2/0 Bludgeoning |
+| 8  | 4      | 2      | 50 | 12      | 2D  | `6/3/0` Slashing <br> `6/3/0` Piercing <br> `4/2/0` Bludgeoning |
 
 **Traits**:
-* [Armored](./strive-core.md#armored--2-points-3-cr)
-* [Climber](./strive-core.md#climber--2-points-1-cr)
+* [Armored](./strive-core.md#armored--3-points-4-cr)
+* [Climber](./strive-core.md#climber--2-points-2-cr)
 
 **Assets**: None
 
@@ -4019,7 +4018,7 @@ This variant is small and stunted. Its legs are too short and deformed to be use
 
 **Traits**:
 * [Disease-Ridden](strive-core.md#disease-ridden--1-point-1-cr)
-* [Light-weight](strive-core.md#light-weight-2-points--1-cr)
+* [Light-weight](strive-core.md#light-weight-2-points--2-cr)
 
 **Assets**: Tattered Rags (Clothing)
 
@@ -4058,10 +4057,10 @@ This variant stands tall and proud, its wrinkled skin riddled with scars. Its tu
 
 | BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
 | ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
-| 8      | 4      | 2      | 50  | 5          | 4      | 8/4/0 Slashing <br> 6/3/0 Piercing <br> 4/2/0 Bludgeoning |
+| 8      | 4      | 2      | 50  | 5          | 4      | `8/4/0` Slashing <br> `6/3/0` Piercing <br> `4/2/0` Bludgeoning |
 
 **Traits**:
-* [Hyperactive + Disruptive](strive-core.md#hyperactive--7-points-4-cr)
+* [Hyperactive + Disruptive](strive-core.md#hyperactive--1-points-1-cr)
 
 **Assets**: Polearm, Medium Shield, Swine Champion Armor
 
@@ -4249,7 +4248,7 @@ This variant has full dark-red fur and much shorter tusks. It moves deftly, albe
 | 10     | 4      | 0      | 30  | 4          | 2      |                   |
 
 **Traits**:
-* [Poisoner](strive-core.md#poisoner--4-points-2-cr)
+* [Poisoner](strive-core.md#poisoner--2-points-2-cr)
 
 **Assets**: Tattered Rags (Clothing), Javelin x8, Trap: Bear x3
 
@@ -4402,9 +4401,9 @@ However, their peculiar physiology comes with a considerable weakness. The gas w
 
 **Traits**:
 * [Glider + Floater](./strive-core.md#glider--1-point-1-cr)
-* [Death Rattle](./strive-core.md#death-rattle--2-points-2-cr) (Explode: `2D4` Burning to all adjacent creatures)
+* [Death Rattle](./strive-core.md#death-rattle--2-points-3-cr) (Explode: `2D4` Burning to all adjacent creatures)
   * This Death Rattle only triggers through Burning or Electrical Damage. 
-* [Vulnerable](./strive-core.md#vulnerable-2-points--1-cr) (Burning)
+* [Vulnerable](./strive-core.md#vulnerable-2-points--2-cr) (Burning)
 
 **Assets**: None
 
@@ -4545,10 +4544,10 @@ Terronid Warriors are naturally suited to front-line combat. Their sturdy exoske
 
 | BI | Sprint | Stabil | HP | Stamina | Def | Armor |
 | -- | ------ | ------ | -- | ------- | --- | ----- |
-| 10 | 6      | 3      | 80 | 16      | 3D  | 8/4/0 Slashing <br> 6/3/0 Piercing <br> 4/2/0 Bludgeoning |
+| 10 | 6      | 3      | 80 | 16      | 3D  | `8/4/0` Slashing <br> `6/3/0` Piercing <br> `4/2/0` Bludgeoning |
 
 **Traits**:
-* [Armored](./strive-core.md#armored--2-points-3-cr)
+* [Armored](./strive-core.md#armored--3-points-4-cr)
 
 **Assets**: None
 
@@ -4644,7 +4643,7 @@ An abominable mound of misshapen flesh, with countless ragged tentacles of vario
 | 4      | 1      | 5      | 200 | 5          | 1      |                   |
 
 **Traits**:
-* [Climber + Sticky](strive-core.md#climber--2-points-1-cr)
+* [Climber + Sticky](strive-core.md#climber--2-points-2-cr)
 
 **Skills**: 
 * **Unarmed Combat**: Level `5`, Innate
@@ -4707,7 +4706,7 @@ Alps are a fairly common occurence throughout the world. How they reproduce is a
 | 11     | 4      | 0      | 30  | 6          | 3      |                   |
 
 **Traits**:
-* [Camouflage](./strive-core.md#camouflage--3-points-3-cr)
+* [Camouflage](./strive-core.md#camouflage--2-points-3-cr)
 
 **Assets**: Usually none, although it may still wear whatever jewelry it had in life.
 
@@ -4745,12 +4744,12 @@ Bloated shamblers are grotesque, hulking masses of bloated undead flesh. They're
 
 | BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
 | ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
-| 3      | 3      | 3      | 50  | 10         | 1      |                   |
+| 3      | 3      | 3      | 50  | 10         | 1      | `-5` Slashing     |
 
 **Traits**:
-* [Death Rattle](./strive-core.md#death-rattle--2-points-2-cr) (Explode: `2D4` Bludgeoning and Force-Moving `5` Fields, in an AoE radius of `2` Fields)
+* [Death Rattle](./strive-core.md#death-rattle--2-points-3-cr) (Explode: `2D4` Bludgeoning and Force-Moving `5` Fields, in an AoE radius of `2` Fields)
 * [Shambler](./strive-core.md#shambler-2-points--2-cr)
-* [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr)
+* [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr)
 
 **Assets**: None
 
@@ -4787,12 +4786,12 @@ Eight very long and thin bony legs carry the creature's weight. Their ends are s
 
 | BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
 | ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
-| 3      | 3      | 3      | 50  | 10         | 3D     | 8/4/0 Slashing <br> 6/3/0 Piercing <br> 4/2/0 Bludgeoning <br> Poison immune |
+| 3      | 3      | 3      | 50  | 10         | 3D     | `6/3/0` Slashing <br> `8/4/0` Piercing <br> `-5` Bludgeoning <br> Poison immune |
 
 **Traits**:
-* [Death Rattle](./strive-core.md#death-rattle--2-points-2-cr) (Explode: `2D4` Bludgeoning and Force-Moving `5` Fields, in an AoE radius of `2` Fields)
+* [Death Rattle](./strive-core.md#death-rattle--2-points-3-cr) (Explode: `2D4` Bludgeoning and Force-Moving `5` Fields, in an AoE radius of `2` Fields)
 * [Shambler](./strive-core.md#shambler-2-points--2-cr)
-* [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr)
+* [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr)
 
 **Assets**: None
 
@@ -4830,7 +4829,7 @@ They're squat creatures, with spotted pale skin. Their pathetic stature belies t
 | 9      | 3      | 0      | 20  | 4          | 2      |                   |
 
 **Traits**:
-* [Fast](./strive-core.md#fast--2-points-1-cr)
+* [Fast](./strive-core.md#fast--2-points-2-cr)
 * [Disease-Ridden](./strive-core.md#disease-ridden--1-point-1-cr)
 
 **Assets**: None
@@ -4870,7 +4869,7 @@ A greater Undead with a limited capacity for independent thought. It retains muc
 | 9      | 3      | 0      | 30  | 6          | 3D     |                   |
 
 **Traits**:
-* [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr)
+* [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr)
 
 **Assets**: Potentially some rusted armor
 
@@ -4894,10 +4893,10 @@ A bone golem with long, rope-y arms made of spinal columns, lined with knife-lik
 
 | BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
 | ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
-| 7      | 4      | 0      | 40  | 4          | 3D     | 8/4/0 Slashing <br> 6/3/0 Piercing <br> 4/2/0 Bludgeoning <br> Poison immune |
+| 7      | 4      | 0      | 40  | 4          | 3D     | `6/3/0` Slashing <br> `8/4/0` Piercing <br> `-5` Bludgeoning <br> Poison immune |
 
 **Traits**:
-* [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr)
+* [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr)
 
 **Assets**: None
 
@@ -4916,48 +4915,48 @@ A bone golem with long, rope-y arms made of spinal columns, lined with knife-lik
   * `≥ 3`: `8` Bludgeoning; Knocked back `4` Fields
 
 ### Terrorghast
-A huge flesh golem with proportions like a gorilla and a strong carapace of metal, wielding a giant sword. 
+A huge flesh golem with proportions like a gorilla and a strong carapace of metal, wielding a giant sword. A metal barrel is strapped to its back, and small portholes allow its payload to cast ghostly rays of light. The same light also shines through the cracks in the Terroghast's armor, and through its helmet's visor. 
 
 * **Power**: Elite, CR: `15`
 * **Roles**: Disruptor, Shock-Trooper, Tank
-  * A tanky foe that is difficult to bring down. Its main weakness is its slow regular movement speed. 
-  * Uses Charge when surrounded, or when foes are neatly alined. But may also Charge at random. This thing isn't very tactically minded. 
-  * Uses Slam on nearby singular foes, or at random. 
+  * Tanky and armored, always suffering `-1` Degree of Flanking, this creature has serious staying power. 
+  * It is powerful and can force-move foes around with ease. 
+  * It has a gimmick in the form of a metal barrel strapped to its back, granting a particular weakness to it. When the barrel is destroyed, the Terrorghast loses much of its power. 
 * **Behavior**: 
   * When [bound](#soul-binding-arctough), will only follow its master's commands. Otherwise, wanders aimlessly or stands still, staring into space. But may become hostile if agitated. 
 * **Tags**: Undead, construct
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
-| 4     | 3     | 8     | 8     | 2     | 0     |
+| 4     | 3     | 8     | 6     | 2     | 0     |
 
 | BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
 | ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
-| 9      | 6      | 3      | 80  | 16         | 3D     | 6/6/6 All <br> Poison immune |
+| 9      | 6      | 3      | 60  | 12         | 3D     | `8/4/4` to all <br> Poison immune |
 
 **Traits**:
-* [Shambler](./strive-core.md#shambler-2-points--2-cr)
-* [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr)
-* [Insurmountable](./strive-core.md#insurmountable--4-points-3-cr)
+* [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr)
+* [Insurmountable](./strive-core.md#insurmountable--3-points-4-cr)
+* [Fast](./strive-core.md#fast--2-points-2-cr)
+* **Deadly Power**:
+  * A metal barrel containing a highly deadly gas is strapped to the Terrorghast's back. While it has the barrel, it emits a deadly, ghostly miasma, in a `3` AoE radius around. All other creatures caught in the miasma suffer `1D6` Pure Damage every Round. 
+  * The barrel has `30` HP and can only be attacked from immediately behind the Terrorghast. If the barrel is destroyed, the Terrorghast powers down, losing the ability to knock enemies around and regains `-1` AP every Round. 
 
 **Assets**: None
 
 **Skills**: 
-* **Charge (Agi/Tough)**:
-  * Charge forward in a AoE straight line, up to `10` Fields far, knocking aside anything in your path, `4` Fields far. You must charge at least `4` Fields in a straight line for this and cannot stop prematurely. But you *may* crash into an obstacle, which stops you. 
-  * Level `4`, AP: `3`, Melee, AoE, Innate
 * **Cleave (Agi/Str)**:
-  * Strike at all targets in an AoE cone, up to `3` Squares far, with your sword. 
+  * Strike at all targets in an AoE cone, up to `4` Squares far, with your sword. 
   * Level `5`, AP: `2`, Ob: `Opposed`, Melee, ST, Innate
-  * `≤ 1`: `8` Slashing
-  * `= 2`: `10` Slashing; Target is knocked back `1` Field
-  * `≥ 3`: `13` Slashing; Target is knocked back `2` Fields
-* **Slam (Agi/Str)**:
-  * Slam into a ST with your massive arms.
+  * `≤ 1`: `8` Slashing; Knock-Back `1` Field
+  * `= 2`: `10` Slashing; Knock-Back `2` Fields
+  * `≥ 3`: `13` Slashing; Knock-Back `3` Fields
+* **Thrust (Agi/Awar)**:
+  * Thrust your massive sword at a ST, up to `3` Squares far away. 
   * Level `5`, AP: `2`, Ob: `Opposed`, Melee, ST, Innate
-  * `≤ 1`: `6` Bludgeoning; Target is knocked back `3` Fields
-  * `= 2`: `7` Bludgeoning; Target is knocked back `4` Fields
-  * `≥ 3`: `8` Bludgeoning; Target is knocked back `5` Fields
+  * `≤ 1`: `6` Piercing; Knock-Back `2` Fields
+  * `= 2`: `7` Piercing; Knock-Back `4` Fields
+  * `≥ 3`: `8` Piercing; Knock-Back `6` Fields
 
 ### Zombie
 A lesser form of undeath, Zombies are mindless walking corpses in varying stages of decomposition, held together only by magic forces. 
@@ -4978,12 +4977,12 @@ A lesser form of undeath, Zombies are mindless walking corpses in varying stages
 
 | BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
 | ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
-| 3      | 2      | 0      | 30  | 6          |        | Poison immune     |
+| 3      | 2      | 0      | 30  | 6          |        |                   |
 
 **Traits**:
 * [Shambler](./strive-core.md#shambler-2-points--2-cr)
 * [Sluggish](./strive-core.md#sluggish-4-points--2-cr)
-* [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr)
+* [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr)
 
 **Assets**: None
 
@@ -5030,7 +5029,7 @@ This variant of Voidling is vaguely humanoid, its amorphous face stretched out l
 
 | BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
 | ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
-| 9      | 3      | 0      | 20  | 4          | 1      | Half (RU) against all but Burning <br> Takes double Damage from Burning |
+| 9      | 3      | 0      | 20  | 4          | 1      | Half (RU) against all except Burning or Electrical <br> `-5` Burning <br> `-5` Electrical. <br> Poison immune |
 
 Traits: 
 * **Ethereal Nature**: Its shadowy form isn't quite corporeal and barely suffers physical Damage, but burns well. It is very slowly disintegrating on its own, and unless it finds sustenance, will fade on its own, in a few days. 
@@ -5070,7 +5069,7 @@ This variant of Voidling loosely resembles an eel, with thin arms with which it 
 
 | BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
 | ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
-| 7      | 2      | 0      | 30  | 6          | 1      | Half (RU) against all but Burning <br> Takes double Damage from Burning |
+| 7      | 2      | 0      | 30  | 6          | 1      | Half (RU) against all except Burning or Electrical <br> `-5` Burning <br> `-5` Electrical. <br> Poison immune |
 
 Traits: 
 * **Ethereal Nature**: Its shadowy form isn't quite corporeal and barely suffers physical Damage, but burns well. It is very slowly disintegrating on its own, and unless it finds sustenance, will fade on its own, in a few days. 
@@ -5107,9 +5106,9 @@ This variant of Voidling is a floating ball of swirling shadow. Eyes regularly m
 
 | BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
 | ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
-| 7      | 2      | 0      | 30  | 6          | 1      | Half (RU) against all but Burning <br> Takes double Damage from Burning |
+| 7      | 2      | 0      | 30  | 6          | 1      | Half (RU) against all except Burning or Electrical <br> `-5` Burning <br> `-5` Electrical. <br> Poison immune |
 
-Traits: [Glider + Floater (`10` Fields above the ground)](./strive-core.md#glider--1-points-1-cr)
+Traits: [Glider + Floater (`10` Fields above the ground)](./strive-core.md#glider--2-points-2-cr)
 * **Ethereal Nature**: Its shadowy form isn't quite corporeal and barely suffers physical Damage, but burns well. It is very slowly disintegrating on its own, and unless it finds sustenance, will fade on its own, in a few days. 
 
 **Skills**:
