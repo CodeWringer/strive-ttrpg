@@ -547,7 +547,7 @@ Commands can be given to it verbally or non-verbally, via an input terminal acce
 
 | BI     | Sprint | Stabil | HP  | Stamina       | Def    | Armor             |
 | ------ | ------ | ------ | --- | ------------- | ------ | ----------------- |
-| 9      | 4      | 3      | 60  | Does not tire |        | `10` Slashing; `8` Piercing; `8` Bludgeoning; Poison immune; |
+| 9      | 4      | 3      | 60  | Does not tire |        | `10/5/0` Slashing; `8/4/0` Piercing; `8/4/0` Bludgeoning; Poison immune; |
 
 **Traits**: [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr); 
 
@@ -839,17 +839,17 @@ All Armors are unstackable.
 
 | Tier | Armor                        | Bulk | Supply Cost | Additional Cost | Protection         | Description        |
 | ---- | ---------------------------- | ---- | ----------- | --------------- | ------------------ | ------------------ |
-| 0    | Standard Breastplate         | 2    | 3           |                 | `6` Slashing; `4` Piercing; `3` Bludgeoning; `5` Poison; `1` Death Fog | Munitions-grade armor and an early model gas-mask. Mass-produced and cheap. |
+| 0    | Standard Breastplate         | 2    | 3           |                 | `6/3/0` Slashing; `4/2/0` Piercing; `3/2/0` Bludgeoning; `5` Poison; `1` Death Fog | Munitions-grade armor and an early model gas-mask. Mass-produced and cheap. |
 | 1    | Hazard Suit                  | 3    | 5           |                 | `10` Poison; `10` Acid; `5` Burning; `3` Death Fog | A rubber coverall which protects the entire body from environmental hazards, but does little against bullets and swords. |
-| 1    | Trench Armor                 | 3    | 5           |                 | `8` Slashing; `4` Piercing; `8` Bludgeoning; `5` Poison; `1` Death Fog | Particularly well padded, this armor protects well against broad-area damage, but won't stop a bullet. |
-| 2    | Medic Fatigues               | 2    | 10          |                 | `3` Slashing; `2` Bludgeoning; `6` Poison; `5` Acid; `2` Death Fog | Offers only moderate protection, but allows all medical supplies to stack twice their normal amount. |
-| 2    | Ammo Carrier                 | 3    | 10          |                 | `3` Slashing; `6` Bludgeoning; `6` Poison; `2` Death Fog | Offers only moderate protection, but allows all ammunition to stack twice its normal amount. |
-| 2    | Exoskeleton                  | 3    | 10          |                 | `3` Slashing; `6` Bludgeoning; `6` Poison; `2` Death Fog | Offers only moderate protection, but helps stabilize ranged weapons, providing `+1D` for Attack rolls. |
-| 3    | Camo Armor                   | 3    | 10          |                 | `6` Slashing; `5` Piercing; `5` Bludgeoning; `5` Poison; `2` Death Fog | Offers only moderate protection, but grants `+2` Stealth to its wearer. |
-| 3    | Hauler Armor                 | 4    | 10          |                 | `4` Slashing; `4` Piercing; `4` Bludgeoning; `5` Poison; `2` Death Fog | Offers only moderate protection, but a metal exoskeleton grants `+10` maximum Luggage Bulk to its wearer. |
-| 4    | Stormbreaker Assault Armor   | 4    | 15          | `5` Silversteel | `14` Slashing; `14` Piercing; `14` Bludgeoning; `10` Acid; `5` Poison; `4` Death Fog; `2` Corruption | Made from Silversteel, this armor protects exceptionally well. A face-plate covers a highly modern, sleek gas mask. The perfect choice for a frontal assault or dirty trench warfare. |
-| 4    | Stormbreaker Sapper Armor    | 4    | 15          | `5` Silversteel | `10` Slashing; `10` Piercing; `8` Bludgeoning; `5` Acid; `5` Poison; `4` Death Fog; `2` Corruption | Made from Silversteel, this armor protects exceptionally well and provides `+8` maximum Luggage Bulk to its wearer. A great choice if you plan on bringing bigger ordnance. |
-| 4    | Stormbreaker Purifier Armor  | 4    | 15          | `5` Silversteel | `8` Slashing; `6` Piercing; `6` Bludgeoning; `15` Acid; `10` Poison; `10` Burning; `6` Death Fog; `4` Corruption | Made from Silversteel, this armor protects exceptionally well. The suit is hermetically sealed and fire-retardent, providing excellent hazard protection. |
+| 1    | Trench Armor                 | 3    | 5           |                 | `8/4/0` Slashing; `4/2/0` Piercing; `8/4/0` Bludgeoning; `5` Poison; `1` Death Fog | Particularly well padded, this armor protects well against broad-area damage, but won't stop a bullet. |
+| 2    | Medic Fatigues               | 2    | 10          |                 | `4/2/0` Slashing; `4/2/0` Bludgeoning; `6` Poison; `5` Acid; `2` Death Fog | Offers only moderate protection, but allows all medical supplies to stack twice their normal amount. |
+| 2    | Ammo Carrier                 | 3    | 10          |                 | `4/2/0` Slashing; `6/3/0` Bludgeoning; `6/3/0` Poison; `2` Death Fog | Offers only moderate protection, but allows all ammunition to stack twice its normal amount. |
+| 2    | Exoskeleton                  | 3    | 10          |                 | `4/2/0` Slashing; `6/3/0` Bludgeoning; `6/3/0` Poison; `2` Death Fog | Offers only moderate protection, but helps stabilize ranged weapons, providing `+1D` for Attack rolls. |
+| 3    | Camo Armor                   | 3    | 10          |                 | `6/3/0` Slashing; `5/3/0` Piercing; `5/3/0` Bludgeoning; `5` Poison; `2` Death Fog | Offers only moderate protection, but grants `+2` Stealth to its wearer. |
+| 3    | Hauler Armor                 | 4    | 10          |                 | `4/2/0` Slashing; `4/2/0` Piercing; `4/2/0` Bludgeoning; `5` Poison; `2` Death Fog | Offers only moderate protection, but a metal exoskeleton grants `+10` maximum Luggage Bulk to its wearer. |
+| 4    | Stormbreaker Assault Armor   | 4    | 15          | `5` Silversteel | `14/7/0` Slashing; `14/7/0` Piercing; `14/7/0` Bludgeoning; `10/5/0` Acid; `5` Poison; `4` Death Fog; `2` Corruption | Made from Silversteel, this armor protects exceptionally well. A face-plate covers a highly modern, sleek gas mask. The perfect choice for a frontal assault or dirty trench warfare. |
+| 4    | Stormbreaker Sapper Armor    | 4    | 15          | `5` Silversteel | `10/5/0` Slashing; `10/5/0` Piercing; `8/4/0` Bludgeoning; `5/3/0` Acid; `5` Poison; `4` Death Fog; `2` Corruption | Made from Silversteel, this armor protects exceptionally well and provides `+8` maximum Luggage Bulk to its wearer. A great choice if you plan on bringing bigger ordnance. |
+| 4    | Stormbreaker Purifier Armor  | 4    | 15          | `5` Silversteel | `8/4/0` Slashing; `6/3/0` Piercing; `6/3/0` Bludgeoning; `14/7/0` Acid; `10` Poison; `10` Burning; `6` Death Fog; `4` Corruption | Made from Silversteel, this armor protects exceptionally well. The suit is hermetically sealed and fire-retardent, providing excellent hazard protection. |
 
 ### Shields
 Shields are Assets that provide passive bonuses to Defense against melee and ranged Attacks and require one free hand to use. This implies they cannot be used at the same time as a two-handed weapon (unless of course if you have more than two hands). 
@@ -1657,7 +1657,7 @@ One of the stranger and more dangerous denizens of the skies is the imposing Kra
 
 | BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor                                                                  |
 | ------ | ------ | ------ | --- | ---------- | ------ | ---------------------------------------------------------------------- |
-| 21     | 9      | 3      | 100 | 20         | Edge   | `8/4/2` Slashing; `8/4/2` Piercing; `6/3/2` Bludgeoning;               |
+| 21     | 9      | 3      | 100 | 20         | Edge   | `8/4/0` Slashing; `8/4/0` Piercing; `6/3/0` Bludgeoning;               |
 
 **Traits**: [Glider + Flyer + Floater](./strive-core.md#glider--1-points-1-cr)
 

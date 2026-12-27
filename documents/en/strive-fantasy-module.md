@@ -953,9 +953,9 @@ Offers the best Bludgeoning protection, while virtually no Slashing protection.
 
 | Protections          | Unthreatened | Flanked | Surrounded | 
 | -------------------- | ------------ | ------- | ---------- | 
-| **Slashing**         | 3            | 1       | 0          | 
-| **Piercing**         | 5            | 2       | 0          | 
-| **Bludgeoning**      | 7            | 3       | 0          | 
+| **Slashing**         | 3            | 2       | 0          | 
+| **Piercing**         | 5            | 3       | 0          | 
+| **Bludgeoning**      | 7            | 4       | 0          | 
 | **Acid**             | 4            | 2       | 0          | 
 
 #### Medium Armor
@@ -971,7 +971,7 @@ Offers excellent Slashing protection, but little else.
 
 | Protections          | Unthreatened | Flanked | Surrounded | 
 | -------------------- | ------------ | ------- | ---------- | 
-| **Slashing**         | 8            | 2       | 0          | 
+| **Slashing**         | 8            | 4       | 0          | 
 | **Piercing**         | 4            | 2       | 0          | 
 | **Bludgeoning**      | 4            | 2       | 0          | 
 | **Acid**             | 4            | 2       | 0          | 
@@ -2852,7 +2852,7 @@ Fiercely territorial, they defend their hoards with terrible ferocity. They pref
 
 | BI | Sprint | Stabil | HP  | Stamina | Def | Armor |
 | -- | ------ | ------ | --- | ------- | --- | ----- |
-| 12 | 7      | 4      | 80  | 16      | 2D  | 8/6/4 Slashing <br> 8/6/4 Piercing <br> 6/4/2 Bludgeoning <br> Immune to chosen Elemental Affinity |
+| 12 | 7      | 4      | 80  | 16      | 2D  | `8/4/0` Slashing <br> `8/4/0` Piercing <br> `6/3/0` Bludgeoning <br> Immune to chosen Elemental Affinity |
 
 **Traits**:
 * [Armored](./strive-core.md#armored--2-points-3-cr)
@@ -2912,7 +2912,7 @@ They tend to reproduce in sporadic bursts, causing them to become dangerous pest
 
 | BI | Sprint | Stabil | HP | Stamina | Def | Armor |
 | -- | ------ | ------ | -- | ------- | --- | ----- |
-| 9  | 4      | 2      | 50 | 10      | 2D  | Burning Immune <br> `5` Freezing <br> `6/4/2/0` Slashing <br> `6/4/2/0` Piercing <br> `4/3/1/0` Bludgeoning |
+| 9  | 4      | 2      | 50 | 10      | 2D  | Burning Immune <br> `5` Freezing <br> `6/3/0` Slashing <br> `6/3/0` Piercing <br> `4/2/0` Bludgeoning |
 
 **Traits**:
 * [Armored](./strive-core.md#armored--2-points-3-cr)
@@ -2973,7 +2973,7 @@ Wyverns are territorial predators, and will fiercely defend their hunting ground
 
 | BI | Sprint | Stabil | HP | Stamina | Def | Armor |
 | -- | ------ | ------ | -- | ------- | --- | ----- |
-| 11 | 6      | 2      | 60 | 12      | 3D  | 6/4/2/0 Slashing <br> 6/4/2/0 Piercing <br> 4/3/1/0 Bludgeoning |
+| 11 | 6      | 2      | 60 | 12      | 3D  | `6/3/0` Slashing <br> `6/3/0` Piercing <br> `4/2/0` Bludgeoning |
 
 **Traits**:
 * [Fast](./strive-core.md#fast--2-points-1-cr)
@@ -3031,7 +3031,7 @@ Land Sharks usually spend most of their time underground, where they are difficu
 
 | BI | Sprint | Stabil | HP | Stamina | Def | Armor |
 | -- | ------ | ------ | -- | ------- | --- | ----- |
-| 7  | 4      | 2      | 60 | 12      | 2D  | 6/3/0 Slashing <br> 5/3/0 Piercing <br> 2/1/0 Bludgeoning |
+| 7  | 4      | 2      | 60 | 12      | 2D  | `8/4/0` Slashing <br> `5/3/0` Piercing |
 
 **Traits**:
 * [Armored](./strive-core.md#armored--2-points-3-cr)
@@ -3146,7 +3146,7 @@ This minor Demon is a horned mass of bulging muscle and covered in eternal flame
 
 | BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
 | ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
-| 8      | 5      | 3      | 60  | 12         | 1      | Burning Immune <br> Double Damage from Freezing <br> 8/4/0 Slashing <br> 6/3/0 Piercing <br> 4/2/0 Bludgeoning <br> 4/2/0 Acid |
+| 8      | 5      | 3      | 60  | 12         | 1      | Burning Immune <br> `-5` Freezing <br> `8/4/0` Slashing <br> `6/3/0` Piercing <br> `4/2/0` Bludgeoning <br> `4/2/0` Acid |
 
 **Traits**:
 * [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr)
@@ -3449,7 +3449,7 @@ This minor Demon appears to be some sort of stone-golem. Molten lava drips from 
 
 | BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
 | ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
-| 10     | 3      | 2      | 40  | 8          | 1      | 8 against all **except** Bludgeoning |
+| 10     | 3      | 2      | 40  | 8          | 1      | `8` against all **except** Bludgeoning; `-5` Bludgeoning |
 
 **Traits**: 
 * [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr)
@@ -3503,7 +3503,7 @@ Flames dance across the Demon's obsidian skin and it roars with ferocity - yet a
 
 | BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
 | ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
-| 8      | 5      | 6      | 100 | 20         |        | Burning Immune <br> -5 Freezing <br> 8 Slashing <br> 6 Piercing <br> 6 Bludgeoning <br> 6 Acid |
+| 8      | 5      | 6      | 100 | 20         |        | Burning Immune <br> `-5` Freezing <br> `8` Slashing <br> `6` Piercing <br> `6` Bludgeoning <br> `6` Acid |
 
 **Traits**: [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr); [Leaper](./strive-core.md#leaper--3-points-2-cr); [Danger Blood (Burning)](./strive-core.md#danger-blood--1-point-1-cr); [Hyperactive + Multi-Initiative](./strive-core.md#hyperactive--7-points-4-cr)
 
@@ -3546,7 +3546,7 @@ The Demon's form vanishes in a sea of fire, which rages and roars with unbridled
 
 | BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
 | ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
-| 8      | 5      | 6      | 100 | 20         |        | Burning Immune <br> 8 Slashing <br> 6 Piercing <br> 6 Bludgeoning <br> 6 Acid |
+| 8      | 5      | 6      | 100 | 20         |        | Burning Immune <br> `8` Slashing <br> `6` Piercing <br> `6` Bludgeoning <br> `6` Acid |
 
 **Traits**: 
 * [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr)
@@ -3892,7 +3892,7 @@ Their primary weapon is a particularly potent saliva, which they spit at their p
 
 | BI | Sprint | Stabil | HP | Stamina | Def | Armor |
 | -- | ------ | ------ | -- | ------- | --- | ----- |
-| 11 | 5      | 2      | 60 | 12      | 3D  | 6/4/2 Slashing <br> 5/3/1 Piercing <br> 4/2/0 Bludgeoning |
+| 11 | 5      | 2      | 60 | 12      | 3D  | `6/3/0` Slashing <br> `5/3/0` Piercing <br> `4/2/0` Bludgeoning |
 
 **Traits**:
 * [Camouflage](./strive-core.md#camouflage--3-points-3-cr)
@@ -3941,7 +3941,7 @@ Their hunting strategy is unusual. Rather than attempting to kill their prey out
 
 | BI | Sprint | Stabil | HP | Stamina | Def | Armor |
 | -- | ------ | ------ | -- | ------- | --- | ----- |
-| 8  | 4      | 2      | 50 | 12      | 2D  | 6/3/0 Slashing <br> 6/3/0 Piercing <br> 4/2/0 Bludgeoning |
+| 8  | 4      | 2      | 50 | 12      | 2D  | `6/3/0` Slashing <br> `6/3/0` Piercing <br> `4/2/0` Bludgeoning |
 
 **Traits**:
 * [Armored](./strive-core.md#armored--2-points-3-cr)
@@ -4056,7 +4056,7 @@ This variant stands tall and proud, its wrinkled skin riddled with scars. Its tu
 
 | BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
 | ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
-| 8      | 4      | 2      | 50  | 5          | 4      | 8/4/0 Slashing <br> 6/3/0 Piercing <br> 4/2/0 Bludgeoning |
+| 8      | 4      | 2      | 50  | 5          | 4      | `8/4/0` Slashing <br> `6/3/0` Piercing <br> `4/2/0` Bludgeoning |
 
 **Traits**:
 * [Hyperactive + Disruptive](strive-core.md#hyperactive--7-points-4-cr)
@@ -4543,7 +4543,7 @@ Terronid Warriors are naturally suited to front-line combat. Their sturdy exoske
 
 | BI | Sprint | Stabil | HP | Stamina | Def | Armor |
 | -- | ------ | ------ | -- | ------- | --- | ----- |
-| 10 | 6      | 3      | 80 | 16      | 3D  | 8/4/0 Slashing <br> 6/3/0 Piercing <br> 4/2/0 Bludgeoning |
+| 10 | 6      | 3      | 80 | 16      | 3D  | `8/4/0` Slashing <br> `6/3/0` Piercing <br> `4/2/0` Bludgeoning |
 
 **Traits**:
 * [Armored](./strive-core.md#armored--2-points-3-cr)
@@ -4743,7 +4743,7 @@ Bloated shamblers are grotesque, hulking masses of bloated undead flesh. They're
 
 | BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
 | ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
-| 3      | 3      | 3      | 50  | 10         | 1      |                   |
+| 3      | 3      | 3      | 50  | 10         | 1      | `-5` Slashing     |
 
 **Traits**:
 * [Death Rattle](./strive-core.md#death-rattle--2-points-2-cr) (Explode: `2D4` Bludgeoning and Force-Moving `5` Fields, in an AoE radius of `2` Fields)
@@ -4785,7 +4785,7 @@ Eight very long and thin bony legs carry the creature's weight. Their ends are s
 
 | BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
 | ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
-| 3      | 3      | 3      | 50  | 10         | 3D     | 8/4/0 Slashing <br> 6/3/0 Piercing <br> 4/2/0 Bludgeoning <br> Poison immune |
+| 3      | 3      | 3      | 50  | 10         | 3D     | `6/3/0` Slashing <br> `8/4/0` Piercing <br> `-5` Bludgeoning <br> Poison immune |
 
 **Traits**:
 * [Death Rattle](./strive-core.md#death-rattle--2-points-2-cr) (Explode: `2D4` Bludgeoning and Force-Moving `5` Fields, in an AoE radius of `2` Fields)
@@ -4892,7 +4892,7 @@ A bone golem with long, rope-y arms made of spinal columns, lined with knife-lik
 
 | BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
 | ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
-| 7      | 4      | 0      | 40  | 4          | 3D     | 8/4/0 Slashing <br> 6/3/0 Piercing <br> 4/2/0 Bludgeoning <br> Poison immune |
+| 7      | 4      | 0      | 40  | 4          | 3D     | `6/3/0` Slashing <br> `8/4/0` Piercing <br> `-5` Bludgeoning <br> Poison immune |
 
 **Traits**:
 * [Fortified Mind](./strive-core.md#fortified-mind--4-points-1-cr)
@@ -4976,7 +4976,7 @@ A lesser form of undeath, Zombies are mindless walking corpses in varying stages
 
 | BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
 | ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
-| 3      | 2      | 0      | 30  | 6          |        | Poison immune     |
+| 3      | 2      | 0      | 30  | 6          |        |                   |
 
 **Traits**:
 * [Shambler](./strive-core.md#shambler-2-points--2-cr)
@@ -5028,7 +5028,7 @@ This variant of Voidling is vaguely humanoid, its amorphous face stretched out l
 
 | BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
 | ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
-| 9      | 3      | 0      | 20  | 4          | 1      | Half (RU) against all but Burning <br> Takes double Damage from Burning |
+| 9      | 3      | 0      | 20  | 4          | 1      | Half (RU) against all except Burning or Electrical <br> `-5` Burning <br> `-5` Electrical. <br> Poison immune |
 
 Traits: 
 * **Ethereal Nature**: Its shadowy form isn't quite corporeal and barely suffers physical Damage, but burns well. It is very slowly disintegrating on its own, and unless it finds sustenance, will fade on its own, in a few days. 
@@ -5068,7 +5068,7 @@ This variant of Voidling loosely resembles an eel, with thin arms with which it 
 
 | BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
 | ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
-| 7      | 2      | 0      | 30  | 6          | 1      | Half (RU) against all but Burning <br> Takes double Damage from Burning |
+| 7      | 2      | 0      | 30  | 6          | 1      | Half (RU) against all except Burning or Electrical <br> `-5` Burning <br> `-5` Electrical. <br> Poison immune |
 
 Traits: 
 * **Ethereal Nature**: Its shadowy form isn't quite corporeal and barely suffers physical Damage, but burns well. It is very slowly disintegrating on its own, and unless it finds sustenance, will fade on its own, in a few days. 
@@ -5105,7 +5105,7 @@ This variant of Voidling is a floating ball of swirling shadow. Eyes regularly m
 
 | BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
 | ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
-| 7      | 2      | 0      | 30  | 6          | 1      | Half (RU) against all but Burning <br> Takes double Damage from Burning |
+| 7      | 2      | 0      | 30  | 6          | 1      | Half (RU) against all except Burning or Electrical <br> `-5` Burning <br> `-5` Electrical. <br> Poison immune |
 
 Traits: [Glider + Floater (`10` Fields above the ground)](./strive-core.md#glider--1-points-1-cr)
 * **Ethereal Nature**: Its shadowy form isn't quite corporeal and barely suffers physical Damage, but burns well. It is very slowly disintegrating on its own, and unless it finds sustenance, will fade on its own, in a few days. 

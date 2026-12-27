@@ -1208,7 +1208,7 @@ The Self-Control Test to maintain Concentration is required **only once** when A
 When a target of a Concentration effect leaves its area or distance of influence, immediately becomes unaffected by the Concentration effect. However, they will re-enter the Concentration effect if they come closer again. 
 
 #### Sustained
-A **Sustained** Skill or Expertise upholds its effect(s) once successfully enacted, for as long as the user desires. Under normal circumstances, a Character may only have **one Sustained** ability active at the same time. 
+A **Sustained** effect upholds can be upheld for as long as its user desires, or the respective conditions apply. Under normal circumstances, a creature may only have **one Sustained** effect active at the same time. Sustained effects can **not** be interrupted the same way that Concentration effects can. 
 
 These effects are mostly reserved for *special* NPC abilities. 
 
@@ -4188,7 +4188,7 @@ All melee Attackers against this creature suffer `6` points of a chosen type of 
 
 #### Death Rattle (-2 points; +2 CR)
 Upon dying, the creature can invoke one of the following effects (you must choose one now):
-* **Explode**: Cause Damage to all adjacent creatures. Choose one: `2D6 + 2 Slashing`, `2D6 Piercing`, or `2D4` of any other Damage type. 
+* **Explode**: Cause Damage to all adjacent creatures. Choose one: `2D4 + 2` of a chosen Damage type. 
 * **Terrifying** Screech: All foes in a `10` Field AoE radius around the creature must succeed a [Self-Control](#self-control-toughwit) Test at Ob `3`, or else become [Terrified](strive-core.md#terrified) for one Round. 
 * **Reprisal**: Move up to `8` and launch a final, desperate and free Attack against a foe, with Ob `-1`. 
 * **Splitter**: Split into two halves, which each reform to a whole shape. They retain half of your Attributes and half your maximum HP and with current HP set to their new maximum. This split can only occur once. 
@@ -4200,7 +4200,7 @@ The creature cannot be [Terrified](#terrified), [Berserked](#berserk), made [Jea
 This creature cannot be [Force-Moved](strive-core.md#forced-movement). 
 
 #### Insurmountable (-4 points; +3 CR)
-This creature suffers `-1` degree of [Flanking](strive-core.md#flanking). 
+This creature suffers `-1` degree of [Flanking](strive-core.md#flanking). It cannot become Surrounded.
 
 #### Unstoppable (-2 points; +1 CR)
 The creature cannot be stopped by [Opportunity Attacks](strive-core.md#opportunity-Attacks). 
@@ -4209,13 +4209,13 @@ The creature cannot be stopped by [Opportunity Attacks](strive-core.md#opportuni
 The creature cannot be [Stunned](strive-core.md#stunned). 
 
 #### Regenerator (-5 points; +3 CR)
-At the start of its Turn, the creature regains `6` HP.
+At the start of its Turn, the creature regains `5` HP.
 
 ### Offensive Traits
 A creature can make use of these Traits when it Attacks. 
 
 #### Cannot Miss (-3 points; +3 CR)
-Even when this creature misses with a Damage-causing Attack, it will always deal `4` points of the Attack's [Primary Damage](#damage--effects), anyway. If the creature does succeed in Attacking, this Trait does not trigger.
+Even when this creature misses with a Damage-causing Attack, it will always deal `5` points of the Attack's [Primary Damage](#damage--effects), anyway. If the creature does succeed in Attacking, this Trait does not trigger.
 
 Additions:
 * `-3` points: **Precise**: Always deals `8` points of Damage, instead.
@@ -4229,7 +4229,7 @@ Suitable for: Any type of undead, rats and swamp creatures.
 Attacks that cause [Forced Movement](#forced-movement), have increased moving-distance by `+2` Fields. 
 
 #### Poisoner (-4 points; +2 CR)
-Successful Attacks deal an additional `6` points of poison Damage. 
+Successful Attacks deal an additional `5` points of poison Damage. 
 
 ### Weakness Traits
 These Traits grant a creature weaknesses that make it easier to defeat. 
@@ -4251,7 +4251,7 @@ The creature is slow to think, move and act. It starts its Turn with only `+2` A
 Suitable for: Creatures you wish to employ en masse, such as zombies, or powerful creatures whose action economy you wish to limit
 
 #### Vulnerable (+2 points; -1 CR)
-The creature is especially susceptible to a specific type of Damage, and will suffer an additional `6` points thereof, whenever it is suffered. Whatever Damage type it is vulnerable to, it cannot be [Armored](#armored--2-points) against. 
+The creature is especially susceptible to a specific type of Damage, and will suffer an additional `5` points thereof, whenever it is suffered. Whatever Damage type it is vulnerable to, it cannot be [Armored](#armored--2-points) against. 
 
 This weakness Trait can be picked multiple times. 
 
