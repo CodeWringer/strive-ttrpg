@@ -2242,6 +2242,7 @@ The Foggart is a peculiar creature that hides in a miasma of its own making.
 * **Behavior**:
   * Will always try to create a miasma to then hide in. 
   * Will Spew Poison from within the miasma. 
+* **Tags**: Abyssal
 
 | Agi | Awar | Str | Tough | Wit | Arc |
 | --- | ---- | --- | ----- | --- | --- |
@@ -2281,6 +2282,7 @@ The Mycoslug is a massive slug, its body overgrown with pink-hued fungus. It mov
   * Mycoslugs are generally passive, slowly traversing their habitats while spreading fungal growth.
   * They rarely pursue fleeing creatures, preferring to remain in their territory.
   * When threatened, they shake their bodies violently, releasing clouds of poisonous spores.
+* **Tags**: Abyssal, myconid, mollusc
 
 | Agi | Awar | Str | Tough | Wit  | Arc |
 | --- | ---- | --- | ----- | ---- | --- |
@@ -2320,6 +2322,7 @@ Bog-Monsters are ambush predators, spending most of their time submerged in murk
   * Attempts to ensnare several opponents with its tentacles before releasing its poisonous cloud.
   * Uses its poisonous spines against distant opponents or those who manage to escape its grasp.
   * Will retreat into deeper water when severely wounded.
+* **Tags**: Aquatic, cephalopod, mollusc
 
 | Agi | Awar | Str | Tough | Wit | Arc |
 | --- | ---- | --- | ----- | --- | --- |
@@ -2375,6 +2378,7 @@ A stunted, bipedal fish-creature with a large maw lined with countless crooked s
 * **Behavior**: 
   * Travels the sea in small groups, looking for easy prey and the occasional trading vessel to board and pillage. 
   * Low morale - will not fight to the death and will flee if the fight goes poorly. 
+* **Tags**: Aquatic, fish
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -2418,6 +2422,7 @@ A broad, bipedal fish-creature with a large maw lined with countless crooked sha
   * Fairly versatile, and can engage foes in melee and at range. 
 * **Behavior**: 
   * Often the leader of a Fishman raiding party. 
+* **Tags**: Aquatic, fish
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -2469,6 +2474,7 @@ Anything they catch on their hooks eventually gets absorbed into their underside
 * **Behavior**: 
   * Mostly hunts by sweeping its massive body through schools of fish, hoping to catch some. 
   * Mostly ambushes ships at night, trying to pick off sailors or to straight up break the ship down, to then hunt the drifting sailors in the water. 
+* **Tags**: Aquatic, mollusc
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -2512,6 +2518,7 @@ Whether through the bite, or blood, a Werewolf's curse transforms its victim int
   * An extremely dificult to hit, mobile brawler that benefits from moon lit battlefields. 
 * **Behavior**: 
   * Constantly stalks the land in search of prey. 
+* **Tags**: Canine
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -2559,6 +2566,7 @@ Warped bones are held together by sinew and parched remnants of skin. The heavil
   * Will attempt to drag off a single victim and then erect a Twisted Cage around them. 
   * If surrounded by foes, tries to Twisted Cage as many of them as possible, before attempting a daring escape. 
   * Prefers to stay on the move. Doesn't stand around idly when in combat. 
+* **Tags**: Corrupted
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -2592,6 +2600,7 @@ Muscle and bone are laid bare and mutated, as the monster's skin is akin to a tr
   * Will also grapple enemies, keeping them in place and an easier target for its larger allies. 
 * **Behavior**: 
   * Often accompanies greater Corruption monsters, like an escort. 
+* **Tags**: Corrupted
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -2621,9 +2630,10 @@ A massive, bipedal abomination. Its thin limbs are too long for its proportions,
 
 * **Power**: Legendary, CR: `20`
 * **Roles**: Shock-Trooper, Tank
-  * A considerable challenge and a **deadly** foe, that will Spew Taint to create more of its wicked kind. 
+  * A considerable challenge and a dangerous foe, that will Spew Taint to create more of its wicked kind. 
 * **Behavior**: 
   * Roams the more heavily corrupted regions of the world, where the Arcanosphere's torrents are rampant. 
+* **Tags**: Corrupted
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -2652,7 +2662,7 @@ A massive, bipedal abomination. Its thin limbs are too long for its proportions,
   * Level: `4`, AP: `2`, Ob: Opposed, Ranged, ST, Innate
 * **Tentacles (Agi/Str)**:
   * **Crushing Squeeze**:
-    * Once per Turn, squeeze the life out of a currently Grappled ST victim, causing `8` Bludgeoning Damage. 
+    * Once per Turn, squeeze the life out of a currently Grappled ST victim, causing `10` Bludgeoning Damage. 
     * Level: `4`, AP: ` 1`, ST, Innate
   * **Grapple**:
     * Grapple a ST with your tentacles, up to `3` Fields away. 
@@ -2675,6 +2685,7 @@ Stilted legs hold aloft a large body comprised of tendrils pulsating with light.
   * A considerable challenge that turns foes against their former allies. May prove deadly to singular enemies who have no allies to bust them out of trouble. 
 * **Behavior**: 
   * Roams the more heavily corrupted regions of the world, where the Arcanosphere's torrents are rampant. 
+* **Tags**: Corrupted
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -2712,6 +2723,7 @@ A massive, monstrous mass of bare flesh and bone. Its skin is like fish's mail, 
   * Roams the most heavily corrupted regions of the world, where the Arcanosphere's torrents are cataclysmic. 
   * Uses "Corrupt Reality" when enemies come within `5` Fields of it. 
   * Uses "I Remember..." whenever possible, but no more than twice in a Turn. 
+* **Tags**: Corrupted
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -2776,6 +2788,7 @@ Like all draconics, they're enthralled by shiny things, like gold and jewelry, b
   * Roams the fringes of civilization, playing harmless pranks on its populace. Will often leave a present as an apology for the prank. 
   * Collects shiny things, ideally from travelers, but without stealing them. Instead, it prefers to trade wisdom and secrets for gold and jewels. 
   * Enjoys watching mortals go about their business and loves hearing fairy-tales. 
+* **Tags**: Draconic
 
 | Agi | Awar | Str | Tough | Wit | Arc |
 | --- | ---- | --- | ----- | --- | --- |
@@ -2833,6 +2846,7 @@ Fiercely territorial, they defend their hoards with terrible ferocity. They pref
   * Uses its claws to seize prey and its jaws to deliver devastating attacks against individual opponents.
   * Will pursue fleeing intruders for considerable distances, especially when they carry something from its hoard.
   * Has little interest in negotiation, although shiny objects may distract it or temporarily appease its aggression.
+* **Tags**: Draconic
 
 | Agi | Awar | Str | Tough | Wit | Arc |
 | --- | ---- | --- | ----- | --- | --- |
@@ -2892,6 +2906,7 @@ They tend to reproduce in sporadic bursts, causing them to become dangerous pest
   * Attempts to engulf groups of opponents in flames whenever possible.
   * Uses its molten projectiles against distant or otherwise inaccessible opponents.
   * Will aggressively defend itself but may retreat if severely wounded.
+* **Tags**: Draconic
 
 | Agi | Awar | Str | Tough | Wit | Arc |
 | --- | ---- | --- | ----- | --- | --- |
@@ -2952,6 +2967,7 @@ Wyverns are territorial predators, and will fiercely defend their hunting ground
   * Prefers swooping attacks, using its mobility to strike and then retreat beyond the reach of its victims.
   * Uses its venom against groups of opponents or those who manage to keep their distance.
   * Will pursue fleeing prey relentlessly, but may abandon a fight if seriously wounded.
+* **Tags**: Draconic
 
 | Agi | Awar | Str | Tough | Wit | Arc |
 | --- | ---- | --- | ----- | --- | --- |
@@ -3009,6 +3025,7 @@ Land Sharks usually spend most of their time underground, where they are difficu
   * Uses its mandibles to crush and consume its prey.
   * Will readily retreat underground when outnumbered or seriously threatened.
   * Does not usually pursue prey over long distances above ground.
+* **Tags**: Arthropod
 
 | Agi | Awar | Str | Tough | Wit | Arc |
 | --- | ---- | --- | ----- | --- | --- |
@@ -3047,6 +3064,7 @@ Winged Scolopendrae are completely blind. Instead, they rely on an exceptionally
   * Predatory and territorial, usually inhabiting dark underground environments.
   * Hunts by detecting the scent of nearby creatures and pursuing them relentlessly.
   * Does not distinguish between prey and other creatures by sight, instead relying entirely on scent and other sensory cues.
+* **Tags**: Arthropod
 
 | Agi | Awar | Str | Tough | Wit | Arc |
 | --- | ---- | --- | ----- | --- | --- |
@@ -3122,6 +3140,7 @@ This minor Demon is a horned mass of bulging muscle and covered in eternal flame
   * These lesser demons have great staying-power and single-target Damage. 
 * **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and inconsolable. 
+* **Tags**: Demon, Elemental
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -3168,6 +3187,7 @@ This minor Demon towers above and punishes foes with reckless abandon. One of it
   * Even when defeated, this Demon's Death Rattle lets them remain a threat, one final time. 
 * **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and irredeemable. 
+* **Tags**: Demon
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -3211,6 +3231,7 @@ This minor Demon looks similar to a pale, muscular man, but its head is elongate
   * It is very agile and fast, can jump over foes and Damage them, Leg Sweep them or Drop Kick them. 
 * **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and irredeemable. 
+* **Tags**: Demon
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -3254,6 +3275,7 @@ This minor Demon appears like a half-rotted and calcified, large, bipedal Deer. 
 * **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and inconsolable. 
   * This variant in particular stalks the shadows and prefers to strike from the deepest, darkest reaches of their environment. 
+* **Tags**: Demon
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -3294,6 +3316,7 @@ This minor Demon has been forced into the body of a Zombie. It has deformed, as 
   * Stronger and more dangerous than a regular Zombie, with a few tricks to surprise foes with. 
 * **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and inconsolable. 
+* **Tags**: Demon, undead
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -3348,6 +3371,7 @@ This minor Demon resembles a raven, but is deformed - it lacks legs, its beak is
   * Will use CAW whenever possible to interrupt Attacks on an adjacent ally. 
 * **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and inconsolable. 
+* **Tags**: Demon, avian
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -3385,6 +3409,7 @@ This minor Demon is a canid-esque quadruped covered in countless bony spines, li
   * A Damage dealer that stays out of melee as best it can. Besides its ranged Attack, it lacks any utility, but it is hard to hit and has great mobility as it can leap. 
 * **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and inconsolable. 
+* **Tags**: Demon, canine
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -3418,6 +3443,7 @@ This minor Demon appears to be some sort of stone-golem. Molten lava drips from 
   * Thanks to its stone-form it is naturally armored against all but Bludgeoning Damage. It does not suffer Flanking. 
 * **Behavior**: 
   * This peculiar variant seems more interested in dominating its foes, than destroying them. There is a strange, calculating cunning in its actions. 
+* **Tags**: Demon, elemental
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -3466,6 +3492,7 @@ This major Demon is a horned hulking mass of bulging muscle and covered in etern
   * It is great at crowd control, and has several AoE Damage abilities. 
 * **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and inconsolable. 
+* **Tags**: Demon, Elemental
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -3575,6 +3602,7 @@ This major Demon looks like a massive half-rotted and calcified, hunched bipedal
   * As it can jump through the shadows, this can be a very unpredictable and dangerous foe. In a moment, it can appear behind a victim and tear into them with its claws. 
 * **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and inconsolable. 
+* **Tags**: Demon
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -3642,6 +3670,7 @@ This major Demon is a a quadrupedal mass of swollen flesh, with a massive and to
 * Combat:
   * **Always** tries to Devour *someone*. Will stay close to foes. 
   * When surrounded, uses Release Noxious Fumes. Otherwise, will use Regurgitate and Chomp
+* **Tags**: Demon
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -3700,6 +3729,7 @@ This major Demon is a pale biped, without a head and many pairs of arms symmetri
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and inconsolable. 
   * When not agitated, it always keeps its `12` pairs of arms folded. 
   * In Combat, prepares the battlefield with Prepare For Hell and when enemies get too close, uses Shake Ground to knock them away. Otherwise, always tries to use Count Down or Terrible Reprisal when it is available. 
+* **Tags**: Demon
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -3762,6 +3792,7 @@ This major Demon is but a husk of a creature. Its decrepit form of a naked, defo
   * It is immovable, meaning Force-Moving it around won't work. Its foes will have to come up with smarter solutions.
 * **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and inconsolable. 
+* **Tags**: Demon
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -3802,6 +3833,7 @@ This major Demon appears as little more than a horned skull attached by chains t
   * This Demon is very hard to reach, as it can freely float wherever it wishes and is difficult to Force-Move.
 * **Behavior**: 
   * This peculiar variant floats calmly, often placing itself amidst and above settlements, whence its sinister words are carried far by the Arcane winds. And yet, its victims view it as some sort of savior, come to bring them salvation from sin and death. 
+* **Tags**: Demon
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -3854,6 +3886,7 @@ Their primary weapon is a particularly potent saliva, which they spit at their p
   * Attempts to incapacitate a single victim with repeated applications of its saliva before closing in to bite.
   * Will aggressively pursue fleeing prey once it has revealed itself.
   * Prefers to remain close to its preferred hiding grounds and may retreat when severely threatened.
+* **Tags**: Reptilian
 
 | Agi | Awar | Str | Tough | Wit | Arc |
 | --- | ---- | --- | ----- | --- | --- |
@@ -3902,6 +3935,7 @@ Their hunting strategy is unusual. Rather than attempting to kill their prey out
   * Attempts to Grapple a victim and immediately drag them away from the others.
   * Prefers to retreat towards elevated terrain or deep chasms, where it can drop its prey.
   * Avoids prolonged engagements and will retreat if it cannot secure a victim or escape with one.
+* **Tags**: Reptilian
 
 | Agi | Awar | Str | Tough | Wit | Arc |
 | --- | ---- | --- | ----- | --- | --- |
@@ -3973,6 +4007,7 @@ This variant is small and stunted. Its legs are too short and deformed to be use
   * Noisy - squeals and grunts to itself frequently. 
   * Underdog - avoids other Swine and tends to get pushed around by them. 
   * Dislikes bright light and can see well in the dark.
+* **Tags**: Swine, demon
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -4015,6 +4050,7 @@ This variant stands tall and proud, its wrinkled skin riddled with scars. Its tu
   * Noisy - squeals and grunts to itself frequently. 
   * Usually the second in command, it demands respect from its lesser brethren, and will enforce its will if necessary. 
   * Dislikes bright light and can see well in the dark.
+* **Tags**: Swine, demon
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -4075,6 +4111,7 @@ This variant is as almost as small as a Belcher, but with strong legs and arms, 
   * Tends to stick to the shadows, from which to jump enemies. 
   * Noisy - squeals and grunts to itself frequently. 
   * Dislikes bright light and can see well in the dark.
+* **Tags**: Swine, demon
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -4115,6 +4152,7 @@ A hulking mass of Swine and muscle, towering above its lesser brethren. Despite 
   * Tends to sit around lazily, almost absent-mindedly. A dullard only excited by the prospects of violence. 
   * Noisy - squeals and grunts to itself frequently. 
   * Dislikes bright light and can see well in the dark.
+* **Tags**: Swine, demon
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -4154,6 +4192,7 @@ An intelligent and cruel leader among the Swine. Its gaze attentively surveys al
   * Can usually be found in its den, scheming and plotting, mistreating 'life-stock' and making clothes from 'people-skin'. Or, found leading raids on the territories of 'civilized' folk. 
   * Noisy - squeals and grunts to itself frequently. 
   * Dislikes bright light and can see well in the dark.
+* **Tags**: Swine, demon
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -4199,6 +4238,7 @@ This variant has full dark-red fur and much shorter tusks. It moves deftly, albe
 * **Behavior**: 
   * Usually looking for and stalking prey, until finally striking from concealment. 
   * Dislikes bright light and can see well in the dark.
+* **Tags**: Swine, demon
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -4232,6 +4272,7 @@ This variant is lanky, lacking much of the bulk of its brethren. 
 * **Behavior**: 
   * Noisy - squeals and grunts to itself frequently. 
   * Dislikes bright light and can see well in the dark.
+* **Tags**: Swine, demon
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -4261,6 +4302,7 @@ This variant is massive and strong. Most of its body is covered in dark, dirty c
   * Bullies other Swine who aren't champions or shamans. 
   * Noisy - squeals and grunts to itself frequently. 
   * Dislikes bright light and can see well in the dark.
+* **Tags**: Swine, demon
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -4309,6 +4351,7 @@ The death of an Elder causes a violent psychic backlash throughout the brood. Ne
 * **Behavior**:
   * Elders are cautious and rarely approach their enemies. They remain close enough to their brood to support its strongest members.
   * They prioritize maintaining their psychic connection over defending themselves.
+* **Tags**: Terronid, arthropod, psychic
 
 | Agi | Awar | Str | Tough | Wit | Arc |
 | --- | ---- | --- | ----- | --- | --- |
@@ -4347,6 +4390,7 @@ However, their peculiar physiology comes with a considerable weakness. The gas w
   * Attempts to retreat when enemies get too close.
   * Does not willingly engage in melee combat.
   * Its explosive death can be dangerous to nearby Terronids as well as intruders.
+* **Tags**: Terronid, arthropod
 
 | Agi | Awar | Str | Tough | Wit   | Arc |
 | --- | ---- | --- | ----- | ----- | --- |
@@ -4393,6 +4437,7 @@ Although capable of attacking the minds of her enemies directly, the Queen gener
   * Uses her psychic assault against particularly dangerous opponents or those attempting to reach her.
   * Uses her acid spit when several enemies approach her or threaten her immediate surroundings.
   * Will attempt to escape if her swarm is defeated and she is left exposed.
+* **Tags**: Terronid, arthropod, psychic
 
 | Agi | Awar | Str | Tough | Wit | Arc |
 | --- | ---- | --- | ----- | --- | --- |
@@ -4448,6 +4493,7 @@ Their most important function, however, is to alert other Terronids to the prese
   * Attempts to avoid combat, using its flight to escape when threatened.
   * When detecting intruders, immediately emits an alarm call to alert other Terronids.
   * Uses its acid spit only when cornered or pursued.
+* **Tags**: Terronid, arthropod
 
 | Agi | Awar | Str | Tough | Wit   | Arc |
 | --- | ---- | --- | ----- | ----- | --- |
@@ -4491,6 +4537,7 @@ Terronid Warriors are naturally suited to front-line combat. Their sturdy exoske
   * Prefers its Impale attack against particularly dangerous or vulnerable opponents.
   * May seize an opponent with both forelimbs, pinning them in place while its swarm attacks the remaining enemies.
   * Rarely retreats while other members of its swarm remain engaged in combat.
+* **Tags**: Terronid, arthropod
 
 | Agi | Awar | Str | Tough | Wit | Arc |
 | --- | ---- | --- | ----- | --- | --- |
@@ -4538,6 +4585,7 @@ Workers are primarily responsible for maintaining the swarm's tunnels, gathering
   * Will aggressively defend themselves and nearby members of their swarm.
   * Attempts to overwhelm isolated opponents through sheer numbers.
   * Rarely fights to the death and may scatter when its situation becomes desperate.
+* **Tags**: Terronid, arthropod
 
 | Agi | Awar | Str | Tough | Wit | Arc |
 | --- | ---- | --- | ----- | --- | --- |
@@ -4565,6 +4613,8 @@ Veil Entities are unlike any other. They are strange and unfathomable things fro
 ### The Monolith
 A rough-hewn, crystalline monolith of obsidian color. Crimson veins pulsate gently, just beneath the surface. It draws every gaze towards it, whispering unknowable secrets and beckoning with malignity. Everyone within a `30` Field AoE radius around it is affected and suffers `+1` [Bleeding](strive-core.md#bleeding) at the start of their Turn and **cannot** look away, for as long as they have line of sight to it. The Monolith lasts for `5` Rounds or `5` minutes, before The Veil reclaims it. When that happens, it explodes, dealing `8` [Bludgeoning](strive-core.md#damage-types) Damage and inflicting `+2` [Bleeding](strive-core.md#bleeding) to all within its radius.
 
+* **Tags**: Veil-Entity
+
 ### Perfection
 A giant sphere of pure white light. Its surface is infinitely smooth. Nothing can stick to it, nothing can touch it. Everything that touches it, is thrown back, by `8`. And yet, every living thing in a `30` Field AoE radius around it desires nothing more than to touch it, unless they succeed a Self-Control Test at Ob `4` at the start of their Turn. The Sphere lasts for `5` Rounds or `5` minutes, before it vanishes, leaving behind darkness and emptiness that fills all hearts with unconsolable sorrow. Every creature in range is [Pacified](strive-core.md#pacified) for `1` Round or minute.
 
@@ -4572,6 +4622,8 @@ A giant sphere of pure white light. Its surface is infinitely smooth. Nothing ca
 The entire scene is covered in a black, slimy web of tiny pulsating strands of a massive mycelium. This fungus grows quickly, rapidly enveloping everything it touches. The entire scene is considered Difficult Terrain. If a creature stands still for `2` Turns, the fungus envelops them and begins devouring them alive. They suffer `1D4` [Acid](strive-core.md#damage-types) Damage at the end of their second Turn and after that, at the start of every Turn they haven't yet moved.
 
 The mycelium dissipates into black smoke after `3` Rounds. 
+
+* **Tags**: Veil-Entity, myconid
 
 ### Cacophony of Flesh
 An abominable mound of misshapen flesh, with countless ragged tentacles of various sizes protruding from it. As soon as it is able, it will violently thrash about, trying *desperately* to inflict vengeful violence upon all in its path. Lasts for `5` Rounds or `5` minutes, before it melts away gruesomely. 
@@ -4581,6 +4633,7 @@ An abominable mound of misshapen flesh, with countless ragged tentacles of vario
   * This aberration is not your average foe. It is not to be engaged, as trying to slay it would be far too perilous.
 * **Behavior**: 
   * Hungrily seeks and lurches towards victims to devour. 
+* **Tags**: Veil-Entity
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -4614,6 +4667,8 @@ An abominable mound of misshapen flesh, with countless ragged tentacles of vario
 ### The Puppeteer
 A giant stick-figure, shrouded in swirling darkness and blurred edges. All corpses, no matter how old, within `300` Fields around the Puppeteer begin to move again. They arise from their tombs, graves and battlefields, to enact terrible vengeance on the living. The Puppeteer lasts for several days. Should The Puppeteer be called again from The Veil in the time it is already present, then several more days will be added to the time it may escape The Veil. 
 
+* **Tags**: Veil-Entity
+
 ## Undead
 Whether they occur naturally or unnaturally, both your typical undead and some more unusual specimen may haunt your world. While the Fantasy Module assumes them to be mindless monsters, you may of course decide for your world that they may in fact retain some if not all of their sapience. This Module assumes sapient Undead to be **Liches**, a greater form of [Revenant](#revenant), which you may build as you would any proper NPC. 
 
@@ -4641,6 +4696,7 @@ Alps are a fairly common occurence throughout the world. How they reproduce is a
 * **Behavior**: 
   * Stays close to civilization. May sometimes even hide inside towns and cities. 
   * Only active at night. Tends to hibernate during the day, in a well hidden location. 
+* **Tags**: Undead, psychic
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -4681,6 +4737,7 @@ Bloated shamblers are grotesque, hulking masses of bloated undead flesh. They're
   * Will attempt to grapple and then Choke a foe. 
 * **Behavior**: 
   * When [bound](#soul-binding-arctough), will only follow its master's commands. Otherwise, wanders aimlessly or stands still, staring into space. But may become hostile if agitated. 
+* **Tags**: Undead
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -4722,6 +4779,7 @@ Eight very long and thin bony legs carry the creature's weight. Their ends are s
   * Employ 
 * **Behavior**: 
   * When [bound](#soul-binding-arctough), will only follow its master's commands. Otherwise, wanders aimlessly or stands still, staring into space. But may become hostile if agitated. 
+* **Tags**: Undead, construct
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -4761,6 +4819,7 @@ They're squat creatures, with spotted pale skin. Their pathetic stature belies t
   * When [bound](#soul-binding-arctough), will only follow its master's commands. Otherwise, stalks battlefields and graveyards, or any other place of death. 
   * Their bite and their excrements can pass on their condition, which only manifests a long time after death. As such, there is always a steady influx of Ghouls, as it is impossible to tell where they've been and near impossible to detect the latent curse. 
   * Too stupid to flee Combat when things go awry. 
+* **Tags**: Undead
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -4795,11 +4854,12 @@ A greater Undead with a limited capacity for independent thought. It retains muc
 
 * **Power**: Regular, CR: `6`
 * **Roles**: Brawler
-  * A greater threat than a [Zombie](#zombie), but still one of the more manageable Undead foes. Intended for use in greater numbers. 
+  * A greater threat than a [Zombie](#zombie), but still one of the more manageable Undead foes. Intended for use in smaller numbers. 
   * Will Attack and defend with its weapon. 
 * **Behavior**: 
   * When [bound](#soul-binding-arctough), will only follow its master's commands. Otherwise, wanders aimlessly or stands still, staring into space. But may become hostile if agitated. 
   * May also occur naturally, when the Arcanosphere's winds are agitated near graveyards and fresh battlefields. 
+* **Tags**: Undead
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -4826,6 +4886,7 @@ A bone golem with long, rope-y arms made of spinal columns, lined with knife-lik
   * Uses Tail Slam to knock nearby enemies back. Otherwise, uses Spinal Whip. 
 * **Behavior**: 
   * When [bound](#soul-binding-arctough), will only follow its master's commands. Otherwise, wanders aimlessly or stands still, staring into space. But may become hostile if agitated. 
+* **Tags**: Undead, construct
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -4864,6 +4925,7 @@ A huge flesh golem with proportions like a gorilla and a strong carapace of meta
   * Uses Slam on nearby singular foes, or at random. 
 * **Behavior**: 
   * When [bound](#soul-binding-arctough), will only follow its master's commands. Otherwise, wanders aimlessly or stands still, staring into space. But may become hostile if agitated. 
+* **Tags**: Undead, construct
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -4908,6 +4970,7 @@ A lesser form of undeath, Zombies are mindless walking corpses in varying stages
 * **Behavior**: 
   * When [bound](#soul-binding-arctough), will only follow its master's commands. Otherwise, wanders aimlessly or stands still, staring into space. But may become hostile if agitated. 
   * May also occur naturally, when the Arcanosphere's winds are agitated near graveyards and fresh battlefields. 
+* **Tags**: Undead
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -4959,6 +5022,7 @@ This variant of Voidling is vaguely humanoid, its amorphous face stretched out l
   * A simple, yet tricky foe, which is difficult to harm with mundane means and which will try to spawn more of its own kind, by inflicting Damage to its victims. A challenge for the careless. Employ as a challenge that can increase its own intensity if left alive too long. 
 * **Behavior**: 
   * Lurks the darkest shadows it can find, but hops between them frequently to find victims quickly. 
+* **Tags**: Voidling
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -4998,6 +5062,7 @@ This variant of Voidling loosely resembles an eel, with thin arms with which it 
   * Will always try to use Light Blast as often as it may. 
 * **Behavior**: 
   * Always drawn to light and flame, seeking to devour them. And always migrating towards new light sources, and may disintegrate and fade, if it cannot find any. 
+* **Tags**: Voidling
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -5034,6 +5099,7 @@ This variant of Voidling is a floating ball of swirling shadow. Eyes regularly m
   * Lamenting Gaze allows it to heal, increasing its staying power considerably, as it also has significant armor.
 * **Behavior**: 
   * Always floats towards minds that it can sense, seeking to oppose them. 
+* **Tags**: Voidling
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
