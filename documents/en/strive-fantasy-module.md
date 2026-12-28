@@ -475,15 +475,88 @@ At the start of every Turn, or every `5` seconds outside combat, a mage automati
 Arcane Slag *can* affect non-mages, too! That implies they can also suffer Arcane Overheat (although that does not make them mages)! 
 
 ## Rituals
-While most magic may be cast instantaneously, some requires special preparation and an investment of time. Such Ritual magic is often particularly powerful and requires uninterrupted focus to succeed. 
+Some magical effects are too powerful or complex to be produced through ordinary Spellcasting. These require a **Ritual**, which requires a carefully prepared environment, that must be arcanically charged before its magic can be unleashed. As such, Rituals are longer-term and stationary activities. 
 
-Some Rituals may require a minimum number of mages to take part, if it is to stand any chance of succeeding, while others may impose a limit of how many may join. Every mage that joins in the Ritual is considered a **Ritualist**, and for each of them, the Ritual's SI automatically increases by `+1`, at the cost of `+1` Arcane Slag every Time Increment. For Rituals with a minimum number of Ritualists, the SI increase only starts with the next Ritualist after the minimum. Every Ritual has a head Ritualist through whom the magic ultimately flows. They're the one in control of the Ritual's magic. 
+All Rituals have two stages they go through: 
+* The **Preparation** stage sets up the Ritual site ahead of any actual magic being cast. The amount of preparation is proportional to the Ritual's scale and complexity. Interruptions during this stage only halt or revert preparation work. 
+* The **Channeling** stage builds up the **Arcanic Charge** of the environment. Once sufficiently charged, the Ritual's magic can be unleashed. Interruptions during this stage can cause catastrophic failure of the Ritual! 
 
-All Ritual magic is stationary and must be performed **uninterrupted** for a certain time in order to succeed. When starting the Ritual, the SI you choose dictates how many **Time Increments** it will take. For every Time Increment that passes, up to and including the moment of Ritual completion, every Ritualist suffers **one third** (RU) Arcane Slag, based on the originally chosen SI. 
+The main difference to ordinaly Spellcasting is that Rituals **cannot fail**, *unless* interrupted during a **Channeling Phase**! 
 
-Once the Ritual's time is up, a **Test** is required, to unleash its magic. If the Test is failed, the Ritual's magic still works, but may be weaker or have **side-effects**. If *any* Ritualist's [Concentration](./strive-core.md#concentration) is broken, the Ritual automatically fails and **Backfires** catastrophically! 
+### Ritualists
+Every Ritual has one **Main Ritualist**, who leads the Ritual and ultimately controls the magic. Other mages - provided they possess the required magical knowledge - may join in as **Supporting Ritualists**, to accelerate the Ritual's Preparation stage and to ensure the Channeling stage is more robust against interruption. 
 
-Rituals may be strengthened by [Abyssalite](#abyssalite) and [Malevite Orbs](#malevite), or even require these things to work, at all. Whether a Ritual requires arcane symbols drawn onto a surface or some other medium, is up to the GM and their world. 
+An arbitrary number of Supporting Ritualists may accelerate the Preparation stage, while the same is not true for the Channeling stage. Every Ritual specifies the minimum of Ritualists required and maximum number allowed during its Channeling Phases. Particularly powerful or consequential Rituals require more Ritualists at minimum, while all Rituals only support up to a certain maximum number of Ritualists.
+
+During the Channeling Phases, every Ritualist beyond the minimum amount required serves as a safety measure - should one of them become incapacitated or lose their Concentration, the Ritual can continue as long as the Main Ritualist remains focused and the minimum number of active Ritualists is maintained.
+
+The Main Ritualist must participate in every Channeling Phase and perform the final Test.
+
+### Preparing a Ritual
+Every Ritual has certain prerequisites that must be met before any channeling can begin, further discussed below:
+1. A required resource.
+2. Required magical knowledge.
+3. A prepared environment.
+
+#### Required Resource
+Every Ritual requires a specific resource that is relevant to its magical purpose. This may be an already established magical material, such as Abyssalite or Malevite, a suitable Crystal, or another resource determined by the GM. The Ritual's description specifies the required resource and whether it is consumed, altered or remains intact after the Ritual is completed.
+
+#### Required Magical Knowledge
+Every Ritual has a specified Magic School and minimum School Level. All Ritualists, including the Main Ritualist and any Supporting Ritualists, must possess at least this Level in the relevant School. Only Characters with the required magical knowledge may participate in preparing or channeling the Ritual. Ordinary assistants cannot contribute Progress.
+
+#### Prepared Environment
+The environment in which a Ritual is performed must be prepared beforehand to facilitate the flow of magic. This may involve drawing symbols and summoning circles, placing resources at specific locations, establishing their correct orientation, or performing other occult activities. The required degree of preparation depends on the scale and consequences of the Ritual. 
+
+Preparing the environment is mostly handled as a [Project](./strive-core.md#projects), with two differences:
+1. It is impossible to Push On for a Ritual. The Required Progress determined at the start of the Ritual's preparation is thus final. 
+2. Preparation does not require Project Tests. Once all Required Progress has been made and all other prerequisites have been met, the environment is ready.
+
+| Preparation    | Required Progress  | Work-Rate | Description |
+| ---------------| ------------------ | --------- | ----------- |
+| **Simple**     | 15                 | 3 / QoD   | A modestly prepared area with a few symbols, markings and carefully placed components. Can usually be prepared without specialized facilities. |
+| **Elaborate**  | 30                 | 2 / QoD   | A dedicated ritual site, with carefully constructed symbols, numerous components and precise arrangements. Requires substantial work and specialized materials. |
+| **Monumental** | 45                 | 1 / QoD   | An extensive, highly specialized environment, potentially spanning a large area or multiple locations. Requires immense effort, rare resources and precise execution. |
+
+Only Ritualists - i.e. other mages with the required magical knowledge - may contribute to this Project. Every Work-Session, each participating Ritualist (including the Main Ritualist) adds `+1` Progress. Thus, the more Ritualists working on the same Ritual, the faster its environment can be prepared.
+
+Interruptions during preparation merely halt the work, but never cause a Backfire or other magical consequences. Progress is retained unless the interruption physically damages or undoes part of the preparation, in which case the GM may reduce the current Progress accordingly. 
+
+### Channeling a Ritual
+Once the Preparation stage is complete, the Channeling stage may begin. A Ritual consists of one or more **Channeling Phases**. Each such phase requires the Ritualists to actively and uninterruptedly channel magic into the environment for a specified amount of time. Depending on the Ritual, a phase may take only a few Rounds or up to an entire QoD. Every completed Channeling Phase increases the Ritual's [SI](#spell-intensity-si) by `+1` point. 
+
+Every Ritual specifies:
+* **Mandatory Phases:** The minimum number of Channeling Phases required.
+* **Channeling Time:** The time required to complete each phase.
+* **Maximum SI:** The maximum strength the Ritual can attain.
+
+All mandatory phases must be completed before the Ritual may be finished. Once these have been completed, the Main Ritualist may choose to finish the Ritual or add another Channeling Phase to further increase its strength, up to the maximum allowed SI. Once the maximum has been reached, the Ritual must be completed.
+
+#### Maintaining Concentration
+During a Channeling Phase, every active Ritualist must maintain their Concentration. If the Main Ritualist's Concentration is broken, the Ritual immediately fails. If a supporting Ritualist loses their Concentration, they cease to participate in the current phase. The Ritual fails if the number of remaining active Ritualists falls below the required minimum.
+
+Having more Ritualists than necessary does not increase the Ritual's speed or strength. Their only purpose during channeling is to provide a safety margin against interruptions.
+
+#### Pauses Between Channeling Phases
+The Ritualists do not need to channel continuously. They may take breaks between completed Channeling Phases, allowing them to rest and recover before continuing.
+
+After a Channeling Phase has been completed, the Ritual's environment retains its accumulated charge - that is, SI - for `2` QoDs. If no further Channeling Phase is completed during this time, the charge begins to dissipate. The Ritual's SI decreases by `-1` point for every additional QoD that passes without a new Channeling Phase.
+
+If the SI falls below the Ritual's required minimum, the Ritual cannot be completed until sufficient charge has been restored through further Channeling Phases. If its SI reaches `0`, all accumulated magical energy dissipates and the mandatory Channeling Phases must be performed again.
+
+The environmental preparation itself remains intact.
+
+#### Magical Manifestations
+As the Ritual's SI grows, the prepared environment begins to manifest signs of the gathering magical energy. These manifestations should gradually become more pronounced and ominous as the Ritual approaches completion. They serve as a narrative indication of the Ritual's progress and give observers an opportunity to recognize and investigate what is happening.
+
+The GM determines the manifestations appropriate to the Ritual and its current SI. Examples include:
+* **Early manifestations:** Strange noises, unnatural temperature changes, flickering lights, faint whispers or unusual movements in the surrounding environment.
+* **Advanced manifestations:** Illusory visions, distorted sounds, unnatural shadows, unusual weather and the appearance of magical disturbances.
+* **Powerful manifestations:** Physical changes to the environment, spatial distortions, objects moving on their own, supernatural creatures appearing or other phenomena directly related to the Ritual's intended effect.
+
+#### Completing a Ritual
+Once the Main Ritualist decides to finish the Ritual, they must make the appropriate Test using the relevant Magic School. If the Test succeeds, the Ritual manifests as intended. Failing it never prevents the magic from manifesting, but may cause it to behave in unintended ways. Regardless of the Test's outcome, the Ritual is considered completed.
+
+Upon completion, every Ritualist who participated in at least one completed Channeling Phase suffers Arcane Slag equal to one third (RD, minimum `1`) of the Ritual's final SI. No Arcane Slag is accumulated during preparation or between Channeling Phases.
 
 ## Magic Negation
 It is possible to negate a Spell entirely, by absorbing it. The absorbing mage suffers the Spell's [Arcane Slag & Overheat](#arcane-overheat--slag), as if it was `+1` [SI](#spell-intensity-si) *and* they suffer Pure Damage equal to the actual `SI * 2` (meaning, without the `+1` modification of the SI). No Test is made. 
