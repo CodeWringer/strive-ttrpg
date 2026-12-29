@@ -5,14 +5,12 @@
 # Introduction
 This is the Module containing the rules enabling play in a medieval fantasy game world, which includes supernatural monsters and magic. Only the differences and additions to the core rules are included in this document. 
 
-This Module is best suited for a medium fantasy setting. It introduces magic, which is a **powerful** tool, that comes with great risk. Mages who exert themselves too much may fail their spell cast, which results in a Backfire. But the likelihood of failure is manageable.
+This Module is best suited for a medium fantasy setting. It introduces magic, which is a **powerful** tool, that comes with significant, but manageable risk. 
 
 The Module introduces:
 * The [Arcana](#arcana-arc) Attribute.
 * [Magic](#magic) rules.
 * Medieval/fantasy themed [Armors](#armor), [Shields](#shield-types), [General Assets](#general-assets), [Weapons](#weapon-families) and [Skills](#lists-of-skills).
-
-There is a [compendium document](./strive-fantasy-game-masters-resource.md) reserved solely for the GM, containing additional resources for them to draw from.
 
 # Table of Contents
 - [Introduction](#introduction)
@@ -313,22 +311,29 @@ There is a [compendium document](./strive-fantasy-game-masters-resource.md) rese
 | [Arcanosphere](#magic)                                      | An invisible force that spans the world, which enables the use of magic. |
 | [Broiling Arcane Overheat](#arcane-overheat--slag)          | The third Arcane Overheat threshold, which is *perilous*. |
 | [Cerebillium](#cerebillium)                                 | A material that can *think*. Commonly used as the brains of golems and other such constructs. |
+| [Channeling Stage](#channeling-a-ritual)                    | The second stage of a Ritual, during which magic is channeled to increase the Ritual's SI. |
 | [Cold Arcane Overheat](#arcane-overheat--slag)              | The first Arcane Overheat threshold, which is *mostly safe*. |
 | [Consuming Arcane Overheat](#arcane-overheat--slag)         | The fourth and final Arcane Overheat threshold, which is *mortally perilous*. |
 | [Crystal](#crystal-magic)                                   | An Asset that grants bespoke passive Boons or active Spells, separate from the Schools of Magic. |
 | [Magic Echo](#magic-echoes)                                 | The residual disturbance of the Arcanosphere after the use of a Spell. |
-| [Magic Negation](#spell-negation)                           | The ability to negate another mage's Spell. |
 | [Magic School](#magic-school--school---attribute-)          | A special Skill that enables one type of magic use. |
 | [Magic Scroll](#magic-scrolls)                              | An one-time use Asset that allows even non-mages to cast magic. |
 | [Magic Spell](#magic)                                       | The name of a Magic School Skill's Expertises. Basically: magic Expertise -> Spell. |
+| [Main Ritualist](#ritualists)                               | The mage who heads a Ritual and who is essential for the Ritual's success. |
 | [Malevite](#arcane-engine)                                  | An artificial material made from the blood of mages or magical creatures. Allows very strong manipulation of the Arcanosphere. |
 | [maximum Intensity](#spell-intensity-si)                    | A Magic School's Level sets the maximum Spell Intensity that a Spell can have. |
 | [Memorum](#memorum)                                         | A fungus that can capture and preserve thoughts, emotions, Magic Echoes and even raw knowledge. |
 | [OPN](#psionics-arcwit)                                     | Openness to [The Veil](#the-veil). |
+| [Preparation Stage](#preparing-a-ritual)                    | The first stage of a Ritual, during which the environment is prepared beforehand. |
+| [Ritual Backfire](#ritual-backfire)                         | Occurs when the Channeling Stage is fatally interrupted. Causes the Ritual to fail completely, and confers Penalties to all its Ritualists. |
+| [Ritual](#rituals)                                          | A special type of Project to cast particularly powerful magic. |
+| [Ritualist](#ritualists)                                    | Refers to either the Main Ritualist or a Supporting Ritualist. |
 | [Rune](#runes)                                              | An Asset that allows even non-mages to cast magic at will. |
 | [SI](#spell-intensity-si)                                   | Spell Intensity dictates the strength of magic use. |
 | [Smoldering Arcane Overheat](#arcane-overheat--slag)        | The second Arcane Overheat threshold, which is *risky*. |
-| [Spell-Backfire](#spell-backfire)                           | Magic is risky. Failing a Test of a Magic School may result in a Spell-Backfire, which always causes some penalty for the mage, instead of their intended target(s). |
+| [Spell Negation](#spell-negation)                           | The ability to negate another mage's Spell or Spell-Backfire. |
+| [Spell-Backfire](#spell-backfire)                           | Causes a Spell to fail, meaning the intended magic does not get cast, and the mage suffers specific Penalties. |
+| [Supporting Ritualist](#ritualists)                         | A mage who helps the Main Ritualist prepare and/or complete a Ritual. |
 | [The Veil](#the-veil)                                       | The place that transcends this, or any, universe. The path to true enlightenment and absolute madness. |
 
 # Credits
@@ -372,9 +377,7 @@ There may also be magic artifacts that can either cause magical effects on their
 
 A *magic Spell* is the intended effect of using a [Magic School's](#magic-school--school---attribute-) [Expertises](./strive-core.md#expertise). Using such an Expertise is also referred to as *casting magic*, *casting a Spell* or other similar wordings. In mechanical terms, the [Expertises](./strive-core.md#expertise) are the **Spells** of a [School Of Magic](#list-of-magic-schools).
 
-A mage can fail their [Test](./strive-core.md#tests) and thus suffer a [Spell-Backfire](#spell-backfire), which usually results in negative effects for the caster, instead of their intended target. 
-
-[Spell Intensity](#spell-intensity-si) sets the strength of a magic Spell and how much [Arcane Overheat & Slag](#arcane-overheat--slag) it causes. 
+[Spell Intensity](#spell-intensity-si) sets the strength of a magic Spell and how much [Arcane Overheat & Slag](#arcane-overheat--slag) it causes. A mage can suffer a [Spell-Backfire](#spell-backfire), the risk of which increases as they build up Arcane Overheat.
 
 ## Testing Magic
 [Testing](./strive-core.md#tests) a [Magic School Skill](#magic-school--school---attribute-), in order to cast a *magic Spell*, works as follows:
@@ -414,9 +417,14 @@ In the following table:
 ### Spell-Backfire
 A **Spell-Backfire** is a critical blunder of a mage! They suffer negative effects and their Spell does not get cast the way they intended! A Spell-Backfire may occur when a mage suffers from [Arcane Overheat](#arcane-overheat--slag). 
 
-Usually, a Spell or Magic School notes the distinct effects of a Backfire. A Spell's Backfire effects always takes precedence and supersedes its Magic School Backfire effects. In case neither Spell nor Magic School note a Backfire effect, then the mage suffers `SI * 2` Psychic Damage and `+2` [Strain](./strive-core.md#stamina--strain) upon any Spell's Backfire. 
+There is a Backfire hierarchy. When determining which Backfire effect applies, always pick the more specific one:
+1. On a Spell. Replaces the Magic School's Backfire effect.
+2. On a Magic School. Replaces the generic Backfire effect.
+3. The generic Backfire effect defined here: the mage suffers `SI * 2` Psychic Damage and `+2` [Strain](./strive-core.md#stamina--strain) upon any Spell's Backfire. 
 
 It is possible for another nearby mage to prevent the Spell-Backfire, if they [negate the Spell](#spell-negation) as a Reaction. This also applies even if the Spell wouldn't affect them. If the other mage's attempt to negate the Spell *also* Backfires, then both of the mages suffer the Spell's effect at one greater [Intensity](#spell-intensity-si) level. 
+
+[Ritual Backfire](#ritual-backfire) effects are unrelated and unaffected by Magic School Backfire effects. 
 
 ### Spell Construction
 It is possible for both players and GM to construct their own Magic Spells! Doing so is fairly easy - you pick a **Phenomenon** from a [Magic School](#list-of-magic-schools) and then combine it with the [Spell Modifiers](#spell-modifiers), write down your creation and it's good to go. The pre-defined Spell catalogues are in fact constructed from the same parameters. You can use them as reference when creating your own. 
@@ -513,7 +521,7 @@ Every Ritual has certain prerequisites that must be met before any channeling ca
 3. A prepared environment.
 
 #### Required Resource
-Every Ritual requires a specific resource that is relevant to its magical purpose. This may be an already established magical material, such as Abyssalite or Malevite, a suitable Crystal, or another resource determined by the GM. The Ritual's description specifies the required resource and whether it is consumed, altered or remains intact after the Ritual is completed.
+Every Ritual requires a specific resource that is relevant to its magical purpose. This may be an already established magical material, such as Abyssalite or Malevite, a suitable Crystal, or another resource determined by the GM. Unless otherwise specified or determined by the GM, the resource is consumed as soon as the first Channeling Phase begins. 
 
 #### Required Magical Knowledge
 Every Ritual has a specified Magic School and minimum School Level. All Ritualists, including the Main Ritualist and any Supporting Ritualists, must possess at least this Level in the relevant School. Only Characters with the required magical knowledge may participate in preparing or channeling the Ritual. Ordinary assistants cannot contribute Progress.
@@ -573,13 +581,15 @@ Once the Main Ritualist decides to finish the Ritual, they must make the appropr
 Upon completion, every Ritualist who participated in at least one completed Channeling Phase suffers Arcane Slag equal to one third (RD, minimum `1`) of the Ritual's SI upon completion. No Arcane Slag is accumulated during preparation or between Channeling Phases.
 
 #### Ritual Backfire
-When a Ritual is fatally interrupted and thus fails during a Channeling Phase, its consequences for the Ritualists are always the same: Every Ritualist who participated in at least one Channeling Phase, and who remains within a distance of `50` Fields from the Ritual site, suffers Arcane Slag equal to the Ritual's current `SI + 1` and Pure Damage equal to its current `(SI + 1) * 3`.
+When a Ritual is fatally interrupted, thus causing it to fail during a Channeling Phase, its consequences for the Ritualists are always the same: Every Ritualist who participated in at least one Channeling Phase, and who remains within a distance of `50` Fields from the Ritual site, suffers Arcane Slag equal to the Ritual's current `SI + 1` and Pure Damage equal to its current `(SI + 1) * 3`.
 
 > When interrupted during the first Channeling Phase, all Ritualists suffer `1 = 0 (SI) + 1 (always)` Arcane Slag and `3 = (0 (SI) + 1 (always)) * 3` Pure Damage.
 > 
 > When interrupted during the fifth Channeling Phase, all Ritualists suffer `5 = 4 (SI) + 1 (always)` Arcane Slag and `15 = (4 (SI) + 1 (always)) * 3` Pure Damage.
 
 While the Ritual Backfire may manifest in physical distortions of the environment, its Penalties are limited to the Ritualists, as they are magically linked to the Ritual site. Nearby non-Ritualists, including other mages, remain mechanically unaffected by the Backfire.
+
+Ritual Backfire effects are unrelated and unaffected by Magic School Backfire effects. 
 
 ## Spell Negation
 It is possible to negate a Spell entirely, by absorbing it. The absorbing mage suffers the Spell's [Arcane Slag & Overheat](#arcane-overheat--slag), as if it was `+1` [SI](#spell-intensity-si) stronger and must then resolve whether a [Spell-Backfire](#spell-backfire) occurs! 
@@ -1681,11 +1691,11 @@ The setting of arcane traps and creation of arcane artifacts and materials. Can 
 * [Magic Recorder](#general-assets) (1x)
 * [Magic Scroll](#magic-scrolls) (1x)
 
-**Backfire**: Your current Arcane Slag detonates, causing `N * 2` Pure Damage to you and everything adjacent to you, where *N* is your current Slag, and suffer `+1` [Strain](./strive-core.md#strain)!
+**Backfire**: Your current Arcane Slag detonates, causing `N * 2` Pure Damage to you and everything adjacent to you, where *N* is your current Slag, and suffer `+1` [Strain](./strive-core.md#strain)! Your Arcane Slag is removed in the process. 
 
 | Level | Name                 | AP | Distance                | Ob                             | Effect(s)                      | Backfire Effect(s) |
 | ----- | -------------------- | -- | ----------------------- | ------------------------------ | ------------------------------ | ------------------ |
-| 0     | Place Arcane Charge  | 2  | `1`                     | `SI`                           | Focus arcane energy on a point in hand's reach. The surface begins to glow and become magically receptive. Any other spell that is then cast at the same spot, fills the arcane charge. A trigger defined by you will then unleash the stored spell. Note only simple triggers are possible. The charge cannot make distinctions like friend or foe. Example triggers: on touch, on detection of movement in front of the charge, on detection of sound, on the utterance of a specific word. The arcane charge lasts `SI * 4` hours. After that, it harmlessly dissipates. The charge is stationary - it cannot be moved. For every `3 SI` of the Arcane Charge, the spell it holds may be `+1 SI` stronger. | The arcane charge becomes unstable. Roll a `D4` to determine in what way. On a `1`: the stored spell loses half (RD) its `SI` in strength. `2`: the charge triggers in `1D10` minutes. `3`: the charge now only triggers on touch. `4`: the stored spell is overriden. Instead, upon triggering, the charge now emits an excruciatingly loud noise. |
+| 0     | Place Arcane Charge  | 2  | `1`                     | `SI`                           | Focus arcane energy on a point in hand's reach. The surface begins to glow and become magically receptive. Any other spell that is then cast at the same spot, fills the arcane charge. A trigger defined by you will then unleash the stored spell. Note only simple triggers are possible. The charge cannot make distinctions like friend or foe. Example triggers: on touch, on detection of movement in front of the charge, on detection of sound, on the utterance of a specific word. The arcane charge lasts `SI * 4` hours. After that, it harmlessly dissipates. The charge is stationary - it cannot be moved. For every `3 SI` of the Arcane Charge, the spell it holds may be `+1 SI` stronger. | You suffer `+1` [Strain](./strive-core.md#strain) and the arcane charge becomes unstable. Roll a `D4` to determine in what way. On a `1`: the stored spell loses half (RD) its `SI` in strength. `2`: the charge triggers in `1D10` minutes. `3`: the charge now only triggers on touch. `4`: the stored spell is overriden. Instead, upon triggering, the charge now emits an excruciatingly loud noise. |
 | 0     | Imitate Arcane Echo  | 2  | `10`                    | `SI`                           | Draw from a [Magic Echo](#magic-echoes) located up to `10` Fields away and re-new it, casting it again at SI `+1`. This can only be done once per Echo and cannot be used to re-cast *this* spell. The Echo is destroyed by this action. |  |
 | 1     | Elemental Shield     | 2  | `1`                     | `SI`                           | **Concentration (2)**: Arcane energy envelops your skin, to counter one specific element of your choosing. You or a ST of your choice, within hand's reach, suffer `SI * 2` less Damage of that element's type of Damage. Available elements are: [Acid, Burning, Electrical, Freezing, Poison](./strive-core.md#damage-types). |  |
 | 1     | Slag Bomb            | 2  | `6 + SI`                | `SI`                           | Cause `+SI` [Arcane Slag](#arcane-overheat--slag) to all targets within a `3` Field AoE radius at a spot of your choosing. |  |
@@ -1704,9 +1714,9 @@ The alteration of physical things, to change their shape and purpose. And the ab
 
 | Level | Name                 | AP | Distance       | Ob              | Effect(s)                      | Backfire Effect(s) |
 | ----- | -------------------- | -- | -------------- | --------------- | ------------------------------ | ------------------ |
-| 0     | Alter Shape          | 3  |                | `SI`            | A ST **object** is altered as you desire, **permanently**. Your Ob and SI depend on the complexity and size of the re-shaping. Ob `2` for simple and small, `3` for tricky and medium, `4` for complex and large and `5+` for very complex and very large alterations. Consult your GM! | The object arcanically melts. |
+| 0     | Alter Shape          | 3  |                | `SI`            | A ST **object** is altered as you desire, **permanently**. Your Ob and SI depend on the complexity and size of the re-shaping. Ob `2` for simple and small, `3` for tricky and medium, `4` for complex and large and `5+` for very complex and very large alterations. Consult your GM! | The object arcanically melts and you suffer `+1` [Strain](./strive-core.md#strain). |
 | 0     | Arm Blade            | 2  |                | `SI`            | **Concentration (1)**: Change your arm into a sharp blade of bone. All unarmed Attacks may now deal an additional `SI * 5` Slashing Damage. |  |
-| 0     | Shape Earth          | 2  | `SI * 3`       | `SI`            | Cause earth in a `SI * 2` Field AoE radius, at a spot of the mage's choosing to change shape, as the mage wills it. The shape cannot exceed the radius in size. Could be used to create or tear down an earthen wall, close up a door way, quickly create a trench and so on.<br>If the shaped earth would cause a creature to be crushed, it may stop the earth with an Opposed Strength Test at Ob equal to your chosen SI. Every additional creature being crushed can [assist in the Test](./strive-core.md#providing-assistance). If its Test fails or it cannot resist, it will be pushed aside and suffer `SI * 4` Bludgeoning Damage. | Instead of the intended shape, the earth takes on an "inverse" form of what they want. If they wanted a wall, they get a trench. If they wanted a stair leading up, they get one leading down, and so on. |
+| 0     | Shape Earth          | 2  | `SI * 3`       | `SI`            | Cause earth in a `SI * 2` Field AoE radius, at a spot of the mage's choosing to change shape, as the mage wills it. The shape cannot exceed the radius in size. Could be used to create or tear down an earthen wall, close up a door way, quickly create a trench and so on.<br>If the shaped earth would cause a creature to be crushed, it may stop the earth with an Opposed Strength Test at Ob equal to your chosen SI. Every additional creature being crushed can [assist in the Test](./strive-core.md#providing-assistance). If its Test fails or it cannot resist, it will be pushed aside and suffer `SI * 4` Bludgeoning Damage. | You suffer `+1` [Strain](./strive-core.md#strain) and instead of the intended shape, the earth takes on an "inverse" form of what they want. If they wanted a wall, they get a trench. If they wanted a stair leading up, they get one leading down, and so on. |
 | 1     | Feel the Shape       | 1  | `SI * 20`      | `SI`            | Place a hand to a surface. You can feel the faintest vibrations and reverberations within and beneath. Can be used to detect underground caves and structures and imprecisely detect the movements of creatures along a given surface, such as the ground. |  |
 | 1     | Wings                | 2  |                | `SI`            | **Concentration (2)**: Grow wings! You may now fly up to `SI * 5` Fields high at a speed of `SI * 2` Fields per AP spent. |  |
 | 2     | Aspect of the Bull   | 2  |                | `SI`            | **Concentration (3)**: Grow bull horns and bestial legs! You may now run at a speed of `4 + SI` Fields per AP spent. You may now charge at targets and gore them for `SI * 3` points of Piercing Damage, but you must run at least `2` Fields in order to make use of this ability. |  |
@@ -1764,14 +1774,14 @@ The summoning and control of ice. Cryomancer's can freeze things, so they're hea
 The study, summoning and control of [Demons](#demons) - as far as they *can* be controlled. 
 
 **Backfire**: 
-* If there is a Demon in the scene, you are now bound to its will, for `1` Round! You cannot control yourself, during that time.
+* If there is a Demon in the scene, you are now bound to its will, for `1` Round! You cannot control yourself, during that time. The Demon instead controls your actions! If there are multiple Demons in the scene, one is picked at random. 
 * If there is no Demon in the scene, you instead suffer `+2` [Strain](./strive-core.md#strain)!
 
 | Level | Name                  | AP | Distance      | Ob                           | Effect(s)                      | Backfire Effect(s) |
 | ----- | --------------------- | -- | ------------- | ---------------------------- | ------------------------------ | ------------------ |
 | 0     | Dominate Demon        | 2  | `9 + SI`      | `Opposed by Toughness`       | **Concentration (1)**: Bind a Demon to your will. An ethereal magical chain forms a bond from you to it. The Demon can no longer act independently and will follow every command you give to the letter, but is only capable of *simple* commands, like 'kill that', 'go there', 'fetch that' and so on. The Demon can only distance itself from you by up to `30` Fields. Any farther, and the ethereal chain flickers and breaks. |  |
 | 1     | Bolster Demon         | 1  | `SI * 3`      | `SI`                         | Suffer a penalty of `-SI` to one of your Attributes - but only if that Attribute's level is at least `2` - and award a chosen Demon a boon of `+SI` to **all** its Attributes! This effect lasts `SI` rounds. |  |
-| 2     | Assimilate Demon      | 1  | `SI * 3`      | `2`                          | Destroy a Dominated Demon in a violent zap of magic, and in doing so, regain HP equal to its `Toughness * 2` and gain a `+1` boon to an Attribute of choice, for `SI` rounds! | Instead of assimilating the Demon, it splits in two! Both halves re-form to a complete form, but each of them now only have half their Attributes and HP! Also, neither copy is Dominated by you, nor overly thrilled by your existence. |
+| 2     | Assimilate Demon      | 1  | `SI * 3`      | `2`                          | Destroy a Dominated Demon in a violent zap of magic, and in doing so, regain HP equal to its `Toughness * 2` and gain a `+1` boon to an Attribute of choice, for `SI` rounds! | You suffer `+1` [Strain](./strive-core.md#strain) and instead of assimilating the Demon, it splits in two! Both halves re-form to a complete form, but each of them now only have half their Attributes and HP! Also, neither copy is Dominated by you, nor overly thrilled by your existence. |
 | 3     | Lock Demon            | 3  | `SI * 3`      | `Opposed by Toughness`       | Lock a Dominated Demon into an object. An arcane seal forms across its surface. If the seal is destroyed, the Demon is released. However, it is no longer Dominated and will fully re-awaken in one Round. You have that much time to Dominate it again. |  |
 
 **Rituals**
@@ -1792,7 +1802,7 @@ Catching glimpses of the unknowable and nudging fate. A Divination mage prefers 
 | 0     | Direct Success             | 2  | `9`           | `SI`                         | **Reaction**: When an ally rolls a Test, add `SI` dice to it, and raise their Hit Limit by `+1`. |  |
 | 1     | Boost Project              | 4  |               | `SI`                         | Once a day, boost the Progress of a [Project](./strive-core.md#projects), by `SI * 3` points! |  |
 | 2     | Watch Defense              | 4  |               | `SI`                         | **Concentration (2)**: Up to `SI` MST cannot be Watched. |  |
-| 2     | Watch                      | 4  |               | `3`                          | Glimpse a short vision of a person or object, no matter where they are. But only your target is clearly visible. Your peripheral vision is blurred and foggy. | The target becomes aware that the winds of magic swirled in agitation around them. They might not know *who* Watched them, but they may figure out *that* they were Watched. |
+| 2     | Watch                      | 4  |               | `3`                          | Glimpse a short vision of a person or object, no matter where they are. But only your target is clearly visible. Your peripheral vision is blurred and foggy. | You suffer `+1` [Strain](./strive-core.md#strain) and the target becomes aware that the winds of magic swirled in agitation around them. They might not know *who* Watched them, but they may figure out *that* they were Watched. |
 | 4     | Calamitous Prognostication | 3  | `SI * 3`      | `3`                          | In one Round, something bad happens to a ST. Choose: `1`: Something falls on their head or they stumble and fall prone. `2`: They are mistaken for a foe by their allies or they might mistake their allies for foes. `3`: They drop something they are holding or which is on their person. `4`: The winds of magic are agitated, causing `+1` [Arcane Slag](#arcane-overheat--slag). |  |
 
 **Rituals**
@@ -1810,7 +1820,7 @@ The summoning and control of lightning. Electricity is fairly versatile - it can
 | ----- | --------------------- | -- | -------------- | ---------------------------- | ------------------------------ | ------------------ |
 | 0     | Shocking Touch        | 2  | `1`            | `Opposed - SI`               | A small area, about the size of your hand is burned on touch by an electrical shock, dealing `SI * 3` points of Electrical Damage to a ST. Causes [Electrified](./strive-core.md#electrified) in the victim. |  |
 | 1     | Shock                 | 2  | `SI * 3`       | `Opposed`                    | An arc of lightning strikes the vulnerable internals of a ST, and may arc around corners, dealing `SI * 4` points of Electrical Damage. Causes [Electrified](./strive-core.md#electrified) in the victim. |  |
-| 1     | Power-Up              | 2  | `SI * 2`       | `SI`                         | An electrical device is powered up for `SI` hours. | The device breaks or otherwise seizes up and becomes unusable. |
+| 1     | Power-Up              | 2  | `SI * 2`       | `SI`                         | An electrical device is powered up for `SI` hours. | You suffer `+1` [Strain](./strive-core.md#strain) and the device breaks or otherwise seizes up and becomes unusable. |
 | 2     | Electric Wall         | 2  | `SI * 2`       | `SI`                         | **Concentration (2)**: Creates a wall of pure electricity, up to `SI * 3` Fields in diameter and up to `SI * 3` Fields away. Anything that passes through it is zapped with `SI * 4` Electrical Damage. |  |
 | 2     | Defibrillate          | 2  | `SI * 2`       | `Opposed`                    | An [Unconscious](./strive-core.md#unconscious) ST is jolted back to consciousness! This includes Characters at [Death's Door](./strive-core.md#deaths-door). They still have to succeed Tests to end the [Death's Door](./strive-core.md#deaths-door) Condition. |  |
 | 4     | UNLIMITED POWER       | 2  | `SI * 5`       | `SI + 1`                     | An AoE cone of lightning spews forth from your finger tips. Up to `SI + 1` targets can be hit with the shock. Causes [Electrified](./strive-core.md#electrified) in the victims. <br> `≤ 1`: `3` Electrical <br> `= 2`: `5` Electrical <br> `≥ 3`: `8` Electrical |  |
@@ -1819,9 +1829,9 @@ The summoning and control of lightning. Electricity is fairly versatile - it can
 The casting of curses to weaken others. 
 
 **Backfire (1D4)**: 
-1. You are [Terrified](./strive-core.md#terrified) of a random target, for `1` Round and suffer `+1` [Strain](./strive-core.md#strain)!
+1. You are [Terrified](./strive-core.md#terrified) of a random creature, for `1` Round and suffer `+1` [Strain](./strive-core.md#strain)!
 2. Your current Arcane Slag turns into Acid! You suffer `N * 2` Acid Damage, where *N* is your current Slag, and suffer `+1` [Strain](./strive-core.md#strain)!
-3. You become weakened to a random Damage type, suffering an extra `5` points of it, whenever you suffer it, and suffer `+1` [Strain](./strive-core.md#strain)! `1D4`: `1`: Acid; `2`: Bludgeoning, Piercing and Slashing; `3`: Burning and Freezing; `4`: Poison;
+3. For `2` Rounds, you become weakened to a random Damage type, suffering an extra `5` points of it, whenever you suffer it, and suffer `+1` [Strain](./strive-core.md#strain)! `1D4`: `1`: Acid; `2`: Bludgeoning, Piercing and Slashing; `3`: Burning and Freezing; `4`: Poison;
 4. A random Attribute of yours is reduced by `SI` points, for `1` Round and suffer `+1` [Strain](./strive-core.md#strain)! 
 
 | Level | Name                  | AP | Distance      | Ob                        | Effect(s)                      | Backfire Effect(s) |
@@ -1882,7 +1892,7 @@ Creation of non-physical influences on the senses. That includes images, sounds 
 ### Pyromancy (Arc/Arc)
 The summoning and control of fire. 
 
-**Backfire**: You suffer `+2` [Immolated](./strive-core.md#immolated) and `+1` [Strain](./strive-core.md#strain)!
+**Backfire**: You suffer `+1` [Immolated](./strive-core.md#immolated) and `+1` [Strain](./strive-core.md#strain)!
 
 | Level | Name                 | AP | Distance       | Ob                        | Effect(s)                      | Backfire Effect(s) |
 | ----- | -------------------- | -- | -------------- | ------------------------- | ------------------------------ | ------------------ |
@@ -1909,7 +1919,7 @@ The mending of the body and mind.
 | ----- | -------------------- | -- | ---------- | ---------------------------- | ------------------------------ | ------------------ |
 | 0     | Treating Touch       | 2  | `1`        | `Injury Ob - SI`             | An [Injury](./strive-core.md#injury) of a ST of your choosing, in hand's reach, is magically healed and removed. Only one such treatment can safely be made, per creature, every `6` hours. If a treatment is made before the waiting time is up, roll a `D6` - a `1` will cause the patient to suffer a mutation, while a `2` through `5` will cause them and you `+2` [Arcane Slag](#arcane-overheat--slag). A `6` is lucky and will cause no negative effects. <br> `≤ 1`: Also restores `SI * 2` [HP](./strive-core.md#health-points-hp) <br> `= 2`: Also restores `SI * 3` [HP](./strive-core.md#health-points-hp) <br> `≥ 3`: Also restores `SI * 4` [HP](./strive-core.md#health-points-hp) |  |
 | 2     | Clear Mind           | 2  | `SI 3`     | `2`                          | Removes the [Terrified](strive-core.md#terrified), [Jealous](strive-core.md#jealous), [Pacified](./strive-core.md#pacified), [Marked](./strive-core.md#marked) and [Stunned](./strive-core.md#stunned) Conditions from a ST in reach. |  |
-| 2     | Life Leech           | 2  | `1`        | Opposed by `Toughness`       | Draw the life from a ST creature. Deals Damage while healing the your own [HP](./strive-core.md#health-points-hp) for the same amount. May transfer `SI` points of [Bleeding](./strive-core.md#bleeding) or [Poisoned](./strive-core.md#poisoned) to the Damaged creature, if you so choose. <br> `≤ 1`: `SI * 2` Pure <br> `= 2`: `SI * 3` Pure <br> `≥ 3`: `SI * 4` Pure | The effect triggers in reverse. |
+| 2     | Life Leech           | 2  | `1`        | Opposed by `Toughness`       | Draw the life from a ST creature. Deals Damage while healing the your own [HP](./strive-core.md#health-points-hp) for the same amount. May transfer `SI` points of [Bleeding](./strive-core.md#bleeding) or [Poisoned](./strive-core.md#poisoned) to the Damaged creature, if you so choose. <br> `≤ 1`: `SI * 2` Pure <br> `= 2`: `SI * 3` Pure <br> `≥ 3`: `SI * 4` Pure | You suffer `+1` [Strain](./strive-core.md#strain) and the effect triggers in reverse. |
 | 2     | Expel Illness        | 3  | `1`        | `Illness Ob - SI`            | Removes one [Illness](./strive-core.md#illness) of choice from a ST of choice, in hand's reach. |  | 
 | 4     | Reduce Slag          | 3  | `1`        | `SI + 1`                     | Remove `SI` points of [Arcane Slag](#arcane-overheat--slag) from a ST! If successful, this spell does not cause [Arcane Slag](#arcane-overheat--slag). |  |
 
@@ -1931,10 +1941,10 @@ In the common tongue, blood magic, utilizes fresh mage blood to disturbing effec
 | 1     | Blood Whip           | 2  | `SI * 5`        | `Opposed`                  | Have your blood lash out at a ST. You may avoid suffering [Arcane Overheat](#arcane-overheat--slag) if you choose to suffer `1D10` Pure Damage, instead. <br> `≤ 1`: `5 + SI` [Slashing](./strive-core.md#damage-types) <br> `= 2`: `5 + SI * 2` [Slashing](./strive-core.md#damage-types) <br> `≥ 3`: `5 + SI * 3` [Slashing](./strive-core.md#damage-types) |  |
 | 2     | Blood Boil           | 2  | `SI * 2`        | Opposed by `Toughness + 1` | Bring a ST's blood to a boil. <br> `≤ 1`: `SI * 2` Pure <br> `= 2`: `SI * 3` Pure <br> `≥ 3`: `SI * 4` Pure |  |
 | 2     | Bond of Suffering    | 1  | `SI * 5`        | `SI`                       | **Concentration (2)**: Your blood forms a bond between two designated creatures, who then share all Damage and healing. You may avoid suffering [Arcane Overheat](#arcane-overheat--slag) if you choose to suffer `1D10` Pure Damage, instead. |  |
-| 2     | Life Leech           | 2  | `1`             | Opposed by `Toughness`     | Draw the life from a ST creature of choice. Deals `SI * 3` points of Pure Damage while healing your own [HP](./strive-core.md#health-points-hp) for the same amount. May transfer `SI` points of [Bleeding](./strive-core.md#bleeding) or [Poisoned](./strive-core.md#poisoned) from to the creature, if you so choose. | The effect triggers in reverse. |
+| 2     | Life Leech           | 2  | `1`             | Opposed by `Toughness`     | Draw the life from a ST creature of choice. Deals `SI * 3` points of Pure Damage while healing your own [HP](./strive-core.md#health-points-hp) for the same amount. May transfer `SI` points of [Bleeding](./strive-core.md#bleeding) or [Poisoned](./strive-core.md#poisoned) from to the creature, if you so choose. | You suffer `+1` [Strain](./strive-core.md#strain) and the effect triggers in reverse. |
 | 3     | Blood Armor          | 1  |                 | `SI`                       | **Reaction**: Upon you or an adjacent target being successfully Attacked, have your or your ally's blood form a hardened shell that absorbs up to `SI * 3` points of Damage. |  |
 | 4     | Slagletting          | 2  |                 | `SI + 1`                   | Remove `SI` points of [Arcane Slag](#arcane-overheat--slag) from yourself or a ST, but suffer `2` points of [Bleeding](./strive-core.md#damage-types) Damage for each point of [Arcane Slag](#arcane-overheat--slag) that is removed! If successful, this spell does not cause [Arcane Slag](#arcane-overheat--slag). |  |
-| 5     | Puppeteer            | 3  | `SI * 2`        | Opposed by `Self-Control`  | **Concentration (4)**: Command the blood of a victim to obey you. You control their actions, like a puppeteer. Any action you make them take, costs *their* AP. They may try to resist at the beginning of their every Turn, or once every minute, with a [Self-Control](./strive-core.md#self-control-toughwit) Test at Ob equal to the number of Hits you achieved. | `5` pulsating tendrils of blood burst from your skin, which last `5` Rounds. For every the tendril that is cut, you suffer `3` Pure Damage. |
+| 5     | Puppeteer            | 3  | `SI * 2`        | Opposed by `Self-Control`  | **Concentration (4)**: Command the blood of a victim to obey you. You control their actions, like a puppeteer. Any action you make them take, costs *their* AP. They may try to resist at the beginning of their every Turn, or once every minute, with a [Self-Control](./strive-core.md#self-control-toughwit) Test at Ob equal to the number of Hits you achieved. | You suffer `+1` [Strain](./strive-core.md#strain) and `5` pulsating tendrils of blood burst from your skin, which last `3` Rounds. For every tendril that is cut, you suffer `3` Pure Damage. |
 
 **Rituals**
 
@@ -1952,7 +1962,7 @@ In order to bind a soul, a Soul-Seal is required. This seal has to take the form
 | Level | Name                 | AP | Distance      | Ob                     | Effect(s)                      | Backfire Effect(s) |
 | ----- | -------------------- | -- | ------------- | ---------------------- | ------------------------------ | ------------------ |
 | 0     | Soul Blast           | 2  | `SI * 5`      | Opposed by `Tough + 1` | Blast the soul from a ST's body. The experience weakens them, rendering them [Marked](strive-core.md#marked). <br> `≤ 1`: `SI * 2` Psychic <br> `= 2`: `SI * 3` Psychic <br> `≥ 3`: `SI * 4` Psychic |  |
-| 1     | Command Bound Soul   | 1  | `SI * 3`      | Opposed by `Wit - SI`  | Issue a single command that a bound soul **must** follow. | Instead of the intended command, it will hear some other, random order. Consult your GM! |
+| 1     | Command Bound Soul   | 1  | `SI * 3`      | Opposed by `Wit - SI`  | Issue a single command that a bound soul **must** follow. | You suffer `+1` [Strain](./strive-core.md#strain) and instead of the intended command, it will hear some other, random order. Consult your GM! |
 | 1     | Break Binding        | 3  |               | `SI of the seal`       | Break a Soul-Binding and send the soul back to the Plane Of The Dead, leaving its former body inanimate and soulless. |  |
 | 2     | Soul Tether          | 1  | `SI * 5`      | `2`                    | **Concentration (3)**: An ethereal tether forms between two designated creatures, who then share all Damage and healing. Both creatures are perfectly aware of each other's location and current emotional state and may even exchange thoughts. |  |
 
@@ -1998,8 +2008,8 @@ The ability to communicate wordlessly, to alter emotions and even issue compelli
 | Level | Name                   | AP | Distance       | Ob                             | Effect(s)                      | Backfire Effect(s) |
 | ----- | ---------------------- | -- | -------------- | ------------------------------ | ------------------------------ | ------------------ |
 | 0     | Wordless Communication | 2  | `SI * 4`       | `SI`                           | **Concentration (1)**: Communicate wordlessly with `SI` MST. Language barriers do not apply to this form of communication. |  |
-| 0     | Read Thoughts          | 2  | `SI * 4`       | Opposed by `Self-Control - SI` | Glimpse into the thoughts of a ST for a short time. | The target instead catches a glimpse into *your* thoughts. |
-| 0     | Detect Minds           | 1  | `SI * 10`      | `SI`                           | Detect all minds in a `Distance` radius around you. You can detect all organic creatures with a mind, regardless of whether they are sapient or sentient. Machine creatures are excluded. <br>`SI ≤ 1`: You can only detect the general presence of the minds, but directionless.<br>`SI ≥ 2`: You can also determine where, in relation to yourself, those minds are.<br>`SI ≥ 3`: You also glimpse an immediate, surface-level thought from each of those minds. | All *other* organic minds instead become intuitively aware of *your* location and surface thoughts. |
+| 0     | Read Thoughts          | 2  | `SI * 4`       | Opposed by `Self-Control - SI` | Glimpse into the thoughts of a ST for a short time. | You suffer `+1` [Strain](./strive-core.md#strain) and the target instead catches a glimpse into *your* thoughts. |
+| 0     | Detect Minds           | 1  | `SI * 10`      | `SI`                           | Detect all minds in a `Distance` radius around you. You can detect all organic creatures with a mind, regardless of whether they are sapient or sentient. Machine creatures are excluded. <br>`SI ≤ 1`: You can only detect the general presence of the minds, but directionless.<br>`SI ≥ 2`: You can also determine where, in relation to yourself, those minds are.<br>`SI ≥ 3`: You also glimpse an immediate, surface-level thought from each of those minds. | You suffer `+1` [Strain](./strive-core.md#strain) and all *other* organic minds instead become intuitively aware of *your* location and surface thoughts. |
 | 2     | Change a Mind          | 2  | `SI * 4`       | Opposed by `Self-Control - SI` | Alter a creature's current state of mind and emotion. |  |
 | 3     | Pressing Thought       | 2  | `SI * 10`      | `SI + 1`                       | **Concentration (2)**: [Hasten](./strive-core.md#hasted) up to `SI` MST of choice. |  |
 | 4     | Quiet Command          | 2  | `SI * 10`      | Opposed by `2 + Self-Control - SI` | **Concentration (3)**: Issue a command to another creature, which they feel **strongly** compelled to follow. At the end of their Turn, the victim may attempt to resist it at a Self-Control Test with Ob equal to your `SI`.  |  |
