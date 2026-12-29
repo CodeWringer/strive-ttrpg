@@ -45,7 +45,7 @@ There is a [compendium document](./strive-fantasy-game-masters-resource.md) rese
       - [Magical Manifestations](#magical-manifestations)
       - [Completing a Ritual](#completing-a-ritual)
       - [Ritual Backfire](#ritual-backfire)
-  - [Magic Negation](#magic-negation)
+  - [Spell Negation](#spell-negation)
   - [Protection From Magic](#protection-from-magic)
   - [Magic Echoes](#magic-echoes)
   - [Magic Things](#magic-things)
@@ -317,7 +317,7 @@ There is a [compendium document](./strive-fantasy-game-masters-resource.md) rese
 | [Consuming Arcane Overheat](#arcane-overheat--slag)         | The fourth and final Arcane Overheat threshold, which is *mortally perilous*. |
 | [Crystal](#crystal-magic)                                   | An Asset that grants bespoke passive Boons or active Spells, separate from the Schools of Magic. |
 | [Magic Echo](#magic-echoes)                                 | The residual disturbance of the Arcanosphere after the use of a Spell. |
-| [Magic Negation](#magic-negation)                           | The ability to negate another mage's Spell. |
+| [Magic Negation](#spell-negation)                           | The ability to negate another mage's Spell. |
 | [Magic School](#magic-school--school---attribute-)          | A special Skill that enables one type of magic use. |
 | [Magic Scroll](#magic-scrolls)                              | An one-time use Asset that allows even non-mages to cast magic. |
 | [Magic Spell](#magic)                                       | The name of a Magic School Skill's Expertises. Basically: magic Expertise -> Spell. |
@@ -414,9 +414,9 @@ In the following table:
 ### Spell-Backfire
 A **Spell-Backfire** is a critical blunder of a mage! They suffer negative effects and their Spell does not get cast the way they intended! A Spell-Backfire may occur when a mage suffers from [Arcane Overheat](#arcane-overheat--slag). 
 
-Usually, a Spell or Magic School notes the distinct effects of a Backfire. In case no Backfire is noted, the mage suffers `SI * 2` Psychic Damage and `+2` [Strain](./strive-core.md#stamina--strain). 
+Usually, a Spell or Magic School notes the distinct effects of a Backfire. A Spell's Backfire effects always takes precedence and supersedes its Magic School Backfire effects. In case neither Spell nor Magic School note a Backfire effect, then the mage suffers `SI * 2` Psychic Damage and `+2` [Strain](./strive-core.md#stamina--strain) upon any Spell's Backfire. 
 
-It is possible for another nearby mage to prevent the Spell-Backfire, if they [negate the Spell](#magic-negation) as a Reaction. This also applies even if the Spell wouldn't affect them. If the other mage's attempt to negate the Spell *also* Backfires, then both of the mages suffer the Spell's effect at one greater [Intensity](#spell-intensity-si) level. 
+It is possible for another nearby mage to prevent the Spell-Backfire, if they [negate the Spell](#spell-negation) as a Reaction. This also applies even if the Spell wouldn't affect them. If the other mage's attempt to negate the Spell *also* Backfires, then both of the mages suffer the Spell's effect at one greater [Intensity](#spell-intensity-si) level. 
 
 ### Spell Construction
 It is possible for both players and GM to construct their own Magic Spells! Doing so is fairly easy - you pick a **Phenomenon** from a [Magic School](#list-of-magic-schools) and then combine it with the [Spell Modifiers](#spell-modifiers), write down your creation and it's good to go. The pre-defined Spell catalogues are in fact constructed from the same parameters. You can use them as reference when creating your own. 
@@ -581,10 +581,10 @@ When a Ritual is fatally interrupted and thus fails during a Channeling Phase, i
 
 While the Ritual Backfire may manifest in physical distortions of the environment, its Penalties are limited to the Ritualists, as they are magically linked to the Ritual site. Nearby non-Ritualists, including other mages, remain mechanically unaffected by the Backfire.
 
-## Magic Negation
-It is possible to negate a Spell entirely, by absorbing it. The absorbing mage suffers the Spell's [Arcane Slag & Overheat](#arcane-overheat--slag), as if it was `+1` [SI](#spell-intensity-si) *and* they suffer Pure Damage equal to the actual `SI * 2` (meaning, without the `+1` modification of the SI). No Test is made. 
+## Spell Negation
+It is possible to negate a Spell entirely, by absorbing it. The absorbing mage suffers the Spell's [Arcane Slag & Overheat](#arcane-overheat--slag), as if it was `+1` [SI](#spell-intensity-si) stronger and must then resolve whether a [Spell-Backfire](#spell-backfire) occurs! 
 
-Another mage's [Spell-Backfire](#spell-backfire) can be negated in the same way.
+It is possible to negate another mage's [Spell-Backfire](#spell-backfire) via this procedure.
 
 ## Protection From Magic
 Armor made from [Ambersteel](#ambersteel) can reduce the Damage suffered through magical sources and reduce the [SI](#spell-intensity-si) of non-damaging spells. 
@@ -925,7 +925,7 @@ These magic-themed Momentum Actions complement the [Core Momentum Actions](./str
 | ------------------------------------------------------------------------------------- | ------------------------- | ---------------------- | ----------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------- |
 | Cool Down <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | `-15` | Reduces a single PC's Arcane Overheat and Slag by `4` points, each. | Convert up to `10` points of a single PC's current Arcane Slag into `N * 3` Burning Damage to all foes around them, in a `2` Field radius. The Slag is then removed. The PC suffers `1` point of Burning Damage for each removed Slag point. | `+15` | Eruption <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
 | Tempered Arcane Overdrive <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | `-30` | A single PC mage's spells are `+2` SI stronger, and generate no Arcane Slag, for `1` Round! | A single PC mage's spells are `+3` SI stronger, and generate neither Arcane Overheat nor Slag, for `2` Rounds! However, after those Rounds have passed, the mage always suffers `1D10 + 3` Arcane Slag (Combat ending early **doesn't** prevent this)! | `+30` | Strained Arcane Overdrive <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
-| Spellbreaker <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | `-20` | A chosen single PC mage may now [Negate Spells](#magic-negation) cast within `10` Fields of them without suffering any Arcane Slag or Overheat, for `2` Rounds! Note the mage *does* still suffer the Damage. | All Spells cast within `10` Fields of a chosen single PC now **always target that PC**, regardless of whether they normally couldn't. Beneficial Spells (e.g. healing) gain `+1` SI, while detrimental Spells (e.g. Damage) lose `-1` SI. This effect lasts `2` Rounds. | `+15` | Arcane Lightning Rod <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
+| Spellbreaker <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | `-20` | A chosen single PC mage may now [Negate Spells](#spell-negation) cast within `10` Fields of them without suffering any Arcane Slag or Overheat, for `2` Rounds! Note the mage *does* still suffer the Damage. | All Spells cast within `10` Fields of a chosen single PC now **always target that PC**, regardless of whether they normally couldn't. Beneficial Spells (e.g. healing) gain `+1` SI, while detrimental Spells (e.g. Damage) lose `-1` SI. This effect lasts `2` Rounds. | `+15` | Arcane Lightning Rod <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
 | Heat Reflector <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | `-15` | Until the end of Combat, whenever a foe inflicts Arcane Overheat or Arcane Slag as a result from their Actions, Reactions and Passives on a chosen single PC, reflect half (RU) of it to the foe, which the PC doesn't suffer. | Until the end of Combat, whenever a foe inflicts Arcane Overheat or Arcane Slag on a chosen single PC, as a result from their Actions, Reactions and Passives, they suffer `+1` of each, but then double the amount of Arcane Slag and Overheat is also dealt to the foe. | `+20` | Arcane Reprisal <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
 | Perfect Spell <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | `-25` | A single chosen PC mage's next Spell automatically succeeds and cannot [Backfire](#spell-backfire)! However, they do still suffer Arcane Slag and Overheat from it. | For `1` Round, a single chosen enemy mage's Spells may additionally [Backfire](#spell-backfire), regardless of their Test result. Roll `1D6`: on a Miss, a Backfire occurs, on a Hit, no Backfire occurs. Note these Backfires are additional effects, that trigger *after* the Spell's normal resolution. Yes, this may in fact also result in a double Backfire! | `+30` | Negative Feedback <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
 | Backfire Dodger <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | `-15` | The current or next Spell-Backfire of a chosen PC mage is re-directed onto a willing ally, who suffers it at `-2` SI (reduced to no less than `1` SI). | The current or next Spell-Backfire of a chosen PC mage is duplicated onto a chosen enemy, who also suffers it, and at `+2` SI. | `+20` | You Should See The Other Guy <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
