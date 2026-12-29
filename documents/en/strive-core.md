@@ -1193,19 +1193,19 @@ An Ob may be noted on an Expertise. In order to activate it, a Test of the Ownin
 [Weapon Skills](#weapon--weapon-family---base-attributes-) use Expertises to denote the ways one can Attack with them. 
 
 #### Concentration
-A **Concentration** Skill or Expertise upholds its effect(s) once successfully enacted, for as long as the user desires or is conscious for. Under normal circumstances, a Character may only have **one Concentration** ability active at the same time. 
+A **Concentration** effect can be upheld indefinitely once successfully enacted, for as long as the user desires or is conscious for. Under normal circumstances, a Character may only have **one Concentration** effect active at the same time. 
 
 Concentration can be broken! If it is broken, all maintained effects immediately end.
 * This happens automatically, when a Character is made [**Unconscious**](#unconscious). 
-* When suffering an **Injury**, a **negative** [**Condition**](#condition) or at least `6` points of [**Effective Damage**](#damage--effects), a [Self-Control](#self-control-toughwit) Test is required to maintain Concentration. The Ob will be determined by the source of the Concentration and be noted in parentheses.
+* When suffering an **Injury**, a **negative** [**Condition**](#condition) or at least `6` points of [**Effective Damage**](#damage--effects), **Concentration is threatened**. When Concentration is threatened, a [Self-Control](#self-control-toughwit) Test is required to maintain it. The Ob will be determined by the source of the Concentration. In case of an ability (i.e. Skill or Expertise), the Ob will be noted in its description in the form `Concentration (N):`, where *N* is the Ob.
 
-> An Expertise whose description starts with "**Concentration (3)**:" requires a Self-Control Test at Ob `3` to **maintain** its effects. 
+> An Expertise whose description starts with "**Concentration (3)**:" requires a Self-Control Test at Ob `3` to maintain its effects **when threatened**. 
 
-The Self-Control Test to maintain Concentration is required **only once** when Attacked. 
+The Self-Control Test to maintain Concentration is required **only once** when threatened. 
 
-> An Attack that causes a negative Condition, Damage and an Injury does **not** cause three Self-Control Tests. It still only necessitates **one**. 
+> An Attack that causes a negative Condition, Damage and an Injury does **not** cause three Self-Control Tests. It only necessitates **one**. 
 
-When a target of a Concentration effect leaves its area or distance of influence, immediately becomes unaffected by the Concentration effect. However, they will re-enter the Concentration effect if they come closer again. 
+When a target of a Concentration effect leaves its area or distance of influence, it immediately becomes unaffected by the Concentration effect. However, it will become reaffected by the Concentration effect if it re-enters the area or distance of influence. 
 
 #### Sustained
 A **Sustained** effect upholds can be upheld for as long as its user desires, or the respective conditions apply. Under normal circumstances, a creature may only have **one Sustained** effect active at the same time. Sustained effects can **not** be interrupted the same way that Concentration effects can. 
@@ -2104,7 +2104,7 @@ There are three axes that determine Work-Rate:
   * Some natural processes take time, which cannot be shortened - how long it takes for paint or glue to cure, the fire of the forge to heat up, the 3D printer to finish a step of work, etc.
 * **Problem-Solving**: How much thought, experimentation, research, or iteration is required before meaningful progress can be made.
 
-> Boiled down, Work-Rate answers the question *how many Work-Sessions do I get?*
+> Boiled down, Work-Rate answers the question *how many Work-Sessions do I get in a QoD?*
 
 Walk through the following table three times. Once for Labor, once for Delay and once for Problem-Solving. Take only the **smaller** of the resulting numbers. 
 
@@ -3343,9 +3343,9 @@ A **Crippled** creature suffers `+1` Ob to **all** Tests, for each [Injury](#inj
 ### Death's Door
 **Death's Door** is a Condition only a PC can have and represents their final battle with death. 
 
-A PC at **Death's Door** must succeed at least one [Toughness](#toughness-tough) Test out of a possible of three. If they never succeed, they perish, irrevocably. The Ob is determined as half of the creature's [Toughness](#toughness-tough), rounded up. Such a Test must be made once at the end of every Round. 
+A PC at **Death's Door** must succeed at least one [Toughness](#toughness-tough) Test out of a possible of three. If they never succeed, they perish, irrevocably. The Ob is determined as half of the creature's [Toughness](#toughness-tough), rounded up. Such a Test must be made once at the end of every Turn. 
 
-A creature can be helped out of the **Death's Door** Condition, if their [HP](#health-points-hp) are brought back up to at least `1`. When granted Temporary HP, a creature is also back up on their feet, but their Death's Door Condition is **frozen**, **not removed**. Once they go down the next time, they immediately lose one of their Death's Door Tests! 
+A creature can be helped out of the **Death's Door** Condition, if their [HP](#health-points-hp) are brought back up to at least `1`. When granted Temporary HP, a creature is also back up on their feet, but their Death's Door Condition is **frozen**, **not removed**. Once they go down the next time, they immediately and automatically fail one of their Death's Door Tests! 
 
 ### Dissolving
 <img src="../../img/health-condition-dissolving.svg" style="width: 3rem; height: 3rem;"></img>
