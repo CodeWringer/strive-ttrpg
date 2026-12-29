@@ -388,12 +388,14 @@ A *magic Spell* is the intended effect of using a [Magic School's](#magic-school
 2. Determine the Test's Ob. 
    1. Some Spells require an [Opposed Test](./strive-core.md#opposed-test), while others have a fixed or dynamic Ob, based on some formula. 
 3. The dice for the Test are rolled. 
-4. The Arcane Overheat dice are rolled, if necessary. They may cause [Spell-Backfires](#spell-backfire). 
-5. Convert the SI to [Arcane Overheat & Slag](#arcane-overheat--slag). This **always** happens *after* the Spell is cast!
-   1. If this brings the mage to a new [Arcane Overheat](#arcane-overheat--slag) threshold, its effects now apply. 
+   1. If this Test fails, then the Spell doesn't get cast. You cannot suffer a [Spell-Backfire](#spell-backfire), so skip step `5`. 
+   2. If this Test succeeds, then the Spell gets cast as intended. You *can* suffer a [Spell-Backfire](#spell-backfire), so include step `5`. 
+4. Convert the SI to [Arcane Overheat & Slag](#arcane-overheat--slag). This always happens ***after the Test*** to cast the Spell! 
+   1. If this brings you to a new [Arcane Overheat](#arcane-overheat--slag) threshold, its effects now apply. 
+5. The [Arcane Overheat](#arcane-overheat--slag) dice are rolled, if necessary. If any of the dice comes up as a `1`, your Spell fails and you suffer a [Spell-Backfire](#spell-backfire)! 
 
 ## Magic Spell
-
+Magic Spells always belong to a particular School of Magic, sharing a common narrative and/or mechanical theme. 
 
 ### Spell Intensity (SI)
 **Spell Intensity (SI)** is the strength at which a magic spell is being cast. A higher number causes stronger and further reaching effects, but also more [Arcane Overheat & Slag](#arcane-overheat--slag). 
@@ -1624,8 +1626,7 @@ The psion may choose how much they wish to open up to The Veil. This is represen
 
 * Obvious: The psion's eyes glow with the inscrutable light of the stars, when they use their psionic abilities.
 * Prerequisites:
-  * Wit `5+` OR innate.
-  * Arcana `5+` OR innate.
+  * Wit `5+` and Arcana `5+` OR innate.
   * An event that causes a psychic awakening. Consult your GM. 
 
 | Level | Name                 | AP | Distance | Ob                              | Veil Degradation | Effect(s)                      |
@@ -1633,7 +1634,6 @@ The psion may choose how much they wish to open up to The Veil. This is represen
 | 0     | Emotional Connection | 1  | OPN * 10 | Opposed by Self-Control - OPN   | OPN * 2          | Read and/or alter another creature's emotional state. |
 | 0     | Telekinesis          | 2  | OPN * 5  | Opposed by Self-Control - OPN   | OPN * 2          | Force move a ST by `OPN * 2`. |
 | 0     | Telepathy            | 1  | OPN * 15 | OPN                             | OPN * 2          | **Concentration (1)**: Communicate wordlessly with `OPN` targets. Language barriers do not apply to this form of communication. |
-| 0     | Slow Down            | 2  | OPN * 6  | OPN                             | OPN * 2          | **Concentration (2)**: Up to `OPN` targets are slowed. They move `-2` Fields per AP spent! |
 | 1     | Repulse              | 1  | 20       | OPN                             | OPN * 3          | **Reaction**: Upon having been Attacked successfully, repulse your Attacker psionically. They are force moved backwards by `OPN * 2`. |
 | 1     | Levitate             | 1  | OPN * 6  | OPN                             | OPN * 3          | **Concentration (3)**: Cause yourself or one other ST of choice, within *distance* to levitate up to `OPN * 6` Fields above the ground. |
 | 1     | "Vanish"             | 1  | OPN * 6  | OPN                             | OPN * 4          | **Concentration (3)**: Cause up to `OPN` targets of choice, within *distance* to become *unperceivable* to `OPN` other targets of choice, within distance. |
@@ -1645,7 +1645,7 @@ The psion may choose how much they wish to open up to The Veil. This is represen
 
 | Level | Name                 | Preparation | Ritualists | Phases / Duration      | Veil Degradation | Effect(s)                      |
 | ----- | -------------------- | ----------- | ---------- | ---------------------- | ---------------- | ------------------------------ |
-| 4     | Memory Re-write      | Elaborate   | 1          | `1` / `1` Hour         | OPN * 3          | Re-write the memory of a ST, up to `OPN * 3` Fields away. Make them forget, or implant in them a memory they never had. |
+| 4     | Memory Re-write      | Elaborate   | `1`        | `1` / `1` Hour         | OPN * 3          | Re-write the memory of a ST, up to `OPN * 3` Fields away. Make them forget, or implant in them a memory they never had. |
 
 ## List of Magic Schools
 The capabilities of the various magic schools are described by the [Expertise](./strive-core.md#expertise) associated with each of them. The concrete effects are kept vague on purpose, to allow a certain freedom when choosing how the magic is expressed. But the intensity or strength of a casting is tied to the Level of the [Magic School Skill](#magic-school--school---attribute-). 
@@ -1677,10 +1677,10 @@ The control of air, to create and change its flow, for benefit and detriment.
 
 **Rituals**
 
-| Level | Name                 | Preparation | Ritualists | Phases    | Effect(s)                      | Side-Effect(s)     |
-| ----- | -------------------- | ----------- | ---------- | --------- | ------------------------------ | ------------------ |
-| 4     | Tornado              | Simple      | `1 to 5`   | `1 to 5`  | **Concentration (3)**: Call forth a tornado, up to `SI * 10` Fields away, and control its movements. It is up to `SI` AoE radius wide and tall, and can displace creatures and objects up to `SI * 3` Bulk, throwing them up to `SI * 2` Fields far, in a random direction. The tornado can clear away gases and the like and lasts `SI` hours. | The Tornado forms, but it moves unpredictably and randomly. |
-| 4     | Weather-Change       | Simple      | `1 to 5`   | `1 to 5`  | The wheather changes, in an AoE `SI * 100` radius, to your whims, and stays that way for up to `SI` days. You can have it rain or snow in the desert, drop hail like rocks in the summer, disperse rain-clouds and reveal a smiling sun or manifest any other ordinary weather phenomenon. | The weather changes, but with three faulty areas, around `SI * 10` Fields in an AoE radius, at the GM's choosing, or placed randomly, if preferred. |
+| Level | Name                 | Preparation | Ritualists | Phases    | Ob      | Effect(s)                      | Side-Effect(s)     |
+| ----- | -------------------- | ----------- | ---------- | --------- | ------- | ------------------------------ | ------------------ |
+| 4     | Tornado              | Simple      | `1 to 5`   | `1 to 5`  | `3`     | **Concentration (3)**: Call forth a tornado, up to `SI * 10` Fields away, and control its movements. It is up to `SI` AoE radius wide and tall, and can displace creatures and objects up to `SI * 3` Bulk, throwing them up to `SI * 2` Fields far, in a random direction. The tornado can clear away gases and the like and lasts `SI` hours. | The Tornado forms, but it moves unpredictably and randomly. |
+| 4     | Weather-Change       | Simple      | `1 to 5`   | `1 to 5`  | `2`     | The wheather changes, in an AoE `SI * 100` radius, to your whims, and stays that way for up to `SI` days. You can have it rain or snow in the desert, drop hail like rocks in the summer, disperse rain-clouds and reveal a smiling sun or manifest any other ordinary weather phenomenon. | The weather changes, but with three faulty areas, around `SI * 10` Fields in an AoE radius, at the GM's choosing, or placed randomly, if preferred. |
 
 ### Artificing (Arc/Wit)
 The setting of arcane traps and creation of arcane artifacts and materials. Can also serve to gather rough information about a magical object. A Test of this Skill, at Ob equal to the chosen SI, may reveal the kind of magic that the object holds, how it might be triggered or how it might manifest. 
@@ -1703,9 +1703,9 @@ The setting of arcane traps and creation of arcane artifacts and materials. Can 
 
 **Rituals**
 
-| Level | Name                 | Preparation | Ritualists | Phases      | Effect(s)                      | Side-Effect(s)     |
-| ----- | -------------------- | ----------- | ---------- | ----------- | ------------------------------ | ------------------ |
-| 4     | Echo-Chamber         | Elaborate   | `1 to 3`   | `1 to 5`    | All Magic Echoes may be freely re-cast at full strength in a `SI * 5` Field radius. This effect lasts `SI` QoDs. | In the wake of every Magic Echo an Arcane Disturbance forms, which lasts `2` Rounds and causes `+1` Arcane Slag to all who stand within its AoE `3` radius, every Turn. |
+| Level | Name                 | Preparation | Ritualists | Phases      | Ob      | Effect(s)                      | Side-Effect(s)     |
+| ----- | -------------------- | ----------- | ---------- | ----------- | ------- | ------------------------------ | ------------------ |
+| 4     | Echo-Chamber         | Elaborate   | `1 to 3`   | `1 to 5`    | `3`     | All Magic Echoes may be freely re-cast at full strength in a `SI * 5` Field radius. This effect lasts `SI` QoDs. | In the wake of every Magic Echo an Arcane Disturbance forms, which lasts `2` Rounds and causes `+1` Arcane Slag to all who stand within its AoE `3` radius, every Turn. |
 
 ### Alteration (Arc/Wit)
 The alteration of physical things, to change their shape and purpose. And the ability to transform yourself, temporarily. 
@@ -1725,10 +1725,10 @@ The alteration of physical things, to change their shape and purpose. And the ab
 
 **Rituals**
 
-| Level | Name                 | Preparation | Ritualists | Phases      | Effect(s)                      | Side-Effect(s)     |
-| ----- | -------------------- | ----------- | ---------- | ----------- | ------------------------------ | ------------------ |
-| 2     | Alter Flesh          | Elaborate   | `1 to 5`   | `1 to 10`   | A ST **creature** is altered as you desire, **permanently**. Your Ob and SI depend on the complexity and size of the re-shaping. Ob `2` for simple and small, `3` for tricky and medium, `4` for complex and large and `5+` for very complex and very large alterations. You may use this Ritual to remove `SI` Mutations from a target. Consult your GM! | In addition to the intended alteration, a random [Mutation](./strive-core.md#list-of-mutations) occurs! |
-| 4     | Shatter Earth        | Elaborate   | `1 to 5`   | `1 to 5`    | Make earth and rock tremble and shatter in a `SI * 4` Fields radius or `SI * 8` Fields line, up to `SI * 10` Fields away. Can be used to create massive sinkholes and make fortifications crumble. | Half of the AoE, instead of shattering the earth, re-shapes it. Roll `1D4`: On a `1`: The earth transforms into a solid sphere. On a `2`: The surface of the area becomes a thorny ridge of spear-like spikes. On a `3`: The earth forms into a tunnel. On a `4`: The earth rises to form a solid plateau. |
+| Level | Name                 | Preparation | Ritualists | Phases      | Ob      | Effect(s)                      | Side-Effect(s)     |
+| ----- | -------------------- | ----------- | ---------- | ----------- | ------- | ------------------------------ | ------------------ |
+| 2     | Alter Flesh          | Elaborate   | `1 to 5`   | `1 to 10`   | `3`     | A ST **creature** is altered as you desire, **permanently**. Your Ob and SI depend on the complexity and size of the re-shaping. Ob `2` for simple and small, `3` for tricky and medium, `4` for complex and large and `5+` for very complex and very large alterations. You may use this Ritual to remove `SI` Mutations from a target. Consult your GM! | In addition to the intended alteration, a random [Mutation](./strive-core.md#list-of-mutations) occurs! |
+| 4     | Shatter Earth        | Elaborate   | `1 to 5`   | `1 to 5`    | `3`     | Make earth and rock tremble and shatter in a `SI * 4` Fields radius or `SI * 8` Fields line, up to `SI * 10` Fields away. Can be used to create massive sinkholes and make fortifications crumble. | Half of the AoE, instead of shattering the earth, re-shapes it. Roll `1D4`: On a `1`: The earth transforms into a solid sphere. On a `2`: The surface of the area becomes a thorny ridge of spear-like spikes. On a `3`: The earth forms into a tunnel. On a `4`: The earth rises to form a solid plateau. |
 
 #### Werewolf-Shape
 A bipedal wolf armed with wicked claws and deadly teeth!
@@ -1766,9 +1766,9 @@ The summoning and control of ice. Cryomancer's can freeze things, so they're hea
 
 **Rituals**
 
-| Level | Name                 | Preparation | Ritualists | Phases      | Effect(s)                      | Side-Effect(s)     |
-| ----- | -------------------- | ----------- | ---------- | ----------- | ------------------------------ | ------------------ |
-| 4     | Blizzard             | Elaborate   | `1 to 5`   | `1 to 5`    | **Concentration (3)**: Cause a freezing blizzard in a `SI * 10` Fields radius, up to `SI * 10` Fields away. All creatures caught in the blizzard suffer `+1` [Frostbitten](./strive-core.md#frostbitten) per Tick and suffer `SI * 2` Freezing Damage. | Pockets form within the blizzard, within which its effects are nullified. |
+| Level | Name                 | Preparation | Ritualists | Phases      | Ob      | Effect(s)                      | Side-Effect(s)     |
+| ----- | -------------------- | ----------- | ---------- | ----------- | ------- | ------------------------------ | ------------------ |
+| 4     | Blizzard             | Elaborate   | `1 to 5`   | `1 to 5`    | `3`     | **Concentration (3)**: Cause a freezing blizzard in a `SI * 10` Fields radius, up to `SI * 10` Fields away. All creatures caught in the blizzard suffer `+1` [Frostbitten](./strive-core.md#frostbitten) per Tick and suffer `SI * 2` Freezing Damage. | Pockets form within the blizzard, within which its effects are nullified. |
 
 ### Demonology (Arc/Wit)
 The study, summoning and control of [Demons](#demons) - as far as they *can* be controlled. 
@@ -1786,10 +1786,10 @@ The study, summoning and control of [Demons](#demons) - as far as they *can* be 
 
 **Rituals**
 
-| Level | Name                 | Preparation | Ritualists | Phases      | Effect(s)                      | Side-Effect(s)     |
-| ----- | -------------------- | ----------- | ---------- | ----------- | ------------------------------ | ------------------ |
-| 0     | Summon Minor Demon   | Elaborate   | `1 to 5`   | `1 to 5`    | Summon a minor Demon to a chosen location. This requires an [Abyssalite chunk](#abyssalite) the bulk of which depends on the Demon. Note it is not yet Dominated - it may act unpredictably, yet certainly violently. You have one Round to bind it, before it will properly awaken. | A second minor Demon also crosses the threshold, immediately ready to cause trouble. |
-| 3     | Summon Major Demon   | Monumental  | `1 to 5`   | `1 to 5`    | Summon a major Demon to a chosen location. This requires a [Malevite Orb](#malevite), the purity of which depends on the Demon. Note it is not yet Dominated - it may act unpredictably, yet certainly violently. You have one Round to bind it, before it will properly awaken. | A minor Demon also crosses the threshold, immediately ready to cause trouble. |
+| Level | Name                 | Preparation | Ritualists | Phases      | Ob                  | Effect(s)                      | Side-Effect(s)     |
+| ----- | -------------------- | ----------- | ---------- | ----------- | ------------------- | ------------------------------ | ------------------ |
+| 0     | Summon Minor Demon   | Elaborate   | `1 to 5`   | `1 to 5`    | Determined by Demon | Summon a minor Demon to a chosen location. This requires a Demon-Stone. Note it is not yet Dominated - it may act unpredictably, yet certainly violently. You have one Round to bind it, before it will properly awaken. | A second minor Demon also crosses the threshold, immediately ready to cause trouble. |
+| 5     | Summon Major Demon   | Monumental  | `1 to 5`   | `1 to 5`    | Determined by Demon | Summon a major Demon to a chosen location. This requires a [Malevite Orb](#malevite), the purity of which depends on the Demon, and a Demon-Stone. Note it is not yet Dominated - it may act unpredictably, yet certainly violently. You have one Round to bind it, before it will properly awaken. | A minor Demon also crosses the threshold, immediately ready to cause trouble. |
 
 ### Divination (Arc/Wit)
 Catching glimpses of the unknowable and nudging fate. A Divination mage prefers to stay out of harms way - which their power facilitates. 
@@ -1807,9 +1807,9 @@ Catching glimpses of the unknowable and nudging fate. A Divination mage prefers 
 
 **Rituals**
 
-| Level | Name                 | Preparation | Ritualists | Phases      | Effect(s)                      | Side-Effect(s)     |
-| ----- | -------------------- | ----------- | ---------- | ----------- | ------------------------------ | ------------------ |
-| 2     | Look Ahead           | Simple      | `1 to 3`   | `1 to 3`    | Your Ob is your SI. Glimpse into the future. Causes `+2` [Strain](./strive-core.md#stamina--strain). Consult your GM: <br> `≤ 1`: A momentary glimpse into the immediate future. <br> `= 2`: A brief glimpse of a near future. <br> `≥ 3`: A detailed vision of a *possible* future event. | You glimpse a vision, but you cannot be certain of whether it is the future or past or even from which universe. |
+| Level | Name                 | Preparation | Ritualists | Phases      | Ob      | Effect(s)                      | Side-Effect(s)     |
+| ----- | -------------------- | ----------- | ---------- | ----------- | ------- | ------------------------------ | ------------------ |
+| 2     | Look Ahead           | Simple      | `1 to 3`   | `1 to 3`    | `2`     | Your Ob is your SI. Glimpse into the future. Causes `+2` [Strain](./strive-core.md#stamina--strain). Consult your GM: <br> `≤ 1`: A momentary glimpse into the immediate future. <br> `= 2`: A brief glimpse of a near future. <br> `≥ 3`: A detailed vision of a *possible* future event. | You glimpse a vision, but you cannot be certain of whether it is the future or past or even from which universe. |
 
 ### Electromancy (Agi/Arc)
 The summoning and control of lightning. Electricity is fairly versatile - it can injure, revive and power or trigger electrical and electronic devices. 
@@ -1830,8 +1830,8 @@ The casting of curses to weaken others.
 
 **Backfire (1D4)**: 
 1. You are [Terrified](./strive-core.md#terrified) of a random creature, for `1` Round and suffer `+1` [Strain](./strive-core.md#strain)!
-2. Your current Arcane Slag turns into Acid! You suffer `N * 2` Acid Damage, where *N* is your current Slag, and suffer `+1` [Strain](./strive-core.md#strain)!
-3. For `2` Rounds, you become weakened to a random Damage type, suffering an extra `5` points of it, whenever you suffer it, and suffer `+1` [Strain](./strive-core.md#strain)! `1D4`: `1`: Acid; `2`: Bludgeoning, Piercing and Slashing; `3`: Burning and Freezing; `4`: Poison;
+2. Your current Arcane Slag turns into Acid! You suffer `N * 2` Acid Damage, where *N* is your current Slag, and suffer `+1` [Strain](./strive-core.md#strain)! Your Arcane Slag is removed in the process. 
+3. For `2` Rounds, you become weakened to a random Damage type group, suffering an extra `5` points of it, whenever you suffer it, and suffer `+1` [Strain](./strive-core.md#strain)! `1D4`: `1`: Acid and Poison; `2`: Bludgeoning, Piercing and Slashing; `3`: Burning and Freezing; `4`: Electrical and Psychic;
 4. A random Attribute of yours is reduced by `SI` points, for `1` Round and suffer `+1` [Strain](./strive-core.md#strain)! 
 
 | Level | Name                  | AP | Distance      | Ob                        | Effect(s)                      | Backfire Effect(s) |
@@ -1845,9 +1845,9 @@ The casting of curses to weaken others.
 
 **Rituals**
 
-| Level | Name                 | Preparation | Ritualists | Phases      | Effect(s)                      | Side-Effect(s)     |
-| ----- | -------------------- | ----------- | ---------- | ----------- | ------------------------------ | ------------------ |
-| 2     | Lumbago              | Simple      | `1 to 3`   | `1 to 5`    | Cause a ST to become paralyzed and [Stunned](./strive-core.md#stunned) with pain for `SI` hours. | The effect alternates between hours of pain and hours of normality. |
+| Level | Name                 | Preparation | Ritualists | Phases      | Ob      | Effect(s)                      | Side-Effect(s)     |
+| ----- | -------------------- | ----------- | ---------- | ----------- | ------- | ------------------------------ | ------------------ |
+| 2     | Lumbago              | Simple      | `1 to 3`   | `1 to 5`    | `3`     | Cause a ST to become paralyzed and [Stunned](./strive-core.md#stunned) with pain for `SI` hours. | The effect alternates between hours of pain and hours of normality. |
 
 ### Hydromancy (Agi/Arc)
 The control of directly accessible water. Blood and creatures cannot be affected by this school. 
@@ -1866,10 +1866,10 @@ The control of directly accessible water. Blood and creatures cannot be affected
 
 **Rituals**
 
-| Level | Name                 | Preparation | Ritualists | Phases      | Effect(s)                      | Side-Effect(s)     |
-| ----- | -------------------- | ----------- | ---------- | ----------- | ------------------------------ | ------------------ |
-| 2     | Conjure Rain         | Simple      | `1 to 3`   | `1 to 5`    | **Concentration (1)**: Cause rain to fall in an AoE diameter or line of up to `SI * 10` Fields, up to `SI * 10` Fields away. | Foul water rains from the sky! Anyone caught in it will suffer an [Illness](./strive-core.md#illness)! |
-| 2     | Conjure Fog          | Simple      | `1 to 3`   | `1 to 5`    | **Concentration (1)**: Cause fog to form in an AoE diameter or line of up to `SI * 10` Fields, up to `SI * 10` Fields away. The fog imposes a `-2` penalty to all Tests through or within it that rely on sight. | The fog forms, but has pockets of within it where there is no fog, at all. |
+| Level | Name                 | Preparation | Ritualists | Phases      | Ob      | Effect(s)                      | Side-Effect(s)     |
+| ----- | -------------------- | ----------- | ---------- | ----------- | ------- | ------------------------------ | ------------------ |
+| 2     | Conjure Rain         | Simple      | `1 to 3`   | `1 to 5`    | `2`     | **Concentration (1)**: Cause rain to fall in an AoE diameter or line of up to `SI * 10` Fields, up to `SI * 10` Fields away. | Foul water rains from the sky! Anyone caught in it will suffer an [Illness](./strive-core.md#illness)! |
+| 2     | Conjure Fog          | Simple      | `1 to 3`   | `1 to 5`    | `2`     | **Concentration (1)**: Cause fog to form in an AoE diameter or line of up to `SI * 10` Fields, up to `SI * 10` Fields away. The fog imposes a `-2` penalty to all Tests through or within it that rely on sight. | The fog forms, but has pockets of within it where there is no fog, at all. |
 
 ### Illusion (Arc/Awar)
 Creation of non-physical influences on the senses. That includes images, sounds and odors. The illusions cannot cause direct harm, although they can drive an individual to acts that may put them in danger. 
@@ -1885,9 +1885,9 @@ Creation of non-physical influences on the senses. That includes images, sounds 
 
 **Rituals**
 
-| Level | Name                 | Preparation | Ritualists | Phases      | Effect(s)                      | Side-Effect(s)     |
-| ----- | -------------------- | ----------- | ---------- | ----------- | ------------------------------ | ------------------ |
-| 3     | Fake World           | Elaborate   | `1 to 3`   | `1 to 5`    | **Concentration (3)**: Create a stationary illusion of image, sound and smell in a radius of up to `SI * 10` Fields around you. The illusion is flawless and can only be debunked with an Observation Test at Ob `SI + 1`. |
+| Level | Name                 | Preparation | Ritualists | Phases      | Ob      | Effect(s)                      | Side-Effect(s)     |
+| ----- | -------------------- | ----------- | ---------- | ----------- | ------- | ------------------------------ | ------------------ |
+| 4     | Fake World           | Elaborate   | `1 to 3`   | `1 to 5`    | `4`     | **Concentration (3)**: Create a stationary illusion of image, sound and smell in a radius of up to `SI * 10` Fields around you. The illusion is flawless and can only be debunked with an Observation Test at Ob `SI + 1`. |
 
 ### Pyromancy (Arc/Arc)
 The summoning and control of fire. 
@@ -1906,9 +1906,9 @@ The summoning and control of fire.
 
 **Rituals**
 
-| Level | Name                 | Preparation | Ritualists | Phases      | Effect(s)                      | Side-Effect(s)     |
-| ----- | -------------------- | ----------- | ---------- | ----------- | ------------------------------ | ------------------ |
-| 5     | Rain of Fire         | Elaborate   | `1 to 3`   | `1 to 5`    | **Concentration (4)**: Fire rains from the sky in a `SI * 10` Field radius, up to `SI * 15` Fields far away. Everything caught in the falling flames and sparks catches fire, suffering `SI * 3` Burning Damage and `+1` [Immolated](./strive-core.md#immolated) Condition! | The blanket of firery precipitation has holes. |
+| Level | Name                 | Preparation | Ritualists | Phases      | Ob      | Effect(s)                      | Side-Effect(s)     |
+| ----- | -------------------- | ----------- | ---------- | ----------- | ------- | ------------------------------ | ------------------ |
+| 5     | Rain of Fire         | Elaborate   | `1 to 3`   | `1 to 5`    | `4`     | **Concentration (4)**: Fire rains from the sky in a `SI * 10` Field radius, up to `SI * 15` Fields far away. Everything caught in the falling flames and sparks catches fire, suffering `SI * 3` Burning Damage and `+1` [Immolated](./strive-core.md#immolated) Condition! | The blanket of firery precipitation has holes. |
 
 ### Restoration (Arc/Awar)
 The mending of the body and mind.
@@ -1925,9 +1925,9 @@ The mending of the body and mind.
 
 **Rituals**
 
-| Level | Name                 | Preparation | Ritualists | Phases      | Effect(s)                      | Side-Effect(s)     |
-| ----- | -------------------- | ----------- | ---------- | ----------- | ------------------------------ | ------------------ |
-| 4     | Revert Mutation      | Elaborate   | `1 to 3`   | `1 to 5`    | Removes `SI` [Mutations](./strive-core.md#list-of-mutations) from a ST of choice, in hand's reach. | Half (RD) of the Mutations are not removed, but randomly replaced with other ones. |
+| Level | Name                 | Preparation | Ritualists | Phases      | Ob      | Effect(s)                      | Side-Effect(s)     |
+| ----- | -------------------- | ----------- | ---------- | ----------- | ------- | ------------------------------ | ------------------ |
+| 4     | Revert Mutation      | Elaborate   | `1 to 3`   | `1 to 5`    | `2`     | Removes `SI` [Mutations](./strive-core.md#list-of-mutations) from a ST of choice, in hand's reach. | Half (RD) of the Mutations are not removed, but randomly replaced with other ones. |
 
 ### Sanguinomancy (Arc/Tough)
 In the common tongue, blood magic, utilizes fresh mage blood to disturbing effect. 
@@ -1948,9 +1948,9 @@ In the common tongue, blood magic, utilizes fresh mage blood to disturbing effec
 
 **Rituals**
 
-| Level | Name                 | Preparation | Ritualists | Phases      | Effect(s)                      | Side-Effect(s)     |
-| ----- | -------------------- | ----------- | ---------- | ----------- | ------------------------------ | ------------------ |
-| 3     | Crimson Tracks       | Simple      | `1 to 3`   | `1 to 5`    | If you have someone's blood, use it to track them up to `SI * 150` Fields far. If successful, you get a general sense of how far away and in what direction relative to your facing they are. You also glimpse a momentary fragment of their current emotional state. | The victim is overcome with an odd premonition and becomes aware *someone* attempted to track them. | Instead of tracking the target, it instead becomes briefly aware of the Ritualists' thoughts and emotions and may figure out *who* was trying to track them. |
+| Level | Name                 | Preparation | Ritualists | Phases      | Ob      | Effect(s)                      | Side-Effect(s)     |
+| ----- | -------------------- | ----------- | ---------- | ----------- | ------- | ------------------------------ | ------------------ |
+| 3     | Crimson Tracks       | Simple      | `1 to 3`   | `1 to 5`    | `2`     | If you have someone's blood, use it to track them up to `SI * 150` Fields far. If successful, you get a general sense of how far away and in what direction relative to your facing they are. You also glimpse a momentary fragment of their current emotional state. | The victim is overcome with an odd premonition and becomes aware *someone* attempted to track them. | Instead of tracking the target, it instead becomes briefly aware of the Ritualists' thoughts and emotions and may figure out *who* was trying to track them. |
 
 ### Soul-Binding (Arc/Tough)
 Also referred to as **necromancy**, this is the art and skill of calling souls from the Plane Of The Dead and binding them, to reanimate corpses or animate an otherwise unliving body. 
@@ -1968,11 +1968,11 @@ In order to bind a soul, a Soul-Seal is required. This seal has to take the form
 
 **Rituals**
 
-| Level | Name                 | Preparation | Ritualists | Phases      | Effect(s)                      | Side-Effect(s)     |
-| ----- | -------------------- | ----------- | ---------- | ----------- | ------------------------------ | ------------------ |
-| 0     | Call and Bind a Soul | Elaborate   | `1 to 5`   | `1 to 10`   | Create a Soul-Binding at the strength of the chosen `SI`. The larger, heavier and more complex a body is, the harder it is to create a binding. Anything larger than, heavier or more complex than a human will make the Soul-Binding harder. `2` for a small and simple, `3` for a moderate, `4` for a large and `5+` for a huge and complex binding. Consult your GM. Requires a Soul-Seal. Replacing an existing binding is possible, but the Test must exceed the original soul-seal's strength. | The ordeal is particularly difficult and causes `+3` [Strain](./strive-core.md#stamina--strain). |
-| 5     | Call back a Soul     | Monumental  | `1 to 5`   | `1`         | Target a specific soul and recall them into their prior body. This isn't, strictly speaking, the same as binding a soul. It is easier to recall the soul that previously inhabited a body, the shorter the time of death has been. However, targeting a specific soul is an immensely difficult undertaking and shouldn't be taken lightly. | The ordeal is particularly difficult and causes `+3` [Strain](./strive-core.md#stamina--strain). |
-| 5     | Create Phylactery    | Elaborate   | `1 to 5`   | `1`         | Bind a portion of your Aetherium - soul and DNA - to a chunk of Abyssalite. For as long as the Phylactery remains intact, every time you die, it will bring you back to life near it, but every revival will cost you some of your sanity and you lose `-1` Wit. | The Phylactery becomes flawed. It will revive you as planned, but imperfectly. You suffer `1` random Injury upon revival. |
+| Level | Name                 | Preparation | Ritualists | Phases      | Ob      | Effect(s)                      | Side-Effect(s)     |
+| ----- | -------------------- | ----------- | ---------- | ----------- | ------- | ------------------------------ | ------------------ |
+| 0     | Call and Bind a Soul | Elaborate   | `1 to 5`   | `1 to 10`   | `2`     | Create a Soul-Binding at the strength of the chosen `SI`. The larger, heavier and more complex a body is, the harder it is to create a binding. Anything larger than, heavier or more complex than a human will make the Soul-Binding harder. `2` for a small and simple, `3` for a moderate, `4` for a large and `5+` for a huge and complex binding. Consult your GM. Requires a Soul-Seal. Replacing an existing binding is possible, but the Test must exceed the original soul-seal's strength. | The ordeal is particularly difficult and causes `+3` [Strain](./strive-core.md#stamina--strain). |
+| 5     | Call back a Soul     | Monumental  | `1 to 5`   | `1`         | `3`     | Target a specific soul and recall them into their prior body. This isn't, strictly speaking, the same as binding a soul. It is easier to recall the soul that previously inhabited a body, the shorter the time of death has been. However, targeting a specific soul is an immensely difficult undertaking and shouldn't be taken lightly. | The ordeal is particularly difficult and causes `+3` [Strain](./strive-core.md#stamina--strain). |
+| 5     | Create Phylactery    | Elaborate   | `1 to 5`   | `1`         | `4`     | Bind a portion of your Aetherium - soul and DNA - to a chunk of Abyssalite. For as long as the Phylactery remains intact, every time you die, it will bring you back to life near it, but every revival will cost you some of your sanity and you lose `-1` Wit. | The Phylactery becomes flawed. It will revive you as planned, but imperfectly. You suffer `1` random Injury upon revival. |
 
 ### Telekinesis (Arc/Agi)
 The ability to affect things and even creatures from afar, using magic instead of muscles or tools. 
@@ -1996,9 +1996,9 @@ Only targets within and up to the given *distance* can be moved and only within 
 
 **Rituals**
 
-| Level | Name                 | Preparation | Ritualists | Phases      | Effect(s)                      | Side-Effect(s)     |
-| ----- | -------------------- | ----------- | ---------- | ----------- | ------------------------------ | ------------------ |
-| 4     | Grand Levitation     | Elaborate   | `1 to 5`   | `1 to 10`   | **Concentration (4)**: Everything in a `SI * 5` Field diameter begins to levitate, up to `SI * 5` Fields high above the ground. This may even include the ground, for example to create a levitating island. | Wayward force streams form, which push and pull objects in random directions, by `SI * 3` Fields. |
+| Level | Name                 | Preparation | Ritualists | Phases      | Ob      | Effect(s)                      | Side-Effect(s)     |
+| ----- | -------------------- | ----------- | ---------- | ----------- | ------- | ------------------------------ | ------------------ |
+| 4     | Grand Levitation     | Elaborate   | `1 to 5`   | `1 to 10`   | `4`     | **Concentration (4)**: Everything in a `SI * 5` Field diameter begins to levitate, up to `SI * 5` Fields high above the ground. This may even include the ground, for example to create a levitating island. | Wayward force streams form, which push and pull objects in random directions, by `SI * 3` Fields. |
 
 ### Telepathy (Arc/Wit)
 The ability to communicate wordlessly, to alter emotions and even issue compelling commands against another's will. 
@@ -3211,7 +3211,7 @@ Winged Scolopendrae are completely blind. Instead, they rely on an exceptionally
 ## Demons
 Beings from a hostile world that exists in parallel to our own, Demons are as vile and cruel as their home. These are some of the worst monsters any adventurer may have to face and represent an end-game level threat. 
 
-Thankfully, these horrid creatures cannot pass into our world easily. They require assistance to this end - [Demonologists](#demonology-arcwit) may summon them, or wherever violent storms of the Arcanosphere grow too fierce, enough magical potential may tear rifts into our existence, allowing all manner of unspeakable horror to pass through.
+Thankfully, these horrid creatures cannot pass into our world easily. They require assistance to this end - [Demonologists](#demonology-arcwit) may summon them, or wherever violent storms of the Arcanosphere grow too fierce, enough magical potential may tear rifts into our existence, allowing all manner of unspeakable horror to pass through. Along with such storms, **Demon-Stones** may pass the boundary between realms. These malicious artifacts cause `+1` [Immolated](./strive-core.md#immolated) on touch and are the key resource required to purposefully summon Demons. If left alone for too long, Demon-Stones may form roots and grow into large, jagged arches that may open a rift to the Demon's plane, if agitated by enough magical current, allowing Demons to pass through with ease, for extended periods of time. 
 
 All Demons are of an Arcane nature and possess powers foreign to this world. 
 
@@ -3244,13 +3244,13 @@ All non-Demonic creatures are set on fire and suffer `4` Burning Damage every Tu
 This minor Demon is a horned mass of bulging muscle and covered in eternal flame. It is bipedal, with large claws and obsidian, scaly skin.
 
 * **Power**: Elite, CR: `20`
-* Summoning Ob: `3`, `3` Rounds, Requirements: `3` Bulk worth of [Abyssalite](#abyssalite)
 * **Roles**: Brawler, Shock-Trooper, Tank
   * Lesser Demons of Hatred often accompany or are summoned by a loose Greater Demon of Hatred.
   * These lesser demons have great staying-power and single-target Damage. 
 * **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and inconsolable. 
 * **Tags**: Demon, Elemental
+* **Summoning Ob**: `3`
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -3290,7 +3290,6 @@ This minor Demon is a horned mass of bulging muscle and covered in eternal flame
 This minor Demon towers above and punishes foes with reckless abandon. One of its bony arms morphs into a shield of bone, the other into a wicked blade.
 
 * **Power**: Regular, CR: `10`
-* Summoning Ob: `3`, `3` Rounds, Requirements: `3` Bulk worth of [Abyssalite](#abyssalite)
 * **Roles**: Shock-Trooper, Tank
   * Capable of defending itself with its bone shield, it retaliates against any and all foes who attempt to strike it, with astonishing force.
   * When hurt, its blood will harm its Attacker.
@@ -3298,6 +3297,7 @@ This minor Demon towers above and punishes foes with reckless abandon. One of it
 * **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and irredeemable. 
 * **Tags**: Demon
+* **Summoning Ob**: `3`
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -3334,7 +3334,6 @@ This minor Demon towers above and punishes foes with reckless abandon. One of it
 This minor Demon looks similar to a pale, muscular man, but its head is elongated, lacks any facial features, save a teeth-lined maw and reptilian nostrils. The upper head is covered by a blood-stained wicker mask. Each hand holds a rusty sickle and trophies taken from its victims adorn its body. When it moves, it does so more like a beast, than man. 
 
 * **Power**: Regular, CR: `12`
-* Summoning Ob: `3`, `3` Rounds, Requirements: `8` Bulk worth of [Abyssalite](#abyssalite)
 * **Roles**: Ambusher, Sentry, Shock-Trooper, Disruptor
   * Though blind, it has excellent senses of smell and hearing. Avoiding it will require clever maneuvering. 
   * Its ability to hide makes it a dangerous foe to be surprised by. 
@@ -3342,6 +3341,7 @@ This minor Demon looks similar to a pale, muscular man, but its head is elongate
 * **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and irredeemable. 
 * **Tags**: Demon
+* **Summoning Ob**: `3`
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -3379,13 +3379,13 @@ This minor Demon looks similar to a pale, muscular man, but its head is elongate
 This minor Demon appears like a half-rotted and calcified, large, bipedal Deer. Red eyes and vicious claws plainly demonstrate its rage-filled nature. 
 
 * **Power**: Regular, CR: `10`
-* Summoning Ob: `3`, `3` Rounds, Requirements: `6` Bulk worth of [Abyssalite](#abyssalite)
 * **Roles**: Ambusher, Shock-Trooper
   * As it can jump through the shadows, this can be a very unpredictable and dangerous foe. In a moment, it can appear behind a victim and tear into them with its claws. 
 * **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and inconsolable. 
   * This variant in particular stalks the shadows and prefers to strike from the deepest, darkest reaches of their environment. 
 * **Tags**: Demon
+* **Summoning Ob**: `3`
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -3421,12 +3421,12 @@ This minor Demon appears like a half-rotted and calcified, large, bipedal Deer. 
 This minor Demon has been forced into the body of a Zombie. It has deformed, as if multiple bodies were merged into one, with multiple heads growing out of each other and the torso, and multiple pairs of arms sticking out, grasping at nothing. 
 
 * **Power**: Regular, CR: `8`
-* Summoning Ob: `2`, `2` Rounds, Requirements: `3` Bulk worth of [Abyssalite](#abyssalite), a [Zombie](#zombie)
 * **Roles**: Brawler, Multiplier
   * Stronger and more dangerous than a regular Zombie, with a few tricks to surprise foes with. 
 * **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and inconsolable. 
 * **Tags**: Demon, undead
+* **Summoning Ob**: `2`
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -3474,14 +3474,14 @@ This minor Demon has been forced into the body of a Zombie. It has deformed, as 
 #### Ravenling
 This minor Demon resembles a raven, but is deformed - it lacks legs, its beak is much too large and it has dozens of black eyes randomly dotting its skull. Its spotty plumage is wild and ungroomed. 
 
-* **Power**: Feeble, CR: `3`
-* Summoning Ob: `1`, `2` Rounds, Requirements: `3` Bulk worth of [Abyssalite](#abyssalite)
+* **Power**: Feeble, CR: `4`
 * **Roles**: Disruptor, Guardian
   * It is slow and will mostly stay close to an ally it can guard.
   * Will use CAW whenever possible to interrupt Attacks on an adjacent ally. 
 * **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and inconsolable. 
 * **Tags**: Demon, avian
+* **Summoning Ob**: `1`
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -3513,13 +3513,13 @@ This minor Demon resembles a raven, but is deformed - it lacks legs, its beak is
 #### Spineling
 This minor Demon is a canid-esque quadruped covered in countless bony spines, like a porcupine. It lacks fur, its skin is pallid and sunken, stretched taut across its bones. 
 
-* **Power**: Regular, CR: `8`
-* Summoning Ob: `1`, `2` Rounds, Requirements: `3` Bulk worth of [Abyssalite](#abyssalite)
+* **Power**: Feeble, CR: `4`
 * **Roles**: Artillery
   * A Damage dealer that stays out of melee as best it can. Besides its ranged Attack, it lacks any utility, but it is hard to hit and has great mobility as it can leap. 
 * **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and inconsolable. 
 * **Tags**: Demon, canine
+* **Summoning Ob**: `1`
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -3527,7 +3527,7 @@ This minor Demon is a canid-esque quadruped covered in countless bony spines, li
 
 | BI     | Sprint | Stabil | HP  | Stamina    | Def    | Armor             |
 | ------ | ------ | ------ | --- | ---------- | ------ | ----------------- |
-| 12     | 4      | 0      | 30  | 6          | 3      |                   |
+| 12     | 4      | 0      | 10  | 6          | 3      |                   |
 
 **Traits**:
 * [Fortified Mind](./strive-core.md#fortified-mind--1-points-1-cr)
@@ -3547,13 +3547,13 @@ This minor Demon is a canid-esque quadruped covered in countless bony spines, li
 This minor Demon appears to be some sort of stone-golem. Molten lava drips from the ridges and cracks in is limbs.
 
 * **Power**: Regular, CR: `12`
-* Summoning Ob: `3`, `3` Rounds, Requirements: `8` Bulk worth of [Abyssalite](#abyssalite)
 * **Roles**: Commander, Supporter, Tank
   * Its commands are absolute and it *will* have dominion over all it can. 
   * Thanks to its stone-form it is naturally armored against all but Bludgeoning Damage. It does not suffer Flanking. 
 * **Behavior**: 
   * This peculiar variant seems more interested in dominating its foes, than destroying them. There is a strange, calculating cunning in its actions. 
 * **Tags**: Demon, elemental
+* **Summoning Ob**: `3`
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -3596,13 +3596,13 @@ This major Demon is a horned hulking mass of bulging muscle and covered in etern
 * **Power**: Legendary, CR: `40`
   * Intended as a boss encounter, this creature has two phases. When its HP are depleted for the first time, it enters its second stage. In the second stage, it regains all HP, becomes enraged and starts burning up.
   * This legendary monster is an **end-game level threat** - unprepared PCs **will perish**. 
-* Summoning Ob: `6`, `6` Rounds, Requirements: [Swirly Malevite Orb](#malevite) or greater
 * **Roles**: Brawler, Disruptor, Tank
   * The Greater Demon Of Hatred is a legendary Demon. It does not yield and shows no quarter.
   * It is great at crowd control, and has several AoE Damage abilities. 
 * **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and inconsolable. 
 * **Tags**: Demon, Elemental
+* **Summoning Ob**: `6`, Requirements: [Swirly Malevite Orb](#malevite) or greater
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -3706,13 +3706,13 @@ Nothing will stop the Demon's fire, and it *will* have ***revenge***.
 This major Demon looks like a massive half-rotted and calcified, hunched bipedal Deer. Multiple pairs of red eyes and vicious claws twitch hungrily, as bony wings contrast the eerily majestic antlers.
 
 * **Power**: Legendary, CR: `25`
-* Summoning Ob: `5`, `6` Rounds, Requirements: [Swirly Malevite Orb](#malevite) or greater
 * **Roles**: Ambusher, Shock-Trooper
   * The Greater Wendigo is a legendary Demon. It does not yield and shows no quarter.
   * As it can jump through the shadows, this can be a very unpredictable and dangerous foe. In a moment, it can appear behind a victim and tear into them with its claws. 
 * **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and inconsolable. 
 * **Tags**: Demon
+* **Summoning Ob**: `5`, Requirements: [Swirly Malevite Orb](#malevite) or greater
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -3769,7 +3769,6 @@ The Demon grows ever more elusive, as the darkness around it thickens. Linger to
 This major Demon is a a quadrupedal mass of swollen flesh, with a massive and tooth-lined maw with an insatiable appetite for flesh. 
 
 * **Power**: Legendary, CR: `30`
-* Summoning Ob: `6`, `6` Rounds, Requirements: [Swirly Malevite Orb](#malevite) or greater
 * **Roles**: Disruptor, Shock-Trooper, Tank
   * This is a legendary Demon that will inexorably devour anything it can get its grubby hands on. 
   * Its particular deviousness stems from the ability to scoff a single foe whole. 
@@ -3781,6 +3780,7 @@ This major Demon is a a quadrupedal mass of swollen flesh, with a massive and to
   * **Always** tries to Devour *someone*. Will stay close to foes. 
   * When surrounded, uses Release Noxious Fumes. Otherwise, will use Regurgitate and Chomp
 * **Tags**: Demon
+* **Summoning Ob**: `6`, Requirements: [Swirly Malevite Orb](#malevite) or greater
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -3831,7 +3831,6 @@ This major Demon is a a quadrupedal mass of swollen flesh, with a massive and to
 This major Demon is a pale biped, without a head and many pairs of arms symmetrically sticking out of its body. When it unfolds the last arm, doom is upon us all. 
 
 * **Power**: Legendary, CR: `30`
-* Summoning Ob: `6`, `6` Rounds, Requirements: [Swirly Malevite Orb](#malevite) or greater
 * **Roles**: Disruptor, Tank, Trapper
   * This is a legendary Demon that must be stopped before it can finish its Ritual. For if you don't, it will enact a terrible vengeance. This is essentially a timed encounter. If it is not stopped in time, it will cause great harm. 
   * It can Force-Move foes and litter the battlefield with hazards, which is a deadly combination. 
@@ -3840,6 +3839,7 @@ This major Demon is a pale biped, without a head and many pairs of arms symmetri
   * When not agitated, it always keeps its `12` pairs of arms folded. 
   * In Combat, prepares the battlefield with Prepare For Hell and when enemies get too close, uses Shake Ground to knock them away. Otherwise, always tries to use Count Down or Terrible Reprisal when it is available. 
 * **Tags**: Demon
+* **Summoning Ob**: `6`, Requirements: [Swirly Malevite Orb](#malevite) or greater
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -3895,7 +3895,6 @@ This major Demon is a pale biped, without a head and many pairs of arms symmetri
 This major Demon is but a husk of a creature. Its decrepit form of a naked, deformed raven can barely stand upright. Yet its burning red gaze is unwavering and merciless. 
 
 * **Power**: Elite, CR: `15`
-* Summoning Ob: `4`, `4` Rounds, Requirements: [Murky Malevite Orb](#malevite) or greater
 * **Roles**: Artillery, Shock-Trooper
   * This Demon is particularly deadly. It lacks utility, but makes up for that with its evil gaze, which can threaten foes even behind cover. 
   * Will summon Ravenlings to defend it, while it is the damage-dealer. 
@@ -3903,6 +3902,7 @@ This major Demon is but a husk of a creature. Its decrepit form of a naked, defo
 * **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and inconsolable. 
 * **Tags**: Demon
+* **Summoning Ob**: `4`, Requirements: [Murky Malevite Orb](#malevite) or greater
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
@@ -3937,13 +3937,13 @@ This major Demon is but a husk of a creature. Its decrepit form of a naked, defo
 This major Demon appears as little more than a horned skull attached by chains to a torso of stone. Dark wings and brightly glowing arcane symbols flank the torso, almost giving it a divine appearance. It seems harmless, but this is part of its devious scheme. 
 
 * **Power**: Elite, CR: `15`
-* Summoning Ob: `5`, `6` Rounds, Requirements: [Murky Malevite Orb](#malevite) or greater
 * **Roles**: Commander, Disruptor
   * One can only endure so much fear and doubt before they break. The Preacher knows this and can look into the heads of its victims. It will drive them mad, drive them to destroy themselves and each other. 
   * This Demon is very hard to reach, as it can freely float wherever it wishes and is difficult to Force-Move.
 * **Behavior**: 
   * This peculiar variant floats calmly, often placing itself amidst and above settlements, whence its sinister words are carried far by the Arcane winds. And yet, its victims view it as some sort of savior, come to bring them salvation from sin and death. 
 * **Tags**: Demon
+* **Summoning Ob**: `5`, Requirements: [Murky Malevite Orb](#malevite) or greater
 
 | Agi   | Awar  | Str   | Tough | Wit   | Arc   |
 | ----- | ----- | ----- | ----- | ----- | ----- |
