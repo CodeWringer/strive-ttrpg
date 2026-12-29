@@ -1585,7 +1585,7 @@ To speed recovery up, the Illness can be **Treated**. Before attempting Treatmen
 ### Damage Types
 All Damage is inflicted with one of these types, which dictate the type of [Injury](#injury) that is dealt. 
 
-| Damage Type | Description                                                            | Treatment Skill              | Additional Penalty                          |
+| Damage Type | Description                                                            | Treatment Skill              | Additional Injury Penalty                   |
 | ----------- | ---------------------------------------------------------------------- | ---------------------------- | ------------------------------------------- |
 | Acid        | Dissolves anything it touches, depending on circumstance.              | [Medicine](#medicine-agiwit) | `-1` [AP](#action-points-ap) per Turn       |
 | Bludgeoning | Inflicted by blunt weapons and [Unarmed](#unarmed-combat-agistr) Attacks. Can cause a Character to fall [Unconscious](#unconscious), for that, see [Bludgeoned To 0 Hp](#bludgeoned-to-0-hp). | [Surgery](#surgery-agiwit) | `+1` [Strain](#strain) |
