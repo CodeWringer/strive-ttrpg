@@ -201,14 +201,13 @@ By using STRIVE (that includes but is not limited to viewing, reading, referenci
     - [Stamina \& Strain](#stamina--strain)
       - [Stamina](#stamina)
       - [Strain](#strain)
-      - [Recovering Stamina \& Reducing Strain](#recovering-stamina--reducing-strain)
     - [Condition](#condition)
     - [Illness](#illness)
       - [Shrugging Off An Illness](#shrugging-off-an-illness)
       - [Suffering an Illness](#suffering-an-illness)
       - [Illness Recovery](#illness-recovery)
     - [Damage Types](#damage-types)
-    - [Damage Resistances](#damage-resistances)
+    - [Armor \& Damage Resistances](#armor--damage-resistances)
     - [Boons \& Penalties](#boons--penalties)
   - [Assets](#assets)
     - [Bulk](#bulk)
@@ -572,7 +571,7 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Ambition Fate-Point (AFP)](#ambition-fate-points)          | A Fate-Point earned for the greatest of achievements. |
 | [Ambition](#ambition)                                       | A Character's main and life-fulfilling goal. The primary Driver of a Character. |
 | [Area of Effect (AoE)](#area-of-effect-aoe)                 | Indicates an Attack will affect multiple targets in an area, which could be a cone, a radius, line, or similar shape. |
-| [Armor Assets](#armor-assets)                               | An asset designed to be worn as armor. |
+| [Armor](#armor-assets)                                      | An asset designed to be worn as armor, which can reduce Damage suffered. |
 | [Aspiration](#aspiration)                                   | A Character's secondary and more immediate goal, based on recent events. |
 | [Asset](#assets)                                            | A *thing* that a Character may own and/or carry on person. May also be an uncarriable piece of Property, such as a castle. |
 | [Assurance](#quirk)                                         | A PC's Quirk that ensures the PC may enter a given troublesome situation under more favorable circumstances. |
@@ -623,7 +622,7 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Drivers](#drivers)                                         | Refers to a Character's Ambition, Aspirations and Quirks - goals to work towards and automatic triggers to get them into trouble. |
 | [Drug-Addicted](#drug-addicted)                             | A Condition that forces a Character to act compulsively. |
 | [Edge](#edge)                                               | A countable, temporary resource that grants a temporary **advantage to achieve Hits** in a Test and temporarily **raises the** [**Hit Limit**](#testing-a-skill) by `+1`, for each Edge. |
-| [Effective Damage](#damage--effects)                        | Refers to the Damage number that is actually applies to HP, after [Armor](#armor-assets), [Resistances](#damage-resistances) and [Temporary HP](#temporary-health-points) have been applied. Damage that is completely negated by Armor and Resistances is **not** considered Effective Damage. |
+| [Effective Damage](#damage--effects)                        | Refers to the Damage number that is actually applies to HP, after [Armor and Resistances](#armor--damage-resistances), and [Temporary HP](#temporary-health-points) have been applied. Damage that is completely negated by Armor and Resistances is **not** considered Effective Damage. |
 | [Electrified](#electrified)                                 | A Condition that forces a Character to spasm uncontrollably and thus be Force-Moved. |
 | [Exhausted](#exhausted)                                     | A Condition that Character suffer when they exert themselves too much. It makes them lethargic and their Tests harde to succeed. |
 | [Experience Point(s) (XP)](#experience-points-xp)           | Allows unrestricted Character Advancement. |
@@ -658,7 +657,7 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Injury Shrug-Off](#shrugging-off-an-injury)                | When a Character suffers enough Damage to potentially also suffer an Injury, they may try to shrug it off, thus avoiding the Injury. |
 | [Injury](#injury)                                           | A serious health impediment of a Character, suffered through Damage, when failing a Shrug-Off Test. |
 | [Innate Ability](#innate-abilities)                         | A special ability that a Character has access to based on their ancestry. |
-| [Instance of Damage](#damage--effects)                      | Refers to the moment in time when Damage is suffered, before it is reduced by [Armor](#armor-assets) and [Resistances](#damage-resistances). Multiple Types of Damage may be part of the same Instance of Damage. |
+| [Instance of Damage](#damage--effects)                      | Refers to the moment in time when Damage is suffered, before it is reduced by [Armor and Resistances](#armor--damage-resistances). Multiple Types of Damage may be part of the same Instance of Damage. |
 | [Jealous](#jealous)                                         | A Condition that makes a Character feel desperately compelled acquire *something*. |
 | [Knock-Back](#forced-movement)                              | Forces a Character away from another. |
 | [Known Skill](#skills)                                      | A Skill at Level `1+`, which is still considered known to the Character. They can properly utilize such a Skill. |
@@ -1109,7 +1108,7 @@ Whenever the order in which Characters act matters, their Base Initiative comes 
 
 Base Initiative is derived from the sum of the Character's [Agility](#agility-agi), [Awareness](#awareness-awar) and [Wit](#wit-wit). 
 
-> A Character with an Agility of `3`, Awareness of `4` and Wit of `5`, has a Base Initiative of `3 + 4 + 5 = 12`. 
+> A Character with an Agility of `3`, Awareness of `4` and Wit of `5`, has a Base Initiative of `12 = 3 + 4 + 5`. 
 
 See also [Initiative](#initiative-order). 
 
@@ -1120,7 +1119,7 @@ The Sprinting Speed of a Character represents the additional distance they can m
 
 It is derived from the sum of their [Agility](#agility-agi) and [Toughness](#toughness-tough), divided by two and rounded down. 
 
-> A Character with an Agility of `3` and Toughness of `4`, has a Sprinting Speed of `(3 + 4) / 2 (RD) = 3`. 
+> A Character with an Agility of `3` and Toughness of `4`, has a Sprinting Speed of `3 = (3 + 4) / 2 (RD)`. 
 
 This Characteristic can also be used to determine whether a Character can outrun another. For that, both Characters roll `ND6` via this Derived Attribute, where *N* is their current Sprinting Speed. Whoever achieves more Hits, succeeds at outrunning the other Character. At a tie, both Characters either keep pace, or the Defender wins, as normal. 
 
@@ -1218,7 +1217,7 @@ Characters know languages that allow them to communicate. Each language a Charac
 | Proficient | `+5`            | Only the more obscure words and archaic grammar cause you difficulty. |
 | Native     | `+8`            | Near perfect knowledge of the language allows you to understand almost everything. Only the most obscure and archaic words and phrasings may cause you pause. |
 
-> A Character with Wit `3`, who is a Native speaker, tries understand some ancient lore written in their language. They get to roll `(3 (from Wit) + 8 (from Native language grade) = 11` dice for the Test. The Ob will be chosen by the GM, based on *just how ancient and obscure* the text is, meaning, how difficult to read it is. 
+> A Character with Wit `3`, who is a Native speaker, tries understand some ancient lore written in their language. They get to roll `11 = (3 (from Wit) + 8 (from Native language grade)` dice for the Test. The Ob will be chosen by the GM, based on *just how ancient and obscure* the text is, meaning, how difficult to read it is. 
 
 Languages may be learned. Treat this like a [Research Project](#research-projects), with Work-Rate `2 / QoD` and PI: `20`. Instead of a Project Skill, use your [Wit](#wit-wit) to add Progress. The Project's achieved `Q` equals the language grade, up to a maximum of `3`. `1` results in a Dabbling, `2` in a Proficient and `3` in a Native language grade. 
 
@@ -1476,7 +1475,7 @@ Every [Full Rest](#resting), the Shrug-Off counter is reduced by `-1`.
 
 > A PC with `23` HP, has just suffered `4` points of Damage, bringing them down to `19` HP. They should now suffer an Injury, if they fail to shrug it off. They have already successfully shrugged off an Injury once before. 
 >
-> Thus, the Ob for their Toughness Test is `1 (from an earlier shrugged off Injury) + 1 (always) = 2`. 
+> Thus, the Ob for their Toughness Test is `2 = 1 (from an earlier shrugged off Injury) + 1 (always)`. 
 
 #### Suffering An Injury
 Having failed to Shrug Off an Injury, roll a `D10` and see the table below, because an Injury always applies a [Penalty](#boons--penalties) of `-1` to a randomly selected Attribute - the roll determines which one. Also, whenever suffering an Injury, you automatically gain a [Grit Point](#grit-points)! 
@@ -1527,7 +1526,7 @@ For every point in [Toughness](#toughness-tough), your **maximum Stamina** raise
 
 > At Toughness `1`, you have a maximum Stamina of `2`. At Toughness `3`, you have a maximum Stamina of `6`. 
 
-Stamina can go into **negative numbers**! When that happens, the Character becomes [Exhausted](#exhausted) from over-exertion. While Exhausted, a Character further losing Stamina, must succeed a [Self-Control](#self-control-toughwit) [Test](#tests) at Ob equal to their current degree of negative Stamina, or else fall [Unconscious](#unconscious). An Exhausted Character can also no longer perform *any* Action or Reaction that would cost Stamina!
+Stamina can go into **negative numbers**! When that happens, the Character becomes [Exhausted](#exhausted) from over-exertion. While Exhausted, a Character further losing Stamina, must succeed a [Self-Control](#self-control-toughwit) [Test](#tests) at Ob equal to their current degree of negative Stamina, or else fall [Unconscious](#unconscious). An Exhausted Character can also no longer perform *any* Action or Reaction that would cost Stamina! Once Stamina is **no longer negative**, the Exhausted [Condition](#condition) is removed, automatically. 
 
 > When at `-3` Stamina, a Character loses another point of Stamina, bringing them to `-4`. They must now succeed a Self-Control Test at Ob `4`, or else fall Unconscious! 
 
@@ -1536,18 +1535,9 @@ Maximum Stamina may be reduced by [Strain](#strain) or other sources, but can ne
 #### Strain
 <img src="../../img/strain.svg" style="width: 3rem; height: 3rem;"> **Strain** is a measure of a Character's extreme physical and mental exertions and **reduces the Stamina maximum**. 
 
-For each point of Strain, the Stamina maximum is reduced by an equal amount. This cannot reduce maximum Stamina to less than `1`. 
-
-Strain is gained from particularly exhausting equipment, or suffering through extreme exertions, such as performing particularly exhausting Actions or Reactions.
+For each point of Strain, the Stamina maximum is reduced by an equal amount. This cannot reduce maximum Stamina to less than `1`. Strain is gained from particularly exhausting equipment, or suffering through extreme exertions, such as performing particularly exhausting Actions or Reactions. Strain can be reduced by [Resting](#resting).
 
 > A Character with Toughness `3` has `6` maximum Stamina. But they are wearing heavy armor that puts `+2` Strain on them. Thus, their effective maximum Stamina is only `4`!
-
-#### Recovering Stamina & Reducing Strain
-Once per [QoD](#quarters-of-a-day-qod), during a [Partial Rest](#resting), Characters may replenish up to `3` Stamina, while reducing Strain by `1`. A [Full Rest](#resting) always replenishes `12` Stamina, while reducing Strain by `6`. 
-
-Once Stamina is **no longer negative**, the Exhausted [Condition](#condition) is removed, automatically. 
-
-Strain gained from exhausting equipment can only be reduced by dropping the equipment in question. 
 
 ### Condition
 A Character can have positive or negative effects on them, represented by Conditions. They can have any number of Conditions applying to them simultaneously. 
@@ -1594,8 +1584,8 @@ All Damage is inflicted with one of these types, which dictate the type of [Inju
 | Pure        | A special Damage type that bypasses all armor, which can be reduced only by special means. | [Surgery](#surgery-agiwit)   |                                      |
 | Slashing    | Usually inflicted by any sort of cutting/slashing weapon, like a blade, or a talon. | [Medicine](#medicine-agiwit) | `+1` [Bleeding](#bleeding), once and immediately. |
 
-### Damage Resistances
-Some creatures can resist certain [Damage Types](#damage-types) naturally, while others may cover themselves in [Armor](#armor-assets) to the same effect. 
+### Armor & Damage Resistances
+Some creatures can resist certain [Damage Types](#damage-types) naturally, while others may wear [Armor](#armor-assets) to the same effect. 
 
 How much Damage is resisted, depends on the specifics of the creature or Character and their [Equipment](#worn--equipped). 
 
@@ -1764,7 +1754,7 @@ Weapon Traits whose focus is modifying an [Attack's Profile](#damage--effects) t
 | **Brutal**              | When landing a [Masterful](#attacking) hit, deal an additional `+Q` points of Pure Damage.    |
 | **Crushing**            | Solid or better Attacks deal an additional `+Q` Bludgeoning Damage.                           |
 | **Precise**             | Once per Round, an Attack with this weapon receives `+1` [Edge](#edge).                       |
-| **Piercing**            | Attacks ignore `Q` points of [Armor](#armor-assets).                                          |
+| **Piercing**            | Attacks ignore `Q` points of [Armor and Resistances](#armor--damage-resistances).             |
 | **Poison-Chamber**      | Attacks deal an additional `+Q` points of Poison Damage. The poison must be refilled after every Combat ends. |
 | **Punishing**           | When a foe successfully Defends against an Attack made with this weapon, they suffer `Q` Pure Damage, anyway. |
 | **Serrated**            | Attacks deal an additional `+Q` points of [Bleeding](./strive-core.md#bleeding).              |
@@ -1901,7 +1891,7 @@ A QoD is a time-keeping unit, not an activity allowance. Just because an activit
 ## Resting
 After a long day's work, Character's require rest, to recover their strength. A distinction is made between a **Full Rest** and a **Partial Rest**, each of which allows [Recovery](#recovery).
 
-* A **Full Rest** requires at least one uninterrupted QoD of *actively resting*. That implies not doing anything besides sleeping or meditating. 
+* A **Full Rest** requires at least one full QoD of *actively resting*. That implies spending most of that time sleeping or meditating. 
 * A **Partial Rest** is **Lengthy** and may fit inside a QoD, beside other activities. 
 
 Characters may Rest once per [QoD](#quarters-of-a-day-qod). 
@@ -1915,17 +1905,13 @@ When spending time to Rest, Characters may recover from the hardships of their d
 ### Staying On Watch
 Whenever resting in an **unsafe environment**, such as out in the wild or on a city's streets, animals, bandits or monsters - given the setting and narrative allow for it - might surprise any resting Characters. Therefore, it is advisable to set up a watch, which may prevent or at least warn of impending ambushes. 
 
-When setting up a watch, those who stay awake must decide how many shifts they will take. The total number of shifts required for a Rest depends on its length and may be divided up between the Characters staying on Watch:
-* **On a Full Rest**: `6` shifts are required. 
-* **On a Partial Rest**: A single shift is required. 
+When setting up a watch, those who stay awake must decide how many shifts they will take. The total number of shifts required for a Rest depends on its length and may be divided up between the Characters staying on Watch. For every shift a Character takes, they recover less HP and Stamina, while also reducing Strain less:
+* **Full Rest**: `6` shifts are required. `-10` HP and `-2` Stamina recovery, `-1` Strain reduction, per shift. 
+* **Partial Rest**: A single shift is required. `-5` HP and `-1` Stamina recovery, `-1` Strain reduction, per shift. 
 
 Be careful who stays awake - those on watch could fall asleep during their vigil! To determine whether they succumb to their own exhaustion, they must Test their [Self-Control](#self-control-toughwit) once, at the beginning of their watch. The Ob is equal to the number of shifts they take, plus their current negative [Stamina](#stamina--strain). If multiple Characters stay up for the watch during the same shift, they can help each other stay awake, reducing the Ob by `-1`, for each Character. The Ob to stay awake can never be reduced to less than `1`. 
 
 > One night, a Character with current Stamina of `-1` is tasked with staying on watch for `3` shifts. In order to avoid falling asleep, they must succeed a Self-Control Test at Ob `4 = 3 (number of shifts) + 1 (negative Stamina)`. 
-
-For every shift a Character takes, they recover `5` HP and `2` Stamina less, while reducing Strain by one point less. This assumes the Character manages to stay awake. If they fail, and fall asleep, they recover as they normally would - but they can also no longer warn of any impending danger! 
-
-> The same Character, assuming they manage to stay awake, will recover only `15` HP and `4` Stamina, while reducing their Strain only by `3` points.
 
 ## Initiative Order
 When the order in which Characters act matters, an **Initiative Order** is needed. **Initiative** is the rolled number that determines when a Character should get a chance to act. To this end, the Initiative of all involved parties is collected and sorted. The Character who rolled the highest number gets to act first and then in descending order, the next Character after them, until all Characters have had their **Turn** to act. 
@@ -2160,18 +2146,18 @@ How much is [Quality](#projects) worth? This will ultimately be up to the GM to 
 | 8+            | A legendary product. Its potency and function may even be fantastical - something never before seen! A true master of their craft made this. |
 
 ## Crafting It Again
-Whenever a [Complex](#complex-project) Crafting or [Invention](#invention-projects) Project is finished, its product becomes the **Recipe** for further Crafts of **identical products**. If you wish to Craft the same product again, at the same Quality and with any complications it possibly has, you need no longer roll Project Skill Tests. You now *know* how to make the thing, in that Quality. *However* your Work-Rate may be slightly faster, due to your familiarity with the product! Research has deliberately been omitted - it cannot produce Recipes, as cannot produce Assets (outside of special narrative events)! 
+Whenever a [Complex](#complex-project) Crafting or [Invention](#invention-projects) Project is finished, its product becomes the **Recipe** for further Crafts of **identical products**. If you wish to Craft the same product again, at the same Quality and with any complications it possibly has, you need no longer roll Project Skill Tests. You now *know* how to make the thing, in *that* Quality. Your Work-Rate may even be slightly faster, due to your familiarity with the product! Research has deliberately been omitted - it cannot produce Recipes, as it cannot produce Assets (outside of special narrative events). 
 
 You will still need to spend time on it - multiply the Quality of the recipe product with the Progress Increment it originally had. That is the total Required Progress to achieve for that product. This number doesn't change - you **cannot** Push On! When finished, your new product will have the same Quality and Complications as the original.
 
 But you may also decide you can do better. You may begin your Project again, at the original's Quality, *minus* its number of Complications. At that point, things [progress as normal](#progressing-a-project). 
 
-> A product with Quality `3`, and one complication, would begin at Quality `2`, and no Complications! Assuming its Progress Increment is `10`, then multiplying that with the new starting Quality of `2`, yields an initial Required Progress of `20`. Once that Progress is reached, a Project Skill Test is required, at Ob `2 (the new Quality) + 1 (always) = 3`. If successful, the new Quality is `3`!
+> A product with Quality `3`, and one complication, would begin at Quality `2`, and no Complications! Assuming its Progress Increment is `10`, then multiplying that with the new starting Quality of `2`, yields an initial Required Progress of `20`. Once that Progress is reached, a Project Skill Test is required, at Ob `3 = 2 (the new Quality) + 1 (always)`. If successful, the new Quality is `3`!
 
 ### Crafting It In Batches
 For every Recipe that you know, you may also decide to Craft multiple of the same product in a batch. This is a more efficient than individual Crafts. Each additional instance of the same product you wish to create, adds only half (RU) of the Progress Increment. 
 
-> Given you have a recipe for a product with Quality `3` and a Progress Increment of `10` and you want to make `5` instances of this same product, then the first instance of the product sets the *initial* total Required Progress at `3 (Quality) * 10 (Progress Increment) = 30`. Each of the `4` *additional* instances of the product now add `5` points of required Progress. So, for all `5` instances of the product to be finished, the *final* total Required Progress is `30 + (4 * 5) = 50`. This is much faster, than creating those `5` instances individually, as that *would* take `5 * 30 = 150` points of total Required Progress!
+> Given you have a recipe for a product with Quality `3` and a Progress Increment of `10` and you want to make `5` instances of this same product, then the first instance of the product sets the *initial* total Required Progress at `30 = 3 (Quality) * 10 (Progress Increment)`. Each of the `4` *additional* instances of the product now add `5` points of required Progress. So, for all `5` instances of the product to be finished, the *final* total Required Progress is `50 = 30 + (4 * 5)`. This is much faster, than creating those `5` instances individually, as that *would* take `150 = 5 * 30` points of total Required Progress!
 
 # Trade
 Selling and buying things can take a surprising amount of time. If prices are too high and demand or reputation too low, chances are, you won't be able to sell your goods. But even when people do show interest in your wares, you still have to *sell it* to them. An uncharismatic merchant will have a difficult time making a pretty profit, regardless of the quality of their goods. On the other hand, buying things may prove equally difficult, when what you're looking for isn't really available. 
@@ -2229,7 +2215,6 @@ General Actions during combat are:
 * [Throwing](#throwing)
 * [Moving](#combat-movement)
   * [Disengaging](#disengage)
-  * [Fleeing](#flee-combat)
   * [Pushing Through](#push-through)
   * [Swapping out](#swap-out)
 * Speaking
@@ -2287,7 +2272,7 @@ Under normal circumstances, the Forced Movement distance is reduced by an amount
 #### Forced Collision
 If a Forced Movement intersects an obstacle, then the victim suffers `N * 3` points of Pure Damage, where *N* is the remaining Fields of movement at the time of collision. 
 
-> A Character is thrown with enough force to move them `5` Fields and they slam into a barrel after flying a distance of `2` Fields. At this point, the remaining distance of `3` Fields causes them to suffer `3 * 3 = 9` points of Pure Damage, as they slam into the barrel, which is knocked aside as they keep flying!
+> A Character is thrown with enough force to move them `5` Fields and they slam into a barrel after flying a distance of `2` Fields. At this point, the remaining distance of `3` Fields causes them to suffer `9 = 3 * 3` points of Pure Damage, as they slam into the barrel, which is knocked aside as they keep flying!
 
 If a Character slams into another when force moved, they both suffer half of the Damage (RU). 
 
@@ -2303,9 +2288,9 @@ An obstacle does not necessarily have to stop the unfortunate soul being thrown.
 At the time of collision, the Character **always** suffers the usual [Forced Collision](#forced-collision) Damage of `N * 3` points of Pure Damage, where *N* is the **remaining Fields of movement** at the time of collision. However, they will **not stop moving**!
 
 ### Gravity Hurts
-When a Character falls more than `3` Fields and impacts with the ground, then they suffer `(N * 2) - Acrobatics` points of Pure Damage, where *N* is the number of Fields that they fell, counted from the `4th` Field. The Damage is reduced by the Character's current Level in [Acrobatics](#acrobatics-agistr).
+When a Character falls more than `3` Fields and impacts with the ground, then they suffer `(N * 2) - Acrobatics` points of Pure Damage, where *N* is the number of Fields that they fell, counted from the `4th` Field. The Damage is reduced by the Character's current Level in [Acrobatics](#acrobatics-agistr). The Damage from falling cannot be reduced to less than `0` in any way. 
 
-> A Character with Acrobatics `3` falls off a suspension bridge, down a shallow ravine. They fall a distance of `11` Fields. Upon impacting the ground, they will suffer `((11 - 3) * 2) - 3 (from Acrobatics) = 13` points of Pure Damage. 
+> A Character with Acrobatics `3` falls off a suspension bridge, down a shallow ravine. They fall a distance of `11` Fields. Upon impacting the ground, they will suffer `13 = ((11 - 3) * 2) - 3 (from Acrobatics)` points of Pure Damage. 
 
 ### Swap-Out
 It is possible to swap positions with an adjacent ally, without provoking an [Opportunity Attack](#opportunity-Attacks) for either Character. 
@@ -2324,15 +2309,17 @@ Note that it is impossible to [Fork](#skill-forking) into or receive [Assistance
 Sometimes, special circumstances apply, which make certain Attacks easier or harder to land. These are at the GM's discretion. They can impose an Ob penalty or boon whenever appropriate. Also keep in mind there may be times when rolling for an Attack is entirely unnecessary, such as against a helpless victim. In such a case, you may apply your malevolence with impunity, to the extent of your choosing. 
 
 ### Damage & Effects
-Damage is the number that reduces [HP](#health-points-hp), as a result of Attacks or environmental hazards. When HP reach `0`, death occurs (exception: PCs arrive at [Death's Door](#deaths-door)). Damage can also inflict [Injuries](#injury). [Armor](#armor) and [Resistances](#damage-resistances) reduce the amount of Damage that is actually applied to HP. 
+Damage is the number that reduces [HP](#health-points-hp), as a result of Attacks or environmental hazards. When HP reach `0`, death occurs (exception: PCs arrive at [Death's Door](#deaths-door)). Damage can also inflict [Injuries](#injury). [Armor and Resistances](#armor--damage-resistances) reduce the amount of Damage that is actually applied to HP. 
 
 The Attack roll itself determines the severity of Damage and effects. They are **not** rolled separately. There are three gradings, based on the number of **Hits achieved over the Defender/Ob**, which always appear as a unit, referred to as a **Attack Profile**. For the gradings, see the [Test Success Ratings](#test-success-ratings).
 
+When Damage is reduced through [Armor and Resistances](#armor--damage-resistances), it can never be reduced to less than `0`, unless specific exceptions state otherwise. 
+
 Some additional terminology:
-* **Direct Damage** always comes from an [Action or Reaction](#actions-reactions--passives).
+* **Direct Damage** always comes directly from an [Action or Reaction](#actions-reactions--passives).
 * **Indirect Damage** always comes from the environment, or from Damage over time [Health Conditions](#condition). 
-* **Instance of Damage** refers to the moment in time when Damage is suffered, before it is reduced by [Armor](#armor-assets) and [Resistances](#damage-resistances). Multiple Types of Damage may be part of the same Instance of Damage. 
-* **Effective Damage** refers to the Damage number that is actually applied to HP, after [Armor](#armor-assets), [Resistances](#damage-resistances) and [Temporary HP](#temporary-health-points) have been applied. Damage that is completely negated by Armor and Resistances is **not** part of the Effective Damage. 
+* **Instance of Damage** refers to the moment in time when Damage is suffered, before it is reduced by [Armor and Resistances](#armor--damage-resistances). Multiple Types of Damage may be part of the same Instance of Damage. 
+* **Effective Damage** refers to the Damage number that is actually applied to HP, after [Armor and Resistances](#armor--damage-resistances) and [Temporary HP](#temporary-health-points) have been applied. Damage that is completely negated by Armor and Resistances is **not** part of the Effective Damage. 
 * **Primary Damage** refers to the most significant [Damage Type](#damage-types) of Effective Damage **after** Armor and Resistances are applied. This is the Damage Type that determines the [Injury](#injury) type that is inflicted. If there is a tie, the Damage Type that is less affected by armor is the Primary one. If there is still a tie, a coin flip could decide. <br>E.g. when suffering `6` Bludgeoning + `10` Slashing Damage, which Armor and Resistances reduce to `4` Bludgeoning + `2` Slashing Damage, then the Bludgeoning Damage is considered the Primary Damage of the Attack. If the Attack causes an Injury, then it will be a Bludgeoning Injury. 
 
 ### Targeting-Types
@@ -2534,7 +2521,7 @@ When throwing non-weapons, the Damage dealt is calculated the following way: `St
 
 The [Damage Type](#damage-types) to use, depends on the type of object and how it hits the target. For most non-weapons, **Bludgeoning** should be appropriate. 
 
-> A Character with strength `5`, throwing a Bulk `3` object, can deal `5 * (3 - 1) = 10` points of Damage. 
+> A Character with strength `5`, throwing a Bulk `3` object, can deal `10 = 5 * (3 - 1)` points of Damage. 
 
 ## Random Direction
 When determining random inaccuracies in Attacks, movements of other such effects, then a `D8` determines the direction. `1` is north and going clock-wise, a `2` is north-east, `3` east, and so on. 
@@ -2721,7 +2708,7 @@ If you want to neutralize a Penalized Attribute, do so now, in advance of beginn
 
 * You can spend **`8 points`** on your Attributes. 
 * All Attributes start at Level `1`. 
-* If you didn't neutralize a Penalized Attribute, choose one [Core Attribute](#core-favored-normal--penalized-attributes). It **must** have a Level of `4`. 
+* If you didn't neutralize a Penalized Attribute, choose one [Core Attribute](#core-favored-normal--penalized-attributes). Set its to Level `4`. 
 * Your Attribute-total must not be greater than `13`.
 * No Attribute may have a Level less than `1` nor higher than `4`.
 
@@ -2731,7 +2718,7 @@ If you want to neutralize a Penalized Attribute, do so now, in advance of beginn
 1. Roll `5D4`. 
 2. Row up your dice to form a line, then read them from one end to the other and note each value. The order in which they are written down, is the order in which they'll be applied to the Attributes. 
 3. Ensure Penalized Attributes have a Level less than `4`. 
-4. If you didn't neutralize a Penalized Attribute, choose one [Core Attribute](#core-favored-normal--penalized-attributes). It **must** have a Level of `4`. 
+4. If you didn't neutralize a Penalized Attribute, choose one [Core Attribute](#core-favored-normal--penalized-attributes). Set its to Level `4`. 
 5. Count up the total of your values and subtract it from `13`.
    1. If the number is negative, that's the number of Levels you'll have to go down. <br>
    If the number is positive, that's the number of Levels you'll have to go up. 
@@ -2798,8 +2785,8 @@ Performing acrobatic feats, such as jumping, tumbling and climbing, without inju
 
 | Level | Name                 | AP | Ob      | Description        |
 | ----- | -------------------- | -- | ------- | ------------------ |
-| 1     | Deft Evasion         |    |         | **Passive**: While not wearing any [Armor](#armor) or wearing Armor whose Bulk is no more than `1`, and not wielding a shield of Bulk `2+`, gain `+1` [Edge](#edge) to any [Defense Test](#defending) made using this Skill and increase your [Stability](#stability-stabil) by `+1`! |
-| 2     | Wind Out Of It       | 2  | 2       | When hit by an Attack, lose `-1` [Stamina](#stamina--strain), wind out of the hit and... <br> `≤ 1`: suffer `3` points of Damage less. <br> `= 2`: suffer `5` points of Damage less <br> `≥ 3`: suffer `8 or half (RU)` Damage less, picking whichever number is higher. |
+| 1     | Deft Evasion         |    |         | **Passive**: While not wearing any [Armor](#armor-assets) with Bulk `2+`, and not wielding a shield of Bulk `2+`, gain `+1` [Edge](#edge) to any [Defense Test](#defending) made using this Skill and increase your [Stability](#stability-stabil) by `+1`! |
+| 2     | Wind Out Of It       | 2  | 2       | When hit by an Attack, lose `-1` [Stamina](#stamina--strain), wind out of the hit and... <br> `≤ 1`: suffer `3` points of Damage less. <br> `= 2`: suffer `5` points of Damage less <br> `≥ 3`: suffer `8 or half (RU)` Damage less, picking whichever number is higher. <br>The resulting Damage cannot be less than `0`. |
 
 #### Berserking (Tough/Tough)
 Whether as a well-honed skill and way of life, or through a disappointing childhood of misery and pain, Berserking is a Skill for fighting angrily and recklessly. It allows a fighter to keep fighting at surprising strength, even when wounded. 
@@ -3889,7 +3876,7 @@ Every time any of the members suffer Damage, it is applied to the shared HP pool
 
 > Back to the `5` zombies example. They have `5` Death Thresholds: `0`, `10`, `20`, `30`, `40`. 
 > 
-> A PC deals `12` points of Damage to the Squad. The zombie Squad's shared HP are now at `50 - 12 = 38`, which crosses the threshold at `40`. The result is that one of the zombies dies. 
+> A PC deals `12` points of Damage to the Squad. The zombie Squad's shared HP are now at `38 = 50 - 12`, which crosses the threshold at `40`. The result is that one of the zombies dies. 
 >
 > Another Attack deals `8` Damage to the zombie Squad, bringing their shared HP to `30`. Another threshold is reached, and another zombie dies. 
 
@@ -4051,7 +4038,7 @@ Legendary Actions are optional. You may choose to disregard them at will. Or rat
 # Hostility
 PCs have access to [Momentum Actions](strive-core.md#momentum) and earn or lose Momentum with the tides in combat. But you as the GM earn **Hostility**, regardless of how the combat is going. At the start of every **combat Round**, you earn `1`, plus the number of PCs and their allies in the encounter. You can accrue at most `50` Hostility.
 
-> Given `3` PCs and one ally, you earn `3 (number of PCs) + 1 (number of allies) + 1 (always) = 5` Hostility at the start of every Round. 
+> Given `3` PCs and one ally, you earn `5 = 3 (number of PCs) + 1 (number of allies) + 1 (always)` Hostility at the start of every Round. 
 
 Hostility can be spent on powerful special abilities, called **Hostility Actions**, that certain NPCs may have access to. These abilities will allow you to spice up combat, by throwing surprises at or putting pressure on the PCs (and by extension their players). Note that just like Momentum Actions, Hostility Actions can be activated **whenever appropriate**, even when it's currently another creature's Turn. 
 
