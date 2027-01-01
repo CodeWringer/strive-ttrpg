@@ -947,7 +947,7 @@ You'll have to decide on whether your Character will be a mage or not. Mages hav
 
 Please keep in mind the values here are representative for an ordinary human about to enter an adventuring life. Other species may have modifiers on their Attributes, making them better or worse in some of them. But that depends on the world your GM is running. 
 
-This section replaces its core rule counter-part. 
+This section replaces its core rule counterpart. 
 
 ##### Manual Attribute Assignment
 1. Decide if you want to play a mage.
@@ -1605,7 +1605,7 @@ The control of air, to create and change its flow, for benefit and detriment.
 
 | Level | Name                 | AP | Distance      | Ob          | Effect(s)                      | Backfire Effect(s) |
 | ----- | -------------------- | -- | ------------- | ----------- | ------------------------------ | ------------------ |
-| 0     | Wind Tunnel          | 2  | `SI * 3`      | `SI`        | Conjure up a stream of air, that [Force Moves](strive-core.md#forced-movement) all creatures and objects of Bulk less than `SI * 2` in its direction, by `SI * 3` Fields. This gust originates from you. The wind tunnel can also point up, down or any other direction. Can clear away gases and the like. |  |
+| 0     | Wind Tunnel          | 2  | `SI * 3`      | `SI`        | Conjure up a stream of air, that [Force-Moves](strive-core.md#forced-movement) all creatures and objects of Bulk less than `SI * 2` in its direction, by `SI * 3` Fields. This gust originates from you. The wind tunnel can also point up, down or any other direction. Can clear away gases and the like. |  |
 | 0     | Wind Lance           | 2  | `SI * 3`      | `Opposed`   | Hurl a directed, compacted bolt of air towards a ST. Upon impact, creates a loud whipping noise. <br> `≤ 1`: `2 + SI` Bludgeoning <br> `= 2`: `5 + (SI * 2)` Bludgeoning <br> `≥ 3`: `10 + (SI * 2)` Bludgeoning |  |
 | 1     | Breathing Bubble     | 2  |               | `SI`        | **Concentration (1)**: Form a stationary bubble of clean air, in a `SI * 2` Fields AoE diameter around yourself, which moves with you. |  |
 | 2     | Vacuumize            | 2  | `8`           | `SI`        | **Concentration (2)**: Drive all air out of a stationary `SI * 2` Field AoE radius. All creatures caught in the anti-air bubble start suffocating, as all air is driven from their lungs. They suffer `+1` [Strain](strive-core.md#stamina--strain) at the start of every Turn. |  |
@@ -1927,7 +1927,7 @@ Only targets within and up to the given *distance* can be moved and only within 
 | 0     | Telekinesis            | 2  | `SI * 5`      | `SI`                         | Move an inanimate ST object at great velocity (if desired). Can also be used to disarm a Character, who can Oppose with Strength. It also takes an Opposed Strength roll to hold on to an object being moved while they are holding onto it. |  |
 | 1     | Force Wall             | 2  | `SI * 5`      | `SI`                         | Create a wall of purple force in a `SI * 2` Fields line that will push anyone who touch it back by `SI` Fields. |  |
 | 2     | Forceful Strikes       | 1  | `SI * 5`      | `SI`                         | **Concentration (1)**: Up to `SI` MST's weapons glow purple and are enhanced with unnatural force. Every strike with them deals an additional `SI * 2` Bludgeoning Damage. |  |
-| 3     | Creature Telekinesis   | 3  | `SI * 5`      | `Opposed`                    | Force move a ST creature up to `SI * 3`. |  |
+| 3     | Creature Telekinesis   | 3  | `SI * 5`      | `Opposed`                    | Force-Move a ST creature up to `SI * 3`. |  |
 | 3     | Force Bubble           | 2  | `SI * 5`      | `Opposed`                    | **Concentration (3)**: Form a purple force bubble around a ST that will move with them. It is up to `SI` Fields in radius large and will prevent anything from entering or leaving it. The bubble will push aside all other characters and prevents any and all abilities from passing it. Attacking through it is impossible, but so is helping an ally. |  |
 
 **Rituals**
@@ -3182,7 +3182,7 @@ This minor Demon is a horned mass of bulging muscle and covered in eternal flame
 * **Power**: Elite, CR: `20`
 * **Roles**: Brawler, Shock-Trooper, Tank
   * Lesser Demons of Hatred often accompany or are summoned by a loose Greater Demon of Hatred.
-  * These lesser demons have great staying-power and single-target Damage. 
+  * These lesser demons have great staying-power and Single Target Damage. 
 * **Behavior**: 
   * Like all Demons, it is bent on the destruction of everything around it. Its hate is pure and inconsolable. 
 * **Tags**: Demon, Elemental
@@ -4414,7 +4414,7 @@ The death of an Elder causes a violent psychic backlash throughout the brood. Ne
 
 **Skills**:
 * **Brood Empowerment (Arc/Wit)**:
-  * **Concentration (2)**: An allied Terronid gains `+2` Damage on all Attacks, `+2` Fields to Forced Movement caused by its Attacks, and `+2` Damage Resistance against all Damage types except Pure. 
+  * **Concentration (2)**: An allied Terronid gains `+2` Damage on all Attacks, `+2` Fields to Forced-Movement caused by its Attacks, and `+2` Damage Resistance against all Damage types except Pure. 
   * **Level**: `5`, AP: `2`, Ob: `2`, Ranged: `20`, ST, Innate
 
 ### Terronid Floater
@@ -4501,7 +4501,7 @@ Although capable of attacking the minds of her enemies directly, the Queen gener
 * **Psionics (Arc/Wit)**:
   * **Brood Empowerment**:
     * Establish a powerful psionic connection with a single Terronid minion, strengthening its physical capabilities.
-    * The target gains `+2` Damage on all its Attacks, increases the distance of any Forced Movement it causes by `+2` Fields and gains `+2` Damage Resistance against all Damage types except Pure.
+    * The target gains `+2` Damage on all its Attacks, increases the distance of any Forced-Movement it causes by `+2` Fields and gains `+2` Damage Resistance against all Damage types except Pure.
     * Only one minion may be empowered at a time. The effect ends when the Queen breaks Concentration or the target leaves her range.
     * Level: `5`, AP: `2`, Ob: `2`, Ranged: `20`, ST, Innate, Concentration (2)
   * **Telepathic Communication**:

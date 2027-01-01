@@ -2179,7 +2179,7 @@ Like a tidal wave of tar-like darkness, this entity seeks to trap all light and 
 
 * **Power**: Legendary, CR: `20`
 * **Roles**: Disruptor, Tank
-  * A massive entity that breaks enemy formations through overwhelming forced movement. Its ability to swallow victims in a void of sensory deprivation makes it a psychological threat as much as a physical one.
+  * A massive entity that breaks enemy formations through overwhelming Forced-Movement. Its ability to swallow victims in a void of sensory deprivation makes it a psychological threat as much as a physical one.
 * **Behavior**:
   * Flows across the battlefield, seeking to position itself where it can scatter the greatest number of foes.
   * Uses its tidal surges to throw Stormbreakers away from their allies, forcing them to spend time regrouping.

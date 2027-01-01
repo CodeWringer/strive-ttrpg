@@ -21,7 +21,7 @@ There are buffers between death and full strength and when Characters are hurt, 
 
 You may choose to play without the Momentum system for a less heroic style of game. Even so, the game is ill suited to horror or grimdark. STRIVE aims for long-running campaigns, wherein players and their Characters form strong bonds with NPCs and shape parts of the world to their own whims. This requires PCs to last a long time, as otherwise the bonds they form become meaningless and their achievements disconnected from their player. PCs may still perish, when they get in way over their heads, but the end will be a defiant struggle, with lots of room for dramatic moments. 
 
-A meta-currency, called **Fate Points** is earned by *players*, through role-play and normal game play. Fate Points allow buying **Fate Cards**, which give players access to powerful meta-powers that can be enacted at *any* time, allowing for truly decisive achievements. 
+A meta-currency, called **Fate-Points** is earned by *players*, through role-play and normal game play. Fate-Points allow buying **Fate-Cards**, which give players access to powerful meta-powers that can be enacted at *any* time, allowing for truly decisive achievements. 
 
 ## Cooperative
 Cooperation in play is a huge design foundation for STRIVE! TTRPGs are a social hobby, making it an ideal space for friendly, low-pressure social interaction. To facilitate this idea, STRIVE does two things: 
@@ -30,7 +30,7 @@ First, Player Characters are strongly encouraged to cooperate, as that is how th
 
 Secondly, the GM is not an adversary. They're a curator of interactive drama. But to make drama work, both the GM and the players have to work together. The GM is expected to work the Characters' goals into the narrative. You must communicate and coordinate your wishes for the game. It is easy for a GM to kill Player Characters, or to simply ignore their Drivers. It is also easy for players to be secretive about their Character's wishes and goals. But then no drama can happen. As such, when you exchange your ideas, the GM can help nudge Drivers in a direction that will work for their narrative, while players can gain a better idea of how they may expect drama to occur. 
 
-This is a very complex and difficult to describe design goal. Effectively, it boils down to this: always assume everyone at the table wants to have fun **together**, **respects eachother** and understands STRIVE as a **cooperative, shared experience**.
+This is a very complex and difficult to describe design goal. Effectively, it boils down to this: always assume everyone at the table wants to have fun **together**, **respects each other** and understands STRIVE as a **cooperative, shared experience**.
 
 ## Tactical
 First of all, STRIVE is **not a wargame**. It is not about coordinating large troop movements, managing supply lines or establishing chains of command (although you can feature such things in your game if you like). 
@@ -39,7 +39,7 @@ Secondly, the game is **not *about* tactics**, either. However, the game feature
 
 The very capabilities of Characters are in themselves a puzzle. There are many options to choose from for building and playing a Character. There are often multiple choices available for deciding *how* a Character will Move, Attack or Defend. 
 
-Lastly, while the game features Health Points, it also features Injuries. When a Character suffers enough Damage, an Injury is inflicted upon them. And Injuries spell *serious trouble* that reduce the Character's efficacy. Recovery from Injuries is expected to take time. This implies plenty of down-time for Combat-heavy parties, which is time that can be spent on professions, hobbies and scheming. Although, you may accelerate the healing process, if you prefer. 
+Lastly, while the game features Health Points, it also features Injuries. When a Character suffers enough Damage, an Injury is inflicted upon them. And Injuries spell *serious trouble* that reduce the Character's efficacy. Recovery from Injuries is expected to take time. This implies plenty of Down-Time for Combat-heavy parties, which is time that can be spent on professions, hobbies and scheming. Although, you may accelerate the healing process, if you prefer. 
 
 ## Character Evolution
 Players define **long-term and short-term goals** for their Characters. The GM is expected to work those goals into the story, thus letting the players indirectly influence the narrative on a meta-level that is guaranteed to be interesting to them and their Character. As events unfold in the story, their goals may change or come to fruition. Both achieved and aborted goals may have an impact on a Character. As a result, their personality may change and they may gain renown for their deeds. 
@@ -76,7 +76,7 @@ Whenever you come across a capitalized term, it has some game mechanical meaning
 # Credits & Honorable Mentions
 **Designer**: Nicolas 'Krubi' H.
 
-There are my two small, yet inexorable groups of play-testers, whose feedback has been invaluable and without whom this game would not be any where near as complete! It is them who keep me motivated and whose excitement for STRIVE is reflected in me!
+There are my two small, yet inexorable groups of play-testers, whose feedback has been invaluable and without whom this game would not be anywhere near as complete! It is them who keep me motivated and whose excitement for STRIVE is reflected in me!
 
 And of course, such a project did not come into existence in a vacuum. Inspiration and lessons were found in a variety of places, such as other TTRPGs. Each of them deserves an honorable mention and in what ways they differ from STRIVE. It bears stating here that neither STRIVE, nor I as its designer, are in any way affiliated with, sponsored or endorsed by the products and website mentioned below. These are simply honorable mentions of other RPGs and sources for inspiration. 
 
@@ -90,7 +90,7 @@ And of course, such a project did not come into existence in a vacuum. Inspirati
 Also worth mentioning is the RPG Design subreddit, where one can find many in-depth analyses about game mechanics. Many lessons may be found here, which, with some effort, can be molded into concrete mechanics for your own rpg.
 
 # License
-STRIVE may be freely available, but that does not mean you may do everything you want with it. If you only want to play STRIVE, this license needn't worry you too much (you should still read and know it) and while I still stand by my claim that STRIVE lives off its extensibility and that you are absolutely encouraged to create your own works based on STRIVE, also know that STRIVE has been a lot of work and a labor of love that I ask to be respected. Basically, the license outlined below (this paragragh is not part thereof) covers my butt legally, while stating I want STRIVE to be credited in your own works based upon it. What's not covered by the license is that I would love to hear about your own works based on STRIVE! Whether it be adventures, themes, settings, more Skills, more mechanics or what you consider improvements or corrections for existing mechanics would be most interesting to hear about! Now be careful, there be *Legalese* ahead.
+STRIVE may be freely available, but that does not mean you may do everything you want with it. If you only want to play STRIVE, this license needn't worry you too much (you should still read and know it) and while I still stand by my claim that STRIVE lives off its extensibility and that you are absolutely encouraged to create your own works based on STRIVE, also know that STRIVE has been a lot of work and a labor of love that I ask to be respected. Basically, the license outlined below (this paragraph is not part thereof) covers my butt legally, while stating I want STRIVE to be credited in your own works based upon it. What's not covered by the license is that I would love to hear about your own works based on STRIVE! Whether it be adventures, themes, settings, more Skills, more mechanics or what you consider improvements or corrections for existing mechanics would be most interesting to hear about! Now be careful, there be *Legalese* ahead.
 
 By using STRIVE (that includes but is not limited to viewing, reading, referencing and playing it), for whatever purpose, you agree to the following terms:
 
@@ -99,14 +99,14 @@ By using STRIVE (that includes but is not limited to viewing, reading, referenci
 * You agree not to copy or reproduce any art, icon, illustration or font contained in this document without My explicit permission in writing. 
   * However, you may produce your own original art, icons, illustrations and fonts in the same style, without requiring permission.
 * You may freely reuse and reference any gameplay mechanics (= rules) in this document and even use the same names and terminology. 
-  * You may even reuse the text describing the mechanics. However, in doing so, you also agree to place the following text in a visible location of your product (e. g. the website where you promote it or in the credits section of your own product): "This product uses and/or references mechanics from the STRIVE-TTRPG"
+  * You may even reuse the text describing the mechanics. However, in doing so, you also agree to place the following text in a visible location of your product (e.g. the website where you promote it or in the credits section of your own product): "This product uses and/or references mechanics from the STRIVE-TTRPG"
 * You may not claim or give the impression that your product is an official STRIVE product, that I endorse or sponsor it or that it is in any other way affiliated with Me.  
   * You may however freely state your product to be compatible with or based upon STRIVE. 
 * I take no responsibility for any legal claims against your product. You agree not to bring any claim against Me based upon or arising from your use of STRIVE and its content. 
 * Any legal disputes, controversies or claims related to this license shall be governed and construed in accordance with the laws of Hamburg and be heard before a court in Germany.
-* You agree to defend, indemnify, and hold Me and My afilliates harmless from and against any liability, claims, actions, demands, and damages (including attorney's fees and costs) arising from or relating to your product or your exercise of any rights granted in this license. 
+* You agree to defend, indemnify, and hold Me and My affiliates harmless from and against any liability, claims, actions, demands, and damages (including attorney's fees and costs) arising from or relating to your product or your exercise of any rights granted in this license. 
 * You agree that your product will not violate or infringe the intellectual property rights of any third party. 
-* I may modify or revise this license at any time at My sole discretion, and by posting a notice about the change in a visible place (i. e. the releases section of my GitHub project online https://github.com/CodeWringer/strive-ttrpg/releases). The modification or revision will become effective immediately upon such a posting. You are responsible for checking the license regularly for changes, and you waive any right to receive specific notice of changes. 
+* I may modify or revise this license at any time at My sole discretion, and by posting a notice about the change in a visible place (i.e. the releases section of my GitHub project online https://github.com/CodeWringer/strive-ttrpg/releases). The modification or revision will become effective immediately upon such a posting. You are responsible for checking the license regularly for changes, and you waive any right to receive specific notice of changes. 
   * License amendments or modifications will not become effective retroactively. They become effective immediately upon posting, but only for the version of this document they were posted with. If you do not agree to a newer version of the license, your work may continue to be based on an older version of STRIVE, but only starting from STRIVE version 26, and in doing so, you also agree to visibly state which version of STRIVE your work is based on. 
 * If you fail to comply with this license, your rights under this license terminate automatically and without notice. On termination of this license, you agree to immediately stop sharing or distributing any product created under this license. 
 
@@ -232,10 +232,10 @@ By using STRIVE (that includes but is not limited to viewing, reading, referenci
         - [Mobility Weapon Traits](#mobility-weapon-traits)
         - [Versatility Weapon Traits](#versatility-weapon-traits)
         - [Legendary Weapon Traits](#legendary-weapon-traits)
-- [Fate Points](#fate-points)
-  - [Minor Fate Points](#minor-fate-points)
-  - [Major Fate Points](#major-fate-points)
-  - [Ambition Fate Points](#ambition-fate-points)
+- [Fate-Points](#fate-points)
+  - [Minor Fate-Points](#minor-fate-points)
+  - [Major Fate-Points](#major-fate-points)
+  - [Ambition Fate-Points](#ambition-fate-points)
   - [Hand of Fate](#hand-of-fate)
 - [Time-Management](#time-management)
   - [Quarters of a Day (QoD)](#quarters-of-a-day-qod)
@@ -272,7 +272,7 @@ By using STRIVE (that includes but is not limited to viewing, reading, referenci
   - [Action Points (AP)](#action-points-ap)
     - [Action Point Saving](#action-point-saving)
   - [Combat Movement](#combat-movement)
-    - [Forced Movement](#forced-movement)
+    - [Forced-Movement](#forced-movement)
       - [Forced Collision](#forced-collision)
       - [Hurled Through An Obstacle](#hurled-through-an-obstacle)
     - [Gravity Hurts](#gravity-hurts)
@@ -442,7 +442,7 @@ By using STRIVE (that includes but is not limited to viewing, reading, referenci
   - [Starting the Session](#starting-the-session)
     - [Recap The Last Session](#recap-the-last-session)
     - [Personality \& Driver Adjustments](#personality--driver-adjustments)
-    - [Read Out Fate Point Purchases](#read-out-fate-point-purchases)
+    - [Read Out Fate-Point Purchases](#read-out-fate-point-purchases)
   - [During the Session](#during-the-session-1)
     - [Use The Senses](#use-the-senses)
     - [The Tools](#the-tools)
@@ -459,7 +459,7 @@ By using STRIVE (that includes but is not limited to viewing, reading, referenci
       - [Fair Warning](#fair-warning)
     - [To Rule or Not To Rule](#to-rule-or-not-to-rule)
   - [Ending the Session](#ending-the-session)
-    - [Hand Out Fate Points](#hand-out-fate-points)
+    - [Hand Out Fate-Points](#hand-out-fate-points)
     - [Gather Feedback](#gather-feedback)
   - [Introducing New Player Characters](#introducing-new-player-characters)
 - [Your World](#your-world)
@@ -590,7 +590,6 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Boon](#boons--penalties)                                   | A positive effect on a Character, for example one that grants Edge or which awards Temporary HP. |
 | [Brief](#quarters-of-a-day-qod)                             | A Brief activity takes only minutes. Many of these can happen in a [QoD](#quarters-of-a-day-qod), without advancing it meaningfully.  |
 | [Bulk](#bulk)                                               | Describes the weight, size and ease of use of an Asset. |
-| [Immolated](#immolated)                                     | A Condition that causes Burning Damage every Tick. |
 | [Carrying Capacity](#carrying-capacity)                     | Limits how much a Character can carry on-person. |
 | [Character Trait](#character-traits)                        | A unique aspect of a Character, such as an exclusive ability or Title of Renown. |
 | [Combat](#combat)                                           | The state the game enters when a fight breaks out. Time is finely sliced and Characters act in Turns, with a limited number of actions they may take. |
@@ -621,30 +620,31 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Down-Time](#time-management)                               | Down-Time has time flowing fairly rapidly, as events unfold on an abstract level. |
 | [Drivers](#drivers)                                         | Refers to a Character's Ambition, Aspirations and Quirks - goals to work towards and automatic triggers to get them into trouble. |
 | [Drug-Addicted](#drug-addicted)                             | A Condition that forces a Character to act compulsively. |
-| [Edge](#edge)                                               | A countable, temporary resource that grants a temporary **advantage to achieve Hits** in a Test and temporarily **raises the** [**Hit Limit**](#testing-a-skill) by `+1`, for each Edge. |
-| [Effective Damage](#damage--effects)                        | Refers to the Damage number that is actually applies to HP, after [Armor and Resistances](#armor--damage-resistances), and [Temporary HP](#temporary-health-points) have been applied. Damage that is completely negated by Armor and Resistances is **not** considered Effective Damage. |
+| [Edge](#edge)                                               | A countable, temporary resource that grants a temporary **advantage to achieve Hits** in a Test and temporarily **raises the** [**Hit Limit**](#testing-a-skill) by `1`, for each Edge. |
+| [Effective Damage](#damage--effects)                        | Refers to the Damage number that is actually applied to HP, after [Armor and Resistances](#armor--damage-resistances), and [Temporary HP](#temporary-health-points) have been applied. Damage that is completely negated by Armor and Resistances is **not** considered Effective Damage. |
 | [Electrified](#electrified)                                 | A Condition that forces a Character to spasm uncontrollably and thus be Force-Moved. |
-| [Exhausted](#exhausted)                                     | A Condition that Character suffer when they exert themselves too much. It makes them lethargic and their Tests harde to succeed. |
+| [Exhausted](#exhausted)                                     | A Condition that Character suffer when they exert themselves too much. It makes them lethargic and their Tests harder to succeed. |
 | [Experience Point(s) (XP)](#experience-points-xp)           | Allows unrestricted Character Advancement. |
 | [Expertise](#expertise)                                     | A sub-ability of a Skill. |
 | [Extended](#quarters-of-a-day-qod)                          | An Extended activity takes several hours or more, and is very likely to advance the current [QoD](#quarters-of-a-day-qod).  |
-| [Fate Point(s) (FP)](#fate-points)                          | A meta-currency that players earn through roleplay and great achievements. Can be used to buy powerful Fate-Cards from the Hand Of Fate. |
 | [Fate-Card](#hand-of-fate)                                  | A powerful meta-currency that allows you to change dice rolls and even influence the narrative. |
+| [Fate-Point(s) (FP)](#fate-points)                          | A meta-currency that players earn through roleplay and great achievements. Can be used to buy powerful Fate-Cards from the Hand of Fate. |
 | [Favored Attribute](#core-favored-normal--penalized-attributes)| An Attribute that is inherently easier to Advance. |
-| [Flanked](#flanking)                                        | The first degree of Flanking. A Flanked Character's armor is only half (RU) as effective and their Defense Tests are more difficult. |
+| [Field](#distances--the-grid)                               | A single field of an encounter/battle map representing an area `1 m`/`3 '` in diameter. |
+| [Flanked](#flanking)                                        | The first degree of Flanking. Armor and shield protect only half (RU) as much. `-1D` to any Defense Test. |
 | [Flanking](#flanking)                                       | Lets allies work together to circumvent an enemy's defenses in Combat. |
 | [Forced March](#forced-march)                               | Allows Characters to [Travel](#travel--terrain) longer, but causes [Strain](#stamina--strain). |
-| [Forced Movement](#forced-movement)                         | When a Character is moved against their will, by being pushed or thrown. |
+| [Forced-Movement](#forced-movement)                         | When a Character is moved against their will, by being pushed or thrown. |
 | [Frostbitten](#frostbitten)                                 | A Condition that reduces a Character's AP and makes their Tests harder to succeed. |
 | [Full Rest, Resting](#resting)                              | Spending time asleep or in deep meditation, allowing a Character to recover their health. |
 | [Game-Master (GM)](#introduction)                           | The person running the game. |
 | [Glancing Success](#test-success-ratings)                   | A fairly weak success of a Test. |
 | [Graduated Test](#graduated-test)                           | A Test with a gradation of success or failure. Mostly finds use in Crafting. |
-| [Granular-Time](#time-management)                           | Has time flowing very slowly, sometimes even on a moment-by-moment basis and may, use [Initiative Order](#initiative-order) to allocate time slices. |
+| [Granular-Time](#time-management)                           | Has time flowing very slowly, sometimes even on a moment-by-moment basis and may use [Initiative Order](#initiative-order) to allocate time slices. |
 | [Grappled](#grappled)                                       | A Condition for a Character in another's grip. The Grappled Character can not move of their own volition and counts as Flanked to one additional degree. |
 | [Grit Point](#grit-points)                                  | A one-time resource that is earned through Injuries, which can be spent as a last-ditch effort to turn the wheel of fate around. |
-| [Hand Of Fate](#hand-of-fate)                               | Refers to the game's selection of available Fate-Cards. |
-| [Hasted](#hasted)                                           | A Condition that lets a Character who get an additional AP and who may move further per AP spent. |
+| [Hand of Fate](#hand-of-fate)                               | Refers to the game's selection of available Fate-Cards. |
+| [Hasted](#hasted)                                           | A Condition that grants `+1` AP and one free movement Action, per Turn. |
 | [Health Point(s) (HP)](#health-points-hp)                   | The resource that separates a Character from death. |
 | [Heroic Act](#momentum-actions)                             | When Momentum is high, Heroic Acts become available, and allow PCs to dominate a fight. |
 | [Hit Limit](#testing-a-skill)                               | Determines how many rolled Hits may actually factor into the result of a Test. This is equal to your Skill's Level, plus `1`, but can be temporarily raised through Edge, Skill Forking and other Characters providing assistance. |
@@ -652,6 +652,7 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Hostility Action](#hostility)                              | A special event that benefits only the PCs' foes. This is the counter point to Momentum Actions. |
 | [Hostility](#hostility)                                     | A special resource the GM receives to occasionally activate Hostility Actions with, to shake up a Combat encounter. |
 | [Illness](#illness)                                         | A serious long-term health impediment of a Character. |
+| [Immolated](#immolated)                                     | A Condition that causes Burning Damage every Tick. |
 | [Indirect Damage](#damage--effects)                         | Damage that always comes from the environment, or from Damage over time [Health Conditions](#condition). |
 | [Initiative Order](#initiative-order)                       | Defines the order Characters get to act in during tense situations, like Combat. |
 | [Injury Shrug-Off](#shrugging-off-an-injury)                | When a Character suffers enough Damage to potentially also suffer an Injury, they may try to shrug it off, thus avoiding the Injury. |
@@ -674,16 +675,17 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Miss](#tests)                                              | Negative result of an individual die-roll in a Test. |
 | [Modified Level](#raw-vs-modified-level)                    | The Level value after Boons and Penalties have been applied to it. |
 | [Momentum](#momentum)                                       | A special resource that the PCs earn and lose as a group, during Combat. It enables use of Heroic Acts and Desperate Measures. |
+| [Multi-Initiative](#initiative-order)                       | Allows entering the Initiative Order multiple times, per Round. |
 | [Multiple Single Target (MST)](#multiple-single-target-mst) | Indicates that an Attack affects multiple targets, each of which is handled individually, for example for rolling Defense Tests. |
 | [Non-Player Character (NPC)](#non-player-character-npc)     | Represents all the people, animals and monsters of a world, that are controlled by the GM. |
-| [Normal Attribute](#core-favored-normal--penalized-attributes)| An Attribute that is enjoys normal Advancement costs. |
+| [Normal Attribute](#core-favored-normal--penalized-attributes)| An Attribute that enjoys normal Advancement costs. |
 | [Obstacle (Ob)](#tests)                                     | Determines the target number of Hits you must roll to succeed a Test. |
-| [Opportunity Attack](#opportunity-attacks)                  | An Attack that may trigger as a Reaction to a foe moving exiting the Range of Opportunity. This Attack stops the enemy. |
+| [Opportunity Attack](#opportunity-attacks)                  | An Attack that may trigger as a Reaction to a foe exiting the Range of Opportunity. This Attack stops the enemy. |
 | [Opposed Test](#opposed-test)                               | A Test that resolves when two Characters come into opposition. Most commonly finds use in Combat. |
 | [Overweight](#overweight)                                   | A Condition a Character suffers when they try to carry too much. |
-| [Overworld Field](#travel--terrain)                        | A single field of an overworld map representing an area `10km`/`6 mile` in diameter. |
+| [Overworld Field](#travel--terrain)                         | A single field of an overworld map representing an area `10km`/`6 mi` in diameter. |
 | [Owning Skill](#expertise)                                  | The Skill an Expertise is part of. |
-| [Pacified](#pacified)                                       | A Condition that cannot *willingly* take any hostile Actions. |
+| [Pacified](#pacified)                                       | A Condition that makes a creature unable to *willingly* take any action that would directly or indirectly harm any other creature. |
 | [Passive](#actions-reactions--passives)                     | An effect that is always active (when a defined condition is met). |
 | [Penalized Attribute](#core-favored-normal--penalized-attributes)| An Attribute that is much harder to Advance. |
 | [Penalty](#boons--penalties)                                | A negative effect on a Character, for example one that reduces the dice available for Tests. |
@@ -725,16 +727,15 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Slow Reload](#foundational-weapon-traits)                  | A Weapon Trait that for a weapon that must be reloaded after every use, at the cost of AP. |
 | [Solid Success](#test-success-ratings)                      | A strong success of a Test. |
 | [Sprinting Speed / Sprint](#sprinting-speed-sprint)         | Can extend a Character's movement per AP, at the cost of Stamina. |
-| [Field](#distances--the-grid)                               | A single field of an encounter/battle map representing an area `1m`/`3'` in diameter. |
-| [Stability (Stab)](#stability-stabil)                       | Counter-acts Forced Movement. |
+| [Stability (Stab)](#stability-stabil)                       | Counter-acts Forced-Movement. |
 | [Stamina](#stamina--strain)                                 | Stamina is a numeric resource that lets a Character endure physical and mental taxation. |
 | [Stepped Test](#stepped-test)                               | A Test that allows failing forward or offers multiple chances at recovery from a critical blunder. |
 | [Strain](#strain)                                           | Strain is a measure of a Character's extreme physical and mental exertions and **reduces the Stamina maximum**. For each point of Strain, the Stamina maximum is reduced by an equal amount. |
 | [Strength (Str)](#strength-str)                             | An Attribute that describes a Character's physical strength. Finds use in determining Carrying Capacity. |
 | [Stunned](#stunned)                                         | A Condition that prevents a Character from acting at all, during their Turn. |
-| [Surprise Round](#surprise-round)                           | The first Round of Combat, when one side of the conflict are surprised and at a severe disadvantage in the beginning of the fight. |
-| [Surrounded](#flanking)                                     | The second degree of Flanking. A Surrounded Character's armor is only one third (RU) as effective and their Defense Tests are much more difficult. |
-| [Swap-Out Action](#swap-out)                                | A Combat Action that lets two adjacent Characters switch places without provoking Opportunity Attacks. |
+| [Surprise Round](#surprise-round)                           | The first Round of Combat, when one side of the conflict is surprised and at a severe disadvantage in the beginning of the fight. |
+| [Surrounded](#flanking)                                     | The second degree of Flanking. Armor and shield no longer protect **at all**. `-2D` to any Defense Test.  |
+| [Swap-Out](#swap-out)                                       | A Combat Action that lets two adjacent Characters switch places without provoking Opportunity Attacks. |
 | [Teaching](#teaching)                                       | During Down-Time, Characters may teach others, to help them with Advancement Progress. |
 | [Temporary Health Point(s)](#temporary-health-points)       | A separate Health Point resource that is reduced before regular Health Points and whose loss does not cause Injuries. |
 | [Terrified](#terrified)                                     | A Condition that forces a Character to flee from whatever the source of their terror is. |
@@ -768,11 +769,11 @@ Each player only directly controls a single Character. The GM is in control of e
 ## Distances & The Grid
 <img src="../../img/distance.svg" style="width: 3rem; height: 3rem;"></img>
 
-In some places, where distances are concerned, a single number is noted. If playing on a grid, this is equal to the number or squares/hexagons that the distance covers. Outside of combat, or if you're not playing with a grid, assume the number to be equal to `1m` or `3'`. Furthermore, a single, ordinary human, should occupy an entire square/hexagon. 
+In some places, where distances are concerned, a single number is noted. If playing on a grid, this is equal to the number of squares/hexagons that the distance covers. Outside of combat, or if you're not playing with a grid, assume the number to be equal to `1 m` or `3 '`. Furthermore, a single ordinary human should occupy an entire square/hexagon. 
 
 These fields of the grid are henceforth referred to as **Fields**.
 
-> A distance of `4` Fields would be equal to `12'` or `4m`. 
+> A distance of `4` Fields would be equal to `12 '` or `4 m`. 
 
 In case of an overworld map, a Field may also refer to a segmentation of such a map into manageable chunks. See also [Travel & Terrain](#travel--terrain). 
 
@@ -804,7 +805,7 @@ At the start of a session, one of the players, or perhaps the GM, should recall 
 This is also the time when players choose new [Aspirations](#aspiration) for their Character and to buy [Fate-Cards](#hand-of-fate). 
 
 ### During the Session
-[Fate Points](#fate-points) cannot be awarded during play and neither can cards be bought from the [Hand Of Fate](#hand-of-fate). However, players and the GM should take note of every situation they believe a PC (their own included) could have earned a Fate Point.
+[Fate-Points](#fate-points) cannot be awarded during play and neither can cards be bought from the [Hand of Fate](#hand-of-fate). However, players and the GM should take note of every situation they believe a PC (their own included) could have earned a Fate-Point.
 
 It is up to the GM to get the ball rolling. They first frame the local area of the world the PCs find themselves in. They describe the scenario at hand - where the PCs are, what they can see, hear, smell and feel - and then ask "who does what?"
 
@@ -824,11 +825,11 @@ As a player, when deciding on what to do, make sure you state the **intent** of 
 When deciding on what to do and how to do it, also keep in mind your Character's [Personality](#virtues--vices) as that should inform you of the kinds of actions they might take. 
 
 ## After the Session
-After a session is done, the players and GM stick around to discuss which players earned [Fate Points](#fate-points). This is where players are nominated for Fate Points, by each other and by the GM. If everyone agrees, the Fate Points are awarded. Players can and should lobby for their Fate Points, but shouldn't beg. If most everyone else says no, then that decision stands. 
+After a session is done, the players and GM stick around to discuss which players earned [Fate-Points](#fate-points). This is where players are nominated for Fate-Points, by each other and by the GM. If everyone agrees, the Fate-Points are awarded. Players can and should lobby for their Fate-Points, but shouldn't beg. If most everyone else says no, then that decision stands. 
 
 Also after the session, players and the GM discuss whether a PC should lose a [Quirk](#quirk), because they have acted against it or haven't gotten to play it out at all. 
 
-Players may now spend earned Fate Points to buy cards (boons) from the [Hand Of Fate](#hand-of-fate) and adjust their Character's [Personality](#virtues--vices) and [Aspirations](#aspiration). This may also be postponed to the start of the next session. 
+Players may now spend earned Fate-Points to buy cards (boons) from the [Hand of Fate](#hand-of-fate) and adjust their Character's [Personality](#virtues--vices) and [Aspirations](#aspiration). This may also be postponed to the start of the next session. 
 
 ## Tests
 Whenever the outcome of an action or situation is uncertain, a Test may be called for by the GM, in order to resolve it. 
@@ -852,17 +853,17 @@ You are **not** allowed to [Fork](#skill-forking) into Attribute Tests, *at all*
 ### Testing a Skill
 All Skills have two Attributes they're based on / rely on, noted in parentheses next to the Skill's name. These are called the Skill's **Base Attributes**. To resolve a Skill Test, roll `ND6`, where *N* is the **sum** of both Base Attributes' Level.
 
-A **Hit Limit**, equal to the Level of the Skill itself, plus `1`, governs the **maximum** number of Hits that may, at most, count towards the result. It is possible to **temporarily** raise this Limit through [Edge](#edge), [Forking](#skill-forking) and [getting help](#providing-assistance), with each instance of these always and automatically raising the Hit Limit by `+1`!
+A **Hit Limit**, equal to the Level of the Skill itself, plus `1`, governs the **maximum** number of Hits that may, at most, count towards the result. It is possible to **temporarily** raise this Limit through [Edge](#edge), [Forking](#skill-forking) and [getting help](#providing-assistance), with each instance of these always and automatically raising the Hit Limit by `1`!
 
-> *Every* helper and *every* Edge and *every* Forked Skill, each raise the Himit Limit by `+1`!
+> *Every* helper and *every* Edge and *every* Forked Skill, each raise the Hit Limit by `1`!
 
-It is possible to Fork into Skill Tests, granting more dice and raising the Hit Limit by `+1`, for **each** Forked Skill! **Do not forget to Fork your Skills into your Tests!**
+It is possible to Fork into Skill Tests, granting more dice and raising the Hit Limit by `1`, for **each** Forked Skill! **Do not forget to Fork your Skills into your Tests!**
 
 > A Character is asked to Test a Skill, which is Level `2`, at Ob `4`. Its two Base Attributes have the Levels of `3` and `4`. Their sum of `7`, is the number of `D6` available for the Test. 
 > 
 > They roll `6`, `6`, `5`, `5`, `3`, `2` and `1`, of which `4` are Hits! But because their Skill is only Level `2`, they may only take `3 = 2 (from the Skill's Level) + 1 (always)` of those Hits for the Test's result, thus failing the Test.
 >
-> *However*, they are afforded `+1` Edge for the Test from circumstance. While the Edge would not be enough to turn one of the Misses into a Hit, it also raises the Hit Limit by `+1`. Thus allowing all `4` rolled Hits to factor into the result, lets the Test succeed, after all! 
+> *However*, they are afforded `1` Edge for the Test from circumstance. While the Edge would not be enough to turn one of the Misses into a Hit, it also raises the Hit Limit by `1`. Thus allowing all `4` rolled Hits to factor into the result, lets the Test succeed, after all! 
 
 ### Raw vs. Modified Level
 [Boons And Penalties](#boons--penalties) may apply to Attribute and Skill Levels. For all purposes except [Advancement](#advancement), always use the Level after Boons and Penalties have been applied. 
@@ -928,7 +929,7 @@ The Character who initiates the Test, requires the Opposed Test to be made and i
 [Forking](#skill-forking) into Opposed Tests is **not allowed**, both for Attacker and Defender!
 
 ### Tests Bring about Learning
-Every time a Character's [Skills](#skills) **or** [Attributes](#base-characteristics) are Tested, they earn `+1` [XP](#experience-points-xp). *And* [Skills](#skills) progress individually, whenever they are Tested. 
+Every time a Character's [Skills](#skills) **or** [Attributes](#base-characteristics) are Tested, they earn `1` [XP](#experience-points-xp). *And* [Skills](#skills) progress individually, whenever they are Tested. 
 
 See also [Advancement](#advancement). 
 
@@ -944,10 +945,10 @@ If a PC is helping another, their player must describe *how* they're using their
 Note, especially, that every low Level Character can **always** contribute meaningfully! **Every** assistant is valuable, no matter their Skill Level! 
 
 #### Helpers Learn
-A Character helping in a Test, gains `+1` [XP](#experience-points-xp). 
+A Character helping in a Test, gains `1` [XP](#experience-points-xp). 
 
 ### Edge
-**Edge** is a countable, temporary resource that grants a temporary **advantage to achieve Hits** in a Test and temporarily **raises the** [**Hit Limit**](#testing-a-skill) by `+1`, for each Edge. For every Edge, you may turn a rolled die face to the next higher face! Edge is a ***big deal***! Always seek to earn yourself as much of it, as possible! 
+**Edge** is a countable, temporary resource that grants a temporary **advantage to achieve Hits** in a Test and temporarily **raises the** [**Hit Limit**](#testing-a-skill) by `1`, for each Edge. For every Edge, you may turn a rolled die face to the next higher face! Edge is a ***big deal***! Always seek to earn yourself as much of it, as possible! 
 
 > When rolling `3D6`, with `2` Edge and achieving `5`, `3` and `4` in the roll, then `1` Edge can be used to turn the `4` into a `5` or all Edge could be used to turn the `3` into a `5`. There is not enough Edge to turn all Misses into Hits, but at least one die is guaranteed to become a Hit! 
 
@@ -968,9 +969,9 @@ Now stop here and ask yourself, would knowing all the Test success rates ruin th
 
 ----
 
-To keep in mind for the table: noted in percentile are the odds of success and `~N` notes the *average* number of Hits you can expect. For any mathematically impossible (e. g. Ob `2` with only `1` die) result, the cell is left empty. These numbers were generated by a program that rolled the dice `1000` times, for each cell in the table. Therefore, **do not rely on these numbers** as a hard and fast rule! These are ***guidelines***. In actual play, the dice will often find a way to surprise you!
+To keep in mind for the table: noted in percentile are the odds of success and `~N` notes the *average* number of Hits you can expect. For any mathematically impossible (e.g. Ob `2` with only `1` die) result, the cell is left empty. These numbers were generated by a program that rolled the dice `1000` times, for each cell in the table. Therefore, **do not rely on these numbers** as a hard and fast rule! These are ***guidelines***. In actual play, the dice will often find a way to surprise you!
 
-| Dice | Hits | Ob 1   | Ob 2   | Ob 3   | Ob 4   | Ob 5   | Ob 6   | Ob 7   | Ob 8   | Ob 9   | Ob 0  |
+| Dice | Hits | Ob 1   | Ob 2   | Ob 3   | Ob 4   | Ob 5   | Ob 6   | Ob 7   | Ob 8   | Ob 9   | Ob 10  |
 | ---- | ---- | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
 | 1D6  | ~0   | 34%    |        |        |        |        |        |        |        |        |        |
 | 2D6  | ~1   | 55%    | 11%    |        |        |        |        |        |        |        |        |
@@ -995,7 +996,7 @@ To keep in mind for the table: noted in percentile are the odds of success and `
 
 Interesting key points that can be observed are:
 * You can expect around one third of your dice to turn up as Hits.
-* For every step of increased Ob, you need around `+3` dice for a `~50%` success rate. 
+* For every step of increased Ob, you need around `3` more dice for a `~50%` success rate. 
 * Specific thresholds:
   * Ob `1`: `1` die for `33%` and `3` dice for `70%` success rates. 
   * Ob `2`: `5` dice for `54%` and `7` for `73%` success rates. 
@@ -1066,16 +1067,16 @@ Finds use in determining [Base Initiative](#base-initiative-bi).
 #### Strength (Str)
 <img src="../../img/strength.svg" style="width: 3rem; height: 3rem;"> Physical strength. 
 
-Governs the [Carrying Capacity](#carrying-capacity) of a Character. Each Level in this Attribute raises the Carrying Capacity of the Character by `+3`. 
+Governs the [Carrying Capacity](#carrying-capacity) of a Character. Each Level in this Attribute raises the Carrying Capacity of the Character by `3`. 
 
-For every `2` Levels in this Attribute, past Level `2` (i. e. starting at Level `4`, then continuing at Levels `6`, `8` and `10`), every [Asset Slot](#worn--equipped) of a Character can hold Assets of `+1` Bulk higher. 
+For every `2` Levels in this Attribute, past Level `2` (i.e. starting at Level `4`, then continuing at Levels `6`, `8` and `10`), every [Asset Slot](#worn--equipped) of a Character can hold Assets of `1` Bulk higher. 
 
 #### Toughness (Tough)
 <img src="../../img/toughness.svg" style="width: 3rem; height: 3rem;"> Enduring physical and mental strains. 
 
 For every Level in Toughness, a Character...
-* ...gains `+10` [maximum HP](#health-points-hp). All PCs have `10` base HP. 
-* ...raises their [maximum Stamina](#stamina) by `+2`. 
+* ...gains `10` [maximum HP](#health-points-hp). All PCs have `10` base HP. 
+* ...raises their [maximum Stamina](#stamina) by `2`. 
 * ...gains around `3` Turns of holding their breath. 
 * ...gains one additional die with which to try and Shrug Off an [Injury](#injury).
 
@@ -1126,7 +1127,7 @@ This Characteristic can also be used to determine whether a Character can outrun
 #### Stability (Stabil)
 <img src="../../img/stability.svg" style="width: 3rem; height: 3rem;">
 
-The Stability of a Character represents their resistance to [Forced Movement](#forced-movement). For every point in this Derived Attribute, a Character is moved `-1` Field less. 
+The Stability of a Character represents their resistance to [Forced-Movement](#forced-movement). For every point in this Derived Attribute, a Character is moved `1` Field less. 
 
 By default, all Characters start with Stability `0`, which can be increased only through certain [Character Traits](#character-traits) or [Skills](#skills). Stability can never be less than `0`. 
 
@@ -1144,7 +1145,7 @@ Skills may grant access to [Momentum Actions](#momentum-actions), if the Charact
 #### Skill Forking
 When [Testing](#testing-a-skill) a Skill, it is possible to Fork other *related* Skills into the Test, granting more dice to roll and raising the Hit Limit, thus granting a better chance of succeeding. 
 
-For every other Skill you Fork into a Test, you always receive `+1D6` and raise the Hit Limit by `+1`. The Levels of the Skills being Forked into a Test do **not** matter!
+For every other Skill you Fork into a Test, you always receive `+1D6` and raise the Hit Limit by `1`. The Levels of the Skills being Forked into a Test do **not** matter!
 
 It is possible to Fork as many other Skills as you want into a Test. But:
 * The Skills you wish to Fork into the Test must be *known*.
@@ -1154,13 +1155,13 @@ It is possible to Fork as many other Skills as you want into a Test. But:
 
 Always keep in mind that *players* lobby for Forking, not the GM! When the GM asks you to Test a Skill, ***you*** present the Skills *you* wish to Fork. The GM should not tell you which Skills to Fork! That is not their job. 
 
-> For example, a PC is asked to Test their [Thievery](#thievery-agiawar) Skill to pick a lock. They also know [Stealth](#stealth-agiawar) and know a Mechanics Skill. Their player thus asks for permission to Fork their Mechanics Skill into their thievery Test, explaining their experience with Mechanics helps them understand the lock's mechanism. The GM agrees. 
+> For example, a PC is asked to Test their [Thievery](#thievery-agiawar) Skill to pick a lock. They also know [Stealth](#stealth-agiawar) and know a Mechanics Skill. Their player thus asks for permission to Fork their Mechanics Skill into their Thievery Test, explaining their experience with Mechanics helps them understand the lock's mechanism. The GM agrees. 
 >
 > Then, the player asks to also Fork their stealth into the Test. The GM disagrees, as they explain there is currently no need to be stealthy. There are no guards nearby who could possibly perceive the lock-picking attempt. 
 >
-> In the end, the PC gets `+1D6` from their Mechanics Skill for their thievery Test. 
+> In the end, the PC gets `+1D6` from their Mechanics Skill for their Thievery Test. 
 
-> Anothery thievery example. Let's assume a PC is trying to quickly unlock a door using their Thievery, because they're being chased by guards and desperately need to get away. They could argue to Fork their Stealth Skill into the Test, but ultimately, what use is stealth when you've already been detected? Unless you can make yourself *unseen* somehow, the GM should rule that stealth cannot apply in that situation. 
+> Another Thievery example. Let's assume a PC is trying to quickly unlock a door using their Thievery, because they're being chased by guards and desperately need to get away. They could argue to Fork their Stealth Skill into the Test, but ultimately, what use is stealth when you've already been detected? Unless you can make yourself *unseen* somehow, the GM should rule that stealth cannot apply in that situation. 
 
 #### Learning Skills
 Whenever asked to Test a Skill a PC does not yet *know*, it will be added or progressed and noted as a **Learning Skill**. A Learning Skill can only be Tested with its Base Attributes. A Skill is considered *known* when its Level is at least `1`. Essentially this means: a Level `0` Skill is a Learning Skill, all others are **Known Skills**. 
@@ -1170,7 +1171,7 @@ Whenever asked to Test a Skill a PC does not yet *know*, it will be added or pro
 [Forking](#skill-forking) Learning Skills into other [Tests](#tests) is **not** allowed. But Forking *into* Tests of Learning Skills **is** allowed. 
 
 #### Beginner's Luck
-Sometimes, lack of experience means you approach a problem in an unexpected way, granting you a unique and surprising opportunity to succeed. Once per [QoD](#quarters-of-a-day-qod), on a Test of a Level `1` Skill, gain `+1` [Edge](#edge). 
+Sometimes, lack of experience means you approach a problem in an unexpected way, granting you a unique and surprising opportunity to succeed. Once per [QoD](#quarters-of-a-day-qod), on a Test of a Level `1` Skill, gain `1` [Edge](#edge). 
 
 #### Expertise
 Skills can offer **Expertises**, which further incentivize specialization, by granting special abilities or [Boons](#boons--penalties), at higher Skill Levels. Many Expertises will be most useful in combat scenarios, but you are encouraged to find uses for them outside of combat! The Skill an Expertise belongs to is referred to as its **Owning Skill** or **Parent Skill**. 
@@ -1189,7 +1190,7 @@ An Ob may be noted on an Expertise. In order to activate it, a Test of the Ownin
 [Weapon Skills](#weapon--weapon-family---base-attributes-) use Expertises to denote the ways one can Attack with them. 
 
 #### Concentration
-A **Concentration** effect can be upheld indefinitely once successfully enacted, for as long as the user desires or is conscious for. Under normal circumstances, a Character may only have **one Concentration** effect active at the same time. 
+A **Concentration** effect can be kept active indefinitely, for as long as the user desires or is conscious for. Under normal circumstances, a Character may only have **one Concentration** effect active at the same time. 
 
 Concentration can be broken! If it is broken, all maintained effects immediately end.
 * This happens automatically, when a Character is made [**Unconscious**](#unconscious). 
@@ -1201,42 +1202,42 @@ The Self-Control Test to maintain Concentration is required **only once** when t
 
 > An Attack that causes a negative Condition, Damage and an Injury does **not** cause three Self-Control Tests. It only necessitates **one**. 
 
-When a target of a Concentration effect leaves its area or distance of influence, it immediately becomes unaffected by the Concentration effect. However, it will become reaffected by the Concentration effect if it re-enters the area or distance of influence. 
+When a target of a Concentration effect leaves its area or distance of influence, it immediately becomes unaffected by the Concentration effect. However, it will become affected again by the Concentration effect if it re-enters the area or distance of influence. 
 
 #### Sustained
-A **Sustained** effect upholds can be upheld for as long as its user desires, or the respective conditions apply. Under normal circumstances, a creature may only have **one Sustained** effect active at the same time. Sustained effects can **not** be interrupted the same way that Concentration effects can. 
+A **Sustained** effect can be kept active indefinitely, for as long as the user desires, or the respective conditions apply. Under normal circumstances, a creature may only have **one Sustained** effect active at the same time. Sustained effects can **not** be interrupted the same way that Concentration effects can. 
 
 These effects are mostly reserved for *special* NPC abilities. 
 
 ### Languages
-Characters know languages that allow them to communicate. Each language a Character knows is graded and may optionally also allow reading and writing in it. Outside of mundane, every-day communication, when a Character tries to understand more advanced speech or writing in a given language, they may roll a [Test](#tests) for it. For the Test, your number of dice is composed of your Wit, summed with the number of bonus dice your degree of proficiency grants. It is impossible to understand a language you do not know. 
+Characters know languages that allow them to communicate. Each language a Character knows is graded and may optionally also allow reading and writing in it. Outside of mundane, everyday communication, when a Character tries to understand more advanced speech or writing in a given language, they may roll a [Test](#tests) for it. For the Test, your number of dice is composed of your Wit, summed with the number of bonus dice your degree of proficiency grants. It is impossible to understand a language you do not know. 
 
 | Grade      | Bonus Test Dice | Description    |
 | ---------- | --------------- | -------------- |
-| Dabbling   | `+2`            | Rudimentary skill that allows basic every-day interaction. Academic or archaic words and grammar may prove a challenge, however. |
-| Proficient | `+5`            | Only the more obscure words and archaic grammar cause you difficulty. |
-| Native     | `+8`            | Near perfect knowledge of the language allows you to understand almost everything. Only the most obscure and archaic words and phrasings may cause you pause. |
+| Dabbling   | `2`             | Rudimentary skill that allows basic everyday interaction. Academic or archaic words and grammar may prove a challenge, however. |
+| Proficient | `5`             | Only the more obscure words and archaic grammar cause you difficulty. |
+| Native     | `8`             | Near perfect knowledge of the language allows you to understand almost everything. Only the most obscure and archaic words and phrasings may cause you pause. |
 
-> A Character with Wit `3`, who is a Native speaker, tries understand some ancient lore written in their language. They get to roll `11 = (3 (from Wit) + 8 (from Native language grade)` dice for the Test. The Ob will be chosen by the GM, based on *just how ancient and obscure* the text is, meaning, how difficult to read it is. 
+> A Character with Wit `3`, who is a Native speaker, tries to understand some ancient lore written in their language. They get to roll `11 = 3 (from Wit) + 8 (from Native language grade)` dice for the Test. The Ob will be chosen by the GM, based on *just how ancient and obscure* the text is, meaning, how difficult to read it is. 
 
 Languages may be learned. Treat this like a [Research Project](#research-projects), with Work-Rate `2 / QoD` and PI: `20`. Instead of a Project Skill, use your [Wit](#wit-wit) to add Progress. The Project's achieved `Q` equals the language grade, up to a maximum of `3`. `1` results in a Dabbling, `2` in a Proficient and `3` in a Native language grade. 
 
 ### Advancement
-Through [Tests](#tests), Characters learn and improve. For every Test, `+1` [XP](#experience-points-xp) is earned. If Testing a [Skill](#skills), then *additionally*, the Advancement Progress of that Skill is incremented by `+1`. 
+Through [Tests](#tests), Characters learn and improve. For every Test, `1` [XP](#experience-points-xp) is earned. If Testing a [Skill](#skills), then *additionally*, the Advancement Progress of that Skill is incremented by `1`. 
 
-Note that *Level* in this and section and its sub-sections refers to the [Raw Level](#raw-vs-modified-level). Whenever Advancement thresholds are concerned, then always assume them to be based on the [Raw Level](#raw-vs-modified-level).
+Whenever Advancement thresholds are concerned, they always refer to the [Raw Level](#raw-vs-modified-level) of an Attribute or Skill.
 
-Advancement is open ended. It technically never stops, although it will slow down considerably, the higher the Levels climb. 
+Advancement is open ended. It technically never stops, but will slow down considerably at the higher Levels. 
 
 #### Experience Points (XP)
-<img src="../../img/experience-points.svg" style="width: 3rem; height: 3rem;"></img> **Experience Points (XP)** are a meta-currency that Characters earn through [Tests](#tests). For **every** Test, `+1` XP is earned, no questions asked. 
+<img src="../../img/experience-points.svg" style="width: 3rem; height: 3rem;"></img> **Experience Points (XP)** are a meta-currency that Characters earn through [Tests](#tests). For **every** Test, `1` XP is earned, no questions asked. 
 
-XP may be spent on advancing (i. e. "Leveling Up") [Attributes](#attributes) and on Skill Advancement Progress, for which the conversion rate is `1` to `1`, meaning for every XP spent, a Skill's Advancement Progress is incremented by the same amount. 
+XP may be spent on advancing (i.e. "Leveling Up") [Attributes](#attributes) and on Skill Advancement Progress, for which the conversion rate is `1` to `1`, meaning for every XP spent, a Skill's Advancement Progress is incremented by the same amount. 
 
 It is only possible to spend XP at the start or end of a session, when Characters are [resting](#resting), or during [Down-Time](#time-management). 
 
 #### Advancing Attributes
-[Attributes](#attributes) can only be advanced (i. e. "leveled up"), by spending [XP](#experience-points-xp). 
+[Attributes](#attributes) can only be advanced (i.e. "leveled up"), by spending [XP](#experience-points-xp). 
 
 The cost of advancing an Attribute depends on its current Level and whether it is a [Core, Favored, Normal or Penalized Attribute](#core-favored-normal--penalized-attributes). The formula to calculate the [XP](#experience-points-xp) cost of advancing is as follows: `20 + (N * N)`, Where *N* is the current Level. 
 
@@ -1260,7 +1261,7 @@ For your convenience, the following table contains the precalculated requirement
 | 10    | 120       | 101          | 180       |
 
 #### Advancing Skills
-Whenever a Skill is [Tested](#tests), its current Advancement Progress must be incremented by `+1`. When it reaches a certain threshold, it advances - it **Levels Up** -, thereby increasing its Level by `+1` and resetting all its Advancement Progress to `0`. The formula to determine the threshold is as follows: `8 + (N * 3)`, where *N* is the current Level. Note an exception applies to [Learning Skills](#learning-skills), whose threshold to advance is instead always `15`. 
+Whenever a Skill is [Tested](#tests), its current Advancement Progress must be incremented by `1`. When it reaches a certain threshold, it advances - it **Levels Up** -, thereby increasing its Level by `1` and resetting all its Advancement Progress to `0`. The formula to determine the threshold is as follows: `8 + (N * 3)`, where *N* is the current Level. Note an exception applies to [Learning Skills](#learning-skills), whose threshold to advance is instead always `15`. 
 
 For your convenience, the following table contains the precalculated requirements to advance a Skill Level. 
 * In the table, 'Level' is the Character's *current Level* in the Skill. 
@@ -1281,12 +1282,12 @@ For your convenience, the following table contains the precalculated requirement
 | 10    | 38  |
 
 #### Practice
-Whenever your Character enjoys some [Down-Time](#time-management), away from adventuring, they may spend that time practicing. For every [QoD](#quarters-of-a-day-qod) (or whichever time interval works best in your game), of **Practice**, they gain `+1` [Advancement Progress](#advancement) to a Skill of your choice, but no [XP](#experience-points-xp). 
+Whenever your Character enjoys some [Down-Time](#time-management), away from adventuring, they may spend that time practicing. For every [QoD](#quarters-of-a-day-qod) (or whichever time interval works best in your game), of **Practice**, they gain `1` [Advancement Progress](#advancement) to a Skill of your choice, but no [XP](#experience-points-xp). 
 
-For every contiguous phase of Down-Time, they can gain at most `+10` Advancement Progress in total, across all Practiced Skills. For very long Down-Times of several in-game months or even years, the GM may instead grant a flat Level-Up for one or two of the practiced Skills. 
+For every contiguous phase of Down-Time, they can gain at most `10` Advancement Progress in total, across all Practiced Skills. For very long Down-Times of several in-game months or even years, the GM may instead grant a flat Level-Up for one or two of the practiced Skills. 
 
 #### Teaching
-Much like it is possible for a Character to [Practice](#practice) on their own, they can also be taught by another, who knows more than them. Only [Skills](#skills) can be taught and the teacher's Skill Level must be at least one greater than that of their pupil. For every [QoD](#quarters-of-a-day-qod) (or whichever time interval works best in your game), of tutoring, the pupil gains `+2` [Advancement Progress](#advancement) to the Skill in question, but no [XP](#experience-points-xp). 
+Much like it is possible for a Character to [Practice](#practice) on their own, they can also be taught by another, who knows more than them. Only [Skills](#skills) can be taught and the teacher's Skill Level must be at least one greater than that of their pupil. For every [QoD](#quarters-of-a-day-qod) (or whichever time interval works best in your game), of tutoring, the pupil gains `2` [Advancement Progress](#advancement) to the Skill in question, but no [XP](#experience-points-xp). 
 
 Teaching is subject to the same restrictions as Practice.
 
@@ -1305,7 +1306,7 @@ As the PCs adventure, they are bound to eventually achieve great, and terrible t
 
 Titles of Renown are great achievements. They should not be handed out lightly. They're both a testament to the PCs' deeds, and a representation of their reputation! 
 
-> In a world that features vicious little green-skinned humanoids, called, *Goblins*, if the PCs were to slay *a lot* of them, they may be awarded the *Goblin Slayer* Title. Henceforth, their reputation preceeds them. They will find it easier to intimidate and scare Goblins. Even just the mere presence of the PCs may send a whole tribe of Goblins running for their lives. On the other hand, the PCs may also find themselves under constant threat of assassination, fueled by the Goblins' lust for vengeance! 
+> In a world that features vicious little green-skinned humanoids, called, *Goblins*, if the PCs were to slay *a lot* of them, they may be awarded the *Goblin Slayer* Title. Henceforth, their reputation precedes them. They will find it easier to intimidate and scare Goblins. Even just the mere presence of the PCs may send a whole tribe of Goblins running for their lives. On the other hand, the PCs may also find themselves under constant threat of assassination, fueled by the Goblins' lust for vengeance! 
 
 Titles of Renown can also be used to declare a Character an expert in a certain field of knowledge. Having researched long lost lore on an obscure subject may grant them the *Lorekeeper of X* title, where *X* is the subject they researched. 
 
@@ -1331,16 +1332,16 @@ This is not to say you have no control. On the contrary - *you* define your Char
 
 It is the GM's job to present the PCs with conflicts that will challenge their Personality and it is the players' job to provide answers. Through these challenges, Characters can grow and evolve. 
 
-By playing their Character either in accordance with their Personality, or by dramatically breaking with it, players can earn a meta-currency called [Fate Points](#fate-points). With this meta-currency, they can buy [Fate-Cards](#hand-of-fate), which are powerful meta-abilities that may help shift the odds in a tough situation. 
+By playing their Character either in accordance with their Personality, or by dramatically breaking with it, players can earn a meta-currency called [Fate-Points](#fate-points). With this meta-currency, they can buy [Fate-Cards](#hand-of-fate), which are powerful meta-abilities that may help shift the odds in a tough situation. 
 
-Of course, [NPCs](#non-player-character-npc) have a Personality, too. But unlike for PCs, this is not cemented through rules and NPCs **cannot** earn Fate Points. 
+Of course, [NPCs](#non-player-character-npc) have a Personality, too. But unlike for PCs, this is not cemented through rules and NPCs **cannot** earn Fate-Points. 
 
 #### Ambition
 Every PC must have one **Ambition** - a life-fulfilling long-term goal to pursue. This can be anything from "found a family" to "become king of the world!". No matter how unrealistic, an Ambition is a primary driver for a Character, to guide them onward. The important part is to think *big* and include some sort of "call for adventure". Something easily achievable would make for a dull Ambition and defeat the point of it. An ideal Ambition draws your Character out of their comfort zone and safe space, imbuing them with a willingness to leave home and go out into the world! 
 
 An Ambition is not *expected* to change often. An ideal Ambition would accompany a Character a long time. But that isn't to say you mustn't ever change it. On the contrary, if events play out that shake up your Character's deepest desires, then changing their Ambition may be a very appropriate action to take.
 
-Whenever a PC acts in accordance with their Ambition, their player earns [Fate Points](#fate-points). 
+Whenever a PC acts in accordance with their Ambition, their player earns [Fate-Points](#fate-points). 
 
 #### Aspiration
 Every PC must have three **Aspirations** - immediate goals to pursue in the current game session. They're usually born from immediate circumstance and are expected to change frequently. 
@@ -1369,20 +1370,20 @@ Should anyone feel uncomfortable with an Aspiration someone has chosen, then do 
 
 If you cannot think of three Aspirations, don't hesitate to ask the GM and the other players for ideas and suggestions! Once you have all three Aspirations, make sure to run them by your GM and fellow players. Again, this is to ensure that everyone understands and agrees with the Aspirations that have been chosen. If an Aspiration seems unclear, then pose the question "does it contain a **clear action** that PC is going to try and take?". If you cannot answer that question without doubt, then the phrasing of the Aspiration may need some refinement. This is especially important for the  GM, who must be able to understand your Aspirations to properly run the game. 
 
-Whenever a PC acts in accordance with their Aspirations, their player earns [Fate Points](#fate-points). 
+Whenever a PC acts in accordance with their Aspirations, their player earns [Fate-Points](#fate-points). 
 
 #### Quirk
 A player must determine three **Quirks** for their Character. A Quirk is an automatic behavior - something the Character is *expected* to do *automatically* and without question, when a given situation triggers it. But *expected* doesn't mean *have to*. A player can *choose* to have their Character act against a Quirk - and that may cause them to lose it. 
 
-A Quirk is an "if/then" and "always/never" statement, which can be be beneficial or detrimental to the Character. 
+A Quirk is an "if/then" and "always/never" statement, which can be beneficial or detrimental to the Character. 
 
 As such, there are two types of Quirks:
 * **Troublemaker**: A detrimental Quirk, that will get the Character in *trouble*.
-  * A Troublemaker allows earning [Fate Points](#fate-points). 
+  * A Troublemaker allows earning [Fate-Points](#fate-points). 
   * ***Trouble*** is defined as any situation in which a mild conflict arises, from the PC's Quirk. This conflict does not have to be violent. In fact it is preferable for a social conflict to arise, instead. But things could always escalate, of course.
   * A Troublemaker may also represent a Character's ***fears***. Things they will want to avoid, even to the detriment of their other goals. Like a fear of the open sea, of fire, of space and so on. 
 * **Assurance**: A beneficial Quirk that acts as ***insurance***, that the Character won't be caught by surprise. 
-  * An Assurance does not allow earning Fate Points. 
+  * An Assurance does not allow earning Fate-Points. 
   * *Insurance* is defined as a *behavior* that allows entering a given situation under more favorable circumstances. An *insurance* can also help prevent or resolve a conflict, but it cannot alter the facts of the narrative. It **only** serves to give a PC an advantage in a situation that triggers it. 
 
 > For example: "Whenever someone praises the state religion, I start ranting against it." - This is a Troublemaker, that the GM can challenge with strongly religious NPCs. 
@@ -1392,11 +1393,11 @@ As such, there are two types of Quirks:
 Quirks are expected to change whenever a Character (decides) to act against them. A PC cannot keep a Quirk they keep contradicting. Players and the GM are expected to discuss at the end or beginning of a session, whether anyone should give up one of their Quirks. 
 
 ### Virtues & Vices
-Every PC has several values that help inform their player what their Character is like - how they act. 
+Every PC has several values that help inform their player how the PC acts and what their personality is like. 
 
-This personality is codified by the following matrix. Each row is a scale, with two opposing traits. Whenever A trait reaches the "Signature" column, a PC is *known* for it! In fact, they can hardly *not* act that way! In order for behaviour to deviate from a Signature Trait, a [Self-Control](#self-control-toughwit) Test at Ob `2` or half of of its Level (RU) - take the higher number - must be made. Only if it is a **success**, can the player choose to deviate from the Signature Trait's dictated behavior. 
+This personality is codified by the following matrix. Each row is a scale, with two opposing traits. Whenever A trait reaches the **Signature** column, a PC is *known* for it! In fact, they can hardly *not* act that way! In order for behavior to deviate from a Signature Trait, a [Self-Control](#self-control-toughwit) Test at Ob `3` must be made. Only if it is a success, can the player choose to deviate from the Signature Trait's dictated behavior. 
 
-Whenever PCs very strongly act in a certain way, their value in a Virtue or Vice may change. Take note during play, how the Characters have acted. After the session, discuss whether any of the PCs have shown a very strong drift towards either side of the scale. And if everyone agrees, a personality change is in order!
+Whenever PCs very strongly act in a certain way, their value in a Virtue or Vice may change. Take note during play, how the Characters have acted. After the session, discuss whether any of the PCs have shown a very strong drift towards either side of the scale. And if everyone agrees, then an adjustment is in order!
 
 | Trait       | < Signature | < Rather | Undecided | Rather > | Signature > |  Trait      |
 | ----------- | ----------- | -------- | --------- | -------- | ----------- | ----------- |
@@ -1410,11 +1411,7 @@ Whenever PCs very strongly act in a certain way, their value in a Virtue or Vice
 | Selfish     |             |          |           |          |             |  Considerate|
 | Vengeful    |             |          |           |          |             |  Forgiving  |
 
-These values can even have an impact on your [Tests](#tests)! For example, a Character who is known to be merciful may find it easier to convince their enemies to surrender to them. On the other hand, if that same PC tries intimidation, they will find it harder to succeed. 
-
-Keep your Character's Virtues & Vices in mind and remember to ask your GM for a bonus die to roll in Tests, where your "very" strong or "Signature" traits might aid you!
-
-Additionally, playing to or even against their Character's Virtues & Vices allows earning a player [Fate Points](#fate-points). 
+These values can even have an impact on your [Tests](#tests)! For example, a Character who is known to be merciful may find it easier to convince their enemies to surrender. On the other hand, if that same PC tries intimidation, they will find it much harder to succeed. Keep your Character's Virtues & Vices in mind and remember to ask your GM for a bonus die to roll in Tests, where your Signature traits might aid you! Playing to or even against Virtues & Vices allows earning [Fate-Points](#fate-points). 
 
 ## Health
 Every Character has [Health Points (HP)](#health-points-hp) and may suffer [Injuries](#injury). Additionally, [Conditions](#condition) can apply a variety of [Boons And Penalties](#boons--penalties). 
@@ -1471,7 +1468,7 @@ To Shrug Off an Injury, they must succeed a [Toughness](#toughness-tough) Test w
 * If successful, no Injury is suffered! They must **note this success**, as every time an Injury is shrugged off, it becomes `+1` Ob harder to Shrug Off the next! 
 * If failed, an Injury is suffered! See [Suffering An Injury](#suffering-an-injury), below. Also, a PC earns a [Grit Point](#grit-points). 
 
-Every [Full Rest](#resting), the Shrug-Off counter is reduced by `-1`.
+Every [Full Rest](#resting), the Shrug-Off counter is reduced by `1`.
 
 > A PC with `23` HP, has just suffered `4` points of Damage, bringing them down to `19` HP. They should now suffer an Injury, if they fail to shrug it off. They have already successfully shrugged off an Injury once before. 
 >
@@ -1502,27 +1499,27 @@ An Injury **must** be treated, if it is to begin healing. There are two ways to 
 1. Through use of a **Treatment Skill**, as dictated by the Damage Type that caused the Injury. See [Damage Types](#damage-types). 
 2. The Injured Character may do a Test of their [Toughness](#toughness-tough), against the Treatment Ob, however, this Test is `+1` Ob harder. 
 
-A `2D10 + 4` roll determines the number of **QoDs** the Injury takes to fully heal, once treated. At the start of every QoD, increment its healing progress by `+1`. An already Treated Injury can be treated again, once every QoD, and if successful, this adds `+2` healing progress. However, failing the Treatment Test increases the healing time by `+1` QoD. Only one Treatment attempt may be made every [QoD](#quarters-of-a-day-qod), on a per-Character basis. **Every** Treatment attempt costs `1` [Medical Supplies](#general-assets). 
+A `2D10 + 4` roll determines the number of **QoDs** the Injury takes to fully heal, once treated. At the start of every QoD, increment its healing progress by `1`. An already Treated Injury can be treated again, once every QoD, and if successful, this adds `2` healing progress. However, failing the Treatment Test increases the healing time by `1` QoD. Only one Treatment attempt may be made every [QoD](#quarters-of-a-day-qod), on a per-Character basis. **Every** Treatment attempt costs `1` [Medical Supplies](#general-assets). 
 
 #### Grit Points
 <img src="../../img/grit.svg" style="width: 3rem; height: 3rem;"> **Grit Points** let a Character stand up in defiance of their [Injuries](#injury) and make a last-ditch effort to turn the wheel of fate around. 
 
-Every time a Character suffers an Injury, they gain `+1` Grit Point. These are a one-time use resource and last until they are spent, the end of Combat or the current scene, or until *any* Injury has been [Treated](#injury-treatment). Under normal circumstances, only PCs gain Grit Points. 
+Every time a Character suffers an Injury, they gain `1` Grit Point. These are a one-time use resource and last until they are spent, the end of Combat or the current scene, or until *any* Injury has been [Treated](#injury-treatment). Under normal circumstances, only PCs gain Grit Points. 
 
 You may spend Grit Points at any time during a Round for the following effects (but only one Grit Point per effect, per Round): 
 * On a [Test](#tests), gain `+2D`. 
-* On a [Test](#tests), gain `+1` [Edge](#edge). 
+* On a [Test](#tests), gain `1` [Edge](#edge). 
 * Increase [Stamina](#stamina) by `1D4`. 
 * Reduce [Strain](#strain) by `1`. 
 * On your next successful Attack, deal `+5` points of [Pure Damage](#damage-types). 
-* Gain `+1D4` [AP](#action-points-ap). 
+* Gain `1D4` [AP](#action-points-ap). 
 
 ### Stamina & Strain
 
 #### Stamina
 <img src="../../img/stamina.svg" style="width: 3rem; height: 3rem;"> **Stamina** is a numeric resource that lets a Character endure physical and mental taxation.
 
-For every point in [Toughness](#toughness-tough), your **maximum Stamina** raises by `+2`.
+Your **maximum Stamina** is equal to your [Toughness](#toughness-tough), multiplied by `2`.
 
 > At Toughness `1`, you have a maximum Stamina of `2`. At Toughness `3`, you have a maximum Stamina of `6`. 
 
@@ -1544,7 +1541,7 @@ A Character can have positive or negative effects on them, represented by Condit
 
 All Conditions apply on a [Tick](#ticks) - the start of a Character's Turn. 
 
-Conditions may be **Graded** with a number that represents how strong the Condition's effects are. It may be possible to **Shrug Off** a point through a [Test](#tests). It may also be possible to immediately cancel out a Condition with external help (e. g. an antidote against [Poison](#poisoned)). An attempt to Shrug Off counts as an [Action](#action-points-ap) and can only be made **after** the Tick of the Condition. All Graded Conditions are automatically removed when their points are reduced to `0`. Additionally, some Graded Conditions may be **Greedy** - they automatically increase by `+1` point **after** every [Tick](#ticks). 
+Conditions may be **Graded** with a number that represents how strong the Condition's effects are. It may be possible to **Shrug Off** a point through a [Test](#tests). It may also be possible to immediately cancel out a Condition with external help (e.g. an antidote against [Poison](#poisoned)). An attempt to Shrug Off counts as an [Action](#action-points-ap) and can only be made **after** the Tick of the Condition. All Graded Conditions are automatically removed when their points are reduced to `0`. Additionally, some Graded Conditions may be **Greedy** - they automatically increase by `1` point **after** every [Tick](#ticks). 
 
 Even outside of combat, for as long as a Character in the current scene is suffering one of these Conditions, it is advisable to use very fine and [discrete time-slices](#time-management). 
 
@@ -1564,9 +1561,9 @@ Unless otherwise specified, a `D100` determines the suffered Illness from the [L
 An Illness can only be suffered once, at a time, and may be suffered again later.
 
 #### Illness Recovery
-A `2D10 + 4` roll determines the number of **QoDs** the Illness takes to disappear. At the start of every QoD, increment its recovery progress by `+1`. This allows a Character to slowly recover on their own. 
+A `2D10 + 4` roll determines the number of **QoDs** the Illness takes to disappear. At the start of every QoD, increment its recovery progress by `1`. This allows a Character to slowly recover on their own. 
 
-To speed recovery up, the Illness can be **Treated**. Before attempting Treatment for the first time, determine its **Treatment Ob**, via a `D4` roll. Then, if the Test is successful, increment the recovery progress by `+2`. Only one Treatment attempt may be made every [QoD](#quarters-of-a-day-qod), on a per-Character basis. **Every** Treatment attempt costs `1` [Medical Supplies](#general-assets). 
+To speed recovery up, the Illness can be **Treated**. Before attempting Treatment for the first time, determine its **Treatment Ob**, via a `D4` roll. Then, if the Test is successful, increment the recovery progress by `2`. Only one Treatment attempt may be made every [QoD](#quarters-of-a-day-qod), on a per-Character basis. **Every** Treatment attempt costs `1` [Medical Supplies](#general-assets). 
 
 ### Damage Types
 All Damage is inflicted with one of these types, which dictate the type of [Injury](#injury) that is dealt. 
@@ -1576,7 +1573,7 @@ All Damage is inflicted with one of these types, which dictate the type of [Inju
 | Acid        | Dissolves anything it touches, depending on circumstance.              | [Medicine](#medicine-agiwit) | `-1` [AP](#action-points-ap) per Turn, until Treated.      |
 | Bludgeoning | Inflicted by blunt weapons and [Unarmed](#unarmed-combat-agistr) Attacks. Can cause a Character to fall [Unconscious](#unconscious), for that, see [Bludgeoned To 0 Hp](#bludgeoned-to-0-hp). | [Surgery](#surgery-agiwit) | `+1` [Strain](#strain), until Treated. |
 | Burning     | Inflicted by extreme heat.                                             | [Surgery](#surgery-agiwit)   | `+1` [Immolated](#immolated), once and immediately.        |
-| Electrical  | Inflicted by eletrical shock.                                          | [Medicine](#medicine-agiwit) | `+1` [Electrified](#electrified), once and immediately.    |
+| Electrical  | Inflicted by electrical shock.                                         | [Medicine](#medicine-agiwit) | `+1` [Electrified](#electrified), once and immediately.    |
 | Freezing    | Inflicted by extreme cold.                                             | [Medicine](#medicine-agiwit) | `+1` [Frostbitten](#frostbitten), once and immediately.    |
 | Piercing    | Usually inflicted by any sort of stabbing weapon, like a spear, or an animal's stinger. | [Surgery](#surgery-agiwit)   | `+1` [Bleeding](#bleeding), once and immediately.|
 | Poison      | Inflicted over time, through imbibed or injected substances.           | [Medicine](#medicine-agiwit) | Flip a coin. On heads - `+1` [Berserk](#berserk), on tails - `+1` [Terrified](#terrified), once and immediately. |
@@ -1601,7 +1598,7 @@ A Character may *have* things, such as [Worn Equipment](#worn--equipped) and [Lu
 
 An Asset is anything from money, to weapons and ammunition, to food and supplies, to cars and planes, to houses and castles, to space ships and whatever else they might own. 
 
-When choosing the Assets to wear on person and have in your Luggage, keep in mind that *container* type Assets **are always implied**. A container type Asset is an Asset that is dedicated to holding other Assets, e. g. a quiver, a scabbard, a gun holster, a backpack or any type of bag and so on. An archer having a quiver to hold their arrows or a gunman having an ammunition belt or ammunition pouches is implied and need not be tracked explicitly, other than for flavor reasons. This means you *can* still include a scabbard or a backpack and other such container type Assets on your Character sheet, but do **not have to**. You may choose to include a container type Asset for flavor reasons, for example when it is especially decorated or has some other unique trait that helps define your Character. **When doing so, set its Bulk to `0`**. You can have as many container type Assets as you like, but they will **not** increase your [Carrying Capacity](#carrying-capacity)! 
+When choosing the Assets to wear on person and have in your Luggage, keep in mind that *container* type Assets **are always implied**. A container type Asset is an Asset that is dedicated to holding other Assets, e.g. a quiver, a scabbard, a gun holster, a backpack or any type of bag and so on. An archer having a quiver to hold their arrows or a gunman having an ammunition belt or ammunition pouches is implied and need not be tracked explicitly, other than for flavor reasons. This means you *can* still include a scabbard or a backpack and other such container type Assets on your Character sheet, but do **not have to**. You may choose to include a container type Asset for flavor reasons, for example when it is especially decorated or has some other unique trait that helps define your Character. **When doing so, set its Bulk to `0`**. You can have as many container type Assets as you like, but they will **not** increase your [Carrying Capacity](#carrying-capacity)! 
 
 ### Bulk
 <img src="../../img/bulk.svg" style="width: 3rem; height: 3rem;"> Bulk is a number that represents how easy to handle an Asset is and is an abstract measure of both weight and size. 
@@ -1624,7 +1621,7 @@ Every Asset Slot has a maximum Bulk it can hold. Two or more Asset Slots of the 
 Every humanoid Character has the following Asset Slot for worn & equipped Assets available:
 * One Asset Slot for clothing of up to `4` Bulk. 
 * One Asset Slot for armor of up to `4` Bulk. 
-* A Asset Slot for every hand of up to `2` Bulk. 
+* An Asset Slot for every hand of up to `2` Bulk. 
   * This would allow creatures with more than two appendages to potentially hold a lot more things. 
 * One Asset Slot for a back-strapped thing of up to `3` Bulk. 
   * A backpack or similar thing need not be listed, as it is implied by the ability to have [Luggage](#luggage) on person. 
@@ -1659,30 +1656,30 @@ Armor serves as life insurance, because it reduces the Damage suffered after a D
 
 | Armor Trait            | Description                                                                                   | 
 | ---------------------- | --------------------------------------------------------------------------------------------- |
-| **Bulwark**            | Adjacent allies gain `+1` [Edge](#edge) to Defense Tests against Attacks originating from your side of the battlefield. |
-| **Cargo-Ready**        | Increases Luggage capacity by `+Q`, but also increases Strain from wearing the armor by `+1`. |
+| **Bulwark**            | Adjacent allies gain `1` [Edge](#edge) to Defense Tests against Attacks originating from your side of the battlefield. |
+| **Cargo-Ready**        | Increases Luggage capacity by `Q`, but also increases Strain from wearing the armor by `1`. |
 | **Fortress**           | Once per Round, reduce the Damage from an Attack by `Q` points.                               |
 | **Insulated**          | Reduces environmental Damage by `Q`.                                                          |
-| **Muffled**            | Grants `+1` [Edge](#edge) to Stealth Tests.                                                   |
+| **Muffled**            | Grants `1` [Edge](#edge) to Stealth Tests.                                                   |
 | **Padded**             | Reduces [Forced-Collision](#forced-collision) Damage by `Q`.                                  |
 | **Reinforced**         | Reduces a single [Instance of Damage](#damage--effects) of `10` or more points by `Q`.        |
 | **Supporting**         | Adjacent allies get `+1` [Stability](#stability-stabil).                                      |
 | **Ventilated**         | Reduces Strain caused by wearing this armor by `Q - 2`, minimum `1` points.                   |
 
 #### Legendary Armor Traits
-These Armor Traits modify an armor in a particularly powerful way. These are available solely at the GM's discretion and may serve as a source of inspiration for them to create their own uniques. 
+These Armor Traits modify an armor in a particularly powerful way. These are available solely at the GM's discretion and may serve as a source of inspiration for them to create their own unique entries. 
 
 | Legendary Armor Trait  | Description                                                                                   | 
 | ---------------------- | --------------------------------------------------------------------------------------------- |
 | **Defiant**            | Once in Combat, when you successfully Defend against an Attack, gain `Q` Temporary HP.        |
 | **Impenetrable**       | Once per Round, ignore `Q` points of Armor penetration or Pure Damage.                        |
 | **Last Stand**         | While at or below `20` HP, reduce all Damage suffered by `Q`.                                 |
-| **Reactive Armor**     | Once per Round, after suffering Damage, gain `+1` [Guarded](#guarded).                        |
+| **Reactive Armor**     | Once per Round, after suffering Damage, gain `1` [Guarded](#guarded).                        |
 | **Resuscitating**      | The first time in Combat that you would be reduced to `0` HP, remain at `1` HP instead.       |
 | **Second Skin**        | Ignore all Strain imposed by this Armor.                                                      |
 
 ### Shield Assets
-Shields provide bonuses to Defense, making it harder for an enemy to succesfully land a hit in the first place. 
+Shields provide bonuses to Defense, making it harder for an enemy to successfully land a hit in the first place. 
 
 #### Shield Traits
 **Shield Traits** are modular rules that make one shield mechanically different from another, by acting as modifiers to their protections and capabilities. 
@@ -1690,14 +1687,14 @@ Shields provide bonuses to Defense, making it harder for an enemy to succesfully
 | Shield Trait           | Description                                                                                   | 
 | ---------------------- | --------------------------------------------------------------------------------------------- |
 | **Hooked**             | Once per Round, when successfully Defending against an Attack with this shield, you may [Force-Move](#forced-movement) the Attacker around you by `Q` Fields. |
-| **Interlocking**       | When adjacent to an ally who also wields a shield, you both gain `+1` [Stability](#stability-stabil). |
+| **Interlocking**       | While adjacent to an ally who also wields a shield, you both gain `1` [Stability](#stability-stabil). |
 | **Perfect Guard**      | Once per Round, a Defense Test with `≥3` Hits allows a free Counter-Attack regardless of the normal Counter-Attack requirements. |
-| **Reflective**         | Gain `+1` [Edge](#edge) against Attacks that involve light, glare or other visual effects. |
+| **Reflective**         | Gain `1` [Edge](#edge) against Attacks that involve light, glare or other visual effects. |
 | **Reprisal**           | When you successfully Defend an Attack by `≥3` Hits, the attacker suffers `Q` Bludgeoning Damage. |
-| **Towering**           | Gain `+1D` against Ranged Attacks, but also suffer `-1` Field of movement per AP. |
+| **Towering**           | `+1D` against Ranged Attacks, but also suffer `-1` Field of movement per AP. |
 
 #### Legendary Shield Traits
-These Shield Traits modify a shield in a particularly powerful way. These are available solely at the GM's discretion and may serve as a source of inspiration for them to create their own uniques. 
+These Shield Traits modify a shield in a particularly powerful way. These are available solely at the GM's discretion and may serve as a source of inspiration for them to create their own unique entries. 
 
 | Legendary Shield Trait | Description                                                                                   | 
 | ---------------------- | --------------------------------------------------------------------------------------------- |
@@ -1744,7 +1741,7 @@ For every Distance Increment past the initial, an Attack suffers `+1` Ob and dea
 
 > A weapon with this Trait noted as `(max. 8)` can Attack a target up to a maximum of `8` Fields away. 
 
-> A weapon with this Trait noted as `(10 DI)` has a Distance Increment of `10` Fields. Any Attack up to and including `10` Fields incurs no penalties, but starting from the `11`th Field, the Attack suffers `+1` Ob and if successful, deals `-2` points of Damage less. Starting from the `21`st Field, `+2` Ob and `-4` points of Damage, and so on.
+> A weapon with this Trait noted as `(10 DI)` has a Distance Increment of `10` Fields. Any Attack up to and including `10` Fields incurs no penalties, but starting from the `11`th Field, the Attack suffers `+1` Ob and if successful, deals `-2` points of Damage. Starting from the `21`st Field, `+2` Ob and `-4` points of Damage, and so on.
 
 ##### Offensive Weapon Traits
 Weapon Traits whose focus is modifying an [Attack's Profile](#damage--effects) to cause greater harm. 
@@ -1753,7 +1750,7 @@ Weapon Traits whose focus is modifying an [Attack's Profile](#damage--effects) t
 | ----------------------- | --------------------------------------------------------------------------------------------- |
 | **Brutal**              | When landing a [Masterful](#attacking) hit, deal an additional `+Q` points of Pure Damage.    |
 | **Crushing**            | Solid or better Attacks deal an additional `+Q` Bludgeoning Damage.                           |
-| **Precise**             | Once per Round, an Attack with this weapon receives `+1` [Edge](#edge).                       |
+| **Precise**             | Once per Round, an Attack with this weapon receives `1` [Edge](#edge).                       |
 | **Piercing**            | Attacks ignore `Q` points of [Armor and Resistances](#armor--damage-resistances).             |
 | **Poison-Chamber**      | Attacks deal an additional `+Q` points of Poison Damage. The poison must be refilled after every Combat ends. |
 | **Punishing**           | When a foe successfully Defends against an Attack made with this weapon, they suffer `Q` Pure Damage, anyway. |
@@ -1766,7 +1763,7 @@ Weapon Traits whose focus lies on altering or improving defensive capabilities.
 | Defensive Weapon Traits | Description                                                                                   | 
 | ----------------------- | --------------------------------------------------------------------------------------------- |
 | **Anchoring**           | Once per Round, when failing a Defense against an Attack that causes you to [Force-Move](#forced-movement), you are moved `Q` Fields less. |
-| **Protecting**          | Once per Round, Defending an adjacent ally with this weapon gains `+1` [Edge](#edge).         |
+| **Protecting**          | Once per Round, Defending an adjacent ally with this weapon gains `1` [Edge](#edge).         |
 | **Riposting**           | Once per Round, when succeeding a Defense Test with this weapon, you may make one free [Counter-Attack](#counter-attack), but at Ob `+1`. |
 
 ##### Mobility Weapon Traits
@@ -1788,9 +1785,9 @@ Weapon Traits whose focus lies on altering how they can be used.
 | **Returning**             | Whether through some supernatural force, or an intricate mechanical contraption, when [Thrown](#throwing), the weapon automatically returns to you after it has landed.  |
 
 ##### Legendary Weapon Traits
-These Weapon Traits modify an [Attack's Profile](#damage--effects) in a particularly powerful way. These are available solely at the GM's discretion and may serve as a source of inspiration for them to create their own uniques. You may create general, re-usable Weapon traits that modify the basic systems of an Attack, such as how many AP it costs, how far away it can threaten foes and how many and such. But you may also create highly specifc Weapon Traits that modify a specific [Weapon Skill's](#weapon--weapon-family---base-attributes-) Attacks, to make them truly unique. Also, when doing so, keep in mind Weapon Traits must modify something that already exists on a Skill, instead of adding a completely unrelated new ability. 
+These Weapon Traits modify an [Attack's Profile](#damage--effects) in a particularly powerful way. These are available solely at the GM's discretion and may serve as a source of inspiration for them to create their own unique entries. You may create general, re-usable Weapon traits that modify the basic systems of an Attack, such as how many AP it costs, how far away it can threaten foes and how many and such. But you may also create highly specific Weapon Traits that modify a specific [Weapon Skill's](#weapon--weapon-family---base-attributes-) Attacks, to make them truly unique. Also, when doing so, keep in mind Weapon Traits must modify something that already exists on a Skill, instead of adding a completely unrelated new ability. 
 
-> For example, a Weapon Trait that turns a Melee Attack into a Ranged AoE Burning Attack, is good. But adding the ability to also summon a dragon once a week, should be avoided, and may instead be better expressed as an Asset Ability. 
+> For example, a Weapon Trait that turns a Melee Attack into a Ranged AoE Burning Attack, is good. But adding the ability to also summon a dragon once a week, should be avoided, and may instead be better expressed as an Asset Ability or a completely new Skill. 
 
 | Legendary Weapon Traits   | Description                                                                                   | 
 | ------------------------- | --------------------------------------------------------------------------------------------- |
@@ -1801,8 +1798,8 @@ These Weapon Traits modify an [Attack's Profile](#damage--effects) in a particul
 | **Executioner**           | Attacks with this weapon deal an additional `Q * 2` Pure Damage to a foe whose HP are less than `20`. |
 | **Masterstroke**          | Once per Round, an Attack with this weapon may ignore conditions that would normally limit the Attack. For example, a cleave attack that normally requires two adjacent targets, may now affect two targets that are far apart. However, foundational limitations, such as the maximum usable range, still apply. |
 
-# Fate Points
-**Fate points (FP)** represent a meta-currency that *players* can earn and use to buy boons for their Character or the group as a whole. At the end of every session, players and the GM should discuss who earned which FP, followed by awarding those FP. 
+# Fate-Points
+**Fate-Points (FP)** represent a meta-currency that *players* can earn and use to buy boons for their Character or the group as a whole. At the end of every session, players and the GM should discuss who earned which FP, followed by awarding those FP. 
 
 There are three types of FP: [Minor](#minor-fate-points), [Major](#major-fate-points) and [Ambition](#ambition-fate-points). 
 
@@ -1810,10 +1807,10 @@ Most FP are earned, by playing to the Character's [Personality](#drivers) - work
 
 FP are downwards-convertible, meaning if you need to, you can turn a single more significant FP into several less significant FP. Note that converting "upwards" is **not** possible. 
 
-## Minor Fate Points
-**Minor Fate Points (MiFP)** are the least significant and most common type of FP, earned directly through the mechanics of the game. 
+## Minor Fate-Points
+**Minor Fate-Points (MiFP)** are the least significant and most common type of FP, earned directly through the mechanics of the game. 
 
-You can spend `1` MiFP to convert into `+1` [XP](#experience-points-xp). 
+You can spend `1` MiFP to convert into `1` [XP](#experience-points-xp). 
 
 MiFP can be earned in the following ways: 
 * **Driven**: *Working towards* an Ambition or Aspiration. 
@@ -1821,10 +1818,10 @@ MiFP can be earned in the following ways:
 * **Specialist**: Driving the story forward, when no one else could - having the right skill to employ at the right time. 
 * **Trouble**: Playing to one's Quirks - if they get their Character, or their allies, into [Trouble](#quirk). 
 
-## Major Fate Points
-**Major Fate Points (MaFP)** take more effort from the *player* to earn, as they're earned through convincing roleplaying, creative efforts and accomplishing long-term goals. 
+## Major Fate-Points
+**Major Fate-Points (MaFP)** take more effort from the *player* to earn, as they're earned through convincing roleplaying, creative efforts and accomplishing long-term goals. 
 
-A single MaFP can be converted into `5` MiFP or `+5` [XP](#experience-points-xp). 
+A single MaFP can be converted into `5` MiFP or `5` [XP](#experience-points-xp). 
 
 MaFP can be earned in the following ways: 
 * **Achieved Aspiration**: Accomplishing an Aspiration, achieving its goal. 
@@ -1835,8 +1832,8 @@ MaFP can be earned in the following ways:
 * **Helper**: Helping an ally out at a *critical* time - during or out of [Combat](#combat). 
 * **The Gears**: Being *the gears*, without which nothing would move. Doing the laborious work during session, nobody wants to do, but which has to happen to keep the story moving. Always making sure to pitch the tents in the right spot, watching out for traps or doing the boring question-asking all earn this award!
 
-## Ambition Fate Points
-**Ambition Fate Points (AFP)** are very rare and only earned through outstanding achievements, by Character and player, which leave a significant impact on the world. 
+## Ambition Fate-Points
+**Ambition Fate-Points (AFP)** are very rare and only earned through outstanding achievements, by Character and player, which leave a significant impact on the world. 
 
 A single AFP can be converted into `15` MaFP. 
 
@@ -1868,7 +1865,7 @@ There are no limits to how many of a given card a player can own, but they may o
 # Time-Management
 The speed at which time flows, in-game, is variable and depends on the current circumstances of the narrative. 
 
-There are two broad disctinctions of time-flow made: 
+There are two broad distinctions of time-flow made: 
 * **Down-Time**: has time flowing fairly rapidly, as events unfold on an abstract level. 
   * This is usually the time PCs spend on [Recovery](#recovery), [Crafting & Research](#projects), [Practicing](#practice), [Travel](#travel--terrain), [Trade](#trade) and [Resting](#resting). 
 * **Granular-Time**: has time flowing very slowly, sometimes even on a moment-by-moment basis and may use [Initiative Order](#initiative-order) to allocate time slices. 
@@ -1909,14 +1906,14 @@ When setting up a watch, those who stay awake must decide how many shifts they w
 * **Full Rest**: `6` shifts are required. `-10` HP and `-2` Stamina recovery, `-1` Strain reduction, per shift. 
 * **Partial Rest**: A single shift is required. `-5` HP and `-1` Stamina recovery, `-1` Strain reduction, per shift. 
 
-Be careful who stays awake - those on watch could fall asleep during their vigil! To determine whether they succumb to their own exhaustion, they must Test their [Self-Control](#self-control-toughwit) once, at the beginning of their watch. The Ob is equal to the number of shifts they take, plus their current negative [Stamina](#stamina--strain). If multiple Characters stay up for the watch during the same shift, they can help each other stay awake, reducing the Ob by `-1`, for each Character. The Ob to stay awake can never be reduced to less than `1`. 
+Be careful who stays awake - those on watch could fall asleep during their vigil! To determine whether they succumb to their own exhaustion, they must Test their [Self-Control](#self-control-toughwit) once, at the beginning of their watch. The Ob is equal to the number of shifts they take, plus their current negative [Stamina](#stamina--strain). If multiple Characters stay up for the watch during the same shift, they can help each other stay awake, reducing the Ob by `1`, for each Character. The Ob to stay awake can never be reduced to less than `1`. 
 
 > One night, a Character with current Stamina of `-1` is tasked with staying on watch for `3` shifts. In order to avoid falling asleep, they must succeed a Self-Control Test at Ob `4 = 3 (number of shifts) + 1 (negative Stamina)`. 
 
 ## Initiative Order
 When the order in which Characters act matters, an **Initiative Order** is needed. **Initiative** is the rolled number that determines when a Character should get a chance to act. To this end, the Initiative of all involved parties is collected and sorted. The Character who rolled the highest number gets to act first and then in descending order, the next Character after them, until all Characters have had their **Turn** to act. 
 
-The steps to determine the Initiatve Order are as follows: 
+The steps to determine the Initiative Order are as follows: 
 1. Every Character rolls for Initiative with a `D20`. 
 2. Add [Base Initiative](#base-initiative-bi) to the rolled number. 
 3. If two Characters achieve the same number, the one with the higher Base Initiative gets to act first. If those numbers are also the same, a coin flip may decide. 
@@ -1925,7 +1922,7 @@ The point in time when a Character gets to act (or abstain from their action) is
 
 Most prominently, Initiative Order is used during [Combat](#combat). But it could also find application during other times, such as a chase-sequence, negotiations, a dungeon-crawl, or during [Down-Time](#time-management). Initiative Order could even be used on a more abstract level, to determine in what order Characters get to try out their political schemes. Note there may be a special case when Combat ends, but several Characters still have [Conditions](#condition) to resolve - in such a case, it may be beneficial to keep Initiative Order going until all critical Conditions are resolved. The concrete instances when Initiative Order is to be used, will be up to the GM to decide. 
 
-Some Characters may be granted the ability to enter the Initiative Order multiple times, meaning they get to make multiple Initiative rolls for a Round. If a Character enters the Initiative Order more than once, then every consecutive Initiative of theirs is divided by its order. The first Initiative roll is the same as for other Characters. But the second Initiative roll is halved (= divided by `2`), the third is divided by `3` and so on. The resulting number is rounded up. 
+Some Characters may be granted the ability to enter the Initiative Order multiple times, meaning they get to make multiple Initiative rolls for a Round. This is referred to as **Multi-Initiative**. If a Character enters the Initiative Order more than once, then every consecutive Initiative of theirs is divided by its order. The first Initiative roll is the same as for other Characters. But the second Initiative roll is halved (= divided by `2`), the third is divided by `3` and so on. The resulting number is rounded up. 
 
 Outside of Initiative Order, a Turn represents a `5` second duration. 
 
@@ -1955,7 +1952,7 @@ A Tick **always** occurs for a Character, even when skipping or [Delaying](#dela
 
 In their own free time, Characters can spend time and resources to **Craft** [Assets](#assets), [**Research**](#research-projects) obscure subjects and make scientific discoveries, or devise entirely new [**Inventions**](#invention-projects). All of these activities are collectively referred to as **Projects**. 
 
-To work on a Project, a Character must **devote** their time to it - only excluding short breaks for eating, conversation, and other minor side activities. Some Projects may be possible while travelling, but that heavily depends on the Project's complexity.
+To work on a Project, a Character must **devote** their time to it - only excluding short breaks for eating, conversation, and other minor side activities. Some Projects may be possible while traveling, but that heavily depends on the Project's complexity.
 
 Common to **all** Projects is the concept of **Quality**. This is a positive number that indicates how potent and useful the result of a Project is or will be, as well as general potency of an Asset.
 
@@ -1966,7 +1963,7 @@ Typically, a project can only be worked on with access to necessary resources an
 This classification determines the resolution mechanism of a Project. **Trivial Projects** don't require the overhead of being treated like a proper Project. 
 
 ### Trivial Project
-A **Trivial Project** is a [Brief](#quarters-of-a-day-qod) and simple activity. It doesn't require a stationary work-station or special materials, which means it can often be done on the side, even while travelling. 
+A **Trivial Project** is a [Brief](#quarters-of-a-day-qod) and simple activity. It doesn't require a stationary work station or special materials, which means it can often be done on the side, even while traveling. 
 
 > Crafting simple arrows, cooking a meal, quickly repairing a torn shirt, asking around for common knowledge, and so on.
 
@@ -1984,7 +1981,7 @@ A **Work-Session** describes an instance of meaningful work being done, each of 
 The final Quality of the product is determined through one or more [Tests](#tests). 
 
 #### Research Projects
-A Project can be about the research of **obscure** knowledge. You must visit various libraries, study dusty old tomes or comb countless digital archives, go on archeological digs and question other scholars. This is a task requiring substantial effort. For common, every-day knowledge that you may gain simply by asking strangers on the street, don't consider a Research Project. In fact, you might be better served simply role-playing such information-gathering, or resolving it with a Skill Test - that is, treat it as a [Trivial Project](#trivial-project). 
+A Project can be about the research of **obscure** knowledge. You must visit various libraries, study dusty old tomes or comb countless digital archives, go on archeological digs and question other scholars. This is a task requiring substantial effort. For common, everyday knowledge that you may gain simply by asking strangers on the street, don't consider a Research Project. In fact, you might be better served simply role-playing such information-gathering, or resolving it with a Skill Test - that is, treat it as a [Trivial Project](#trivial-project). 
 
 The Quality Level you achieve in the end dictates the degree of knowledge you learned about your subject. You may always try to gain even deeper understanding of your topic, by researching the same subject matter again. Your previous knowledge *may* accelerate further studies, by improving your [Work-Rate](#progressing-a-project). Your GM will have to figure out by how much. 
 
@@ -1999,7 +1996,7 @@ Mechanically, Invention Projects work like Complex Projects:
     1. ...determine [Work-Rate](#determining-work-rate).
     2. ...determine [Progress Increment](#determining-progress-increment).
 
-That's it. This is how all Projects are built, the only difference is that system-provided Assets come with pre-determind Work-Rate and Progress Increment. 
+That's it. This is how all Projects are built, the only difference is that system-provided Assets come with predetermind Work-Rate and Progress Increment. 
 
 > Narratively, every Work-Session will advance you through the following loop. By how much, will depend on the nature of the Project. Sometimes, a single Work-Session may catapult you forward several steps. Other times, only a single step. In the end, it doesn't matter from a mechanics stand-point, but may help you envision your Project in greater detail. The GM can even leverage this cycle to give you Project Events completely unique to your particular Project. 
 > * Designing
@@ -2015,9 +2012,9 @@ As a difference to regular Projects, whenever you choose to Push On, you *may* a
 ## Progressing a Project
 Every [non-Trivial Project's](#trivial-project) **Progress** is tracked numerically. All Progress begins at `0` and is increased through use of a particular [Skill](#skills) (further called the **Project Skill**). When its current Progress reaches its currently **Required Progress**, the Project may either be completed, or continued. Initially, the Required Progress is equal to one Progress Increment.
 
-For every Work-Session you *devote* your time to, you may add your **Project Skill's Level** as points of Progress. You may *Fork* your related *Known Skills*, granting you `+1` additional progress for each of them. Their exact Level doesn't matter, but has to be at least `1`. 
+For every Work-Session you *devote* your time to, you may add your **Project Skill's Level** as points of Progress. You may *Fork* your related *Known Skills*, granting you `1` additional progress for each of them. Their exact Level doesn't matter, but has to be at least `1`. 
 
-Up to `3` assisting Characters may also add `+1` point of Progress for every *Known Skill* they can help with. The Level of the assistant's Known Skills doesn't matter. But of course, in the meantime, these Characters cannot work on their own Projects or perform other tasks. Note that **Progress isn't rolled for**, it is simply added. 
+Up to `3` assisting Characters may also add `1` point of Progress for every *Known Skill* they can help with. The Level of the assistant's Known Skills doesn't matter. But of course, in the meantime, these Characters cannot work on their own Projects or perform other tasks. Note that **Progress isn't rolled for**, it is simply added. 
 
 > An inventor type PC wants to invent a new type of gadget. Consulting their GM, they determine that the main Project Skill is Mechanics, and Metallurgy can be *Forked* into the Work-Sessions. 
 >
@@ -2032,7 +2029,7 @@ Every time you arrive at the current Required Progress, you must make a choice. 
 ### Pushing On
 Initially, your Project will begin with **Quality** `1`.
 
-If you Push On, the Required Progress of your Project is increased by another Progress Increment and your current Progress is reset to `0`, but you also give yourself a chance to further improve the resulting Quality. After you have decided to Push On, the next time you arrive at full Progress, a **Test of your Project Skill** is required of you. The Ob is `N + 1`, where *N* is the current number of times you have already Pushed On. And of course, for your Project Skill Test, you may [Fork](#skill-forking) and accept [Help](#providing-assistance)! If you succeed the Test, the resulting Quality of your Project increases by `+1`. But if you fail, it loses `-1` Quality, *unless* you accept a random [**Complication**](#project-complications) instead. If you accept a Complication, the Project's Quality remains unchanged. You neither lose, nor gain Quality. Note that if you accept the Quality loss, the Quality cannot be reduced to less than `1`. 
+If you Push On, the Required Progress of your Project is increased by another Progress Increment and your current Progress is reset to `0`, but you also give yourself a chance to further improve the resulting Quality. After you have decided to Push On, the next time you arrive at full Progress, a **Test of your Project Skill** is required of you. The Ob is `N + 1`, where *N* is the current number of times you have already Pushed On. And of course, for your Project Skill Test, you may [Fork](#skill-forking) and accept [Help](#providing-assistance)! If you succeed the Test, the resulting Quality of your Project increases by `1`. But if you fail, it loses `1` Quality, *unless* you accept a random [**Complication**](#project-complications) instead. If you accept a Complication, the Project's Quality remains unchanged. You neither lose, nor gain Quality. Note that if you accept the Quality loss, the Quality cannot be reduced to less than `1`. 
 
 You can continue this cycle any number of times, but if you **fail twice in succession**, your Project is **botched**. You lose all resources and all Progress towards it. This is a critical blunder. 
 
@@ -2044,7 +2041,7 @@ When accepting a random Complication for a Project, roll for one of the results 
 | D4 | Complication |
 | -- | ------------ |
 | 1  | **Blockade**: you realize you need to fulfill another prerequisite to continue your work. Consult your GM. |
-| 2  | **Drawback**: once finished, the result of your Project will contain a drawback. E. g. it might not work reliably, require more fuel, take longer to use, be so complicated only an expert can use it or only works in conjunction with another highly specific thing. Consult your GM. |
+| 2  | **Drawback**: once finished, the result of your Project will contain a drawback. E.g. it might not work reliably, require more fuel, take longer to use, be so complicated only an expert can use it or only works in conjunction with another highly specific thing. Consult your GM. |
 | 3  | **Overthinking it**: from now on, every time you Push On, the Progress Increment increases by another `10` points! |
 | 4  | **Work-Accident**: in a moment of carelessness, you hurt yourself, accidentally. You suffer an [Injury](#injury)! Consult your GM to determine which. |
 
@@ -2057,23 +2054,23 @@ Project Events are random events that may occur during long-lasting, significant
 | 2    | A competitor appears, under pretense of offering help, but in truth seeking to sabotage the Project. But they might go about it clumsily, allowing the PC some time to react. |
 | 3    | A competitor appears, offering help, but for a price. Perhaps not simply for money, but for the PC to let them take all the credit for the product or to lend the product to the competitor, for a time. Or perhaps they ask help, in return. |
 | 4    | A competitor appears, offering help and in turn begging the PC for help. The competitor screwed with the wrong people and their life is now in danger! Will the PC help? |
-| 5    | A NPC arrives, offering help, for a price. They are willing to add `+10` Progress the next time Progress is added. |
-| 6    | A NPC arrives, offering help, but is also in need of help, themself. They are willing to add `+10` Progress the next time Progress is added and after that, the PC is required to come help. |
+| 5    | A NPC arrives, offering help, for a price. They are willing to add `10` Progress the next time Progress is added. |
+| 6    | A NPC arrives, offering help, but is also in need of help, themself. They are willing to add `10` Progress the next time Progress is added and after that, the PC is required to come help. |
 | 7    | An anonymous piece of writing found its way into the PC's belongings. It offers solid advice on the Project, instantly boosting the Project by `+15` points of Progress. But who could the mysterious benefactor be? And why? |
 | 8    | Suddenly, monsters or pests surprise the PC, assaulting them! If not dispatched quickly, they will damage the Project, causing a loss of half the current Progress! |
-| 9    | The PC is overcome with a burst of inspiration! They instantly gain `+15` points of Progress! This causes them to work feverishly, neglecting their own well-being. They start the next scenario with `+1` [Strain](#stamina--strain)! |
+| 9    | The PC is overcome with a burst of inspiration! They instantly gain `15` points of Progress! This causes them to work feverishly, neglecting their own well-being. They start the next scenario with `+1` [Strain](#stamina--strain)! |
 | 10   | A group of NPCs appear and demand the Project be stopped! Out of superstition or fear, they don't want the PC to succeed. Can they be pacified? |
 | 11   | A NPC who the PC helped in the past appears, offering to help on the Project. Surprisingly, they know exactly what to do, boosting the Project by `+10` points of Progress. |
 | 12   | After so much time on the Project, the PC digs themself into a hole, mentally. They can no longer make sense of their own work and someone else has to help them regain their footing in the Project. The helper needs to make the next Project Skill Test. |
 
 ### Advancement Through Projects
-You get [Advancement Progress](#advancement) (but no [XP](#experience-points-xp)) for every `5` points of Progress made! If your Project requires less than `5` points, then take that number, instead. Re-evaluate this threshold after you **Push On** for the first time. Assistants to Projects instead earn `+1` [XP](#experience-points-xp). 
+You get [Advancement Progress](#advancement) (but no [XP](#experience-points-xp)) for every `5` points of Progress made! If your Project requires less than `5` points, then take that number, instead. Re-evaluate this threshold after you **Push On** for the first time. Assistants to Projects instead earn `1` [XP](#experience-points-xp). 
 
 ### Project Boosters
 During their adventures, or while perusing the market or library, PCs may find things that can boost the Progress of their Project. These **Project Boosters** can be varied - schematics, specialized tools, a rare artefact, advice from a knowledgeable NPC, and similar. But they always either increase the Project's current Progress or Quality. The latter boost is especially powerful. 
 
 These things can **add Progress** to a Project, **raise the Quality** or **improve the Work-Rate**. How much they boost the Project, will be determined by the GM. 
-* For Progress, a good baseline should be that a common Project Booster adds `+8`, a rare adds `+12` and an enigmatic adds `+25`. But of course, these numbers are only suggestions. 
+* For Progress, a good baseline should be that a common Project Booster adds `8`, a rare adds `12` and an enigmatic adds `25`. But of course, these numbers are only suggestions. 
 * Project Boosters that increase Quality should be very rare and most valuable. Acquiring them should be an adventure of its own, or the reward for great deeds well performed. 
 * Likewise, improving the Work-Rate is another powerful Booster. Improving it just by one grade can have significant long-term accerelating effects. These can also be awarded for very clever solutions by players that narratively *should* accelerate their Work-Rate. 
 
@@ -2116,7 +2113,7 @@ Walk through the following table twice. Once for Scale and once for Logistics. T
 
 | **Grading**                 | **Scale**                                  | **Logistics**                                                                | **Progress Increment** |
 | --------------------------- | ------------------------------------------ | ---------------------------------------------------------------------------- | ---------------------- |
-| **Trivial**                 | A single or tiny product.                  | Resources are easy to procure, store and use. Can work with improvised tools, anwhere. | 8 |
+| **Trivial**                 | A single or tiny product.                  | Resources are easy to procure, store and use. Can work with improvised tools, anywhere. | 8 |
 | **Simple**                  | A few products, or a moderately sized one. | Resources may be easy to procure, store and use. Can be done anywhere, but only with proper tools. | 12 |
 | **Medium**                  | Several products or large one.             | Resources may be challenging to procure, store and use. Can only be done at a dedicated work station, with proper tools. | 18 |
 | **Specialized**             | Many products or a huge one.               | Resources are hard to come by, difficult to store and use properly. Can only be done at a dedicated work station, with specialized tools. | 24 |
@@ -2225,26 +2222,20 @@ General Reactions during combat are:
   * [Defending an ally](#defending-an-ally)
 
 ## Action Points (AP)
-Every Turn, every Character gets `+4` **Action Points (AP)** to spend on actions during their Turn. If they do not have enough AP for an action, they may not perform it. 
+Every Turn, every Character regains `4` **Action Points (AP)** to spend on actions during their Turn. If they do not have enough AP for an Action, they may not perform it. 
 
-At the start of a combat encounter, **all non-surprised Characters** start with `4` AP. After that, AP are only regained per-Character, upon the start of their Turn. 
-
-* Any **Basic Action**, that is, any action not requiring a [Test](#tests), costs `1` AP. 
-  * Speaking or shouting a short phrase is free. If you want to have a proper conversation, that will cost you more AP, depending on how much you have to say, at the GM's discretion. 
+* Any **Basic Action**, that is, any Action not requiring a [Test](#tests), costs `1` AP:
+  * Speaking or shouting a short phrase is free. A proper conversation will cost `1` or more AP, depending on how much you have to say, at the GM's discretion. 
   * [Normal movement](#combat-movement) counts as a Basic Action. 
   * Handing an object over to a Character adjacent to you, is a Basic Action (assuming you don't have to force it on them). 
-  * Pulling something from your bag or getting a weapon ready (from your back, scabbard or wherever you keep it) also counts as a movement action and costs `1` AP. 
-* Any action requiring a Test, usually costs `2` AP. 
+  * Pulling something from your bag or getting a weapon ready (from your back, scabbard or wherever you keep it) also counts as a movement Action and costs `1` AP. 
+* Any **Action** requiring a Test usually costs `2` AP. 
+* **Reactions** often costs `1` AP, but could cost more, and **don't** count as a Basic Action. 
 * [Expertises](#expertise) can cost varying amounts of AP. The exact number will be noted on the Expertise in question. 
 
-While AP are vital, you usually don't need to worry too much about optimizing their use. When unsure how to structure your Turn, consider the following patterns, which offer common Turn Action structure. 
-1. Move, Attack, Guard *OR* Attack, Move, Guard
-2. Attack, Attack
-3. Attack, Guard, Guard
-4. Utility, Attack
-5. Move, Utility, Guard
+While AP are vital, you usually don't need to worry too much about optimizing their use. When unsure how to structure your Turn, [Guarding](#guarded) yourself is usually a good idea. You may of course also ask other players and the GM to clarify your current options. 
 
-Of course, your actual range of options is far more vast and depends on your particular Character's abilities, circumstance and your own preferences. 
+At the start of a Combat encounter, **all non-surprised Characters** start with `4` AP. After that, AP are only regained per-Character, upon the start of their Turn. 
 
 ### Action Point Saving
 If a Character ends their Turn with any AP unspent, those AP will be saved up and be available as additional AP at the start of their next Turn. 
@@ -2262,19 +2253,19 @@ It is also possible to **Sprint**, increasing the distance one can move per AP s
 >
 > If they choose to sprint once, then move normally, and then sprint again, they can move up to `18` Fields in total, at the cost of `3` AP and `2` Stamina, in total. 
 
-### Forced Movement
-There are abilities and circumstances that can force a Character to be moved against their will. When this happens, the Character in question does not spend any [AP](#action-points-ap) on the movement, as they didn't initiate it. Even so, Forced Movement may cause [Opportunity Attacks](#opportunity-attacks)!
+### Forced-Movement
+There are abilities and circumstances that can force a Character to be moved against their will. When this happens, the Character in question does not spend any [AP](#action-points-ap) on the movement, as they didn't initiate it. Even so, Forced-Movement may cause [Opportunity Attacks](#opportunity-attacks)!
 
-Under normal circumstances, the Forced Movement distance is reduced by an amount equal to the moved Character's [Stability](#stability-stabil) value. 
+Under normal circumstances, the Forced-Movement distance is reduced by an amount equal to the moved Character's [Stability](#stability-stabil) value. 
 
 **Knock-Back** forces a Character away from you. Inversely, a **Pull** forces them closer to you. 
 
 #### Forced Collision
-If a Forced Movement intersects an obstacle, then the victim suffers `N * 3` points of Pure Damage, where *N* is the remaining Fields of movement at the time of collision. 
+If a Forced-Movement intersects an obstacle, then the victim suffers `N * 3` points of Pure Damage, where *N* is the remaining Fields of movement at the time of collision. 
 
 > A Character is thrown with enough force to move them `5` Fields and they slam into a barrel after flying a distance of `2` Fields. At this point, the remaining distance of `3` Fields causes them to suffer `9 = 3 * 3` points of Pure Damage, as they slam into the barrel, which is knocked aside as they keep flying!
 
-If a Character slams into another when force moved, they both suffer half of the Damage (RU). 
+If a Character slams into another when Force-Moved, they both suffer half of the Damage (RU). 
 
 #### Hurled Through An Obstacle
 An obstacle does not necessarily have to stop the unfortunate soul being thrown. Depending on the remaining distance at the time of collision, they may break or push aside the obstacle and keep going:
@@ -2283,7 +2274,7 @@ An obstacle does not necessarily have to stop the unfortunate soul being thrown.
 * `5+` through a Field of **stone**
 * `8+` through a Field of **metal**
 
-"A Field of [...]" means there is a significant obstacle, whose dominant material is one of the listed types. Examples would be a wall, a large barrel, a column, a car, etc.. 
+"A Field of [...]" means there is a significant obstacle, whose dominant material is one of the listed types. Examples would be a wall, a large barrel, a column, a car, etc. 
 
 At the time of collision, the Character **always** suffers the usual [Forced Collision](#forced-collision) Damage of `N * 3` points of Pure Damage, where *N* is the **remaining Fields of movement** at the time of collision. However, they will **not stop moving**!
 
@@ -2293,11 +2284,9 @@ When a Character falls more than `3` Fields and impacts with the ground, then th
 > A Character with Acrobatics `3` falls off a suspension bridge, down a shallow ravine. They fall a distance of `11` Fields. Upon impacting the ground, they will suffer `13 = ((11 - 3) * 2) - 3 (from Acrobatics)` points of Pure Damage. 
 
 ### Swap-Out
-It is possible to swap positions with an adjacent ally, without provoking an [Opportunity Attack](#opportunity-Attacks) for either Character. 
+It is possible to swap positions with an adjacent ally, without provoking an [Opportunity Attack](#opportunity-Attacks) for either Character. This Action costs `2` [AP](#action-points-ap). 
 
-This Action costs `-2` [AP](#action-points-ap). 
-
-The ally in question may oppose this action with [Strength](#strength-str) (both Characters will have to compete with this Attribute). 
+The ally in question may Oppose this action with [Strength](#strength-str) (both Characters will have to compete with this Attribute). 
 
 ## Attacking
 An Attack is any Action or Reaction that targets another Character, to their detriment - causing Damage, inflicting negative Health Conditions, weakening, interrupting, Forced-Movement and so on. Most commonly, Attacks are made with a [Weapon](#weapon--weapon-family---base-attributes-) Skill. 
@@ -2311,7 +2300,7 @@ Sometimes, special circumstances apply, which make certain Attacks easier or har
 ### Damage & Effects
 Damage is the number that reduces [HP](#health-points-hp), as a result of Attacks or environmental hazards. When HP reach `0`, death occurs (exception: PCs arrive at [Death's Door](#deaths-door)). Damage can also inflict [Injuries](#injury). [Armor and Resistances](#armor--damage-resistances) reduce the amount of Damage that is actually applied to HP. 
 
-The Attack roll itself determines the severity of Damage and effects. They are **not** rolled separately. There are three gradings, based on the number of **Hits achieved over the Defender/Ob**, which always appear as a unit, referred to as a **Attack Profile**. For the gradings, see the [Test Success Ratings](#test-success-ratings).
+The Attack roll itself determines the severity of Damage and effects. They are **not** rolled separately. There are three gradings, based on the number of **Hits achieved over the Defender/Ob**, which always appear as a unit, referred to as an **Attack Profile**. For the gradings, see the [Test Success Ratings](#test-success-ratings).
 
 When Damage is reduced through [Armor and Resistances](#armor--damage-resistances), it can never be reduced to less than `0`, unless specific exceptions state otherwise. 
 
@@ -2323,13 +2312,13 @@ Some additional terminology:
 * **Primary Damage** refers to the most significant [Damage Type](#damage-types) of Effective Damage **after** Armor and Resistances are applied. This is the Damage Type that determines the [Injury](#injury) type that is inflicted. If there is a tie, the Damage Type that is less affected by armor is the Primary one. If there is still a tie, a coin flip could decide. <br>E.g. when suffering `6` Bludgeoning + `10` Slashing Damage, which Armor and Resistances reduce to `4` Bludgeoning + `2` Slashing Damage, then the Bludgeoning Damage is considered the Primary Damage of the Attack. If the Attack causes an Injury, then it will be a Bludgeoning Injury. 
 
 ### Targeting-Types
-The number of targets that an [Expertise](#expertise) can apply to, with a single use, is defined through the **targeting-types**. 
+The number of targets that an [Expertise](#expertise) can apply to, with a single use, is defined through the **Targeting-Types**. 
 
 #### Single Target (ST)
-**Single-Target** (**ST**) affects only a single target. The victim may usually Defend with an [Opposed Test](#opposed-test).
+**Single Target** (**ST**) affects only a one specific target, which may usually Defend itself in some way.
 
 #### Multiple Single Target (MST)
-**Multiple-Single-Target** (**MST**) affects at least one and up to a certain maximum number of targets. Each victim may usually Defend with an [Opposed Test](#opposed-test), however, a single Attack roll is made, no matter how many targets are affected. That means a single Attack roll determines the same result for all Defenders to roll against. 
+**Multiple Single Target** (**MST**) affects at least one and up to a certain maximum number of targets, each of which may usually Defend themself. However, only a single Attack roll is made, no matter how many targets are affected. The Defenders all oppose the same roll made by the Attacker. 
 
 #### Area of Effect (AoE)
 **Area of Effect** (**aoe**) affects *every* target that is in the area of effect. The victims can only Defend through certain special Skills or Expertises.
@@ -2343,21 +2332,21 @@ There are four types of shapes that AoE effects can have:
 ### Opportunity Attacks
 When a Character is within weapon's reach of another hostile Character, they're considered within the other's **Range of Opportunity**. Whenever a Character in an enemy's Range of Opportunity **moves away** from that enemy, that enemy can *choose* to perform an **Opportunity Attack**. 
 
-Performing an Opportunity Attack costs `-1` [AP](#action-points-ap) at a `-1D` penalty and will **halt** the enemy in question, preventing their movement, regardless of whether the Attack hits. When an Opportunity Attack against them is declared, the Defending Character may choose to [Push Through](#push-through), thus getting to move after all, but if they do, the Attacker instead of losing a die, gains `+1` [Edge](#edge) for their Opportunity Attack!
+Performing an Opportunity Attack costs `1` [AP](#action-points-ap) at a `-1D` penalty and will **halt** the enemy in question, preventing their movement, regardless of whether the Attack hits. When an Opportunity Attack against them is declared, the Defending Character may choose to [Push Through](#push-through), thus getting to move after all, but if they do, the Attacker instead of losing a die, gains `1` [Edge](#edge) for their Opportunity Attack!
 
 An Opportunity Attack is a [Reaction](#actions-reactions--passives) and a Character may only perform **one Opportunity Attack, per Round**. 
 
 It is possible to avoid an Opportunity Attack with a [Disengage](#disengage) Combat Action. 
 
 #### Disengage
-It is possible to move out of an enemy's [Range of Opportunity](#opportunity-Attacks) without provoking an [Opportunity Attack](#opportunity-Attacks), by **Disengaging** for `-2` [AP](#action-points-ap). The Disengaging Character **must** move in a direction that will get them out of the Range of Opportunity the fastest and safest, as far as `1` AP of movement would get them. 
+It is possible to move out of an enemy's [Range of Opportunity](#opportunity-Attacks) without provoking an [Opportunity Attack](#opportunity-Attacks), by **Disengaging**, which costs `2` [AP](#action-points-ap). The Disengaging Character **must** move in a direction that will get them out of the Range of Opportunity the fastest and safest, as far as `1` AP of movement would get them. 
 
 > Just because jumping off a cliff would be the fastest way out of a Range of Opportunity, doesn't mean this is the safest direction to go. A Character trying to Disengage is trying to move safely, after all. If the safest direction is through the Range of Opportunity, then so be it. 
 
-When Disengaging from more than one Range of Opportunity in the same action, every additional Range of Opportunity past the first adds a cost of `+1` additional AP. 
+When Disengaging from more than one Range of Opportunity in the same action, every additional Range of Opportunity past the first adds a cost of `1` additional AP. 
 
 #### Push Through
-It is possible to **Push Through** a [Range of Opportunity](#opportunity-Attacks), which cannot halt movement, but in doing so, grants the Opportunity Attack `+1` [Edge](#edge). 
+It is possible to **Push Through** a [Range of Opportunity](#opportunity-Attacks), which cannot halt movement, but in doing so, grants the Opportunity Attack `1` [Edge](#edge). 
 
 ### Flanking
 In a normal duel situation, a person in armor or with a shield will always have an advantage over the person without. There are still ways to get around these defenses, but they usually involve managing to throw the opponent to the ground or using specific [Expertises](#expertise). Simply continuing trying to hit someone in armor in a straight fight will not yield you the results you seek. 
@@ -2383,7 +2372,7 @@ The following graphic illustrates valid spots for a third ally to enter, to **Su
 <img src="../../img/flanking-chart_3.png" width="264px" height="357px"></img>
 
 ### Stealth Attacks
-When Attacking another Character from stealth, the moment of surprise can make all the difference. An Attack from stealth gains `+2` [Edge](#edge)! 
+When Attacking another Character from stealth, the moment of surprise can make all the difference. An Attack from stealth gains `2` [Edge](#edge)! 
 
 When Attacking with [Bludgeoning](#damage-types), you may knock another Character [Unconscious](#unconscious) with one fell swoop. For this, their [Toughness](#toughness-tough) may be at most `2` Levels above your [Strength](#strength-str). 
 
@@ -2400,8 +2389,8 @@ The Defender must *choose* how to defend, unless a specific "Opposed by" Skill i
 * When Defending against a Ranged Attack with a Melee Ability (or vice versa), your Defense roll suffers `-1` Hit. E.g. Defending against a Ranged Attack with a Melee weapon. However, Acrobatics suffers no such penalty. 
 
 Defense is classified as follows:
-* [**Guarded**](#guarded) Defense, for which you gain `+1` [Edge](#edge) and reduces your Guarded by `-1`. During your Turn, you can spend `1` AP to gain `+1` Guarded, up to a maximum of `2`. 
-* **Regular Defense**, which costs `-1` AP. There are no boons or penalties to this Defense. 
+* [**Guarded**](#guarded) Defense grants you `1` [Edge](#edge) and costs `1` Guarded. During your Turn, you can spend `1` AP to gain `1` Guarded, up to a maximum of `2`. 
+* **Regular Defense**, which costs `1` AP. There are no boons or penalties to this Defense. 
 * If you have `0` AP left, you may make an **Emergency Defense**, which borrows `1` AP from your next Turn. You will start that future Turn with `1` AP less. You may make an Emergency Defense **only twice per Round**. 
 * If you have no Guarded, nor AP left *and* have already spent all Emergency Defenses, you can no longer Defend! In this case, the Attacker's Ob is always `1`. 
 
@@ -2410,7 +2399,7 @@ Defense is classified as follows:
 > An Attack that is noted as costing "`2` AP/Guarded" allows spending either `2` AP, OR `2` Guarded OR `1` AP and `1` Guarded to Defend. But in either case, to be allowed to even attempt the Defense, you must spend `2` points, in total. 
 
 ### AoE Defense
-Defending against [Area Of Effect](#area-of-effect) Attacks has the same Ob as the AoE Attack, plus one. If successful, you suffer only half (RD) of the AoE's Damage and effects. If effects cannot be reasonably halved, they can instead be avoided, altogether. If the AoE Attack has no Ob, treat it as if it has Ob `2`. This Defense works on a per-Character basis. Everyone affected must Defend themselves, although they may also [Defended by an ally](#defending-an-ally) to the same effect. 
+Defending against [Area Of Effect](#area-of-effect) Attacks has the same Ob as the AoE Attack, plus one. If successful, you suffer only half (RD) of the AoE's Damage and effects. If effects cannot be reasonably halved, they can instead be avoided, altogether. If the AoE Attack has no Ob, treat it as if it has Ob `2`. This Defense works on a per-Character basis. Everyone affected must Defend themselves, but may also be [Defended by an ally](#defending-an-ally) to the same effect. 
 
 > An Attacker uses an AoE Attack at Ob `2`. Having rolled their Attack Test, they determined their AoE Attack will deal `9` Burning damage to all foes around them. 
 >
@@ -2439,7 +2428,7 @@ What speed exactly that is, depends heavily on circumstance. As always, the GM's
 
 > In a sci-fi setting, an automated turret may have a tracking system that can easily keep up with targets moving at high speeds, which will only fail if the target performs some extreme maneuvers. 
 > 
-> In a medieval fantasy setting, even just someone in a full sprint may be fast enough to throw off an archer's aim. Someone on horse back, riding at speed may be very hard to hit with an arrow or a melee weapon. 
+> In a medieval fantasy setting, even just someone in a full sprint may be fast enough to throw off an archer's aim. Someone on horseback, riding at speed may be very hard to hit with an arrow or a melee weapon. 
 
 ## Momentum
 **Momentum** is a resource that benefits PCs. It ranges from `-20` to `+20` and usually starts at `0`. As the PCs make progress in a fight, they gain Momentum and as they suffer setbacks, they lose it. It is a resource that represents the PCs superiority - or the inverse - and is expected to be constantly in flux, like in a tug-of-war. 
@@ -2448,7 +2437,7 @@ The Momentum mechanics can make PCs feel very heroic! They allow them to finish 
 
 When Momentum reaches `+20`, **Heroic Acts** become available. Inversely, when Momentum reaches `-15`, **Desperate Measures** become available. They may be enacted at **any time during a PC's Turn** or at the **end of a foe's Turn**. 
 
-The pairing of a Heroic Act and its counter-part, a Desperate Measure, is called a [Momentum Action](#momentum-actions). 
+The pairing of a Heroic Act and its counterpart, a Desperate Measure, is called a [Momentum Action](#momentum-actions). 
 
 When you gain or lose Momentum, only the most significant change counts! Note that it is **impossible** to gain Momentum through Heroic Acts! With Desperate Measures, it *is* possible to gain Momentum, but only once, each use. 
 
@@ -2461,25 +2450,25 @@ When you gain or lose Momentum, only the most significant change counts! Note th
 | Successfully Attacking/hindering a foe: `+2` | PC or ally being successfully Attacked/hindered: `-2`       |
 | Helping another PC or ally: `+3`             | A foe helping *their* ally: `-3`                            |
 | Causing an Injury in a foe: `+3`             | PC or ally suffering an Injury: `-3`                        |
-| Slaying a feeble foe: `+5`                   | Ally struck down or PC brought to Death's Door: `-15`       |
-| Slaying a non-feeble foe: `+10`              | PC struck down `-40`                                        |
+| Slaying a feeble foe: `+3`                   | Ally struck down or PC brought to Death's Door: `-15`       |
+| Slaying a non-feeble foe: `+10`              | PC struck down: `-40`                                       |
 
 In the table above, "harm" means inflicting Damage, negative Conditions or in any way effectively causing problems for your opponent. 
 
 #### Momentum Actions
-**Momentum Actions** are comprised of a **Heroic Act** and its counter-part, a **Desperate Measure**. The list below contains all the Momentum Actions that are always available to the PCs. 
+**Momentum Actions** are comprised of a **Heroic Act** and its counterpart, a **Desperate Measure**. The list below contains all the Momentum Actions that are always available to the PCs. 
 
 | Heroic Act <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img>                                  | Heroic Act Momentum Shift | Heroic Act Description | Desperate Measure Description | Desperate Measure Momentum Shift | Desperate Measure <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
 | ---------------------------------------------------------------------------------------------------------------------- | ------------------------- | ---------------------- | ----------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------- |
-| Death Mark <br><img src="../../img/heroic-act_death-mark.svg" width="64px" height="64px"></img>                        | `-15`                     | Until the end of combat, a chosen enemy is [Marked](#marked). Every [Instance of Direct Damage](#damage--effects) they suffer causes them `+1` point of [Bleeding](#bleeding). This [Condition](#condition) cannot be removed normally. | Until the end of combat, a chosen **enemy and PC** are [Marked](#marked). Every [Instance of Direct Damage](#damage--effects) either suffers causes them `+1` point of [Bleeding](#bleeding). The effects from Death Pact and Damage over time effects do not trigger the Bleeding increase. This [Condition](#condition) cannot be removed normally, and ends automatically when one of the two Characters is struck down. Also, when that happens, the survivor gains `+10` [Temporary HP](#temporary-health-points). | `+15` | Death Pact <br><img src="../../img/desperate-measure_death-pact.svg" width="64px" height="64px"></img> |
+| Death Mark <br><img src="../../img/heroic-act_death-mark.svg" width="64px" height="64px"></img>                        | `-15`                     | Until the end of combat, a chosen enemy is [Marked](#marked). Every [Instance of Direct Damage](#damage--effects) they suffer causes them `+1` point of [Bleeding](#bleeding). This [Condition](#condition) cannot be removed normally. | Until the end of combat, a chosen **enemy and PC** are [Marked](#marked). Whenever either of thm suffer an [Instance of Direct Damage](#damage--effects), they also suffer `+1` point of [Bleeding](#bleeding). The effects from Death Pact and Damage over time effects do not trigger the Bleeding increase. This [Condition](#condition) cannot be removed normally, and ends automatically when one of the two Characters is struck down. Also, when that happens, the survivor gains `10` [Temporary HP](#temporary-health-points). | `+15` | Death Pact <br><img src="../../img/desperate-measure_death-pact.svg" width="64px" height="64px"></img> |
 | Finest Hour <br><img src="../../img/heroic-act_finest-hour.svg" width="64px" height="64px"></img>                      | `-30`                     | A PC of choice gets an immediate Turn, with `4` [AP](#action-points-ap). | All PCs get an immediate Turn, with `3` [AP](#action-points-ap), but also suffer `+3` points of [Bleeding](#bleeding). | `+20` | Final Hour <br><img src="../../img/desperate-measure_final-hour.svg" width="64px" height="64px"></img> |
-| Finish It! <br><img src="../../img/heroic-act_finish-it.svg" width="64px" height="64px"></img>                         | `-30`                     | A chosen PC launches an immediate Attack against a chosen foe, with `+1` [Edge](#edge). If successful, that foe suffers its `Injury count * 3` points of additional Psychic Damage, after all other Damage is resolved. | A chosen PC launches an immediate Attack against a chosen foe, with `+1` [Edge](#edge). If successful, the foe suffers its `Injury count * 4` points of additional Psychic Damage, after all other Damage is resolved. If the foe survives even after the additional Damage is applied, the PC suffers `(Injury count * 3) + 5` points of Psychic Damage. | `+10` | You or Me <br><img src="../../img/desperate-measure_you-or-me.svg" width="64px" height="64px"></img> |
-| Pre-Emptive Strikes <br><img src="../../img/heroic-act_pre-emptive-strikes.svg" width="64px" height="64px"></img>      | `-30`                     | For `2` Rounds, a chosen PC's first self-initiated [Attack Action](#Attacking) every Round costs no [AP](#action-points-ap)! | Until the end of combat, a chosen PC's first self-initiated [Attack Action](#Attacking) every Round costs no [AP](#action-points-ap), with `+1` [Edge](#edge). However, one foe gets the same boon, albeit without the Edge bonus! | `+30` | Martial Trance <br><img src="../../img/desperate-measure_breakout-strikes.svg" width="64px" height="64px"></img> |
-| Tactical Repositioning <br><img src="../../img/heroic-act_tactical-repositioning.svg" width="64px" height="64px"></img>| `-10`                     | All PCs may immediately re-position, moving up to `10` Fields, without triggering any [Opportunity Attacks](#opportunity-Attacks). Normal [movement rules](#combat-movement) apply. | All PCs may immediately re-position, moving up to `15` Fields, without triggering any [Opportunity Attacks](#opportunity-Attacks). Normal [movement rules](#combat-movement) apply. However, up to three foes immediately gain `+1`, or one foe `+3` [AP](#action-points-ap). | `+10` | Desperate Repositioning <br><img src="../../img/desperate-measure_desperate-repositioning.svg" width="64px" height="64px"></img> |
-| Unyielding <br><img src="../../img/heroic-act_unyielding.svg" width="64px" height="64px"></img>                        | `-20`                     | For `2` Rounds, a chosen PC may freely [Counter-Attack](#counter-Attack) all Attacks directed against them or an adjacent ally with `+1` [Edge](#edge). | Until the end of combat, a chosen PC may freely [Counter-Attack](#counter-Attack) all Attacks directed against them or an adjacent ally with `+1` [Edge](#edge). However up to `3` times per Round, all foes may now also freely [Counter-Attack](#counter-Attack) this PC's Attacks. The limit is a total across all foes, **not** for each foe individually. | `+20` | Cornered <br><img src="../../img/desperate-measure_cornered.svg" width="64px" height="64px"></img> |
+| Finish It! <br><img src="../../img/heroic-act_finish-it.svg" width="64px" height="64px"></img>                         | `-30`                     | A chosen PC launches an immediate Attack against a chosen foe, with `1` [Edge](#edge). If successful, that foe suffers its `Injury count * 3` points of additional Psychic Damage, after all other Damage is resolved. | A chosen PC launches an immediate Attack against a chosen foe, with `1` [Edge](#edge). If successful, the foe suffers its `Injury count * 4` points of additional Psychic Damage, after all other Damage is resolved. If the foe survives even after the additional Damage is applied, the PC suffers `(Injury count * 3) + 5` points of Psychic Damage. | `+10` | You or Me <br><img src="../../img/desperate-measure_you-or-me.svg" width="64px" height="64px"></img> |
+| Pre-Emptive Strikes <br><img src="../../img/heroic-act_pre-emptive-strikes.svg" width="64px" height="64px"></img>      | `-30`                     | For `2` Rounds, a chosen PC's first self-initiated [Attack Action](#Attacking) every Round costs no [AP](#action-points-ap)! | Until the end of combat, a chosen PC's first self-initiated [Attack Action](#Attacking) every Round costs no [AP](#action-points-ap), with `1` [Edge](#edge). However, one foe gets the same boon, albeit without the Edge bonus! | `+30` | Martial Trance <br><img src="../../img/desperate-measure_breakout-strikes.svg" width="64px" height="64px"></img> |
+| Tactical Repositioning <br><img src="../../img/heroic-act_tactical-repositioning.svg" width="64px" height="64px"></img>| `-10`                     | All PCs may immediately reposition, moving up to `10` Fields, without triggering any [Opportunity Attacks](#opportunity-Attacks). Normal [movement rules](#combat-movement) apply. | All PCs may immediately reposition, moving up to `15` Fields, without triggering any [Opportunity Attacks](#opportunity-Attacks). Normal [movement rules](#combat-movement) apply. However, up to three foes immediately gain `1`, or one foe `3` [AP](#action-points-ap). | `+10` | Desperate Repositioning <br><img src="../../img/desperate-measure_desperate-repositioning.svg" width="64px" height="64px"></img> |
+| Unyielding <br><img src="../../img/heroic-act_unyielding.svg" width="64px" height="64px"></img>                        | `-20`                     | For `2` Rounds, a chosen PC may freely [Counter-Attack](#counter-Attack) all Attacks directed against them or an adjacent ally with `1` [Edge](#edge). | Until the end of combat, a chosen PC may freely [Counter-Attack](#counter-Attack) all Attacks directed against them or an adjacent ally with `1` [Edge](#edge). However up to `3` times per Round, all foes may now also freely [Counter-Attack](#counter-Attack) this PC's Attacks. The limit is a total across all foes, **not** for each foe individually. | `+20` | Cornered <br><img src="../../img/desperate-measure_cornered.svg" width="64px" height="64px"></img> |
 | Get Off Me!                                                                                                            | `-10`                     | All foes adjacent to a chosen PC are pushed back `2` Fields and cannot resist this Forced-Movement. That PC may then move up to `4` Fields, without triggering [Opportunity Attacks](#opportunity-Attacks). | A chosen PC switches places with an adjacent foe, and may then move up to `4` Fields, without provoking [Opportunity Attacks](#opportunity-Attacks). The foe they switched with may react and launch an immediate free [Counter-Attack](#counter-Attack), but cannot prevent the PC from moving. | `+10` | Outta My Way! |
 | Toughened Up                                                                                                           | `-15`                     | You may distribute a total of `40` [Temporary HP](#temporary-health-points) across all PCs, limited to each having at most `10`. | All PCs gain `10` [Temporary HP](#temporary-health-points), limited to them having at most this amount, but also suffer `3` [Strain](#strain). | `+15` | Scarred Up |
-| Locked In <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | `-20` | For `2` Rounds, all of a single chosen PC's Self-Control Tests gain `+1` [Edge](#edge). | For `2` Rounds, all of a single chosen PC's Self-Control Tests **always succeed**, but once those Rounds have passed, they suffer `+2` [Strain](#strain) and begin their next Turn with `2` AP less! | `+20` | Frantic Focus <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
+| Locked In <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | `-20` | For `2` Rounds, all of a single chosen PC's Self-Control Tests gain `1` [Edge](#edge). | For `2` Rounds, all of a single chosen PC's Self-Control Tests **always succeed**, but once those Rounds have passed, they suffer `2` [Strain](#strain) and begin their next Turn with `2` AP less! | `+20` | Frantic Focus <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
 
 ## Throwing
 Throwing things is a special type of Action, that follows the rules outlined below. 
@@ -2500,7 +2489,7 @@ The steps to determine **distance** to throw are as follows:
 
 ### Throwing-Accuracy
 How likely the object is to impact where intended is determined by the distance to throw and the Character's Level in the [Throwing](#throwing-agistr) Skill. If throwing _at_ another Character, then they may Defend against the throw.
-* For every `5` Field interval, the Ob increases by `+1`. 
+* For every `5` Field interval, the Ob increases by `1`. 
   * That means up to `5` Fields the Ob is `1`. Starting at `6` Fields, up to and including `10` Fields the Ob is `2`. Starting at `11` Fields, the Ob is `3`, and so on.
 
 The steps to determine Ob to throw are as follows:
@@ -2524,7 +2513,7 @@ The [Damage Type](#damage-types) to use, depends on the type of object and how i
 > A Character with strength `5`, throwing a Bulk `3` object, can deal `10 = 5 * (3 - 1)` points of Damage. 
 
 ## Random Direction
-When determining random inaccuracies in Attacks, movements of other such effects, then a `D8` determines the direction. `1` is north and going clock-wise, a `2` is north-east, `3` east, and so on. 
+When determining random inaccuracies in Attacks, movements or other such effects, then a `D8` determines the direction. `1` is north and going clockwise, a `2` is north-east, `3` east, and so on. 
 
 For your convenience, you can refer to the following chart: 
 
@@ -2533,7 +2522,7 @@ For your convenience, you can refer to the following chart:
 # Travel & Terrain
 Whenever players are presented with an overworld map, with distinct locations marked on it and players ask, "how do we get from *here* to *there*?", the question of travel comes up. The exact specifics will depend on the GM's world, and their forms of travel. Walking there on foot is sure to be slower than flying by plane. Or perhaps travel can even be instantaneous, through magic and technology, in which case this chapter may be entirely irrelevant. 
 
-For the purposes of this chapter, the overworld map is expected to have a grid of either squares or hexagons overlaid on top of it, segmenting it into manageable chunks. You may choose an appropriate chunk-size yourself or take the suggested size of a `10km` or `6 mile` diameter square or hexagon. Either way, this unit will henceforth be referred to as an **Overworld Field**. 
+For the purposes of this chapter, the overworld map is expected to have a grid of either squares or hexagons overlaid on top of it, segmenting it into manageable chunks. You may choose an appropriate chunk-size yourself or take the suggested size of a `10km` or `6 mi` diameter square or hexagon. Either way, this unit will henceforth be referred to as an **Overworld Field**. 
 
 The following table suggests how long it might take to traverse a particular Overworld Field, based on its dominant terrain and assuming you are on foot. To translate these, see [Quarters of a Day](#quarters-of-a-day-qod). Also suggested are Obs for [hunting and foraging](#foraging--hunting), if you feature survival aspects in your game.
 
@@ -2552,13 +2541,13 @@ The following table suggests how long it might take to traverse a particular Ove
 Under normal circumstances, Characters may spend at most `3` QoDs traveling (on foot) before they need a [Full Rest](#resting) to carry on. Whether these QoDs are spent consecutively or with _short_ breaks in between, makes no difference. 
 
 ## Forced March
-It is possible to push on, for another QoD, at the cost of `+6` [Strain](#stamina--strain) to all Characters on Forced March. It is impossible to Forced-March twice in succession. 
+It is possible to push on, for another QoD, at the cost of `6` [Strain](#stamina--strain) to all Characters on Forced March. It is impossible to Forced-March twice in succession. 
 
 ## Enduring the Journey
-For every QoD of travel, Characters will need to consume one [ration](#general-assets). If they don't, they suffer `+1` [Strain](#stamina--strain). 
+For every QoD of travel, Characters will need to consume one [ration](#general-assets). If they don't, they suffer `1` [Strain](#stamina--strain). 
 
 ## Foraging & Hunting
-It is possible to hunt/forage for food while traveling, without losing time. You may make Tests of an approproately chosen Skill, with an Ob appropriate to the current Field of terrain. If successful, the number of Hits you achieve equals the number of [rations](#general-assets) you gain. 
+It is possible to hunt/forage for food while traveling, without losing time. You may make Tests of an appropriately chosen Skill, with an Ob appropriate to the current Field of terrain. If successful, the number of Hits you achieve equals the number of [rations](#general-assets) you gain. 
 
 # Appendix
 The appendix contains lists for reference only when needed. 
@@ -2716,7 +2705,7 @@ If you want to neutralize a Penalized Attribute, do so now, in advance of beginn
 If you want to neutralize a Penalized Attribute, do so now, in advance of beginning the procedure. 
 
 1. Roll `5D4`. 
-2. Row up your dice to form a line, then read them from one end to the other and note each value. The order in which they are written down, is the order in which they'll be applied to the Attributes. 
+2. Line up your dice to form and then read them from one end to the other, noting each value. The order in which they are written down, is the order in which they'll be applied to the Attributes. 
 3. Ensure Penalized Attributes have a Level less than `4`. 
 4. If you didn't neutralize a Penalized Attribute, choose one [Core Attribute](#core-favored-normal--penalized-attributes). Set its to Level `4`. 
 5. Count up the total of your values and subtract it from `13`.
@@ -2732,7 +2721,7 @@ If you want to neutralize a Penalized Attribute, do so now, in advance of beginn
 When choosing Skills, consider your Character's background. What fields of knowledge might they be well versed in? Which have they only dabbled in? What was their craft?
 * Choose `1` Skill at Level `4`. This is your Character's strongest Skill. 
 * Choose `3` Skills at Level `3`. 
-  * One of these must be a [Social](#social-skills) or [Knowledge](#knowledge-skills) Skill. This is something your Character is particularly knowledgable about. 
+  * One of these must be a [Social](#social-skills) or [Knowledge](#knowledge-skills) Skill. This is something your Character is particularly knowledgeable about. 
 * Choose `1` universal [Language](#languages) that will allow you to communicate with the other PCs. Although you need only worry about this, *if your GM does*. 
 * You can now spend **`8`** points to freely *learn* additional Skills and raise their Level, with the following limitations:
   * No Skill Level can be higher than `3`, or less than `1`. 
@@ -2761,7 +2750,7 @@ The following list does not and cannot aim to be a complete listing of all possi
 ### General Assets
 The following is a non-exhaustive list of general Assets. Just because an Asset you're looking for isn't listed here, doesn't mean it cannot exist! You are encouraged to think creatively and to [Invent](strive-core.md#invention-projects) your own!
 
-In the following table, `Q` refers to the Quality of the Asset. See also the [Crafting](#projects) rules. For normal every-day Assets, substitute `Q` with `2`.
+In the following table, `Q` refers to the Quality of the Asset. See also the [Crafting](#projects) rules. For normal everyday Assets, substitute `Q` with `2`.
 
 When looking up products for Crafting, the specific tools and materials required for the Craft are not noted here. Those will be determined by the GM. Think creatively - *how could you make the thing?* *What materials and tools do you have available?*
 
@@ -2785,24 +2774,24 @@ Performing acrobatic feats, such as jumping, tumbling and climbing, without inju
 
 | Level | Name                 | AP | Ob      | Description        |
 | ----- | -------------------- | -- | ------- | ------------------ |
-| 1     | Deft Evasion         |    |         | **Passive**: While not wearing any [Armor](#armor-assets) with Bulk `2+`, and not wielding a shield of Bulk `2+`, gain `+1` [Edge](#edge) to any [Defense Test](#defending) made using this Skill and increase your [Stability](#stability-stabil) by `+1`! |
-| 2     | Wind Out Of It       | 2  | 2       | When hit by an Attack, lose `-1` [Stamina](#stamina--strain), wind out of the hit and... <br> `≤ 1`: suffer `3` points of Damage less. <br> `= 2`: suffer `5` points of Damage less <br> `≥ 3`: suffer `8 or half (RU)` Damage less, picking whichever number is higher. <br>The resulting Damage cannot be less than `0`. |
+| 1     | Deft Evasion         |    |         | **Passive**: While not wearing any [Armor](#armor-assets) with Bulk `2+`, and not wielding a shield of Bulk `2+`, gain `1` [Edge](#edge) to any [Defense Test](#defending) made using this Skill and increase your [Stability](#stability-stabil) by `1`! |
+| 2     | Wind Out Of It       | 2  | 2       | When hit by an Attack, lose `1` [Stamina](#stamina--strain), wind out of the hit and... <br> `≤ 1`: suffer `3` points of Damage less. <br> `= 2`: suffer `5` points of Damage less <br> `≥ 3`: suffer `8 or half (RU)` Damage less, picking whichever number is higher. <br>The resulting Damage cannot be less than `0`. |
 
 #### Berserking (Tough/Tough)
 Whether as a well-honed skill and way of life, or through a disappointing childhood of misery and pain, Berserking is a Skill for fighting angrily and recklessly. It allows a fighter to keep fighting at surprising strength, even when wounded. 
 
 | Level | Name                 | AP | Ob      | Description        |
 | ----- | -------------------- | -- | ------- | ------------------ |
-| 0     | Reckless Assault     | 1  |         | Gain `+1` [Edge](#edge) for your next Attack. Suffer a `-1D` penalty to all [Defense Tests](#defending) until the start of your next Turn. |
-| 1     | Grit Your Teeth      |    |         | **Reaction**: Upon suffering an [Injury](#injury), gain an *additional* [Grit Point](#grit-points), but at the cost of `+1` [Strain](#stamina--strain)! |
-| 1     | Hit me? Hit you!     | 1  |         | **Reaction**: Upon suffering Damage, immediately hit your Attacker back, dealing `Str` Bludgeoning Damage to them. Lose `-1` [Stamina](#stamina--strain)! |
-| 1     | The Blood Quickens!  | 1  |         | Increase your [Stamina](#stamina--strain) by `+1` for every point in [Bleeding](#bleeding) you currently have, but also increase your Bleeding by `+1`! |
-| 2     | Pain is Strength     | 2  |         | **Reaction** Upon successfully Attacking a foe, for every active [Injury](#injury) you currently have, deal <br> `≤ 1`: `2` Bludgeoning <br> `= 2`: `4` Bludgeoning <br> `≥ 3`: `6` Bludgeoning <br> as additional Damage. You lose `-1` [Stamina](#stamina--strain). |
+| 0     | Reckless Assault     | 1  |         | Gain `1` [Edge](#edge) for your next Attack. Suffer a `-1D` penalty to all [Defense Tests](#defending) until the start of your next Turn. |
+| 1     | Grit Your Teeth      |    |         | **Reaction**: Upon suffering an [Injury](#injury), gain an *additional* [Grit Point](#grit-points), but causes `1` [Strain](#stamina--strain)! |
+| 1     | Hit me? Hit you!     | 1  |         | **Reaction**: Upon suffering Damage, immediately hit your Attacker back, dealing `Str` Bludgeoning Damage to them. Lose `1` [Stamina](#stamina--strain)! |
+| 1     | The Blood Quickens!  | 1  |         | Increase your [Stamina](#stamina--strain) by `1` for every point in [Bleeding](#bleeding) you currently have, but also increase your Bleeding by `+1`! |
+| 2     | Pain is Strength     | 2  |         | **Reaction** Upon successfully Attacking a foe, for every active [Injury](#injury) you currently have, deal <br> `≤ 1`: `2` Bludgeoning <br> `= 2`: `4` Bludgeoning <br> `≥ 3`: `6` Bludgeoning <br> as additional Damage. You lose `1` [Stamina](#stamina--strain). |
 | 3     | Injury Collector     | 0  | 2       | **Reaction**: Upon suffering an [Injury](#injury), suffer an **additional** Injury and its Grit Point, and immediately set both Injuries to Treated. |
 
 | Level | Heroic Act <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | Heroic Act Momentum Shift | Heroic Act Description | Desperate Measure Description | Desperate Measure Momentum Shift | Desperate Measure <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
 | ----- | ------------------------------------------------------------------------------------- | ------------------------- | ---------------------- | ----------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------- |
-| 4     | I LOVE PAIN | `-20` | **You** gain `+1` [Grit Point](#grit-points) for every [Injury](#injury) **you** currently have. | **You** and one chosen PC gain `+1` [Grit Point](#grit-points) for every [Injury](#injury) **you** currently have. You both suffer `+3` [Strain](#stamina--strain). | `+20` | SHARE THE PAIN |
+| 4     | I LOVE PAIN | `-20` | **You** gain `1` [Grit Point](#grit-points) for every [Injury](#injury) **you** currently have. | **You** and one chosen PC gain `1` [Grit Point](#grit-points) for every [Injury](#injury) **you** currently have. You both suffer `3` [Strain](#stamina--strain). | `+20` | SHARE THE PAIN |
 
 #### Driving (Awar/Wit)
 The ability to drive a (motorized) vehicle. 
@@ -2860,7 +2849,7 @@ For any ally next to you, who's also using a shield, you both gain `+1D` on your
 
 | Level | Heroic Act <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | Heroic Act Momentum Shift | Heroic Act Description | Desperate Measure Description | Desperate Measure Momentum Shift | Desperate Measure <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
 | ----- | ------------------------------------------------------------------------------------- | ------------------------- | ---------------------- | ----------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------- |
-| 4     | Launch! | `-15` | An adjacent ally jumps onto your shield, as you brace yourself and then, in a fluid motion, launch them over you. This way, your ally may travel up to your `Strength` Fields, without provoking [Attacks of Opportunity](#opportunity-Attacks). If they land adjacent to a foe, they may make an immediate free Attack against that foe. | An adjacent ally jumps onto your shield, as you brace yourself and then, with all your might, in a fluid motion, launch them over you. This way, your ally may travel up to your `Strength * 2` Fields, without provoking [Attacks of Opportunity](#opportunity-Attacks). If they land adjacent to a foe, they may make an immediate free Attack against that foe, with `+1` [Edge](#edge). *However*, **you** suffer `+3` [Strain](#stamina--strain). | `+15` | Strained Launch |
+| 4     | Launch! | `-15` | An adjacent ally jumps onto your shield, as you brace yourself and then, in a fluid motion, launch them over you. This way, your ally may travel up to your `Strength` Fields, without provoking [Attacks of Opportunity](#opportunity-Attacks). If they land adjacent to a foe, they may make an immediate free Attack against that foe. | An adjacent ally jumps onto your shield, as you brace yourself and then, with all your might, in a fluid motion, launch them over you. This way, your ally may travel up to your `Strength * 2` Fields, without provoking [Attacks of Opportunity](#opportunity-Attacks). If they land adjacent to a foe, they may make an immediate free Attack against that foe, with `1` [Edge](#edge). *However*, **you** suffer `3` [Strain](#stamina--strain). | `+15` | Strained Launch |
 
 #### Trapping (Awar/Wit)
 Setting traps in places where they're difficult to detect and the ability to disarm them. Used to set traps such as bear traps, pits filled with spikes, land mines and so on.
@@ -2922,12 +2911,12 @@ Speaking commands with booming authority.
 
 | Level | Name                   | AP | Ob      | Description        |
 | ----- | ---------------------- | -- | ------- | ------------------ |
-| 0     | Focus!                 | 1  | 1       | <br> `≤ 1`: Grant another Character `+1D` for their next Test. <br> `= 2`: Grant another Character `+2D` for their next Test. <br> `≥ 3`: Grant another Character `+1` Edge for their next Test. <br> Suffer `-1` [Stamina](#stamina--strain). |
+| 0     | Focus!                 | 1  | 1       | Spend `1` [Stamina](#stamina--strain) <br> `≤ 1`: Grant another Character `+1D` for their next Test. <br> `= 2`: Grant another Character `+2D` for their next Test. <br> `≥ 3`: Grant another Character `1` Edge for their next Test. |
 | 0     | Shake It Off!          | 2  | 2       | Remove another Character's [Exhausted](#exhausted) or [Terrified](#terrified) [Condition](#condition). |
 | 0     | Taunt                  | 2  | Opposed by [Self-Control](#self-control-toughwit) | <br> `≤ 1`: Force a designated target to Attack *you* on their next Turn. <br> `= 2`: Force a designated target to Attack *you* on their next Turn, at Ob `+1`. <br> `≥ 3`: Force up to two designated targets to Attack *you* on their next Turn, at Ob `+1`. |
 | 1     | Hit That One!          | 1  |         | [Mark](#marked) a ST of choice. Moving your Mark to a different target, clears it from the previous one. |
 | 1     | Back Off, Fool!        | 1  | Opposed by [Toughness](#toughness-tough) | <br> `≤ 1`: Force a designated target to back away from you for `1` Field. <br> `= 2`: Force a designated target to back away from you for `2` Fields. <br> `≥ 3`: Force up to two designated targets to back away from you for `2` Fields. |
-| 2     | Deep Lungs             |    | 2       | Once per Round, immediately grant yourself `+1` [AP](#action-points-ap), but suffer `-1` [Stamina](#stamina--strain). |
+| 2     | Deep Lungs             |    | 2       | Once per Round, immediately regain `1` [AP](#action-points-ap), at the cost of `1` [Stamina](#stamina--strain). |
 
 ##### Commanding Specialization - Taskmaster
 Ensuring others perform to expectation - regardless of whether they want to.
@@ -2937,13 +2926,13 @@ Requirement: Commanding Level `4`; A position of authority.
 | Level | Name                   | AP | Ob      | Description        |
 | ----- | ---------------------- | -- | ------- | ------------------ |
 | 0     | Put Your Back Into It! | 1  | 2       | **Reaction**: Upon an ally [Force Moving](#forced-movement) another Character, increase the distance by your Hits past the Ob you achieve. |
-| 0     | Protect Me!            | 1  | /       | **Reaction**: Upon being Attacked, force an ally adjacent to you to defend to defend in your stead and grant them `+1` [Edge](#edge) for the Defense Test. |
+| 0     | Protect Me!            | 1  | /       | **Reaction**: Upon being Attacked, force an ally adjacent to you to Defend you, in your stead and grant them `1` [Edge](#edge) for the Defense Test. |
 | 1     | You! Attack Already!   | 1  | 3       | An ally of choice gains `+1D` on their next Attack Test, which they must immediately make against a ST, within reach. You may choose the target in question, or let your ally decide. But they *must* Attack! This Attack does **not** cost your ally any additional [AP](#action-points-ap)! |
 | 2     | Faster, You Slouch!    | 2  | 2       | An ally of choice is [Hasted](#hasted) for `1` Round. |
 
 | Level | Heroic Act <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | Heroic Act Momentum Shift | Heroic Act Description | Desperate Measure Description | Desperate Measure Momentum Shift | Desperate Measure <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
 | ----- | ------------------------------------------------------------------------------------- | ------------------------- | ---------------------- | ----------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------- |
-| 4     | You Die When I Say! | `-35` | An ally of choice is marked. When their HP are about to be reduced to `0`, they are instead reduced to `1`. Your ally does not die, but suffers `+5` [Strain](#stamina--strain)! Only one ally may be marked in this way, at the same time. When this Heroic Act is used again, its mark replaces the previous one. | An ally of choice is marked. When their HP are about to be reduced to `0`, they are instead set to your own HP in that moment, plus `10` [Temporary HP](#temporary-health-points) and your HP are reduced to `1`. You suffer `+3` [Strain](#stamina--strain). Only one ally may be marked in this way, at the same time. When this Desperate Measure is used again, its mark replaces the previous one. | `+10` | I Take The Fall! |
+| 4     | You Die When I Say! | `-35` | An ally of choice is marked. When their HP are about to be reduced to `0`, they are instead reduced to `1`. Your ally does not die, but suffers `5` [Strain](#stamina--strain)! Only one ally may be marked in this way, at the same time. When this Heroic Act is used again, its mark replaces the previous one. | An ally of choice is marked. When their HP are about to be reduced to `0`, they are instead set to your own HP in that moment, plus `10` [Temporary HP](#temporary-health-points) and your HP are reduced to `1`. You suffer `3` [Strain](#stamina--strain). Only one ally may be marked in this way, at the same time. When this Desperate Measure is used again, its mark replaces the previous one. | `+10` | I Take The Fall! |
 
 #### Entertainment (Agi/Wit)
 The ability to juggle, perform tricks with cards, to perform "magic" tricks and such - anything requiring nimble fingers and flashy presentation, for the entertainment of others. 
@@ -2964,14 +2953,14 @@ Of course, this begs the question - how to know if another Character *is* lying?
 
 If you are trying to convince someone else to act or behave a certain way, they may Oppose this with [Self-Control](#self-control-toughwit). You may also try to intimidate someone else to the same effect. Whether you succeed should largely depend on whether circumstance favors your side. You may also intimidate someone by blackmailing them. But whether you succeed depends on whether you can prove your threats aren't empty. 
 
-Successfully persuading someone should rarely yield an absolute result. Even if your attempt has scored many Hits and your words are masterfully spoken, another Character may still remain sceptical. They may believe your words, but you won't change their entire way of thinking *just like that*. Like real people in the real world, the other Character may ponder your words for a while before agreeing or even disagreeing. But they are likely open to further conversation.
+Successfully persuading someone should rarely yield an absolute result. Even if your attempt has scored many Hits and your words are masterfully spoken, another Character may still remain skeptical. They may believe your words, but you won't change their entire way of thinking *just like that*. Like real people in the real world, the other Character may ponder your words for a while before agreeing or even disagreeing. But they are likely open to further conversation.
 
 #### Riding (Agi/Awar)
-Riding and controling a mount. In and outside of [Combat](#combat), a rider will inherit the [Speed](#combat-movement) of the mount they're on. 
+Riding and controlling a mount. In and outside of [Combat](#combat), a rider will inherit the [Speed](#combat-movement) of the mount they're on. 
 
 | Level | Name                 | AP | Ob     | Description        |
 | ----- | -------------------- | -- | ------ | ------------------ |
-| 1     | Spur                 | 1  | 1      | Your mount gains `+2` AP. You and your mount suffer `+1` [Strain](#stamina--strain). May only be used once per Round. |
+| 1     | Spur                 | 1  | 1      | Your mount gains `2` AP. You and your mount suffer `1` [Strain](#stamina--strain). May only be used once per Round. |
 | 3     | Mounted Charge       | 3  | 3      | Perform a mounted charge Attack, moving up to `3` AP worth of distance, launch a free Attack on a ST along the path and deal an additional... <br> `≤ 1`: `3` points of Bludgeoning Damage. <br> `= 2`: `6` points of Bludgeoning Damage. <br> `≥ 3`: `10` points of Bludgeoning Damage. |
 
 #### Self-Control (Tough/Wit)
@@ -2981,7 +2970,7 @@ Mastery of one's own impulses. Used to stay awake past the point of exhaustion a
 These Skills have a dominant mental aspect and are strongly related to a Character's *mental Attributes*. 
 
 #### Architecture (Awar/Wit)
-Analysing and planning buildings. Discerning weak points in a structure. 
+Analyzing and planning buildings. Discerning weak points in a structure. 
 
 #### Archeology (Awar/Wit)
 An eye for historic detail, the ability to date such things and the capacity to plan and lead archeological digs and expeditions. 
@@ -2997,8 +2986,8 @@ Types/families are the broad terms that describe multiple specific creatures as 
 
 | Level | Name                 | AP | Ob      | Description        |
 | ----- | -------------------- | -- | ------- | ------------------ |
-| 1     | I Know Your Weakness | /  | /       | **Passive**: Every creature has weak-points. You know how to aim for them and deal `+4` points of Pure Damage on a successful Attack, *if* this is a creature of the category you are familar with. |
-| 2     | I Know Your Strength | 1  | 2       | **Reaction**: When you are hit by a creature you are familiar with, you suffer...<br> `≤ 1`: `2` <br> `= 2`: `3` <br> `≥ 3`: `5` <br>...fewer points of Damage, *if* this is a creature of the category you are familar with. Their effective Damage against you cannot be reduced to less than `1` by this. |
+| 1     | I Know Your Weakness | /  | /       | **Passive**: Every creature has weak-points. You know how to aim for them and deal `+4` points of Pure Damage on a successful Attack, *if* this is a creature of the category you are familiar with. |
+| 2     | I Know Your Strength | 1  | 2       | **Reaction**: When you are hit by a creature you are familiar with, you suffer...<br> `≤ 1`: `2` <br> `= 2`: `3` <br> `≥ 3`: `5` <br>...fewer points of Damage, *if* this is a creature of the category you are familiar with. Their effective Damage against you cannot be reduced to less than `1` by this. |
 
 | Level | Heroic Act <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | Heroic Act Momentum Shift | Heroic Act Description | Desperate Measure Description | Desperate Measure Momentum Shift | Desperate Measure <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
 | ----- | ------------------------------------------------------------------------------------- | ------------------------- | ---------------------- | ----------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------- |
@@ -3017,7 +3006,7 @@ Knowledge about past events and locations. Make note of specific historical know
 
 | Level | Heroic Act <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | Heroic Act Momentum Shift | Heroic Act Description | Desperate Measure Description | Desperate Measure Momentum Shift | Desperate Measure <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
 | ----- | ------------------------------------------------------------------------------------- | ------------------------- | ---------------------- | ----------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------- |
-| 3     | I Have Read Your Doom | `-20` | Recite, with zealous ferocity, ancient lore that strikingly paints the doom of a single, chosen foe. *If* they are a sapient being that can understand you, they become [Terrified](#terrified) of you, for `1` Round. *If not*, then your calamitous prognostications inspire your allies. All *other* PCs and allies gain `+1` [Edge](#edge) to their next Test, until the end of the Round. | Recite, with zealous ferocity, ancient lore that strikingly paints the doom of **all**. *Any* sapient being that can understand you and who is **not an ally**, becomes [Terrified](#terrified) of you, for `1` Round. *However*, your calamitous prognostications dampen your allies' spirits. They suffer `+1` Ob for their next Test, until the end of the Round. | `+10` | Doom Is Upon Us! |
+| 3     | I Have Read Your Doom | `-20` | Recite, with zealous ferocity, ancient lore that strikingly paints the doom of a single, chosen foe. *If* they are a sapient being that can understand you, they become [Terrified](#terrified) of you, for `1` Round. *If not*, then your calamitous prognostications inspire your allies. All *other* PCs and allies gain `1` [Edge](#edge) to their next Test, until the end of the Round. | Recite, with zealous ferocity, ancient lore that strikingly paints the doom of **all**. *Any* sapient being that can understand you and who is **not an ally**, becomes [Terrified](#terrified) of you, for `1` Round. *However*, your calamitous prognostications dampen your allies' spirits. They suffer `+1` Ob for their next Test, until the end of the Round. | `+10` | Doom Is Upon Us! |
 
 #### Law and politics (Wit/Wit)
 The ability to understand laws and politics. 
@@ -3045,7 +3034,7 @@ The ability to tell flora and fauna apart and to know of their attributes, such 
 
 | Level | Heroic Act <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | Heroic Act Momentum Shift | Heroic Act Description | Desperate Measure Description | Desperate Measure Momentum Shift | Desperate Measure <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
 | ----- | ------------------------------------------------------------------------------------- | ------------------------- | ---------------------- | ----------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------- |
-| 3     | Pack Tactics | `-30` | All PCs may immediately and freely Attack the same, single chosen foe. If the foe is struck down, all PCs earn `+1` [AP](#action-points-ap). | All *other* PCs may immediately and freely Attack the same, single chosen foe. If the foe is struck down, all *other* PCs earn `+2` [AP](#action-points-ap). *However*, if the foe survives, then all *other* PCs suffer `+1` [Strain](#stamina--strain) and until the end of combat, **you** suffer `+1` Ob to Attacks against that foe. | `+20` | Hunter's Remorse |
+| 3     | Pack Tactics | `-30` | All PCs may immediately and freely Attack the same, single chosen foe. If the foe is struck down, all PCs earn `1` [AP](#action-points-ap). | All *other* PCs may immediately and freely Attack the same, single chosen foe. If the foe is struck down, all *other* PCs earn `2` [AP](#action-points-ap). *However*, if the foe survives, then all *other* PCs suffer `1` [Strain](#stamina--strain) and until the end of combat, **you** suffer `+1` Ob to Attacks against that foe. | `+20` | Hunter's Remorse |
 
 #### Mysticism and Religion (Wit/Wit)
 Knowledge about religions, legends and myths. May be used to recall knowledge about mythical creatures, artifacts and locations, as well as understand the local religion more easily. 
@@ -3065,14 +3054,14 @@ This Skill may also find use in forensics, to identify poisons or the type of we
 
 | Level | Heroic Act <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | Heroic Act Momentum Shift | Heroic Act Description | Desperate Measure Description | Desperate Measure Momentum Shift | Desperate Measure <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
 | ----- | ------------------------------------------------------------------------------------- | ------------------------- | ---------------------- | ----------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------- |
-| 4     | Immediate Response | `-25` | **You** may immediately move up to `5` Fields and treat a chosen Character without needing [Medical Supplies](#general-assets) and without triggering [Opportunity Attacks](#opportunity-Attacks). You get `+1` [Edge](#edge) for the treatment attempt. This does not cost you any [AP](#action-points-ap). | **You** may immediately move up to `10` Fields and treat a chosen Character without needing [Medical Supplies](#general-assets) and without triggering [Opportunity Attacks](#opportunity-Attacks). You get `+2` [Edge](#edge) for the treatment attempt. This does not cost you any [AP](#action-points-ap). *However*, **you** suffer `+1` [Injury](#injury) *after* the treatment attempt. | `+15` | Panic Medic |
+| 4     | Immediate Response | `-25` | **You** may immediately move up to `5` Fields and treat a chosen Character without needing [Medical Supplies](#general-assets) and without triggering [Opportunity Attacks](#opportunity-Attacks). You get `1` [Edge](#edge) for the treatment attempt. This does not cost you any [AP](#action-points-ap). | **You** may immediately move up to `10` Fields and treat a chosen Character without needing [Medical Supplies](#general-assets) and without triggering [Opportunity Attacks](#opportunity-Attacks). You get `2` [Edge](#edge) for the treatment attempt. This does not cost you any [AP](#action-points-ap). *However*, **you** suffer `1` [Injury](#injury) *after* the treatment attempt. | `+15` | Panic Medic |
 
 #### Surgery (Agi/Wit)
 The ability to invasively treat ailments without making things worse for the patient. 
 
 Failing a Test of this Skill while treating a patient, causes the patient to suffer `N` [Slashing based Injuries](#damage-types), where *N* is the number of Hits that were still needed to reach the Ob.
 
-> Failing a Test at Ob `3`, by having achieved only `1` Hit, means the patient now suffers `+2` Injuries. 
+> Failing a Test at Ob `3`, by having achieved only `1` Hit, means the patient now suffers `2` Injuries. 
 
 This Skill may also find use in forensics, to identify poisons or the type of weapon that inflicted a wound. The Ob will depend on the rarity of the poison/weapon and will be determined by the GM. At the cost of `1` [Medical Supplies](#general-assets), finger prints, organic samples like blood and similar can be retrieved and identified. 
 
@@ -3090,13 +3079,13 @@ This governs the understanding of what makes defensive structures effective and 
 | 0     | Breakthrough Stratagem | 1  | 0      | Turn a Key Zone into a Breakthrough Zone, replacing all its effects. All enemies inside the zone, who are Attacked, may also be [Knocked back](#forced-movement), by `Hits` Fields. |
 | 0     | Designate Key Zone     | 1  |        | **Concentration (2)**: Designate a zone up to `4` Fields in radius (i.e. `8` in diameter), up to `15` Fields far away. If such a zone already exists, it may be moved, retaining its currents effects. You instruct your allies to get the most out of this area. Once you designate a type for it, they *will* know what to do. Effects from allies' zones do not stack with this one, if their zone is of the same type. |
 | 1     | Killzone Stratagem     | 1  |        | Turn a Key Zone into a Killzone, replacing all its effects. All enemies inside the zone are [Marked](#marked) for one Round. |
-| 1     | Trenchline Stratagem   | 1  | 0      | Turn a Key Zone into a Trenchline Zone, replacing all its effects. All Damage you and your allies within the zone suffer is reduced by `Hits * 2`. Also, your and your allies' [Stability](#stability-stabil) is increased by `+2` while in the zone. |
+| 1     | Trenchline Stratagem   | 1  | 0      | Turn a Key Zone into a Trenchline Zone, replacing all its effects. All Damage you and your allies within the zone suffer is reduced by `Hits * 2`. Also, your and your allies' [Stability](#stability-stabil) is increased by `2` while in the zone. |
 | 2     | Fear Stratagem         | 1  | 0      | Turn a Key Zone into a Zone of Fear, replacing all its effects. All enemies inside this zone, who suffer Damage must succeed a [Self-Control](#self-control-toughwit) Test at Ob equal to your `Hits`, or else become [Terrified](#terrified) of you and your allies inside the zone. |
-| 2     | Recovery Stratagem     | 1  |        | Turn a Key Zone into a Recovery Zone, replacing all its effects. You and all allies inside this zone regain `+1` [Stamina](#stamina--strain) and `Hits` as [HP](#health-points-hp), every Tick, before Damage over time Tick effects. |
+| 2     | Recovery Stratagem     | 1  |        | Turn a Key Zone into a Recovery Zone, replacing all its effects. You and all allies inside this zone regain `1` [Stamina](#stamina--strain) and `Hits` as [HP](#health-points-hp), every Tick, before Damage over time Tick effects. |
 
 | Level | Heroic Act <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | Heroic Act Momentum Shift | Heroic Act Description | Desperate Measure Description | Desperate Measure Momentum Shift | Desperate Measure <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
 | ----- | ------------------------------------------------------------------------------------- | ------------------------- | ---------------------- | ----------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------- |
-| 4     | Take and Hold! <br><img src="../../img/heroic-act_take-and-hold.svg" width="64px" height="64px"></img> | `-30` | Designate an area up to `5` Fields in diameter that lasts `3` Rounds. Any PC and ally inside this zone can make `1` free Defense Test and gains `+1` [Edge](#edge) for it. If such a zone already exists, it is replaced with the new one. Momentum gain clarification: the first Defense Test of a PC within the zone is **not** eligible to gain Momentum. | Designate an area up to `10` Fields in diameter. Until the end of combat, any PC and ally inside this zone receives `+1` [Edge](#edge) for every Defense Test and may freely [Counter-Attack](#counter-Attack) every Attack directed against them, up to `2` times per Round. But every PC and ally *outside* this zone suffers `+1` Ob for **every Test**. If such a zone already exists, it is replaced with the new one. Momentum gain clarification: Defense Tests inside the zone are **never** eligible to gain Momentum. | `+30` | Not A Step Back! <br><img src="../../img/desperate-measure_not-a-step-back.svg" width="64px" height="64px"></img> |
+| 4     | Take and Hold! <br><img src="../../img/heroic-act_take-and-hold.svg" width="64px" height="64px"></img> | `-30` | Designate an area up to `5` Fields in diameter that lasts `3` Rounds. Any PC and ally inside this zone can make `1` free Defense Test and gains `1` [Edge](#edge) for it. If such a zone already exists, it is replaced with the new one. Momentum gain clarification: the first Defense Test of a PC within the zone is **not** eligible to gain Momentum. | Designate an area up to `10` Fields in diameter. Until the end of combat, any PC and ally inside this zone receives `1` [Edge](#edge) for every Defense Test and may freely [Counter-Attack](#counter-Attack) every Attack directed against them, up to `2` times per Round. But every PC and ally *outside* this zone suffers `+1` Ob for **every Test**. If such a zone already exists, it is replaced with the new one. Momentum gain clarification: Defense Tests inside the zone are **never** eligible to gain Momentum. | `+30` | Not A Step Back! <br><img src="../../img/desperate-measure_not-a-step-back.svg" width="64px" height="64px"></img> |
 
 ### Artisan Skills
 All artisan Skills require a mix of physical and mental Attributes, for the purpose of creating a wide variety of things. Mechanically speaking, these are [Crafting](#projects) Skills.
@@ -3125,19 +3114,19 @@ The boons from meals do not stack. Eating a second meal will have it override al
 
 | Level | Heroic Act <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | Heroic Act Momentum Shift | Heroic Act Description | Desperate Measure Description | Desperate Measure Momentum Shift | Desperate Measure <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
 | ----- | ------------------------------------------------------------------------------------- | ------------------------- | ---------------------- | ----------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------- |
-| 4     | Spiked Your Food | `-10` | All *other* PCs regain `+2` [Stamina](#stamina--strain). | All *other* PCs regain `+5` [Stamina](#stamina--strain) and gain `+5` [Temporary HP](#temporary-health-points), but also suffer `+1` [Poisoned](#poisoned). | `+15` | Spiked Your Food A LOT |
+| 4     | Spiked Your Food | `-10` | All *other* PCs regain `2` [Stamina](#stamina--strain). | All *other* PCs regain `5` [Stamina](#stamina--strain) and gain `5` [Temporary HP](#temporary-health-points), but also suffer `+1` [Poisoned](#poisoned). | `+15` | Spiked Your Food A LOT |
 
 ## List of Character Traits
 The following is a list of all [Character Traits](#character-traits) of the core rules. 
 
 ### Competitive Tosser
-You can throw objects `+4` Fields far, regardless of their Bulk and gain `+1` [Edge](#edge) for all [Throwing](#throwing) Tests.
+You can throw objects `+4` Fields far, regardless of their Bulk and gain `1` [Edge](#edge) for all [Throwing](#throwing) Tests.
 
 ### Dual Wielder
 Gain the ability to effectively use two weapons at the same time. When making successful Attacks with one weapon, add half (RU) of the other's Damage to Attacks and gain `+1D` for Defense Tests made.
 
 ### Deep Lungs
-Raise your maximum Stamina by `+5`. 
+Raise your maximum Stamina by `5`. 
 
 ### Gritty
 Whenever you gain Grit Points, gain `+1` more.
@@ -3146,10 +3135,10 @@ Whenever you gain Grit Points, gain `+1` more.
 Can maintain `+1` [Concentration](#concentration) effect simultaneously.
 
 ### Flows Like Water
-Gain the ability to re-direct a Forced-Movement onto an adjacent Character, at the cost of `-1` AP.
+Gain the ability to re-direct a Forced-Movement onto an adjacent Character, at the cost of `1` AP.
 
 ### Inconspicuous
-Gain `+1` [Edge](#edge) for [Stealth](#stealth-agiawar) Tests. 
+Gain `1` [Edge](#edge) for [Stealth](#stealth-agiawar) Tests. 
 
 ### Innate Armor
 Whether naturally tough-skinned or artificially enhanced, your hide proves especially resistant against a chosen [type of Damage](#damage-types), with `+3` points of armor. 
@@ -3158,7 +3147,7 @@ Whether naturally tough-skinned or artificially enhanced, your hide proves espec
 All your Melee Attacks can be used against targets up to two Fields away. You effectively implicitly gain the [Long Reach Weapon Trait](#foundational-weapon-traits) for all Attacks.
 
 ### Mind Bastion
-Your mind is particularly fortified. Once per Round, Resist up to `6` Psychic Damage or gain `+1` [Edge](#edge) on a Test to resist or shrug off [Berserk](#berserk), [Drug-Addicted](#drug-addicted), [Jealous](#jealous), [Pacified](#pacified) and [Terrified](#terrified). 
+Your mind is particularly fortified. Once per Round, Resist up to `6` Psychic Damage or gain `1` [Edge](#edge) on a Test to resist or shrug off [Berserk](#berserk), [Drug-Addicted](#drug-addicted), [Jealous](#jealous), [Pacified](#pacified) and [Terrified](#terrified). 
 
 ### Productive
 Whenever you Craft Assets, you produce twice as many.
@@ -3170,7 +3159,7 @@ Improve your [Base Initiative](#base-initiative-bi) by `+5`
 Every trap you lay in advance is `+1` Ob harder to detect and will deal an additional `+5` points of Pure damage.
 
 ### Shrugs-A-Lot
-For a Test to Shrug Off a [Condition](#condition), you may add `+1` [Edge](#edge) at the cost of `-1` [Stamina](#stamina--strain).
+For a Test to Shrug Off a [Condition](#condition), you may add `1` [Edge](#edge) at the cost of `1` [Stamina](#stamina--strain).
 
 ### Substitutional Talent
 For one of your Skills, change its Base Attributes to any other Attributes of your choice. Can additionally change the Attribute used in the resolution of a Skill's and its Expertises' effects. 
@@ -3178,7 +3167,7 @@ For one of your Skills, change its Base Attributes to any other Attributes of yo
 > E.g. changing Unarmed Combat to use Agility instead of Strength for its effect resolutions. 
 
 ### Steadfast
-Increases [Stability](#stability-stabil) by `+4`. 
+Increases [Stability](#stability-stabil) by `4`. 
 
 ### Steady Aim
 [Ranged](#ranged) penalties begin one Distance Increment later. 
@@ -3186,7 +3175,7 @@ Increases [Stability](#stability-stabil) by `+4`.
 > Ranged: `10` -> Instead of suffering `+1` Ob at the `11`th Field, you instead suffer it at the `21`st Field!
 
 ### Slippery
-[Grappling](#grappled) you is `+1` Ob harder and you receive `+1` Edge for Tests to break free from being Grappled.
+[Grappling](#grappled) you is `+1` Ob harder and you receive `1` Edge for Tests to break free from being Grappled.
 
 ### Thorough Artisan
 Every Asset you Craft starts with Quality `+1`. Ignore the first [Project Skill Test](#progressing-a-project) you fail and treat it as a success, instead.
@@ -3195,7 +3184,7 @@ Every Asset you Craft starts with Quality `+1`. Ignore the first [Project Skill 
 Raise your base HP by `+10`. 
 
 ### Wordsmith
-Your cunning with words is unmatched. You gain `+1` [Edge](#edge) to [Persuasion](#persuasion-witwit) Tests. 
+Your cunning with words is unmatched. You gain `1` [Edge](#edge) to [Persuasion](#persuasion-witwit) Tests. 
 
 ## List of Titles of Renown
 The following is a list of all [Titles of Renown](#titles-of-renown) of the core rules, a special type of [Character Trait](#character-traits). 
@@ -3234,14 +3223,14 @@ When in [Combat](#combat) with a non-sapient creature you have defeated before, 
 
 | Name                 | AP | Ob          | Description        |
 | -------------------- | -- | ----------- | ------------------ |
-| Collect The Trophy   | 1  | /           | [Mark](#marked) a ST and immediately launch an Attack against it, with `+1` [Edge](#edge). |
+| Collect The Trophy   | 1  | /           | [Mark](#marked) a ST and immediately launch an Attack against it, with `1` [Edge](#edge). |
 
 ### Paragon
 > Just yesterday alone, they rescued a kitten from a tree, helped me do my taxes and then bagged a dangerous wanted criminal!
 
 **Prerequisites**: Apprehended a dangerous criminal and stood as a beacon of morality in at least one community that was plagued by them. 
 
-The local authorities will be much more open to the idea of assisting you in your own endeavours. You gain `+1` [Edge](#edge) to [Persuasion](#persuasion-witwit) Tests, but not when intimidating.
+The local authorities will be much more open to the idea of assisting you in your own endeavours. You gain `1` [Edge](#edge) to [Persuasion](#persuasion-witwit) Tests, but not when intimidating.
 
 ### Pugilist
 > Ey you! I don' much like de cut o' yo' jib! I think I'mma change dat!
@@ -3255,28 +3244,28 @@ The local authorities will be much more open to the idea of assisting you in you
 
 **Prerequisites**: Successfully complete at least `3` deeply immoral jobs. 
 
-You find it much easier to haggle for better payment conditions with potential contractors and to intimidate those who know your name. You gain `+1` [Edge](#edge) to [Persuasion](#persuasion-witwit) Tests, but only when intimidating.
+You find it much easier to haggle for better payment conditions with potential contractors and to intimidate those who know your name. You gain `1` [Edge](#edge) to [Persuasion](#persuasion-witwit) Tests, but only when intimidating.
 
 ### Savior Of The People
 > Our eternal gratitude is yours! Oh, if only we could ever properly repay you...
 
 **Prerequisites**: Saved an entire community from certain doom.
 
-The people you saved will gladly help you in all your endeavours, if they can. You will find food and bedding for free and may even be gifted the odd family heirloom as thanks. You gain `+1` [Edge](#edge) to [Persuasion](#persuasion-witwit) Tests, but not when intimidating.
+The people you saved will gladly help you in all your endeavours, if they can. You will find food and bedding for free and may even be gifted the odd family heirloom as thanks. You gain `1` [Edge](#edge) to [Persuasion](#persuasion-witwit) Tests, but not when intimidating.
 
 ### Wanted
 > Yeah, I got a bounty in over 17 places you've never even heard of. So don't mess with me!
 
 **Prerequisites**: You've become a wanted criminal. 
 
-While you should avoid the authorities, you've some clout with the criminal underworld. You may be approached with job offers of a shady nature, or a way to clear your name. `+1` to [Stealth](#stealth-agiawar). You gain `+1` [Edge](#edge) to [Persuasion](#persuasion-witwit) Tests, but only when intimidating.
+While you should avoid the authorities, you've some clout with the criminal underworld. You may be approached with job offers of a shady nature, or a way to clear your name. `+1` to [Stealth](#stealth-agiawar). You gain `1` [Edge](#edge) to [Persuasion](#persuasion-witwit) Tests, but only when intimidating.
 
 ### Zealot
 > Unfazed by heresy, unbowed by adversity, unfaltering in my resolve - I am the torch in the dark! I think.
 
 **Prerequisites**: Proved your conviction through incredible acts of faith. And eliminated all opposition to the faith you come across. 
 
-Your [Self-Control](#self-control-toughwit) is increased by `+1`, but you suffer `+1` Ob when trying to restrain yourself in the face of enemies of your faith. You gain `+1` [Edge](#edge) to [Persuasion](#persuasion-witwit) Tests, but only when intimidating.
+Your [Self-Control](#self-control-toughwit) is increased by `1`, but you suffer `+1` Ob when trying to restrain yourself in the face of enemies of your faith. You gain `1` [Edge](#edge) to [Persuasion](#persuasion-witwit) Tests, but only when intimidating.
 
 ## List of Conditions
 The following is a list of all [Conditions](#condition) of the core rules. 
@@ -3342,7 +3331,7 @@ An **Electrified** creature spasms, uncontrollably. They are force-moved in a [r
 ### Exhausted
 <img src="../../img/health-condition-exhausted.svg" style="width: 3rem; height: 3rem;"></img>
 
-An **Exhausted** creature begins their Turn with `-2` AP and can no longer [Sprint](#combat-movement) or perform any Action or Reaction that would cost Stamina. 
+An **Exhausted** creature begins their Turn with `2` AP less and can no longer [Sprint](#combat-movement) or perform any Action or Reaction that would cost Stamina. 
 
 While Exhausted, a creature losing further [Stamina](#stamina--strain), must succeed a [Self-Control](#self-control-toughwit) [Test](#tests) at Ob equal to their current [negative Stamina](#stamina--strain), or else fall [Unconscious](#unconscious).
 
@@ -3381,7 +3370,7 @@ A **Hasted** creature gets `+1` [AP](#action-points-ap) per Turn and can, once p
 For every point in the **Immolated** Condition, a creature suffers `2` points of [Burning](#damage-types) Damage every [Tick](#ticks). 
 
 * Graded
-* Greedy: automatically increases by `+1` point **after** every [Tick](#ticks). 
+* Greedy: automatically increases by `1` point **after** every [Tick](#ticks). 
 * Shrug Off: `-1` point per [AP](#action-points-ap) spent actively patting out flames, rolling on the floor and so on. 
 * Immediate Cancel: When the flames are extinguished through external means. 
 
@@ -3528,7 +3517,7 @@ It is *your world* and *your game*, but the other people at the table are *your 
 ### Getting a Game Together
 Before inviting or interviewing your first player, you'll have to define a few parameters. 
 * What theme and setting will the game have? A grimdark campaign of desperate survival? A heroic war against evil gods? A Cthulean horror mystery? An epic space opera in a galaxy full of conflict? Or something else entirely? 
-  * Will you be following a pre-defined narrative (e. g. an adventure book) or throw the PCs in a sandbox and let them go wherever they will? 
+  * Will you be following a pre-defined narrative (e.g. an adventure book) or throw the PCs in a sandbox and let them go wherever they will? 
 * How may sessions will you host? A one-shot, two-shot or other number? Perhaps you don't want to place a limit and simply keep running the game for as long as it remains fun. 
 * If the game is online, do you expect everyone to be using webcams or do you make that optional?
 * Are there any taboo subjects that you will dodge during play and expect your players to avoid? Torture, racism, sexism and such? Your players should get a say in this, too.
@@ -3585,8 +3574,8 @@ Be mindful that players knowing the Aspirations of their fellow PCs should not b
 
 > If a PC has an Aspiration to the detriment of their fellow PC and this is a fresh Aspiration, the targeted PC shouldn't *suddenly* become more suspicious towards their ally. At least not without sufficient reason. Of course, a PC can figure out another's intentions, but not by virtue of their owning *player* knowing. 
 
-### Read Out Fate Point Purchases
-Once Drivers are handled, move on to what meta-powers players purchased with their [Fate Points](#fate-points). 
+### Read Out Fate-Point Purchases
+Once Drivers are handled, move on to what meta-powers players purchased with their [Fate-Points](#fate-points). 
 
 Especially since these are strictly meta-game powers, everyone should be clear on this. 
 
@@ -3725,7 +3714,7 @@ While it is certainly *work* to keep track of what everyone wants to do, the ben
 
 Of course, there is an exception to every rule. You *can* take player-agency away, but there are conditions for doing so. Firstly, you must make it **absolutely clear** to your players, that for the given situation for a set amount of time, you'll dictate what happens. Secondly, you must have sound reason for dictating what happens. Whatever that reason is, it should be a rare instance, something that only happens as a special occasion. 
 
-Even when a PC is mind-controlled by an enemy, you might still let the player control that Character, but with goals that you (i. e. the enemy) dictate. If you trust the player to handle the situation well, playing the new role you have just given them, this can make for a very interesting and fun break from the usual line of thinking they'd subscribed to up to that point. 
+Even when a PC is mind-controlled by an enemy, you might still let the player control that Character, but with goals that you (i.e. the enemy) dictate. If you trust the player to handle the situation well, playing the new role you have just given them, this can make for a very interesting and fun break from the usual line of thinking they'd subscribed to up to that point. 
 
 For example, there may be times, when for storytelling purposes you may want to narrate something. Perhaps an event far away from the player Characters. The term "cut-scene" is applicable. It's a moment when you take over as the narrator and narrate something that happens, that the players couldn't possibly have agency over. You *cut* into the current narrative by injecting another. Whenever doing so is appropriate, depends strongly on the story and your style of game. If done well, this can serve as a tool for world-building (investing your players in your world) and/or tension-building (drama!)
 
@@ -3767,10 +3756,10 @@ Rules *discussions* are best kept for after the game. When a player tries to arg
 ## Ending the Session
 Finally, before parting ways, you and your players should stick around for some wind-down steps. 
 
-### Hand Out Fate Points
-You end every session by nominating players for [Fate Points](#fate-points) they earned during play. Players should also nominate and vote for each other. Whether someone gets their FP is based on majority vote. 
+### Hand Out Fate-Points
+You end every session by nominating players for [Fate-Points](#fate-points) they earned during play. Players should also nominate and vote for each other. Whether someone gets their FP is based on majority vote. 
 
-If you're short on time and have to end the session without voting for [Fate Points](#fate-points), make sure to do so at the start of the next session!
+If you're short on time and have to end the session without voting for [Fate-Points](#fate-points), make sure to do so at the start of the next session!
 
 ### Gather Feedback
 While entirely up to you, it is always a good idea to gather feedback from your players. 
@@ -3820,7 +3809,7 @@ Non-player Characters (NPCs) are all the **people, animals and monsters** of you
 NPCs are one of your most important tools to bring your world to life and make it interesting and engaging to your players. More often than not, the most interesting sessions involve heavy or mindful use of NPCs. 
 
 NPCs are built differently from PCs. Not all the same rules apply to them. The following differences exist:
-* NPCs **cannot** earn [Fate Points](#fate-points). 
+* NPCs **cannot** earn [Fate-Points](#fate-points). 
 * NPCs don't *need* [Virtues & Vices](#virtues--vices). A GM *may choose* to include these for the *main actor* NPCs, but for your average animal or passing acquaintance, no personality should be noted down. 
 * NPCs don't *need* Advancement Progress to be tracked. Thus, they cannot have [Learning Skills](#learning-skills). 
 * NPCs don't have a base HP of `10`, thus, their max. HP values will always be `10` points lower than of PCs with the same Toughness Level. 
@@ -3885,11 +3874,11 @@ When preparing an encounter with a Squad, it may help to write down the threshol
 ##### Squads Suffering AoE
 [AoE](#area-of-effect-aoe) Attacks Damage is counted for each affected Squad member, but cannot exceed the sum of the affected members' maximum HP. In other words, an **AoE Attack can only kill those Squad members actually affected**. 
 
-> A Squad with `5` members, each with `10` maximum HP (normally `20` maxium HP), is hit with an AoE Attack that deals `8` points of Damage in an area that reaches `3` of the Squad's members. 
+> A Squad with `5` members, each with `10` maximum HP (normally `20` maximum HP), is hit with an AoE Attack that deals `8` points of Damage in an area that reaches `3` of the Squad's members. 
 >
 > As the Damage is counted for each affected member, that results in `24 = 3 * 8`, which crosses the thresholds to kill two of those affected members.
 
-> A Squad with `5` members, each with `10` maximum HP (normally `20` maxium HP), is hit with an AoE Attack that deals `20` points of Damage in an area that reaches `3` of the Squad's members. 
+> A Squad with `5` members, each with `10` maximum HP (normally `20` maximum HP), is hit with an AoE Attack that deals `20` points of Damage in an area that reaches `3` of the Squad's members. 
 >
 > As the Damage is counted for each affected member, this would result in `60 = 3 * 20` Damage. However, the sum of the members' maximum HP is `30 = 3 * 10` and the Damage is limited to this number. 
 > 
@@ -3924,7 +3913,7 @@ When adding the Squad to Combat [Initiative Order](#initiative-order), only add 
 
 The Squad (re-)gains AP only as a whole. You do not track AP for each individual member, and the Squad only regains as many AP as a single individual would, if they weren't in a Squad. 
 
-Every time a Squad acts, members may be skipped (i. e. they do nothing), if reasonable. For example, in a tight corridor, not all members of an all melee fighter Squad may be able to reach their foes. They cannot reasonably Attack and thus, simply do nothing, instead. 
+Every time a Squad acts, members may be skipped (i.e. they do nothing), if reasonable. For example, in a tight corridor, not all members of an all melee fighter Squad may be able to reach their foes. They cannot reasonably Attack and thus, simply do nothing, instead. 
 
 #### Squad Movement
 When a Squad spends AP to move, **all** members of the Squad get to move, at the same time. And they **must** try and maintain [Cohesion](#squad-cohesion). These movements *can* trigger [Opportunity Attacks](#opportunity-Attacks), which will halt only those members who were Opportunity Attacked. 
@@ -3968,7 +3957,7 @@ A Squad with an attached Captain enjoys one of the following benefits for you to
 * **Spurred**: All members of the Squad may move an additional `2` Fields for every AP spent. 
 * **Hardened**: The Squad starts with an additional `10` Temporary HP. 
 * **Drilled**: The Squad's Stamina pool has `+6` points.
-* **Hastened**: The Squad receives `+1` AP at the start of its Turn, up to the normal limit. 
+* **Hastened**: The Squad's first AP spent on movement is immediately refunded.
 
 If the Captain is felled, the Squad loses the bonus immediately. 
 
@@ -3980,16 +3969,16 @@ Much like the PCs, or in fact real people, *proper* NPCs lead their own lives, w
 Whenever the PCs encounter someone new, all you really need, is a **rough idea** of *who* that NPC *is* and how you *expect* them to interact with the PCs. You don't have to know all their history, nor all of their strengths, weaknesses or even their agenda. Discover those only as needed. 
 
 And *who* an NPC is, depends on several factors, such as:
-* their social status (e. g. a noble vs. a peasant)
+* their social status (e.g. a noble vs. a peasant)
 * their cultural background
 * their physique - species, age, fitness, gender
-* their occupation (e. g. a carpenter vs. a professional soldier)
+* their occupation (e.g. a carpenter vs. a professional soldier)
 * their financial status
 * what you *think* their agenda *should be*, based on the above
 
 While putting on an accent and visibly acting out the quirks of an NPC certainly helps in bringing them to life, what's more important is how they interact with the PCs. Are they supportive of the PCs? Do they offer a warm meal whenever they see the PCs or do they bar their door and close the window curtains? Do they stand up defiantly or cower meekly? In fact, even something as simple as ignoring the PCs can say a lot about what the NPC thinks about them. This, especially, helps the players learn how their Character fits into your world and how they're perceived within in.
 
-You also get to use NPCs as a tool to feed players information and rumors. Be careful how you approach false rumors and lies. Players have a tendency to assume everything the GM says is true. So when an NPC feeds them false information, they tend not to question it. Before you can effectively use false information as a tool, you'll have to establish that NPCs will not always speak the truth. Perhaps by introducing an NPC, who will tell the most outrageous, but obvious, lies. Maybe even about the PCs. That would certainly make your players sceptical. The specifics of this are entirely up to you and your specific game, of course. 
+You also get to use NPCs as a tool to feed players information and rumors. Be careful how you approach false rumors and lies. Players have a tendency to assume everything the GM says is true. So when an NPC feeds them false information, they tend not to question it. Before you can effectively use false information as a tool, you'll have to establish that NPCs will not always speak the truth. Perhaps by introducing an NPC, who will tell the most outrageous, but obvious, lies. Maybe even about the PCs. That would certainly make your players skeptical. The specifics of this are entirely up to you and your specific game, of course. 
 
 ## Retainers & Pets
 More often than not, you'll have NPCs be the source of quests, adventures and troubles for the PCs. But you can also have some NPCs that work for the PCs. This, especially, gives players a greater sense of agency in your world. It allows them to "move pieces on the board", to enact schemes and have some passive interaction happening, in the background. These NPCs are called **Retainers** and the PC they follow is their **Mentor**. Pets are considered another form of Retainer. 
@@ -4026,7 +4015,7 @@ To further reinforce the fact they're secondary actors, Retainers should be kept
 ### Retainer Advancement
 Just as their own Character, players take care of advancing the Attributes and Skills of their Retainer. However, Retainers advance at a much slower rate, ensuring the PCs stay ahead of them in terms of abilities. Again, this serves to reinforce their role as sidekicks instead of main actors.
 
-Retainers have **their own [XP](#experience-points-xp) to track**. Whenever and only when their Mentor earns an [XP](#experience-points-xp), so does their Retainer, and only if the Retainer is actively traveling with them. Retainers currently abroad earn `+1` [XP](#experience-points-xp) every day or week, or in whatever time increment works best for you and your group, but should never be any more granular than a day. 
+Retainers have **their own [XP](#experience-points-xp) to track**. Whenever and only when their Mentor earns an [XP](#experience-points-xp), so does their Retainer, and only if the Retainer is actively traveling with them. Retainers currently abroad earn `1` [XP](#experience-points-xp) every day or week, or in whatever time increment works best for you and your group, but should never be any more granular than a day. 
 
 Advancing their Attributes and Skills is **only possible** through spending their [XP](#experience-points-xp). Retainers **cannot** gain Advancement Progress, as PCs do. Also, advancing their Attributes **always costs double the [XP](#experience-points-xp)** and they cannot have any [Core Attribute](#core-favored-normal--penalized-attributes)! This means, to advance an Attribute or Skill, you have to pay the entire [XP](#experience-points-xp) cost at once. 
 
@@ -4127,7 +4116,7 @@ Additions:
 * `-3` point: **Flyer**: Can move at full speed mid-air, as far and as long as it wants and at any elevation. 
 
 #### Leaper (-3 points; +3 CR)
-The creature can jump up to `6` Fields far, in a high arc, without provoking [Attacks of Opportunity](#opportunity-Attacks), over the heads of its foes. This costs `-1` [AP](./strive-core.md#action-points-ap) and `-1` [Stamina](#stamina--strain). 
+The creature can jump up to `6` Fields far, in a high arc, without provoking [Attacks of Opportunity](#opportunity-Attacks), over the heads of its foes. This costs `1` [AP](./strive-core.md#action-points-ap) and `1` [Stamina](#stamina--strain). 
 
 Additions:
 * `-2` points: **Dervish**: When leaping over opponents, this creature may also launch free Attacks against each of them, but with Ob `+1`.
@@ -4137,7 +4126,7 @@ The creature is at home in the water. They can move at full speed while swimming
 
 Additions:
 * `-1` point: **Aquatic**: The creature can breathe underwater. 
-* `-1` point: In one massive burst of energy, the creature may lunge out of the water, travelling up to `10` Fields. 
+* `-1` point: In one massive burst of energy, the creature may lunge out of the water, traveling up to `10` Fields. 
 
 ### Defensive Traits
 These Traits help a creature survive longer or at least deter certain forms of Attack against it. 
@@ -4197,7 +4186,7 @@ The first Damage this creature deals on another that can contract diseases, will
 Suitable for: Any type of undead, rats and swamp creatures.
 
 #### Forceful (-1 points; +1 CR)
-Attacks that cause [Forced Movement](#forced-movement), have increased moving-distance by `+2` Fields. 
+Attacks that cause [Forced-Movement](#forced-movement), have increased moving-distance by `+2` Fields. 
 
 #### Poisoner (-2 points; +2 CR)
 Successful Attacks deal an additional `5` points of poison Damage. 
@@ -4209,7 +4198,7 @@ These Traits grant a creature weaknesses that make it easier to defeat.
 If thrown in the water, the creature will drop like a rock. If it can drown, it will, unless rescued from such a horrible demise. Exclusive with [Swimmer](#swimmer--2-points)
 
 #### Light-weight (+2 points; -2 CR)
-The creature is easier to force move and can be pushed an additional `2` Fields per instance of being moved. 
+The creature is easier to Force-Move and can be pushed an additional `2` Fields per instance of being moved. 
 
 #### Shambler (+3 points; -3 CR)
 The creature lacks finer motor skill and can move at most `2` Fields per AP spent. Exclusive with [Fast](#fast--2-points). 
@@ -4217,7 +4206,7 @@ The creature lacks finer motor skill and can move at most `2` Fields per AP spen
 Suitable for: Zombies, heavy robots, primitive armored vehicles (e.g. very early tanks)
 
 #### Sluggish (+4 points; -3 CR)
-The creature is slow to think, move and act. It starts its Turn with only `+3` AP, instead of the default. Exclusive with [Hyperactive](#hyperactive--7-points). 
+The creature is slow to think, move and act. It starts its Turn with only `3` AP, instead of the default. Exclusive with [Hyperactive](#hyperactive--7-points). 
 
 Suitable for: Creatures you wish to employ en masse, such as zombies, or powerful creatures whose action economy you wish to limit
 
@@ -4230,19 +4219,19 @@ This weakness Trait can be picked multiple times.
 These are very powerful Traits that should be reserved for special creatures who should pose a considerable challenge. 
 
 #### Gritty (-5 points; +6 CR)
-This creature starts with and can use `3` [Grit Points](#grit-points), regains `+1` Grit Point at the start of its Turn and gains `+1` Grit Point whenever it suffers an [Injury](#injury). 
+This creature starts with and can use `3` [Grit Points](#grit-points), regains `1` Grit Point at the start of its Turn and gains `1` Grit Point whenever it suffers an [Injury](#injury). 
 
 #### Hyperactive (-1 points; +1 CR)
-This creature regains `+5` AP per Turn, instead of the default. Exclusive with [Sluggish](#sluggish-4-points). 
+This creature regains `5` AP per Turn, instead of the default. Exclusive with [Sluggish](#sluggish-4-points). 
 
 Additions:
 * `-3` points, `+4` CR: **Disruptive**: Gets to act once after every foe's Turn and regains `1` AP each time.
-* `-3` points, `+4` CR: **Multi-Initiative**: Gets to act twice in a Round. The second initiative roll's result must be halved (rounded down). 
+* `-3` points, `+4` CR: [Multi-Initiative](#initiative-order)
 
 Suitable for: Elites and boss enemies who typically face many enemies at once. This balances out the action economy. 
 
 #### Inexorable (-3 points; +3 CR)
-This creature cannot lose [Stamina](#stamina--strain) through its own actions (i. e. Sprinting, Skills or Expertises). 
+This creature cannot lose [Stamina](#stamina--strain) through its own actions (i.e. Sprinting, Skills or Expertises). 
 
 Suitable for: Creatures that would *break* and be uninteresting to deal with, if they tired. Zombies, for example. Particularly suitable for foes that make heavy use of Stamina costing abilities. 
 
@@ -4260,8 +4249,8 @@ Attacks from behind the creature cannot Damage it! It still suffers [Flanking](#
 Attacks from in front of the creature cannot Damage it! It still suffers [Flanking](#flanking). Exclusive with [Hardened Spine](#hardened-spine--10-points-8-cr).
 
 ## Choosing NPC Characteristics
-* You may increase each Attribute `+1` at the cost of `-1` point. 
-* You may increase Stability or Defense `+1` at the cost of `-1` points. 
+* You may increase each Attribute `+1` at the cost of `1` point. 
+* You may increase Stability or Defense `+1` at the cost of `1` points. 
 
 ## Choosing NPC Skills
 Custom Skills are that which brings the spice to every NPC and you are free to build them however you like, but keep the following guidelines in mind:
@@ -4269,7 +4258,7 @@ Custom Skills are that which brings the spice to every NPC and you are free to b
 * AP costs for Attacks should be at least `2`. Supporting Skills may cost `1` AP or even be free, if some other limitation applies. 
 * A Feeble and Regular creature should at most have `2` main Skills. These creatures should be easy and quick to run, so overburdening them with Skills will counteract this goal. 
 
-Every Skill you add costs `-1` point and adds `+2` CR. You should avoid Levels less than `1`. 
+Every Skill you add costs `1` point and adds `+2` CR. You should avoid Levels less than `1`. 
 
 For people, you may simply give them Skills from the same lists as are available to the PCs. When choosing Skills to add to a NPC, you needn't add every single Skill they could potentially use at some point. You only need to give them those Skills that form their core strengths. The more Skills you add, the harder to manage a NPC becomes. 
 
@@ -4301,7 +4290,7 @@ The following Hostility Actions are a general offering for you to pick and choos
 **`-5` Hostility**: The creature pushes back all other, adjacent creatures by `3` Fields. 
 
 ### Resonance Cascade (-4 points; +2 CR)
-**`-5` Hostility**: The creature and its allies begin to hum or thrum in the same cadence, as if one, with dizzying intensity. All other creatures, within a distance of `10` Fields to any of the resonating ones, lose `-1` AP!
+**`-5` Hostility**: The creature and its allies begin to hum or thrum in the same cadence, as if one, with dizzying intensity. All other creatures, within a distance of `10` Fields to any of the resonating ones, lose `1` AP!
 
 Suitable for: Any creature that could reasonably emit such a thrumming sound, such as bats, frogs or machines
 
@@ -4312,7 +4301,7 @@ Suitable for: Any creature that could reasonably emit such a thrumming sound, su
 **`-8` Hostility**: The ground gives and in a `5` Field AoE radius around the creature, drops by `5` Fields. All creatures with `Stability ≤ 2` are covered by earth, become [Prone](strive-core.md#prone) and suffer `6` points of Bludgeoning Damage. All creatures with `Stability ≤ 3` become [Prone](strive-core.md#prone). 
 
 ### Trap Storm (-4 points; +3 CR)
-**`-8` Hostility**: The creature throws or lays or spews forth `3` traps, up to `10` Fields far, that now litter the battlefield. Each of these will deal `6` points of Damage. The Damage type should be chosen according to the nature of the traps. E. g. piercing for bear traps, acid for pools of acid, burning for bombs and so on. 
+**`-8` Hostility**: The creature throws or lays or spews forth `3` traps, up to `10` Fields far, that now litter the battlefield. Each of these will deal `6` points of Damage. The Damage type should be chosen according to the nature of the traps. E.g. piercing for bear traps, acid for pools of acid, burning for bombs and so on. 
 
 ### I Don't Bleed (-5 points; +6 CR)
 **`-10` Hostility**: Immediately clears all points of [Bleeding](#bleeding), [Immolated](#immolated) and [Frostbitten](strive-core.md#frostbitten) and awards `+10` Temporary HP. 
@@ -4343,27 +4332,27 @@ Preparing a combat encounter is not a simple matter, though it will get easier, 
 Before deciding on the battlefield, the types and number of foes, you should assess your PCs' strength, which is represented by the so-called **Encounter Safety (ES)**. 
 
 To **determine ES**, starting at `0`: 
-* For every PC, and each of their allies, increase the ES by `+2`.
+* For every PC, and each of their allies, increase the ES by `2`.
   * Ally [Squads](#npc-squads) are only counted as a whole, not every member individually.
-* For every combat-oriented Skill of the PCs that is at least at Level `3`, increase ES by `+1`. 
-* For every PC with `2` or more current Injuries, decrease ES by `-1`. 
+* For every combat-oriented Skill of the PCs that is at least at Level `3`, increase ES by `1`. 
+* For every PC with `2` or more current Injuries, decrease ES by `1`. 
 
 Once you have the ES, you have a broad idea of what the PCs' capabilities are. Note that even a "safe" encounter may turn deadly for the PCs. The reasons for this may be numerous and complex. Causes could be NPCs or battlefield hazards that effectively exploit the PCs' weaknesses, players feeling tired or generally not very tactically minded, whether you employ the [Momentum](#momentum) rules or just plain unlucky dice rolls. The rating does not and cannot account for these factors, as they are not predictable. 
 
 While not an exact science, the following guideline aims to aid you in deciding on the right difficulty sweet-spot, which is represented as the so-called **Encounter Rating (ER)**. 
 
 To **decide ER**, starting at `0`:
-* Decide on the battlefield. For every feature that will likely hinder the PCs, increase ER by `+1`. For any feature that will likely aid the PCs, decrease the ER by `-1`. 
+* Decide on the battlefield. For every feature that will likely hinder the PCs, increase ER by `1`. For any feature that will likely aid the PCs, decrease the ER by `1`. 
   * Does it have difficult to reach spaces or difficult terrain? 
   * Are there hazards that cause Damage? 
   * Are there choke-points? Such as tight corridors or easy to hold doorways?
 * Will there be objectives besides defeating all enemies? How easy to complete will they be?
   * Examples might be: escorting someone or something to safety, holding a certain location for a certain time, destroying to disabling a machine under time pressure, capture someone or something before it gets away, and so on.
-  * For every objective, increase ER by `+3`. 
+  * For every objective, increase ER by `3`. 
 * Questions on armor:
-  * Do the enemies have armor that the PCs cannot easily circumvent? Increase ER by `+2`. 
-  * Do the PCs have armor that will likely prove effective? Decrease ER by `-1`. 
-* Do the PCs have Traits that will help them in the encounter? Decrease ER by `-1`. 
+  * Do the enemies have armor that the PCs cannot easily circumvent? Increase ER by `2`. 
+  * Do the PCs have armor that will likely prove effective? Decrease ER by `1`. 
+* Do the PCs have Traits that will help them in the encounter? Decrease ER by `1`. 
 * Once all the previous questions have been answered, you may add NPCs. Each you add increases the ER by their [Challenge Rating](#challenge-rating-cr) - yet another number to juggle. Think of the CR the same way as the ER, but for an individual NPC, instead of the whole encounter. 
 
 In the end, the ER should be balanced against the ES. The higher the ER, the more challenging the scenario will likely be. An easier encounter should have an ER lower than the ES, while for a more challenging encounter, the ER should be higher. 
