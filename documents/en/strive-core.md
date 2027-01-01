@@ -277,7 +277,6 @@ By using STRIVE (that includes but is not limited to viewing, reading, referenci
       - [Forced Collision](#forced-collision)
       - [Hurled Through An Obstacle](#hurled-through-an-obstacle)
     - [Gravity Hurts](#gravity-hurts)
-    - [Flee Combat](#flee-combat)
     - [Swap-Out](#swap-out)
   - [Attacking](#attacking)
     - [Damage \& Effects](#damage--effects)
@@ -397,7 +396,6 @@ By using STRIVE (that includes but is not limited to viewing, reading, referenci
     - [Slippery](#slippery)
     - [Thorough Artisan](#thorough-artisan)
     - [Tough Skin](#tough-skin)
-    - [Warcrobat](#warcrobat)
     - [Wordsmith](#wordsmith)
   - [List of Titles of Renown](#list-of-titles-of-renown)
     - [Heart of Stone](#heart-of-stone)
@@ -636,7 +634,6 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Favored Attribute](#core-favored-normal--penalized-attributes)| An Attribute that is inherently easier to Advance. |
 | [Flanked](#flanking)                                        | The first degree of Flanking. A Flanked Character's armor is only half (RU) as effective and their Defense Tests are more difficult. |
 | [Flanking](#flanking)                                       | Lets allies work together to circumvent an enemy's defenses in Combat. |
-| [Flee Combat](#flee-combat)                                 | A Combat Action that lets a Character flee Combat faster, but they can no longer fight. |
 | [Forced March](#forced-march)                               | Allows Characters to [Travel](#travel--terrain) longer, but causes [Strain](#stamina--strain). |
 | [Forced Movement](#forced-movement)                         | When a Character is moved against their will, by being pushed or thrown. |
 | [Frostbitten](#frostbitten)                                 | A Condition that reduces a Character's AP and makes their Tests harder to succeed. |
@@ -699,7 +696,7 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Precise](#precise)                                         | A Weapon Trait that indicates a weapon is more effective. |
 | [Prefer Range](#foundational-weapon-traits)                 | A Weapon Trait that indicates a weapon is harder to use against adjacent targets. |
 | [Primary Damage](#damage--effects)                          | The most significant [Damage Type](#damage-types) of [Effective Damage](#damage--effects) **after** Armor and Resistances are applied. |
-| [Progress Increment (PI)](#progressing-a-project)           | An abstraction for the amount of work a Project involves, in terms of [Scale and Logistics](#determining-progress-increment). |
+| [Progress Increment (PI)](#complex-project)                 | An abstraction for the amount of work a Project involves, in terms of [Scale and Logistics](#determining-progress-increment). |
 | [Project Booster](#project-boosters)                        | May add Progress or Quality to a Project. |
 | [Project Complications](#project-complications)             | An alternative to losing Quality when failing a Project Skill Test. |
 | [Project Skill](#progressing-a-project)                     | The Skill used to add Progress to a Project. |
@@ -759,8 +756,8 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Weapon Trait](#weapon-traits)                              | Weapon Traits are modular rules that make one weapon mechanically different from another, by changing what a weapon is capable of. |
 | [Weapon-Family](#weapon-family)                             | Weapon-Families broadly categorize weapons, which [Weapon Skills](#weapon--weapon-family---base-attributes-) reference, to determine *how* a weapon is used. |
 | [Wit (Wit)](#wit-wit)                                       | An Attribute that describes a Character's sharpness of mind and tongue. Finds use in determining Base Initiative. |
-| [Work-Rate](#progressing-a-project)                         | Determines how often Work-Sessions may occur, in the format `X / QoD`. |
-| [Work-Session](#progressing-a-project)                      | Describes an instance of meaningful work being done, each of which results in Progress. |
+| [Work-Rate](#complex-project)                               | Determines how often Work-Sessions may occur, in the format `X / QoD`. |
+| [Work-Session](#complex-project)                            | Describes an instance of meaningful work being done, each of which results in Progress. |
 
 # How to Play
 As **STRIVE** is a **roleplaying game**, there are certain rules to follow and expectations made of both players and GM. 
@@ -851,7 +848,7 @@ Often times, numbers are to be rounded up or down. To keep formulae short, these
 ### Testing an Attribute
 To resolve an Attribute Test, roll `ND6`, where *N* is the Attribute's Level. 
 
-It is **not** possible to [Fork](#skill-forking) into Attribute Tests, *at all*. 
+You are **not** allowed to [Fork](#skill-forking) into Attribute Tests, *at all*, and cannot [get help](#providing-assistance). However, Attribute Tests may benefit from [Edge](#edge). There is no **Hit Limit** for Attributes, as there is for Skills. 
 
 ### Testing a Skill
 All Skills have two Attributes they're based on / rely on, noted in parentheses next to the Skill's name. These are called the Skill's **Base Attributes**. To resolve a Skill Test, roll `ND6`, where *N* is the **sum** of both Base Attributes' Level.
@@ -862,11 +859,11 @@ A **Hit Limit**, equal to the Level of the Skill itself, plus `1`, governs the *
 
 It is possible to Fork into Skill Tests, granting more dice and raising the Hit Limit by `+1`, for **each** Forked Skill! **Do not forget to Fork your Skills into your Tests!**
 
-> A Character is asked to Test a Skill, which is Level `2`. Its two Base Attributes have the Levels of `3` and `4`. Their sum of `7`, is the number of `D6` available for the Test. 
+> A Character is asked to Test a Skill, which is Level `2`, at Ob `4`. Its two Base Attributes have the Levels of `3` and `4`. Their sum of `7`, is the number of `D6` available for the Test. 
 > 
-> They roll `6`, `6`, `5`, `5`, `3`, `2` and `1`, of which `4` are Hits! But because their Skill is only Level `2`, they may only take `2 (from the Skill's Level) + 1 (always) = 3` of those Hits for the Test's result. 
+> They roll `6`, `6`, `5`, `5`, `3`, `2` and `1`, of which `4` are Hits! But because their Skill is only Level `2`, they may only take `3 = 2 (from the Skill's Level) + 1 (always)` of those Hits for the Test's result, thus failing the Test.
 >
-> *However*, they are afforded `+1` Edge for the Test. While the Edge would not be enough to turn one of the Misses into a Hit, it raises the Hit Limit by `+1`. Thus allowing all `4` rolled Hits to factor into the result, after all! 
+> *However*, they are afforded `+1` Edge for the Test from circumstance. While the Edge would not be enough to turn one of the Misses into a Hit, it also raises the Hit Limit by `+1`. Thus allowing all `4` rolled Hits to factor into the result, lets the Test succeed, after all! 
 
 ### Raw vs. Modified Level
 [Boons And Penalties](#boons--penalties) may apply to Attribute and Skill Levels. For all purposes except [Advancement](#advancement), always use the Level after Boons and Penalties have been applied. 
@@ -929,7 +926,7 @@ The Character who initiates the Test, requires the Opposed Test to be made and i
 
 > In combat, a Defender rolls for Defense and achieves `3` Hits. The Attacker rolls an Attack and achieves `3` Hits. The Hits being tied with the Defenders', means the Defender wins, by default. 
 
-The Defender **may not** [Fork](#skill-forking), whereas the Attacker **may**.
+[Forking](#skill-forking) into Opposed Tests is **not allowed**, both for Attacker and Defender!
 
 ### Tests Bring about Learning
 Every time a Character's [Skills](#skills) **or** [Attributes](#base-characteristics) are Tested, they earn `+1` [XP](#experience-points-xp). *And* [Skills](#skills) progress individually, whenever they are Tested. 
@@ -1098,9 +1095,9 @@ Finds use in determining [Base Initiative](#base-initiative-bi).
 ### Core, Favored, Normal & Penalized Attributes
 All PCs have **one Core Attribute**, which defines their main strength, by being easier to [Advance](#advancing-attributes). All other Attributes are considered **Normal** Attributes, by default. 
 
-A Character may have Traits, such as ancestral heritages, which may impose boons or penalties to the Advancement cost. A boon results in a **Favored** Attribute, which means it is easier to advance, same as their Core Attribute. A **Penalized** Attribute is harder to advance. A PC may define a Penalized Attribute as their Core, which **neutralizes the Penalty**, elevating the Attribute to Normal. 
+A Character may have Traits, such as ancestral heritages, which may impose boons or penalties to the Advancement cost. A boon results in a **Favored** Attribute, which means it is easier to advance, same as their Core Attribute. A **Penalized** Attribute is harder to advance. A PC may define a Penalized Attribute as their Core, which **neutralizes the Penalty**, elevating the Attribute to Normal. If you do this, you effectively cannot have a Core Attribute!
 
-A Core or Favored Attribute are treated as if one Level lower, for the purposes of calculating Advancement costs. A Penalized Attribute costs `+50%` RU more.
+Core and Favored Attributes are treated as if one Level lower, for the purposes of calculating Advancement costs. A Penalized Attribute costs `+50%` (RU) more to advance, however.
 
 ### Derived Attributes
 These Attributes depend on others and cannot be improved directly. They automatically improve as their dependent Attributes Advance. 
@@ -1123,7 +1120,7 @@ The Sprinting Speed of a Character represents the additional distance they can m
 
 It is derived from the sum of their [Agility](#agility-agi) and [Toughness](#toughness-tough), divided by two and rounded down. 
 
-> A Character with an Agility of `3` and Toughness of `4`, has a Sprinting Speed of `(3 + 4) / 2 (RU) = 4`. 
+> A Character with an Agility of `3` and Toughness of `4`, has a Sprinting Speed of `(3 + 4) / 2 (RD) = 3`. 
 
 This Characteristic can also be used to determine whether a Character can outrun another. For that, both Characters roll `ND6` via this Derived Attribute, where *N* is their current Sprinting Speed. Whoever achieves more Hits, succeeds at outrunning the other Character. At a tie, both Characters either keep pace, or the Defender wins, as normal. 
 
@@ -1426,7 +1423,7 @@ Every Character has [Health Points (HP)](#health-points-hp) and may suffer [Inju
 PCs may Shrug Off Injuries and can earn [Grit Points](#grit-points). 
 
 ### Health Points (HP)
-**Health Points (HP)** are a broad abstraction for the overall healthiness of a Character. 
+**Health Points (HP)** are a broad abstraction for the overall healthiness of a Character. The [Toughness](#toughness-tough) Attribute determines the normal **HP maximum**. 
 
 Whenever a Character is hurt, the Damage that has been inflicted upon them is deducted from their HP. When their HP reach `0`, they **die**. <br>
 An exception to this rule applies when the [Damage Type](#damage-types) that brought them to `0` HP was [Bludgeoning](#damage-types). For that, see [Bludgeoned To 0 Hp](#bludgeoned-to-0-hp). <br>
@@ -1436,16 +1433,16 @@ Whenever HP **reaches or crosses** a segment of `10`, an [Injury](#injury) *may*
 
 > A Character with `30` maximum HP has `3` HP segments. The thresholds are: `0` (death), `10` (Injury) and `20` (Injury). The *current* HP do not factor into the segments, at all. 
 >
-> Assuming their current HP at `31` and they suffer `1` point of Damage, and are brought to `30` HP, they *may* suffer an Injury. 
+> Assuming their current HP at `21` and they suffer `1` point of Damage, and are brought to `20` HP, they *may* suffer an Injury. 
 
-See the [Toughness](#toughness-tough) Attribute to determine the maximum HP. Also, the maximum HP cannot be reduced to less than `10`, for any reason. 
+Every [Untreated Injury](#injury) causes a reduction of the HP maximum by `10` points. The HP maximum **cannot** be reduced to less than `10`, for any reason. 
 
 #### Recovering HP
-A [Graduated](#graduated-test) [Medicine](#medicine-agiwit) Test can restore `Hits * 5` HP, up to the current maximum. This Test requires and consumes one unit of [Medical Supplies](#general-assets)! 
+There are two primary ways of recovering HP:
+1. A [Graduated](#graduated-test) [Medicine](#medicine-agiwit) Test can restore `Hits * 5` HP, up to the current maximum. This Test requires and consumes one unit of [Medical Supplies](#general-assets)! 
+2. [Resting](#resting)
 
 > For `3` Hits out of `7` rolled dice, a medic can restore `15 = 3 * 5` HP for themselves or an ally. 
-
-During a [Partial Rest](#resting), once per [QoD](#quarters-of-a-day-qod), up to `Tough * 3` OR `9` HP may be regained. A [Full Rest](#resting) always replenishes up to `Tough * 5` OR `15` HP. 
 
 #### Bludgeoned to 0 HP
 When a Character is bludgeoned to `0` [HP](#health-points-hp), they might survive and fall [Unconscious](#unconscious), instead of dying. For that, they must succeed a [Toughness](#toughness-tough) [Test](#tests) at Ob `3`. If they fail, they die, after all.
@@ -1458,14 +1455,13 @@ When a Character is bludgeoned to `0` [HP](#health-points-hp), they might surviv
 ### Injury
 An **Injury** is a serious health impediment of a Character. 
 
-Whenever a Character's HP reaches a segment of `10` HP, they *may* suffer an Injury, if they fail to **shrug it off**. Note this **does not** require `10+` Damage dealt in a single stroke! In fact, even just losing `1` HP can cause an Injury, for example from `41` down to `40`. Damage that causes your HP ro cross a threshold may also cause an Injury, for example from `41` down to `39`. What matters is that the threshold at `40` was reached. 
+Whenever a Character's HP **crosses or reaches** a segment of `10` HP, based on their maximum HP, they *may* suffer an Injury, if they fail to **shrug it off**. Note this **does not** require `10+` Damage dealt in a single stroke! In fact, even just losing `1` HP can cause an Injury, for example from `41` down to `40`, or losing `2` HP from `41` down to `39`. What matters is that the threshold at `40` was reached! 
 
 There are two possible states of an Injury: **Untreated** or **Treated**. 
-* An **Untreated Injury** reduces a Character's maximum HP by `-10` and reduces an [Attribute](#attributes)'s Level. 
-* A **Treated Injury** only reduces an [Attribute](#attributes)'s Level. 
-* A penalty to Toughness from an Injury **does not** further reduce maximum HP! 
+* An **Untreated Injury** reduces a Character's maximum HP by `10` points, reduces an [Attribute](#attributes)'s Level and *may* impose other Penalties. 
+* A **Treated Injury** only reduces an [Attribute](#attributes)'s Level. It does **not** reduce maximum HP or impose other Penalties. 
 
-Additional, once-off penalties may also be applied, the moment the Injury is suffered.
+A Penalty to Toughness from an Injury **does not** further reduce maximum HP! Additional Penalties may be applied by an Injury, either only once, upon the Injury being suffered, or until it is Treated. 
 
 At most `2` Injuries can be suffered from a single [Instance of Damage](#damage--effects). 
 
@@ -1483,7 +1479,7 @@ Every [Full Rest](#resting), the Shrug-Off counter is reduced by `-1`.
 > Thus, the Ob for their Toughness Test is `1 (from an earlier shrugged off Injury) + 1 (always) = 2`. 
 
 #### Suffering An Injury
-Having failed to Shrug Off an Injury, roll a `D10` and see the table below, because an Injury always applies a [Penalty](#boons--penalties) of `-1` to a randomly selected Attribute. The roll determines which one. AlsWhen suffering an Injury, you gain a [Grit Point](#grit-points)! 
+Having failed to Shrug Off an Injury, roll a `D10` and see the table below, because an Injury always applies a [Penalty](#boons--penalties) of `-1` to a randomly selected Attribute - the roll determines which one. Also, whenever suffering an Injury, you automatically gain a [Grit Point](#grit-points)! 
 
 | D10 Result | Attribute    |
 | ---------- | ------------ |
@@ -1493,7 +1489,7 @@ Having failed to Shrug Off an Injury, roll a `D10` and see the table below, beca
 | 7 - 8      | Toughness    |
 | 9 - 10     | Wit          |
 
-Additionally, the [Primary Damage](#damage--effects) that caused the Injury may apply further penalties. See the [Injury & Damage Type Table](#damage-types). Note that such additional penalties are applied only **once, upon being suffered**!
+Additionally, the [Primary Damage](#damage--effects) that caused the Injury may apply further penalties. See the [Injury & Damage Type Table](#damage-types). 
 
 #### Crippled By Injuries
 Accruing **more Injuries than your Toughness** will result in your Character getting [Crippled](#crippled). Every Injury past this threshold will impose a penalty of Ob `+1` to **all** Tests!
@@ -1585,18 +1581,18 @@ To speed recovery up, the Illness can be **Treated**. Before attempting Treatmen
 ### Damage Types
 All Damage is inflicted with one of these types, which dictate the type of [Injury](#injury) that is dealt. 
 
-| Damage Type | Description                                                            | Treatment Skill              | Additional Injury Penalty                   |
-| ----------- | ---------------------------------------------------------------------- | ---------------------------- | ------------------------------------------- |
-| Acid        | Dissolves anything it touches, depending on circumstance.              | [Medicine](#medicine-agiwit) | `-1` [AP](#action-points-ap) per Turn       |
-| Bludgeoning | Inflicted by blunt weapons and [Unarmed](#unarmed-combat-agistr) Attacks. Can cause a Character to fall [Unconscious](#unconscious), for that, see [Bludgeoned To 0 Hp](#bludgeoned-to-0-hp). | [Surgery](#surgery-agiwit) | `+1` [Strain](#strain) |
-| Burning     | Inflicted by extreme heat.                                             | [Surgery](#surgery-agiwit)   | `+1` [Immolated](#immolated)                |
-| Electrical  | Inflicted by eletrical shock.                                          | [Medicine](#medicine-agiwit) | `+1` [Electrified](#electrified)            |
-| Freezing    | Inflicted by extreme cold.                                             | [Medicine](#medicine-agiwit) | `+1` [Frostbitten](#frostbitten)            |
-| Piercing    | Usually inflicted by any sort of stabbing weapon, like a spear, or an animal's stinger. | [Surgery](#surgery-agiwit)   | `+1` [Bleeding](#bleeding) |
-| Poison      | Inflicted over time, through imbibed or injected substances.           | [Medicine](#medicine-agiwit) | Flip a coin. On heads - `+1` [Berserk](#berserk), on tails - `+1` [Terrified](#terrified) |
-| Psychic     | Damage inflicted directly upon a creature's mind, consciousness or sense of self. Ordinary physical Armor cannot reduce Psychic Damage, but specific resistances may. | [Medicine](#medicine-agiwit) | `+1` Ob to [Self-Control](#self-control-toughwit) Tests. |
-| Pure        | A special Damage type that **cannot be reduced in any way**.           | [Surgery](#surgery-agiwit)   |                                             |
-| Slashing    | Usually inflicted by any sort of cutting/slashing weapon, like a blade, or a talon. | [Medicine](#medicine-agiwit) | `+1` [Bleeding](#bleeding)     |
+| Damage Type | Description                                                            | Treatment Skill              | Additional Injury Penalty                                  |
+| ----------- | ---------------------------------------------------------------------- | ---------------------------- | ---------------------------------------------------------- |
+| Acid        | Dissolves anything it touches, depending on circumstance.              | [Medicine](#medicine-agiwit) | `-1` [AP](#action-points-ap) per Turn, until Treated.      |
+| Bludgeoning | Inflicted by blunt weapons and [Unarmed](#unarmed-combat-agistr) Attacks. Can cause a Character to fall [Unconscious](#unconscious), for that, see [Bludgeoned To 0 Hp](#bludgeoned-to-0-hp). | [Surgery](#surgery-agiwit) | `+1` [Strain](#strain), until Treated. |
+| Burning     | Inflicted by extreme heat.                                             | [Surgery](#surgery-agiwit)   | `+1` [Immolated](#immolated), once and immediately.        |
+| Electrical  | Inflicted by eletrical shock.                                          | [Medicine](#medicine-agiwit) | `+1` [Electrified](#electrified), once and immediately.    |
+| Freezing    | Inflicted by extreme cold.                                             | [Medicine](#medicine-agiwit) | `+1` [Frostbitten](#frostbitten), once and immediately.    |
+| Piercing    | Usually inflicted by any sort of stabbing weapon, like a spear, or an animal's stinger. | [Surgery](#surgery-agiwit)   | `+1` [Bleeding](#bleeding), once and immediately.|
+| Poison      | Inflicted over time, through imbibed or injected substances.           | [Medicine](#medicine-agiwit) | Flip a coin. On heads - `+1` [Berserk](#berserk), on tails - `+1` [Terrified](#terrified), once and immediately. |
+| Psychic     | Damage inflicted directly upon a creature's mind, consciousness or sense of self. Ordinary physical Armor cannot reduce Psychic Damage, but specific resistances may. | [Medicine](#medicine-agiwit) | `+1` Ob to [Self-Control](#self-control-toughwit) Tests, until Treated. |
+| Pure        | A special Damage type that bypasses all armor, which can be reduced only by special means. | [Surgery](#surgery-agiwit)   |                                      |
+| Slashing    | Usually inflicted by any sort of cutting/slashing weapon, like a blade, or a talon. | [Medicine](#medicine-agiwit) | `+1` [Bleeding](#bleeding), once and immediately. |
 
 ### Damage Resistances
 Some creatures can resist certain [Damage Types](#damage-types) naturally, while others may cover themselves in [Armor](#armor-assets) to the same effect. 
@@ -1716,7 +1712,6 @@ These Shield Traits modify a shield in a particularly powerful way. These are av
 | Legendary Shield Trait | Description                                                                                   | 
 | ---------------------- | --------------------------------------------------------------------------------------------- |
 | **Aegis**              | Once per Round, with this shield, you may Defend an adjacent ally for free. |
-| **Shiny**              | Once per Round, as a Reaction to a foe Attacking you or an adjacent ally, may attempt to flash reflected light at the foe, briefly blinding them. This counts as an Opposed Attack, to be made with the [Shield Skill](#shield-strtough). If successful, the foe's Attack is interrupted and their Attack wasted. |
 
 ### Weapon Assets
 An Asset designed to be used as a weapon. Improvised weapons don't count, although they may be still be used with an appropriate [Weapon Skill](#weapon--weapon-family---base-attributes-). 
@@ -1826,7 +1821,7 @@ Most FP are earned, by playing to the Character's [Personality](#drivers) - work
 FP are downwards-convertible, meaning if you need to, you can turn a single more significant FP into several less significant FP. Note that converting "upwards" is **not** possible. 
 
 ## Minor Fate Points
-**Minor Fate Points (MiFP)** are the least significant and most common type of FP, earned immediately through the mechanics of the game. 
+**Minor Fate Points (MiFP)** are the least significant and most common type of FP, earned directly through the mechanics of the game. 
 
 You can spend `1` MiFP to convert into `+1` [XP](#experience-points-xp). 
 
@@ -1885,10 +1880,10 @@ The speed at which time flows, in-game, is variable and depends on the current c
 
 There are two broad disctinctions of time-flow made: 
 * **Down-Time**: has time flowing fairly rapidly, as events unfold on an abstract level. 
-  * This is usually the time PCs spend on recovery, [Crafting & Research](#projects), [Practicing](#practice), [Travel](#travel--terrain), [Trade](#trade) and [Resting](#resting). 
+  * This is usually the time PCs spend on [Recovery](#recovery), [Crafting & Research](#projects), [Practicing](#practice), [Travel](#travel--terrain), [Trade](#trade) and [Resting](#resting). 
 * **Granular-Time**: has time flowing very slowly, sometimes even on a moment-by-moment basis and may use [Initiative Order](#initiative-order) to allocate time slices. 
   * [Combat](#combat) is the most prominent and mechanically supported example. 
-  * Aside Combat, other such situations can stem from tense negotiations, (perilous) exploration, general role-play and so on. Even in 
+  * Aside Combat, other such situations can stem from tense negotiations, (perilous) exploration, general role-play and so on. 
 
 Regardless of how quickly time currently flows, every in-game day is divided into the four [Quarters of Day](#quarters-of-a-day-qod). Everything the PCs do, takes places during at least one of these. 
 
@@ -1912,8 +1907,10 @@ After a long day's work, Character's require rest, to recover their strength. A 
 Characters may Rest once per [QoD](#quarters-of-a-day-qod). 
 
 ### Recovery
-* **On a Full Rest**: Characters may replenish up to `30` HP and `10` Stamina, while reducing Strain by `6` points. 
-* **On a Partial Rest**: Characters may replenish up to `15` HP and `4` Stamina. 
+When spending time to Rest, Characters may recover from the hardships of their day.
+
+* **Full Rest**: Characters may replenish all their HP, (up to their current maximum) and all their Stamina, while reducing [Strain](#strain) by `6` points. 
+* **Partial Rest**: Characters may replenish up to `15` HP and `4` Stamina, while reducing [Strain](#strain) by `1` point
 
 ### Staying On Watch
 Whenever resting in an **unsafe environment**, such as out in the wild or on a city's streets, animals, bandits or monsters - given the setting and narrative allow for it - might surprise any resting Characters. Therefore, it is advisable to set up a watch, which may prevent or at least warn of impending ambushes. 
@@ -1940,9 +1937,11 @@ The steps to determine the Initiatve Order are as follows:
 
 The point in time when a Character gets to act (or abstain from their action) is called their **Turn**. When all Characters have had their Turn, a **Round** is concluded. After that, the first person in the Initiative Order gets to act again and a new Round is begun. This cycle continues, until Initiative Order is no longer needed. 
 
-Most prominently, Initiative Order is used during [Combat](#combat). But it could also find application during other times, such as a chase-sequence, negotiations, or during [Down-Time](#time-management). Initiative Order could even be used on a more abstract level, to determine in what order Characters get to try out their political schemes. The concrete instances when Initiative Order is to be used, will be up to the GM to decide. 
+Most prominently, Initiative Order is used during [Combat](#combat). But it could also find application during other times, such as a chase-sequence, negotiations, a dungeon-crawl, or during [Down-Time](#time-management). Initiative Order could even be used on a more abstract level, to determine in what order Characters get to try out their political schemes. Note there may be a special case when Combat ends, but several Characters still have [Conditions](#condition) to resolve - in such a case, it may be beneficial to keep Initiative Order going until all critical Conditions are resolved. The concrete instances when Initiative Order is to be used, will be up to the GM to decide. 
 
 Some Characters may be granted the ability to enter the Initiative Order multiple times, meaning they get to make multiple Initiative rolls for a Round. If a Character enters the Initiative Order more than once, then every consecutive Initiative of theirs is divided by its order. The first Initiative roll is the same as for other Characters. But the second Initiative roll is halved (= divided by `2`), the third is divided by `3` and so on. The resulting number is rounded up. 
+
+Outside of Initiative Order, a Turn represents a `5` second duration. 
 
 ### Delaying Your Turn
 Once in a Round, you may delay your Turn, moving it to the end of the current Round. If multiple Characters delay their Turn, they will get to act one after another, in the order that they delayed their Turn. In other words, the last Character to delay is also the last to finally get their Turn in a Round.
@@ -1956,16 +1955,14 @@ Note that Delaying your Turn does not prevent you suffering [Condition](#conditi
 ### Surprise Round
 If one party is surprised, for example during an ambush, then the ambushing party gets to act for a full Round, without the ambushed party getting a chance to act. This is called a **Surprise Round**. After the Surprise Round Initiative Order is handled as normal. Additionally, any surprised Characters **do not** get their starting [AP](#action-points-ap), until the end of the Surprise Round! 
 
-Usually, circumstance may grant a Surprise Round, but in case it doesn't you may Test for it, with [Stealth](#stealth-agiawar) opposed by [Observation](#observation-awarawar). 
+Usually, circumstance may grant a Surprise Round, but in case it doesn't you may Test for it, with [Stealth](#stealth-agiawar) Opposed by [Observation](#observation-awarawar). 
 
 > Surprise Round does not apply to opponents standing right in front of each other in conversation, when one of them suddenly draws a dagger and Attacks. The Attacker can be clearly seen by the defender (assuming they can see) and thus does not result in a Surprise Round. Of course, the specifics are always up to the scenario at hand and to the GM's ruling. 
 
 ### Ticks
-A **Tick** is the instant in time, at the **start of a Character's Turn** during [Combat](#combat), or every `5`th second outside of Combat. 
+A **Tick** is the instant in time, at the **start of a Character's Turn** during [Combat](#combat), or every `5`th second outside of Combat. This is the point in time when the effects of [Conditions](#condition) are applied.
 
-This is the point in time when the effects of [Conditions](#condition) are applied. This always happens before other Turn effects (whatever those may be) apply. 
-
-A Tick **always** occurs for a Character, even when skipping or [Delaying](#delaying-your-turn) their Turn. 
+A Tick **always** occurs for a Character, even when skipping or [Delaying](#delaying-your-turn) their Turn, and always happens **before** other Turn effects (whatever those may be) apply. 
 
 # Projects
 <img src="../../img/crafting.svg" style="width: 3rem; height: 3rem;"></img>
@@ -1985,18 +1982,20 @@ This classification determines the resolution mechanism of a Project. **Trivial 
 ### Trivial Project
 A **Trivial Project** is a [Brief](#quarters-of-a-day-qod) and simple activity. It doesn't require a stationary work-station or special materials, which means it can often be done on the side, even while travelling. 
 
-> Examples would be: crafting simple arrows, cooking a meal, quickly repairing a torn shirt, researching common knowledge and so on.
+> Crafting simple arrows, cooking a meal, quickly repairing a torn shirt, asking around for common knowledge, and so on.
 
-A single, immediately made Project Roll deterimes the final Quality of the product. In fact, this handles exactly like every other Skill Test in the game. Trivial Projects are not *actually* tracked as Projects, because they are **too small** to qualify as a Project and thus warrant **no Progress tracking**. 
-
-As such, a Trivial Project is unsuitable for proper Research and Invention Projects, and is not eligible to produce [Recipes](#crafting-it-again). 
+A single, immediately made [Test](#tests) determines the final Quality of the product. In fact, this handles exactly like every other Skill Test in the game. Trivial Projects are not *actually* tracked as Projects, because they are **too small** to qualify as a Project and thus warrant **no Progress tracking**. A Trivial Project is unsuitable for lengthy Research and Invention Projects, and is not eligible to produce [Recipes](#crafting-it-again). 
 
 ### Complex Project
 A **Complex Project** is a longer-term activity, that comes with significant challenges and requirements. 
 
-> Forging a sword, making special arrows, tailoring specialized clothing, designing a 3D model for print, making an invention, researching an obscure subject and so on. 
+> Forging a legendary sword, making special arrows, tailoring specialized clothing, engineering a 3D printer, inventing a flying air-ship, researching an obscure subject, and so on. 
 
-[Progress](#progressing-a-project) is tracked and one or more Project Rolls deterime the final Quality of the product. [Work-Rate](#determining-work-rate) determines how often progress can be made and [Progress Increments](#determining-progress-increment) determine how much work must be done. 
+[Progress](#progressing-a-project) is tracked numerically and a certain amount of Progress is required to be able to complete a Project. A **Progress Increment** is an abstract measure of the scale and logistics involved, and is used in determining how much total Progress is required. 
+
+A **Work-Session** describes an instance of meaningful work being done, each of which results in Progress. **Work-Rate** determines how often Work-Sessions may occur, in the format `X / QoD`. A variable number of Work-Sessions may fit into a [QoD](#quarters-of-a-day-qod).
+
+The final Quality of the product is determined through one or more [Tests](#tests). 
 
 #### Research Projects
 A Project can be about the research of **obscure** knowledge. You must visit various libraries, study dusty old tomes or comb countless digital archives, go on archeological digs and question other scholars. This is a task requiring substantial effort. For common, every-day knowledge that you may gain simply by asking strangers on the street, don't consider a Research Project. In fact, you might be better served simply role-playing such information-gathering, or resolving it with a Skill Test - that is, treat it as a [Trivial Project](#trivial-project). 
@@ -2028,9 +2027,7 @@ That's it. This is how all Projects are built, the only difference is that syste
 As a difference to regular Projects, whenever you choose to Push On, you *may* also get a less effective prototype of your invention, if you score a Hit on a single `D6` roll, at the GM's discretion. Your prototype receives the Project's current Quality and Complications. 
 
 ## Progressing a Project
-Every [non-Trivial Project's](#trivial-project) **Progress** is tracked numerically. All Progress begins at `0` and is increased through use of a particular [Skill](#skills) (further called the **Project Skill**). When its current Progress reaches its currently **Required Progress**, the Project may complete, or be continued. 
-
-A **Work-Session** describes an instance of meaningful work being done, each of which results in Progress. **Work-Rate** determines how often Work-Sessions may occur, in the format `X / QoD`. A variable number of Work-Sessions may fit into a [QoD](#quarters-of-a-day-qod). 
+Every [non-Trivial Project's](#trivial-project) **Progress** is tracked numerically. All Progress begins at `0` and is increased through use of a particular [Skill](#skills) (further called the **Project Skill**). When its current Progress reaches its currently **Required Progress**, the Project may either be completed, or continued. Initially, the Required Progress is equal to one Progress Increment.
 
 For every Work-Session you *devote* your time to, you may add your **Project Skill's Level** as points of Progress. You may *Fork* your related *Known Skills*, granting you `+1` additional progress for each of them. Their exact Level doesn't matter, but has to be at least `1`. 
 
@@ -2129,8 +2126,6 @@ There are two axes that determine the Progress Increment of a Project:
 * **Logistics**: Acquisition and storage of materials, tool and work-place requirements.
   * *How many resources are needed?*, *how available are they?*, *How easy is it to store and use them?*
 
-> Boiled down, Progress Increment, divided by Project Skill Level, answers the question *how many Work-Sessions do I need?*
-
 Walk through the following table twice. Once for Scale and once for Logistics. Take only the **larger** of the two resulting numbers. 
 
 | **Grading**                 | **Scale**                                  | **Logistics**                                                                | **Progress Increment** |
@@ -2142,11 +2137,16 @@ Walk through the following table twice. Once for Scale and once for Logistics. T
 | **Monumental**              | Industrial-scale product count or an enormous one. | Resources are very scarce, perilous or difficult to store and use properly. Can only be done at a highly specialized work station, with equally specialized tools. | 30+ |
 
 > 3D printing a model: Trivial Scale, Simple Logistics -> Progress Increment `12`
+> 
 > Inventing a steam ship: Specialized Scale, Specialized Logistics -> Progress Increment `24`
+> 
 > Making chainmail armor: Simple Scale, Trivial Logistics -> Progress Increment `12`
+> 
 > Paint armor: Trivial Scale, Trivial Logistics -> Progress Increment `8`
+> 
 > Research unknown herb: Trivial Scale, Medium Logistics -> Progress Increment `18`
-> Research unknown, volatile chemical: Trivial Scale, Monumental Logistics -> Work-Rate: `30+`
+> 
+> Research unknown, volatile chemical: Trivial Scale, Monumental Logistics -> Progress Increment: `30+`
 
 ## Quality Reference
 How much is [Quality](#projects) worth? This will ultimately be up to the GM to estimate, but the table below may provide guidance.
@@ -2307,11 +2307,6 @@ When a Character falls more than `3` Fields and impacts with the ground, then th
 
 > A Character with Acrobatics `3` falls off a suspension bridge, down a shallow ravine. They fall a distance of `11` Fields. Upon impacting the ground, they will suffer `((11 - 3) * 2) - 3 (from Acrobatics) = 13` points of Pure Damage. 
 
-### Flee Combat
-When [Combat](#combat) is a decidedly bad idea, one can try to flee from it. A fleeing Character can no longer perform any *hostile actions*. That means, they can no longer Attack or hinder any other Characters until the end of [Combat](#combat). 
-
-In turn for giving up their offensive capacity, they gain their [Sprinting Speed](#sprinting-speed-sprint) per [AP](#action-points-ap) spent, **at no Stamina cost**. Rules for [Difficult Terrain](#combat-movement) still apply. 
-
 ### Swap-Out
 It is possible to swap positions with an adjacent ally, without provoking an [Opportunity Attack](#opportunity-Attacks) for either Character. 
 
@@ -2418,7 +2413,7 @@ The Defender must *choose* how to defend, unless a specific "Opposed by" Skill i
 * When Defending against a Ranged Attack with a Melee Ability (or vice versa), your Defense roll suffers `-1` Hit. E.g. Defending against a Ranged Attack with a Melee weapon. However, Acrobatics suffers no such penalty. 
 
 Defense is classified as follows:
-* [**Guarded**](#guarded) Defense, for which you gain `+1` [Edge](#edge) and reduces your Guarded by `-1`. During your Turn, you can spend `1` AP to gain `+1` Guarded, as many times as you like or until you have the maximum of `5` Guarded.  
+* [**Guarded**](#guarded) Defense, for which you gain `+1` [Edge](#edge) and reduces your Guarded by `-1`. During your Turn, you can spend `1` AP to gain `+1` Guarded, up to a maximum of `2`. 
 * **Regular Defense**, which costs `-1` AP. There are no boons or penalties to this Defense. 
 * If you have `0` AP left, you may make an **Emergency Defense**, which borrows `1` AP from your next Turn. You will start that future Turn with `1` AP less. You may make an Emergency Defense **only twice per Round**. 
 * If you have no Guarded, nor AP left *and* have already spent all Emergency Defenses, you can no longer Defend! In this case, the Attacker's Ob is always `1`. 
@@ -2719,37 +2714,38 @@ There are two methods for determining your Character's Attributes: manual and se
 
 Please keep in mind the values here are representative for an ordinary human about to enter an adventuring life. Other species may have modifiers on their Attributes, making them better or worse in some of them. But that depends on the world your GM is running. 
 
+In the following, if you have any [Penalized Attributes](#core-favored-normal--penalized-attributes), they are not allowed to have a Level greater than `3`. You can neutralize **one** Penalized Attribute, by spending your [Core Attribute](#core-favored-normal--penalized-attributes) to turn it into a Normal Attribute. If you do this, you cannot have a Core Attribute! 
+
 ##### Manual Attribute Assignment
+If you want to neutralize a Penalized Attribute, do so now, in advance of beginning the procedure. 
+
 * You can spend **`8 points`** on your Attributes. 
 * All Attributes start at Level `1`. 
+* If you didn't neutralize a Penalized Attribute, choose one [Core Attribute](#core-favored-normal--penalized-attributes). It **must** have a Level of `4`. 
 * Your Attribute-total must not be greater than `13`.
 * No Attribute may have a Level less than `1` nor higher than `4`.
-* Choose one [Core Attribute](#core-favored-normal--penalized-attributes). It **must** have a Level of `4`. 
-  * Note that if you should have a [Penalized Attribute](#core-favored-normal--penalized-attributes), you can neutralize the penalty by defining it as your [Core Attribute](#core-favored-normal--penalized-attributes). However, this only makes it a Normal Attribute, meaning its Level cannot be higher than `3`. 
 
 ##### Semi-Random Attribute Assignment
+If you want to neutralize a Penalized Attribute, do so now, in advance of beginning the procedure. 
+
 1. Roll `5D4`. 
 2. Row up your dice to form a line, then read them from one end to the other and note each value. The order in which they are written down, is the order in which they'll be applied to the Attributes. 
-3. Ensure there is one `4`. 
-   1. If there is more than one `4`, start lowering values, starting from the left or the right, until there is only one `4` left. 
-   2. If there are less than one `4`, raise the highest value up to `4`, starting either from the left or right. 
-   3. Note that if you should have [Penalized Attributes](#core-favored-normal--penalized-attributes), those cannot have a Level of `4`. However, you can neutralize **one** such penalty by defining the Attribute as your Core. Note this only makes it a Normal Attribute, meaning its Level cannot be higher than `3`. 
-4. Count up the total of your values. 
-   1. Subtract your total from `13`.
-   2. If the number is negative, that's the number of Levels you'll have to go down. <br>
+3. Ensure Penalized Attributes have a Level less than `4`. 
+4. If you didn't neutralize a Penalized Attribute, choose one [Core Attribute](#core-favored-normal--penalized-attributes). It **must** have a Level of `4`. 
+5. Count up the total of your values and subtract it from `13`.
+   1. If the number is negative, that's the number of Levels you'll have to go down. <br>
    If the number is positive, that's the number of Levels you'll have to go up. 
-5. Starting from the left or right, start adjusting each value.
+6. Starting from the left or right, start adjusting each value.
    1. If your Levels have to go down, subtract one from each value. **But** skip `1`s. 
    2. If your Levels have to go up, add one to each value. **But** skip `4`s. 
-6. Repeat from the step of counting up your total and adjusting as necessary, until your Attribute-total is `13`. 
-7. Lastly, apply the adjusted values to your Attributes. 
-8. Take note which Attribute has a value of `4`. This is your [Core Attribute](#core-favored-normal--penalized-attributes). 
+7. Repeat from step `5`, until your Attribute-total is `13`. 
+8. Lastly, apply the adjusted values to your Attributes. 
 
 #### Choosing Skills
 When choosing Skills, consider your Character's background. What fields of knowledge might they be well versed in? Which have they only dabbled in? What was their craft?
 * Choose `1` Skill at Level `4`. This is your Character's strongest Skill. 
-* Choose `2` Skills at Level `3`. These complement your Character's strength. 
-* Choose `1` [Social](#social-skills) or [Knowledge](#knowledge-skills) Skill at Level `3`. This is something your Character is particularly knowledgable about. 
+* Choose `3` Skills at Level `3`. 
+  * One of these must be a [Social](#social-skills) or [Knowledge](#knowledge-skills) Skill. This is something your Character is particularly knowledgable about. 
 * Choose `1` universal [Language](#languages) that will allow you to communicate with the other PCs. Although you need only worry about this, *if your GM does*. 
 * You can now spend **`8`** points to freely *learn* additional Skills and raise their Level, with the following limitations:
   * No Skill Level can be higher than `3`, or less than `1`. 
@@ -3211,20 +3207,6 @@ Every Asset you Craft starts with Quality `+1`. Ignore the first [Project Skill 
 ### Tough Skin
 Raise your base HP by `+10`. 
 
-### Warcrobat
-Combining agility with deadliness, elevating mere skill at arms to an elegant art. Grants `+1` [Edge](#edge) to all Acrobatics Tests.
-
-**Prerequisites**: [Acrobatics](#acrobatics-agistr) Level `3+` and a [Weapon Skill](#weapon--weapon-family---base-attributes-) at Level `3+`. Costs `30` [XP](#experience-points-xp) to unlock. 
-
-Adds the following Expertises to [Acrobatics](#acrobatics-agistr):
-
-| Name                 | AP | Ob          | Description        |
-| -------------------- | -- | ----------- | ------------------ |
-| Vault & Jab          | 2  | Opposed - 1 | Vault over an enemy, placing yourself directly behind them, launch a free Attack against them and push them away... <br> `≤ 1`: `1` Field. <br> `= 2`: `2` Fields. <br> `≥ 3`: `3` Fields. |
-| Bounce Back          |    |             | **Reaction**: When knocked down immediately get back up, at no [AP](#action-points-ap) cost. You must not be wearing armor. Can only be used once per Round. |
-| Area Evasion         | 1  | 1           | **Reaction**: Suffer... <br> `≤ 1`: `2` fewer points of AoE Damage. <br> `= 2`: `4` fewer points of AoE Damage. <br> `≥ 3`: `6` fewer points of AoE Damage. |
-| Shield Breaker       |    |             | **Passive**: You know to exploit the lethargy of shields and can circumvent their defensive bonuses. Against you, shields always count as `+1` degree of [Flanked](#flanking)! |
-
 ### Wordsmith
 Your cunning with words is unmatched. You gain `+1` [Edge](#edge) to [Persuasion](#persuasion-witwit) Tests. 
 
@@ -3471,7 +3453,7 @@ A creature who is **Prone**, is `+1` Ob harder to hit with ranged Attacks, but c
 
 A **Rooted** creature can no longer move their legs. They cannot move from the spot, but can still move their upper body freely. 
 
-* Automatic Shrug-Off: At the end of the Turn, *if* there is no other condition. 
+* Automatic Shrug-Off: At the end of the Turn, *if* there is no other condition, as specified on the effect that caused this Condition. 
 * Immediate Cancel: This Condition is usually tied to some condition, before it is removed. 
 
 ### Stunned
@@ -3498,7 +3480,7 @@ A **Terrified** creature **must** flee from whatever it is that terrified them, 
 An **Unconscious** creature is unable to act and is mostly unaware of their surroundings. 
 
 * Immediate Cancel: If the creature is woken up through external stimulus. 
-* Shrug Off: Ob `2` Test of Awareness.
+* Shrug Off: Ob `2` Test of Awareness. The creature can do this Test on their Turn, even though other Actions are disallowed. 
 * Difficult Repeats: Whenever shrugging off this Condition, you become **guarded** against it until the start of your next Turn, making any Attack or effect enacted against you that would cause you to suffer it again `+1` Ob harder for your foes. 
 
 ## List of Illnesses
@@ -4174,7 +4156,7 @@ Additions:
 These Traits help a creature survive longer or at least deter certain forms of Attack against it. 
 
 #### Armored (-3 points; +4 CR)
-The creature is naturally armored. You can spend up to `8` points on a Damage type it protects against. Cannot be armored against a Damage type it is also [Vulnerable](#vulnerable-2-points) against. 
+The creature is naturally armored. You can spend up to `8` points on a Damage type (excluding Pure) it protects against. Cannot be armored against a Damage type it is also [Vulnerable](#vulnerable-2-points) against. 
 
 Additions:
 * `-N` points: **Heavily Armored**: You can spend an additional `N * 4` points on Damage protections. 
