@@ -2097,7 +2097,7 @@ Walk through the following table three times. Once for Labor, once for Delay and
 
 > 3D printing a model: Low Labor, High Delay, Low Problem-Solving -> Work-Rate: `2 / QoD`<br>
 > Inventing a steam ship: High Labor, Low Delay, Extreme Problem-Solving -> Work-Rate: `1 / QoD`<br>
-> Making chainmail armor: High Labor, No Delay, Low Problem-Solving -> Work-Rate: `2 / QoD`<br>
+> Making chainmail armor: High Labor, Low Delay, Low Problem-Solving -> Work-Rate: `2 / QoD`<br>
 > Paint armor: Low Labor, Moderate Delay, Low Problem-Solving -> Work-Rate: `3 / QoD`<br>
 > Research unknown herb: Low Labor, Low Delay, High Problem-Solving -> Work-Rate: `2 / QoD`
 > Research unknown language: Low Labor, Low Delay, Extreme Problem-Solving -> Work-Rate: `1 / QoD`
@@ -2775,7 +2775,7 @@ Performing acrobatic feats, such as jumping, tumbling and climbing, without inju
 | Level | Name                 | AP | Ob      | Description        |
 | ----- | -------------------- | -- | ------- | ------------------ |
 | 1     | Deft Evasion         |    |         | **Passive**: While not wearing any [Armor](#armor-assets) with Bulk `2+`, and not wielding a shield of Bulk `2+`, gain `1` [Edge](#edge) to any [Defense Test](#defending) made using this Skill and increase your [Stability](#stability-stabil) by `1`! |
-| 2     | Wind Out Of It       | 2  | 2       | When hit by an Attack, lose `1` [Stamina](#stamina--strain), wind out of the hit and... <br> `≤ 1`: suffer `3` points of Damage less. <br> `= 2`: suffer `5` points of Damage less <br> `≥ 3`: suffer `8 or half (RU)` Damage less, picking whichever number is higher. <br>The resulting Damage cannot be less than `0`. |
+| 2     | Wind Out Of It       | 2  | 2       | **Reaction**: When hit by an Attack, spend `1` [Stamina](#stamina--strain), wind out of the hit and reduce the Damage you suffer: <br> `≤ 1`: `3` points less. <br> `= 2`: `5` points less. <br> `≥ 3`: `8` points less. |
 
 #### Berserking (Tough/Tough)
 Whether as a well-honed skill and way of life, or through a disappointing childhood of misery and pain, Berserking is a Skill for fighting angrily and recklessly. It allows a fighter to keep fighting at surprising strength, even when wounded. 
@@ -2814,7 +2814,7 @@ Moving silently and performing actions undetected.
 
 | Level | Name                 | AP | Ob      | Description        |
 | ----- | -------------------- | -- | ------- | ------------------ |
-| 2     | Pocket-Sand          | 2  | Opposed | Disappear from a ST's sight, who is up to `2` Fields away and run up to... <br> `≤ 1`: `1` AP worth of distance.  <br> `= 2`: `2` AP worth of distance. <br> `≥ 3`: `3` AP worth of distance. <br> This does not provoke Opportunity Attacks from that ST. Every time you use this Expertise, your next use is `+1` Ob harder, until the next scene. |
+| 2     | Pocket-Sand          | 2  | Opposed | Once per Round, disappear from a ST's sight, who is up to `2` Fields away and run up to... <br> `≤ 1`: `1` AP worth of distance. <br> `= 2`: `2` AP worth of distance. <br> `≥ 3`: `3` AP worth of distance. <br> This does not provoke Opportunity Attacks from that ST. |
 
 #### Swimming (Agi/Tough)
 The ability to safely stay afloat and move around in water. 
@@ -2826,7 +2826,7 @@ Pickpocketing and lockpicking.
 
 | Level | Name                 | AP | Ob      | Description        |
 | ----- | -------------------- | -- | ------- | ------------------ |
-| 2     | Exploit Distraction  | 1  | 2       | When a foe is Attacked by an ally, and you are adjacent to that foe, you may exploit the moment to steal something from their pockets. Can only be used if the Foe *has* pockets. |
+| 2     | Exploit Distraction  | 1  | 2       | **Reaction**: Once per Round, when a foe is Attacked by an ally, and you are adjacent to that foe, you may exploit the moment to steal an Asset of Bulk `0` or `1` from their pockets. Can only be used if the Foe *has* pockets. |
 
 #### Observation (Awar/Awar)
 Actively looking out for and detecting hidden things or Characters. 
@@ -2845,7 +2845,7 @@ For any ally next to you, who's also using a shield, you both gain `+1D` on your
 
 | Level | Name                 | AP | Ob      | Description        |
 | ----- | -------------------- | -- | ------- | ------------------ |
-| 2     | Shield Slam          | 2  | Opposed | When using a shield... `≤ 1`: Push a ST back by `1` Field. <br> `= 2`: `Str` Bludgeoning Damage; Push a ST back by `1` Field. <br> `≥ 3`: `Str * 2` Bludgeoning Damage; Knock a ST [Prone](#prone) or push them `2` Fields back. |  |
+| 2     | Shield Slam          | 2  | Opposed | Slam your shield into a ST:<br>`≤ 1`: Knock-Back `1`. <br> `= 2`: `Str` Bludgeoning Damage; Knock-Back `2`. <br> `≥ 3`: `Str * 2` Bludgeoning Damage; Knock-Back `3` OR knock them [Prone](#prone). |  |
 
 | Level | Heroic Act <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | Heroic Act Momentum Shift | Heroic Act Description | Desperate Measure Description | Desperate Measure Momentum Shift | Desperate Measure <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
 | ----- | ------------------------------------------------------------------------------------- | ------------------------- | ---------------------- | ----------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------- |
@@ -2868,10 +2868,10 @@ Traits: [Melee](#foundational-weapon-traits)
 
 | Level | Name                       | AP | Ob                                   | Description           |
 | ----- | -------------------------- | -- | ------------------------------------ | --------------------- |
-| 0     | Punch, Kick, Headbutt      | 2  | Opposed                              | `≤ 1`: `Str` Bludgeoning <br> `= 2`: `Str * 2` Bludgeoning <br> `≥ 3`: `Str * 2` Bludgeoning; Knock your opponent [Prone](#prone) |
-| 0     | Shove                      | 2  | Opposed by [Strength](#strength-str) | `≤ 1`: Push a target up to `2` Fields. <br> `= 2`: Push a target up to `3` OR `Str - 1` Fields and take their place, if you desire. Does not provoke [Opportunity Attacks](#opportunity-Attacks). <br> `≥ 3`: Push a target up to `4` OR `Str + 1` Fields and take their place, if you desire. Does not provoke [Opportunity Attacks](#opportunity-Attacks). |
-| 1     | Grapple                    | 2  | Opposed by Unarmed Combat            | [Grapple](#grappled) a target. You can not use at least one hand for as long as you're grappling. <br> `≤ 1`: The target is [Grappled](#grappled). <br> `= 2`: The target is [Grappled](#grappled) and knocked [Prone](#prone) or disarmed, if possible. <br> `≥ 3`: The target is [Grappled](#grappled), knocked [Prone](#prone) and disarmed, if possible. |
-| 3     | Be My Shield!              | 2  |                                      | **Reaction**: Once per Round, if grappling an enemy and being hit with an Attack, make *them* take the hit, instead. The grappled enemy gets **no chance** to defend themself. At the end of the Attack, switch places, so that the Grappled target stands in between you and your Attacker. |
+| 0     | Basic Attack               | 2  | Opposed                              | Punch, kick or headbutt a ST. <br>`≤ 1`: `Str` Bludgeoning <br> `= 2`: `Str * 2` Bludgeoning <br> `≥ 3`: `Str * 2` Bludgeoning; Knock your opponent [Prone](#prone) |
+| 0     | Shove                      | 2  | Opposed by [Strength](#strength-str) | Push a ST. <br> `≤ 1`: Knock-Back `2`. <br> `= 2`: Knock-Back `3` and take their place, if you desire. Does not provoke [Opportunity Attacks](#opportunity-Attacks). <br> `≥ 3`: Knock-Back `4` and take their place, if you desire. Does not provoke [Opportunity Attacks](#opportunity-Attacks). |
+| 1     | Grapple                    | 2  | Opposed by Unarmed Combat            | [Grapple](#grappled) a ST. You can not use at least one hand for as long as you're grappling. <br> `≤ 1`: The target is [Grappled](#grappled). <br> `= 2`: The target is [Grappled](#grappled) and knocked [Prone](#prone) or disarmed, if possible. <br> `≥ 3`: The target is [Grappled](#grappled), knocked [Prone](#prone) and disarmed, if possible. |
+| 3     | Be My Shield!              | 2  |                                      | **Reaction**: Once per Round, if grappling an enemy and being hit with an Attack, make *them* take the hit, instead. The grappled enemy gets **no chance** to Defend and both you and them are moved so they stand in between you and your Attacker. |
 
 | Level | Heroic Act <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | Heroic Act Momentum Shift | Heroic Act Description | Desperate Measure Description | Desperate Measure Momentum Shift | Desperate Measure <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
 | ----- | ------------------------------------------------------------------------------------- | ------------------------- | ---------------------- | ----------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------- |
