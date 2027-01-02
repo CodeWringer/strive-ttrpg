@@ -271,9 +271,9 @@ By using STRIVE (that includes but is not limited to viewing, reading, referenci
     - [Basic Action](#basic-action)
     - [Reaction](#reaction)
   - [Passive, Concentration \& Sustained](#passive-concentration--sustained)
-      - [Passive](#passive)
-      - [Concentration](#concentration)
-      - [Sustained](#sustained)
+    - [Passive](#passive)
+    - [Concentration](#concentration)
+    - [Sustained](#sustained)
   - [Action Points (AP)](#action-points-ap)
     - [Action Point Saving](#action-point-saving)
   - [Combat Movement](#combat-movement)
@@ -570,8 +570,8 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 
 | Term                                                        | Meaning / Description   |
 | ----------------------------------------------------------- | ----------------------- |
-| [Action Point(s) (AP)](#action-points-ap)                   | A temporary resource that limits how much Characters can do on their Turn. |
-| [Action](#intent--action)                                   | Occurs as something a Character does themself. An Action is usually self-initiated, but doesn't have to be. |
+| [Action Point(s) (AP)](#action-points-ap)                   | A temporary resource available to every combatant, which are spent to perform [Actions, Basic Actions and Reactions](#action-basic-action--reaction). |
+| [Action](#action)                                           | An Action is the active use of a [Skill](#skills) or [Expertise](#expertise), an [Attack](#attacking) or another ability that isn't a Basic Action or Reaction. |
 | [Advancement Progress](#advancement)                        | The number that dictates a Skill's current progress towards Advancement. |
 | [Advancement](#advancement)                                 | PCs may raise their Attributes' and Skills' Levels as they exercise them and gain XP. |
 | [Agility (Agi)](#agility-agi)                               | An Attribute that describes a Character's nimbleness, swiftness and hand-eye coordination. Finds use in determining Base Initiative and Sprinting Speed. |
@@ -592,7 +592,7 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Awareness (Awar)](#awareness-awar)                         | An Attribute that describes a Character's keen senses and empathic understanding. Finds use in determining Base Initiative. |
 | [Base Attribute](#skills)                                   | One of the two Attributes a Skill relies on. |
 | [Base Initiative / BI](#base-initiative-bi)                 | Determines the order in which Characters act in combat. |
-| [Basic Action](#action-points-ap)                           | Any Action not requiring a Test, such as normal movement. |
+| [Basic Action](#basic-action)                               | A Basic Action is [normal movement](#combat-movement), handing an object to an adjacent Character (assuming you don't have to force it on them), pulling something from your [Luggage](#luggage) or getting a weapon ready. |
 | [Berserk](#berserk)                                         | A Condition that forces a Character to Attack anyone they can see, including allies. |
 | [Binary Test](#binary-test)                                 | A Test that allows no room for failure. |
 | [Bleeding](#bleeding)                                       | A Condition that causes Pure Damage every Tick. |
@@ -606,7 +606,7 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Combat Role](#combat-roles)                                | A defined classification for how an NPC is best employed in Combat. |
 | [Combat](#combat)                                           | The state the game enters when a fight breaks out. Time is finely sliced and Characters act in Turns, with a limited number of actions they may take. |
 | [Complex Project](#complex-project)                         | A longer-term activity, that comes with significant challenges and requirements. |
-| [Concentration](#concentration)                             | A Skill or Expertise whose effects last as long as desired, but which could be interrupted. |
+| [Concentration](#concentration)                             | A Concentration effect can be kept active indefinitely, for as long as the user wishes or is conscious for. Concentration effects can be interrupted. |
 | [Condition](#condition)                                     | A positive or negative effect affecting a Character. |
 | [Core Attribute](#core-favored-normal--penalized-attributes)| An Attribute that is easier to Advance. |
 | [Counter-Attack](#counter-attack)                           | A Combat Reaction that allows an immediate retaliatory Attack. Only possible for certain Skills and Expertises. |
@@ -739,7 +739,7 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Range Only](#foundational-weapon-traits)                   | A Weapon Trait that indicates a weapon cannot be used against adjacent targets. |
 | [Ranged](#foundational-weapon-traits)                       | A Weapon Trait for all ranged weapons. |
 | [Raw Level](#raw-vs-modified-level)                         | The Level value before Boons and Penalties have been applied to it. |
-| [Reaction](#action-basic-action--reaction)                  | An Action that may occur when a defined condition is met. |
+| [Reaction](#reaction)                                       | A Reaction is an action performed in response to a specific trigger. Reactions are usually optional, but may also be automatic. |
 | [Recipe](#crafting-it-again)                                | The product of a Complex Project (if it produced one) becomes a Recipe, which can be produced again, with the same Quality and Complications, but faster and easier. |
 | [Resting](#resting)                                         | Spending time asleep or in deep meditation, allowing a Character to recover their health. |
 | [Retainer](#retainers--pets)                                | A NPC that works for one of the PCs. This can be a pet or hireling and is mostly controlled by a player. |
@@ -763,7 +763,7 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Stunned](#stunned)                                         | A Condition that prevents a Character from acting at all, during their Turn. |
 | [Surprise Round](#surprise-round)                           | The first Round of Combat, when one side of the conflict is surprised and at a severe disadvantage in the beginning of the fight. |
 | [Surrounded](#flanking)                                     | The second degree of Flanking. Armor and shield no longer protect **at all**. `-2D` to any Defense Test.  |
-| [Sustained](#sustained)                                     | A **Sustained** effect can be kept active indefinitely and does not follow the [Concentration](#concentration) rules. |
+| [Sustained](#sustained)                                     | A Sustained effect can be kept active indefinitely, for as long as the user desires and the respective conditions are met. Sustained effects are **not subject to Concentration checks**. |
 | [Swap-Out](#swap-out)                                       | A Combat Action that lets two adjacent Characters switch places without provoking Opportunity Attacks. |
 | [Targeting-Type](#targeting-types)                          | Specifies how many targets an Action may affect. |
 | [Teaching](#teaching)                                       | During Down-Time, Characters may teach others, to help them with Advancement Progress. |
@@ -2209,58 +2209,63 @@ At the start of every Combat, determine [Initiative Order](#initiative-order). T
 [Action Points](#action-points-ap) are a temporary resource available to every combatant, which limits how many [Actions, Basic Actions and Reactions](#action-basic-action--reaction) they can perform in a Round. 
 
 ## Action, Basic Action & Reaction
-Everything a Character can do is categorized in one of the following ways. Note that in other places of the document, for brevity's sake, a non-capitalized 'action' refers to either of these. 
+During Combat, a Character's actions fall into one of three categories: Actions, Basic Actions and Reactions. Note that in other places of the document, for brevity's sake, a non-capitalized 'action' refers to any of these. 
 
 ### Action
-This is the use of [Skills](#skills), [Expertises](#expertise) and [Attacks](#attacking). [Throwing](#throwing) and special movements during Combat, i.e. [Disengaging](#disengage), [Pushing Through](#push-through) and [Swapping out](#swap-out) are also Actions. By default, any action that isn't a Basic Action or Reaction falls into this category. 
+An **Action** is the active use of a [Skill](#skills) or [Expertise](#expertise), an [Attack](#attacking) or another ability that isn't a Basic Action or Reaction. [Throwing](#throwing) and special movements during Combat, i.e. [Disengaging](#disengage), [Pushing Through](#push-through) and [Swapping out](#swap-out), are also Actions. By default, any action that isn't a Basic Action or Reaction falls into this category. 
 * Costs `2` AP, unless stated otherwise.
-* Can only be performed by a Character during their own Turn. 
+* Can only be performed by a Character **during their own Turn**. 
 
 ### Basic Action
-This is [normal movement](#combat-movement), handing an object to an adjacent Character (assuming you don't have to force it on them), pulling something from your [Luggage](#luggage) or getting a weapon ready. Speaking or shouting a short phrase is free, but a proper conversation will cost `1` or more AP, depending on how much you have to say, at the GM's discretion. 
+A **Basic Action** is [normal movement](#combat-movement), handing an object to an adjacent Character (assuming you don't have to force it on them), pulling something from your [Luggage](#luggage) or getting a weapon ready. Speaking or shouting a short phrase is free, but a proper conversation is a Basic Action that costs `1` or more AP, depending on how much you have to say, at the GM's discretion. 
 * Costs `1` AP, unless stated otherwise.
-* Can only be performed by a Character during their own Turn. 
+* Can only be performed by a Character **during their own Turn**. 
 
 ### Reaction
-This is an action that *may* be performed immediately when a certain condition is met. [Defense](#defending), [Defending an ally](#defending-an-ally) and [Opportunity Attacks](#opportunity-attacks) belong to this category. 
+A **Reaction** is an action performed in response to a specific trigger. Reactions are usually optional, but may also be automatic. [Defense](#defending), [Defending an ally](#defending-an-ally) and [Opportunity Attacks](#opportunity-attacks) belong to this category. 
 * Costs a variable amount of AP, as stated on the Reaction in question.
-* May be performed by a Character during another Character's Turn. 
+* May be performed by a Character **during another Character's Turn** or their own Turn, depending on the Reaction in question. 
 
 ## Passive, Concentration & Sustained
-Some effects can remain active for a long time. They are categorized in one of the following ways.
+Most [actions](#action-basic-action--reaction) result in a momentary effect, but some may also result in effects that remain active for a long time. [Traits](#character-traits) can also produce long-lasting effects. These effects are categorized in one of the following ways: a **Passive** effect is always active while its conditions are met. **Concentration** and **Sustained** effects are maintained over time, but follow different rules.
 
-#### Passive
+It is possible for a Character to have a Concentration effect and a Sustained effect active simultaneously. However, such instances should be exceptions. Only *special* NPCs, machines or environmental hazards are supposed to receive Sustained effects and only for when those effects being interruptible wouldn't make sense. 
+
+### Passive
 A **Passive** is an effect that is always active while its conditions are met and may be the result of an [Action, Reaction](#action-basic-action--reaction), [Trait](#character-traits) or circumstance. 
 
-#### Concentration
-A **Concentration** effect can be kept active indefinitely, for as long as the user desires or is conscious for. Under normal circumstances, a Character may only have **one Concentration** effect active at the same time. 
+### Concentration
+A **Concentration** effect can be kept active indefinitely, for as long as the user wishes or is conscious for. Under normal circumstances, a Character may only have **one Concentration** effect active at the same time. 
 
 Concentration can be broken! If it is broken, all maintained effects immediately end.
 * This happens automatically, when a Character is made [**Unconscious**](#unconscious). 
-* When suffering an **Injury**, a **negative** [**Condition**](#condition) or at least `6` points of [**Effective Damage**](#damage--effects), **Concentration is threatened**. When Concentration is threatened, a [Self-Control](#self-control-toughwit) Test is required to maintain it. The Ob will be determined by the source of the Concentration. In case of an ability (i.e. Skill or Expertise), the Ob will be noted in its description in the form `Concentration (N):`, where *N* is the Ob.
+* This can happen, when Concentration is **threatened**. Concentration is threatened whenever a Character suffers an [Injury](#injury), gains a [negative Condition](#condition) or suffers at least `6` points of [Effective Damage](#damage--effects) from a single source. A single event that triggers multiple of these conditions still requires only one Test. <br>
+  When Concentration is threatened, a [Self-Control](#self-control-toughwit) Test is required to maintain it, at an Ob determined by the source of the Concentration. In case of an ability (i.e. Skill or Expertise), the Ob will be noted in its description in the form `Concentration (N):`, where *N* is the Ob. If the Test is failed, Concentration is broken. 
 
 > An Expertise whose description starts with "**Concentration (3)**:" requires a Self-Control Test at Ob `3` to maintain its effects **when threatened**. 
 
-The Self-Control Test to maintain Concentration is required **only once** when threatened. 
-
-> An Attack that causes a negative Condition, Damage and an Injury does **not** cause three Self-Control Tests. It only necessitates **one**. 
+> One event causing multiple threat conditions requires **only one Test**. E.g. an Attack causing an Injury and a negative Condition does not require two Tests to maintain Concentration - it still requires only one. 
 
 When a target of a Concentration effect leaves its area or distance of influence, it immediately becomes unaffected by the Concentration effect. However, it will become affected again by the Concentration effect if it re-enters the area or distance of influence. 
 
-#### Sustained
-A **Sustained** effect can be kept active indefinitely, for as long as the user desires and the respective conditions are met. Under normal circumstances, a creature may only have **one Sustained** effect active at the same time. Sustained effects can **not** be interrupted the same way that Concentration effects can. 
+### Sustained
+A **Sustained** effect can be kept active indefinitely, for as long as the user desires and the respective conditions are met. Sustained effects are **not subject to Concentration checks**. They can only be ended if the required conditions are no longer met. Under normal circumstances, a creature may only have **one Sustained** effect active at the same time.
 
-Sustained effects should mostly be reserved for *special* NPC abilities. 
+Sustained effects should mostly be reserved for *special* NPC abilities, machines or environmental hazards and only for when those effects being interruptible wouldn't make sense. 
 
 ## Action Points (AP)
-At the start of their Turn, every Character regains `4` **Action Points (AP)** to spend on [Actions, Basic Actions and Reactions](#action-basic-action--reaction). If they do not have enough AP for an action, they may not perform it. A Character may have at most `5` AP, at any time. 
+**Action Points (AP)** are a temporary resource available to every combatant, which are spent to perform [Actions, Basic Actions and Reactions](#action-basic-action--reaction). A Character cannot perform an action if they cannot pay its AP cost. An exception applies to [Emergency Defense](#defending). A Character may have at most `5` AP, at any time. 
 
-At the start of a Combat encounter, all [non-surprised](#surprise-round) Characters start with `4` AP. All surprised Characters start with `0` AP, but gain their normal starting amount as soon as the Surprise Round is over. 
+The base AP refresh amount is `4`. At the start of their Turn, every Character regains this amount, plus any current modifier to that number. For their first Turn of Combat, Characters regain no AP! Instead, at the start Combat, all [non-surprised](#surprise-round) Characters start with `4` AP, while all surprised Characters start with `0` AP. As soon as the Surprise Round is over, all surprised combatants gain their normal amount of AP, which is reduced by any [Emergency Defense](#defending) they made during the Surprise Round.
 
-While AP management is vital, you usually don't need to worry too much about optimizing perfectly. When unsure how to best spend your AP, [Guarding](#guarded) yourself is usually a sensible investment. You can also [save up some AP](#action-point-saving) to spend them during your next Turn. 
+> A [Hasted](#hasted) Character regains `1` AP more, thus starting Combat with `5` AP and regains this amount!
+> 
+> An [Exhausted](#exhausted) Character regains `2` AP less, thus starting Combat with only `2` AP and only regains this amount!
+
+While AP management is vital, you usually don't need to worry too much about optimizing perfectly. When unsure how to best spend your AP, [Guarding](#guarded) yourself is usually a sensible investment. You can also [save AP](#action-point-saving) for later use. Reactions typically cost AP to activate, so having one or two AP left over at the end of the Turn can prove useful. 
 
 ### Action Point Saving
-If a Character ends their Turn with any AP unspent, those AP will be saved up and become available as additional AP at the start of the Character's next Turn. However, even with saved-up AP, the maximum AP a Character may begin their Turn with remains `5`. 
+A Character automatically keeps any unspent AP. They can be spent on [Reactions](#reaction) during other Character Turns, most notably for [Defense](#defending). At the start of the Character's next Turn, any saved up AP become available as additional AP. However, the AP limit of `5` remains active - any saved AP that exceed the limit are lost! 
 
 ## Combat Movement
 Under normal circumstances, a Character (an average human) can move up to `4` Fields per AP spent. 
@@ -2409,8 +2414,8 @@ The Defender must *choose* how to defend, unless a specific "Opposed by" Skill i
 * When Defending against a Ranged Attack with a Melee Ability (or vice versa), your Defense roll suffers `-1` Hit. E.g. Defending against a Ranged Attack with a Melee weapon. However, Acrobatics suffers no such penalty. 
 
 Defense is classified as follows:
-* [**Guarded**](#guarded) Defense grants you `1` [Edge](#edge) and costs `1` Guarded. During your Turn, you can spend `1` AP to gain `1` Guarded, up to a maximum of `2`. 
 * **Regular Defense**, which costs `1` AP. There are no boons or penalties to this Defense. 
+* [Guarded](#guarded) Defense grants you `1` [Edge](#edge) and costs `1` Guarded. During your Turn, you can spend `1` AP to gain `1` Guarded, up to a maximum of `2`. 
 * If you have `0` AP left, you may make an **Emergency Defense**, which borrows `1` AP from your next Turn. You will start that future Turn with `1` AP less. You may make an Emergency Defense **only twice per Round**. 
 * If you have no Guarded, nor AP left *and* have already spent all Emergency Defenses, you can no longer Defend! In this case, the Attacker's Ob is always `1`. 
 
