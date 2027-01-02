@@ -353,6 +353,8 @@ By using STRIVE (that includes but is not limited to viewing, reading, referenci
       - [Entertainment (Agi/Wit)](#entertainment-agiwit)
       - [Mercantilism (Awar/Wit)](#mercantilism-awarwit)
       - [Persuasion (Wit/Wit)](#persuasion-witwit)
+        - [Are They Lying?](#are-they-lying)
+        - [Nuanced Results](#nuanced-results)
       - [Riding (Agi/Awar)](#riding-agiawar)
       - [Self-Control (Tough/Wit)](#self-control-toughwit)
     - [Knowledge Skills](#knowledge-skills)
@@ -573,7 +575,9 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Area of Effect (AoE)](#area-of-effect-aoe)                 | Indicates an Attack will affect multiple targets in an area, which could be a cone, a radius, line, or similar shape. |
 | [Armor](#armor-assets)                                      | An asset designed to be worn as armor, which can reduce Damage suffered. |
 | [Aspiration](#aspiration)                                   | A Character's secondary and more immediate goal, based on recent events. |
-| [Asset](#assets)                                            | A *thing* that a Character may own and/or carry on person. May also be an uncarriable piece of Property, such as a castle. |
+| [Asset Slot](#worn--equipped)                               | A space on the Character sheet where worn/wielded equipment is noted. Any Asset in an Asset Slot does not count towards [Luggage](#luggage). |
+| [Asset](#assets)                                            | A *thing* that a Character may own and/or carry with them. May also be an uncarriable piece of Property, such as a castle. |
+| [Assistance](#providing-assistance)                         | A Character can passively help another with a Test, by providing `+1D` for each of their Known Skills relevant to the Test. In other words, this is like Forking, but from allies as the source. |
 | [Assurance](#quirk)                                         | A PC's Quirk that ensures the PC may enter a given troublesome situation under more favorable circumstances. |
 | [Attack Modifier](#weapon-traits)                           | Modifies an [Attack's Profile](#damage--effects). |
 | [Attack Profile](#damage--effects)                          | The three graded Damage and effect definitions of an Attack. |
@@ -590,26 +594,31 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Boon](#boons--penalties)                                   | A positive effect on a Character, for example one that grants Edge or which awards Temporary HP. |
 | [Brief](#quarters-of-a-day-qod)                             | A Brief activity takes only minutes. Many of these can happen in a [QoD](#quarters-of-a-day-qod), without advancing it meaningfully.  |
 | [Bulk](#bulk)                                               | Describes the weight, size and ease of use of an Asset. |
-| [Carrying Capacity](#carrying-capacity)                     | Limits how much a Character can carry on-person. |
+| [Carrying Capacity](#carrying-capacity)                     | Limits how much a Character can carry on their person. |
+| [Challenge Rating](#challenge-rating-cr)                    | The NPC power metric used in encounter preparation. |
 | [Character Trait](#character-traits)                        | A unique aspect of a Character, such as an exclusive ability or Title of Renown. |
+| [Cohesion](#squad-cohesion)                                 | A specific Squad positioning requirement. |
+| [Combat Role](#combat-roles)                                | A defined classification for how an NPC is best employed in Combat. |
 | [Combat](#combat)                                           | The state the game enters when a fight breaks out. Time is finely sliced and Characters act in Turns, with a limited number of actions they may take. |
+| [Complex Project](#complex-project)                         | A longer-term activity, that comes with significant challenges and requirements. |
 | [Concentration](#concentration)                             | A Skill or Expertise whose effects last as long as desired, but which could be interrupted. |
 | [Condition](#condition)                                     | A positive or negative effect affecting a Character. |
 | [Core Attribute](#core-favored-normal--penalized-attributes)| An Attribute that is easier to Advance. |
 | [Counter-Attack](#counter-attack)                           | A Combat Reaction that allows an immediate retaliatory Attack. Only possible for certain Skills and Expertises. |
 | [Cover](#cover)                                             | The environment itself may provide Defense boons. There is Low Cover, which provides a Boon and High Cover, which provides a stronger Boon. |
 | [Creative Test](#creative-test)                             | A Creative Test offers much freedom in how it is to be resolved. It is commonly a group effort to solve one of these and is a great answer for chase-sequences. |
+| [Creature-Family](#creature-family)                         | A defined grouping of NPCs that can share Hostility Actions. |
 | [Crippled](#crippled)                                       | A Condition suffered when a Character has too many Injuries, making all their Tests harder to succeed. |
-| [D10](#dice)                                                | A ten-sided die         |
-| [D20](#dice)                                                | A twenty-sided die      |
-| [D4](#dice)                                                 | A four-sided die        |
-| [D6](#dice)                                                 | A six-sided die         |
-| [D8](#dice)                                                 | An eight-sided die      |
+| [D4, D6, D8, D10, D12, D20, D100](#dice)                    | Abbreviates and refers to a die with a specific face count. |
+| [Damage Resistance](#armor--damage-resistances)             | Passively reduces Damage suffered, much like Armor, but can only be innate |
 | [Damage Type](#damage-types)                                | All Damage falls into one of the Damage Types, which also determines the type of Injury such Damage may cause. |
 | [Damage](#damage--effects)                                  | Damage is the number that reduces [HP](#health-points-hp), as a result of Attacks or environmental hazards. |
+| [Death Threshold](#squad-hp)                                | In the context of NPC Squads, this determines the threshold when a member of the Squad is eliminated when the Squad takes Damage. |
 | [Death's Door](#deaths-door)                                | A Condition only PCs can have. This is their final battle with death. |
 | [Defender](#defending)                                      | A Character who is target of another's Action. The distinction whether this is a hostile or benign action does not matter. |
 | [Defense Test](#attacking)                                  | A Test made to oppose the Attack of another Character. |
+| [Degree of Failure](#graduated-test)                        | The number Hits missing to meet the Ob. |
+| [Degree of Success](#graduated-test)                        | The number Hits rolled that exceeds the Ob. |
 | [Derived Attributes](#derived-attributes)                   | An Attribute whose value stems from other sources. It cannot be Advanced independently. |
 | [Desperate Measure](#momentum-actions)                      | When Momentum is low, Desperate Measures become available, and allow PCs to turn around the wheel of fate in a fight. |
 | [Difficult Terrain](#combat-movement)                       | Halves movement per AP. |
@@ -623,6 +632,8 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Edge](#edge)                                               | A countable, temporary resource that grants a temporary **advantage to achieve Hits** in a Test and temporarily **raises the** [**Hit Limit**](#testing-a-skill) by `1`, for each Edge. |
 | [Effective Damage](#damage--effects)                        | Refers to the Damage number that is actually applied to HP, after [Armor and Resistances](#armor--damage-resistances), and [Temporary HP](#temporary-health-points) have been applied. Damage that is completely negated by Armor and Resistances is **not** considered Effective Damage. |
 | [Electrified](#electrified)                                 | A Condition that forces a Character to spasm uncontrollably and thus be Force-Moved. |
+| [Encounter Rating (ER)](#combat-encounter-builder)          | A numerical assessment of encounter difficulty. |
+| [Encounter Safety (ES)](#combat-encounter-builder)          | A numerical assessment of PC strength. |
 | [Exhausted](#exhausted)                                     | A Condition that Character suffer when they exert themselves too much. It makes them lethargic and their Tests harder to succeed. |
 | [Experience Point(s) (XP)](#experience-points-xp)           | Allows unrestricted Character Advancement. |
 | [Expertise](#expertise)                                     | A sub-ability of a Skill. |
@@ -636,13 +647,14 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Forced March](#forced-march)                               | Allows Characters to [Travel](#travel--terrain) longer, but causes [Strain](#stamina--strain). |
 | [Forced-Movement](#forced-movement)                         | When a Character is moved against their will, by being pushed or thrown. |
 | [Frostbitten](#frostbitten)                                 | A Condition that reduces a Character's AP and makes their Tests harder to succeed. |
-| [Full Rest, Resting](#resting)                              | Spending time asleep or in deep meditation, allowing a Character to recover their health. |
+| [Full Rest](#resting)                                       | Spending a full QoD on active rest, which allows a significant [Recovery](#recovery). |
 | [Game-Master (GM)](#introduction)                           | The person running the game. |
 | [Glancing Success](#test-success-ratings)                   | A fairly weak success of a Test. |
 | [Graduated Test](#graduated-test)                           | A Test with a gradation of success or failure. Mostly finds use in Crafting. |
 | [Granular-Time](#time-management)                           | Has time flowing very slowly, sometimes even on a moment-by-moment basis and may use [Initiative Order](#initiative-order) to allocate time slices. |
 | [Grappled](#grappled)                                       | A Condition for a Character in another's grip. The Grappled Character can not move of their own volition and counts as Flanked to one additional degree. |
 | [Grit Point](#grit-points)                                  | A one-time resource that is earned through Injuries, which can be spent as a last-ditch effort to turn the wheel of fate around. |
+| [Guarded](#guarded)                                         | A Condition that grants `1` Edge on a Defense Test. |
 | [Hand of Fate](#hand-of-fate)                               | Refers to the game's selection of available Fate-Cards. |
 | [Hasted](#hasted)                                           | A Condition that grants `+1` AP and one free movement Action, per Turn. |
 | [Health Point(s) (HP)](#health-points-hp)                   | The resource that separates a Character from death. |
@@ -659,14 +671,16 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Injury](#injury)                                           | A serious health impediment of a Character, suffered through Damage, when failing a Shrug-Off Test. |
 | [Innate Ability](#innate-abilities)                         | A special ability that a Character has access to based on their ancestry. |
 | [Instance of Damage](#damage--effects)                      | Refers to the moment in time when Damage is suffered, before it is reduced by [Armor and Resistances](#armor--damage-resistances). Multiple Types of Damage may be part of the same Instance of Damage. |
+| [Invisible](#invisible)                                     | A Condition that allows a creature to move unseen, without provoking [Opportunity Attacks](#opportunity-attacks) and makes the creature `+2` Ob harder to Attack with abilities that rely on sight. |
 | [Jealous](#jealous)                                         | A Condition that makes a Character feel desperately compelled acquire *something*. |
 | [Knock-Back](#forced-movement)                              | Forces a Character away from another. |
 | [Known Skill](#skills)                                      | A Skill at Level `1+`, which is still considered known to the Character. They can properly utilize such a Skill. |
 | [Language](#languages)                                      | A Character's ability to communicate and potentially read and write in a language that exists in your GM's world. |
 | [Learning Skill](#learning-skills)                          | A Skill at Level `0`, which is still considered unlearned. A Character has not yet gained the ability to properly utilize such a Skill, for example in Skill Forking. |
+| [Legendary Action](#legendary-actions)                      | A distinct ability category used for special NPCs. |
 | [Lengthy](#quarters-of-a-day-qod)                           | A Lengthy activity takes one or more hours and can consume a substantial portion of a [QoD](#quarters-of-a-day-qod).  |
 | [Long Reach](#foundational-weapon-traits)                   | A Weapon Trait for melee weapons that allow Attacking targets up to two Fields away. |
-| [Luggage](#luggage)                                         | The Assets a Character is carrying on-person. |
+| [Luggage](#luggage)                                         | The Assets a Character is carrying on their person. |
 | [Major Fate-Point (MaFP)](#major-fate-points)               | A Fate-Point earned for a major achievement and great role-play. |
 | [Marked](#marked)                                           | A Condition that makes a Character easier to harm. |
 | [Masterful Success](#test-success-ratings)                  | A masterful success of a Test. |
@@ -674,11 +688,14 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Minor Fate-Point (MiFP)](#minor-fate-points)               | An easily earned Fate-Point, supported by mostly mechanics. |
 | [Miss](#tests)                                              | Negative result of an individual die-roll in a Test. |
 | [Modified Level](#raw-vs-modified-level)                    | The Level value after Boons and Penalties have been applied to it. |
+| [Momentum Action](#momentum-actions)                        | Represents the combination of a Heroic Act and its counterpart, a Desperate Measure. |
 | [Momentum](#momentum)                                       | A special resource that the PCs earn and lose as a group, during Combat. It enables use of Heroic Acts and Desperate Measures. |
 | [Multi-Initiative](#initiative-order)                       | Allows entering the Initiative Order multiple times, per Round. |
 | [Multiple Single Target (MST)](#multiple-single-target-mst) | Indicates that an Attack affects multiple targets, each of which is handled individually, for example for rolling Defense Tests. |
 | [Non-Player Character (NPC)](#non-player-character-npc)     | Represents all the people, animals and monsters of a world, that are controlled by the GM. |
 | [Normal Attribute](#core-favored-normal--penalized-attributes)| An Attribute that enjoys normal Advancement costs. |
+| [NPC Defense (Def)](#npc-defense-def)                       | A NPC characteristic that can be used to resolve Attacks against NPCs. |
+| [NPC Squad](#npc-squads)                                    | A group of NPCs that are treated as a single unit in Combat. |
 | [Obstacle (Ob)](#tests)                                     | Determines the target number of Hits you must roll to succeed a Test. |
 | [Opportunity Attack](#opportunity-attacks)                  | An Attack that may trigger as a Reaction to a foe exiting the Range of Opportunity. This Attack stops the enemy. |
 | [Opposed Test](#opposed-test)                               | A Test that resolves when two Characters come into opposition. Most commonly finds use in Combat. |
@@ -686,6 +703,7 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Overworld Field](#travel--terrain)                         | A single field of an overworld map representing an area `10km`/`6 mi` in diameter. |
 | [Owning Skill](#expertise)                                  | The Skill an Expertise is part of. |
 | [Pacified](#pacified)                                       | A Condition that makes a creature unable to *willingly* take any action that would directly or indirectly harm any other creature. |
+| [Partial Rest](#resting)                                    | Spending a lengthy time during a QoD on active rest, which allows at least some [Recovery](#recovery). |
 | [Passive](#actions-reactions--passives)                     | An effect that is always active (when a defined condition is met). |
 | [Penalized Attribute](#core-favored-normal--penalized-attributes)| An Attribute that is much harder to Advance. |
 | [Penalty](#boons--penalties)                                | A negative effect on a Character, for example one that reduces the dice available for Tests. |
@@ -700,10 +718,11 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Progress Increment (PI)](#complex-project)                 | An abstraction for the amount of work a Project involves, in terms of [Scale and Logistics](#determining-progress-increment). |
 | [Project Booster](#project-boosters)                        | May add Progress or Quality to a Project. |
 | [Project Complications](#project-complications)             | An alternative to losing Quality when failing a Project Skill Test. |
+| [Project Event](#project-events)                            | A random event that may occur during long-lasting, significant Projects. |
 | [Project Skill](#progressing-a-project)                     | The Skill used to add Progress to a Project. |
 | [Project](#projects)                                        | A long-term and abstract side-activity of a PC to Craft or research something. |
 | [Prone](#prone)                                             | A Condition for a Character currently low to the ground. They are easier to harm in melee, but harder to harm at range. |
-| [Property](#property)                                       | The Assets a Character owns but is not carrying on-person. |
+| [Property](#property)                                       | The Assets a Character owns but is not carrying on their person. |
 | [Pull](#forced-movement)                                    | Forces a Character closer to another. |
 | [Push Through Action](#push-through)                        | A Character may choose to move despite suffering an Opportunity Attack. |
 | [Quality Level](#projects)                                  | A numeric value that describes the quality of an Asset or Project. |
@@ -715,6 +734,9 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Ranged](#foundational-weapon-traits)                       | A Weapon Trait for all ranged weapons. |
 | [Raw Level](#raw-vs-modified-level)                         | The Level value before Boons and Penalties have been applied to it. |
 | [Reaction](#actions-reactions--passives)                    | An Action that may occur when a defined condition is met. |
+| [Recipe](#crafting-it-again)                                | The product of a Complex Project (if it produced one) becomes a Recipe, which can be produced again, with the same Quality and Complications, but faster and easier. |
+| [Resting](#resting)                                         | Spending time asleep or in deep meditation, allowing a Character to recover their health. |
+| [Retainer](#retainers--pets)                                | A NPC that works for one of the PCs. This can be a pet or hireling and is mostly controlled by a player. |
 | [Rooted](#rooted)                                           | A Condition that disallows a Character from moving of their own volition. |
 | [Round](#initiative-order)                                  | A Round comprises all Turns of Characters currently in Initiative Order. When all Characters have had their Turn, a Round is concluded and the next Round begun. |
 | [Rounded Down (RD)](#rounded-up--rounded-down)              | Indicates a step or result of a calculation is supposed to be rounded down. |
@@ -735,6 +757,7 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Stunned](#stunned)                                         | A Condition that prevents a Character from acting at all, during their Turn. |
 | [Surprise Round](#surprise-round)                           | The first Round of Combat, when one side of the conflict is surprised and at a severe disadvantage in the beginning of the fight. |
 | [Surrounded](#flanking)                                     | The second degree of Flanking. Armor and shield no longer protect **at all**. `-2D` to any Defense Test.  |
+| [Sustained](#sustained)                                     | A **Sustained** effect can be kept active indefinitely and does not follow the [Concentration](#concentration) rules. |
 | [Swap-Out](#swap-out)                                       | A Combat Action that lets two adjacent Characters switch places without provoking Opportunity Attacks. |
 | [Teaching](#teaching)                                       | During Down-Time, Characters may teach others, to help them with Advancement Progress. |
 | [Temporary Health Point(s)](#temporary-health-points)       | A separate Health Point resource that is reduced before regular Health Points and whose loss does not cause Injuries. |
@@ -744,6 +767,7 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Toughness (Tough)](#toughness-tough)                       | An Attribute that describes a Character's capacity to withstand physical and mental strains. Finds use in determining maximum HP, maximum Stamina and Sprinting Speed. |
 | [Treated Injury](#injury-treatment)                         | A Treated Injury only reduces a Character's maximum HP. |
 | [Treatment Skill](#injury-treatment)                        | The Skill used to treat an Injury. |
+| [Trivial Project](#trivial-project)                         | A Project too small to warrant proper numeric tracking. These are small crafts or researches that can be handled quickly and with only a single Test. |
 | [Troublemaker](#quirk)                                      | A PC's Quirk that makes it easy for the GM to get that PC into *trouble* - some minor social conflict to shake things up. |
 | [Turn](#initiative-order)                                   | The moment in time when a Character gets to act in an Initiative Order. |
 | [Unconscious](#unconscious)                                 | A Condition for a Character who is either asleep or knocked unconscious. |
@@ -785,7 +809,9 @@ The following types of dice come into play:
 * `D6` - six-sided dice. You will need a lot of these. Ten should be enough for most situations. 
 * `D8` - eight-sided dice. Three of these will be enough for most situations. 
 * `D10` - ten-sided dice. Three of these will be enough for most situations. 
+* `D12` - twelve-sided dice. One of these will be enough for most situations. 
 * `D20` - twenty-sided dice. Just one of these will be enough. 
+* `D100` - one-hundred-sided dice. Just one of these will be enough. Can be substituted with two `D10`s. 
 
 ## Before the Game
 The very first step of preparing for play, is to decide on a theme, world and setting of the game. Ideally, the players and GM decide together, but ultimately, the GM's preferences should hold a greater weight. When a GM isn't really interested in the theme, world and setting, the game will quickly start feeling like a chore to them. The result is they lose motivation to keep running the game. No one wants that. But not to worry! As long as you communicate and respect your GM's wishes, you'll have no problem finding common ground. 
@@ -866,9 +892,9 @@ It is possible to Fork into Skill Tests, granting more dice and raising the Hit 
 > *However*, they are afforded `1` Edge for the Test from circumstance. While the Edge would not be enough to turn one of the Misses into a Hit, it also raises the Hit Limit by `1`. Thus allowing all `4` rolled Hits to factor into the result, lets the Test succeed, after all! 
 
 ### Raw vs. Modified Level
-[Boons And Penalties](#boons--penalties) may apply to Attribute and Skill Levels. For all purposes except [Advancement](#advancement), always use the Level after Boons and Penalties have been applied. 
+[Boons And Penalties](#boons--penalties) may apply to Attribute and Skill Levels. The Level with Boons and Penalties applied is referred to as the **Modified Level**, whereas without those modifiers, it is called the **Raw Level**. 
 
-When considering Advancement, ignore all Boons and Penalties. The Level with Boond and Penalties is referred to as the Modified Level, whereas without those Modifiers, it is called the Raw Level. 
+For all purposes except [Advancement](#advancement), always use the Modified Level. When considering Advancement, ignore all Boons and Penalties and thus always use the Raw Level. 
 
 ### Test Success Ratings
 Based on the number of Hits achieved, Tests of Skills and Expertises may offer graded effects:
@@ -1594,11 +1620,11 @@ A boon to an Attribute or Skill usually increases the [Modified Level](#raw-vs-m
 A penalty to an Attribute or Skill decreases their Modified Level. A penalty **cannot** reduce an Attribute or Skill to `0` - the minimum reduction is to `1`. But there is an exception - when the Character's only reason for having the Attribute or Skill is a boon, in the first place. In that case, the penalty **can** reduce the Modified Level to `0`, effectively removing the Attribute or Skill. 
 
 ## Assets
-A Character may *have* things, such as [Worn Equipment](#worn--equipped) and [Luggage](#luggage), as well as the things they *own*, but don't have on person. Collectively, all of these things are referred to as **Assets**. 
+A Character may *have* things, such as [Worn Equipment](#worn--equipped) and [Luggage](#luggage), as well as the things they *own*, but don't have on their person. Collectively, all of these things are referred to as **Assets**. 
 
 An Asset is anything from money, to weapons and ammunition, to food and supplies, to cars and planes, to houses and castles, to space ships and whatever else they might own. 
 
-When choosing the Assets to wear on person and have in your Luggage, keep in mind that *container* type Assets **are always implied**. A container type Asset is an Asset that is dedicated to holding other Assets, e.g. a quiver, a scabbard, a gun holster, a backpack or any type of bag and so on. An archer having a quiver to hold their arrows or a gunman having an ammunition belt or ammunition pouches is implied and need not be tracked explicitly, other than for flavor reasons. This means you *can* still include a scabbard or a backpack and other such container type Assets on your Character sheet, but do **not have to**. You may choose to include a container type Asset for flavor reasons, for example when it is especially decorated or has some other unique trait that helps define your Character. **When doing so, set its Bulk to `0`**. You can have as many container type Assets as you like, but they will **not** increase your [Carrying Capacity](#carrying-capacity)! 
+When choosing the Assets to wear and to have in your Luggage, keep in mind that *container* type Assets **are always implied**. A container type Asset is an Asset that is dedicated to holding other Assets, e.g. a quiver, a scabbard, a gun holster, a backpack or any type of bag and so on. An archer having a quiver to hold their arrows or a gunman having an ammunition belt or ammunition pouches is implied and need not be tracked explicitly, other than for flavor reasons. This means you *can* still include a scabbard or a backpack and other such container type Assets on your Character sheet, but do **not have to**. You may choose to include a container type Asset for flavor reasons, for example when it is especially decorated or has some other unique trait that helps define your Character. **When doing so, set its Bulk to `0`**. You can have as many container type Assets as you like, but they will **not** increase your [Carrying Capacity](#carrying-capacity)! 
 
 ### Bulk
 <img src="../../img/bulk.svg" style="width: 3rem; height: 3rem;"> Bulk is a number that represents how easy to handle an Asset is and is an abstract measure of both weight and size. 
@@ -1614,20 +1640,21 @@ A lower Bulk means an easier to handle Asset. Both weight and size increase an o
 | huge            | 4   | 5        | 6    | 7         |
 
 ### Worn & Equipped
-Every Character can have Assets they wear or carry on person. These things do not factor into their used [Carrying Capacity](#carrying-capacity) and are listed on their Character sheet in a separate section. Every Asset on person has to be placed in a so called Asset Slot. 
+Every Character can have Assets they wear or carry on their person. These things do not factor into their used [Carrying Capacity](#carrying-capacity) and are listed on their Character sheet in a separate section. Every equipment Asset that is in active use on a Character must be placed in a so-called **Asset Slot**. 
 
 Every Asset Slot has a maximum Bulk it can hold. Two or more Asset Slots of the **same type** can be combined to hold a single Asset that is too Bulky for just one Asset Slot. The amount of Bulk each Asset Slot can hold can be increased with greater [Strength](#strength-str). 
 
-Every humanoid Character has the following Asset Slot for worn & equipped Assets available:
-* One Asset Slot for clothing of up to `4` Bulk. 
-* One Asset Slot for armor of up to `4` Bulk. 
-* An Asset Slot for every hand of up to `2` Bulk. 
+Every humanoid Character has the following Asset Slots for worn & equipped Assets available:
+* **Clothing**: Up to `4` Bulk. 
+* **Armor**: Up to `4` Bulk. 
+* **Hands**: Two slots, each of which allows up to `2` Bulk. 
   * This would allow creatures with more than two appendages to potentially hold a lot more things. 
-* One Asset Slot for a back-strapped thing of up to `3` Bulk. 
-  * A backpack or similar thing need not be listed, as it is implied by the ability to have [Luggage](#luggage) on person. 
+  * You can combine these to hold an Asset of Bulk `3+`. 
+* **Back**: Up to `3` Bulk. 
+  * A backpack or similar thing need not be listed, as it is implied by the ability to have [Luggage](#luggage). This is equipment you have at the ready, like a rifle or bow, camping equipment and similar bulky objects. 
 
 ### Luggage
-In addition to the things a Character can *wear* on their person, they can also carry around things in a backpack, in pouches, slung over the shoulder or using whatever on person storage solution available. These things are considered a Character's **Luggage**. 
+In addition to the things a Character can *wear* on their person, they can also carry around things in a backpack, in pouches, slung over the shoulder or however else you like. These things are considered a Character's **Luggage**. 
 
 Things such as money, valuables, camping equipment, tools, provisions, ammunition and so on, all count as Luggage. How much Luggage a Character can have on them, is determined by their [Carrying Capacity](#carrying-capacity). 
 
@@ -1642,9 +1669,9 @@ A Character *may* carry more than their [Carrying Capacity](#carrying-capacity) 
 > A Character with a Carrying Capacity of `6` and currently with `5` Bulk in their Luggage, tries to pick up a Bulk `5` Asset. This brings them to a current Bulk of `10` in their luggage, which is `4` points over their limit. This represents two increments of `3`. Thus they must succeed a Strength at Ob `2` and suffer `-2D` to all Tests (except *this* Strength Test). 
 
 ### Property
-Often times, Characters will also own things they don't currently have on their person, or which they couldn't reasonably carry on person. 
+Often times, Characters will also own things they don't currently have on their person, or which they couldn't reasonably carry around with them. 
 
-Things such as an owned plot of land, a house, money in the bank, equipment and tools left at home and so on, all count as **Property**. Technically, it wouldn't be incorrect to consider things a Character has on person as Property, as well, but it would bloat up a Character sheet unnecessarily to list those things twice. 
+Things such as an owned plot of land, a house, money in the bank, equipment and tools left at home and so on, all count as **Property**. Technically, it wouldn't be incorrect to consider things a Character has on their person as Property, as well, but it would bloat up a Character sheet unnecessarily to list those things twice. 
 
 There is no limit for how much Property a Character can have. Except, perhaps, how much they can keep safe from greedy hands. 
 
@@ -1781,7 +1808,7 @@ Weapon Traits whose focus lies on altering how they can be used.
 
 | Versatility Weapon Traits | Description                                                                                   | 
 | ------------------------- | --------------------------------------------------------------------------------------------- |
-| **Effortless**            | Once per Round, an Attack with this weapon costs `1` AP less, down to no less than `1`. |
+| **Effortless**            | Once per Round, an Attack with this weapon costs `-1` AP, down to no less than `1`. |
 | **Returning**             | Whether through some supernatural force, or an intricate mechanical contraption, when [Thrown](#throwing), the weapon automatically returns to you after it has landed.  |
 
 ##### Legendary Weapon Traits
@@ -1792,7 +1819,7 @@ These Weapon Traits modify an [Attack's Profile](#damage--effects) in a particul
 | Legendary Weapon Traits   | Description                                                                                   | 
 | ------------------------- | --------------------------------------------------------------------------------------------- |
 | **Cruel**                 | A Solid Hit or better with this weapon deals an additional `Q * 2` Slashing Damage if the victim has at least one Injury. |
-| **Deflecting**            | This weapon is especially good at turning Attacks aside. When you use this weapon in a Defense Test and succeed, you may [Knock-Back](#forced-movement) the Attacker by `Q` Fields. |
+| **Deflecting**            | This weapon is especially good at turning Attacks aside. When you use this weapon in a Defense Test and succeed, you may [knock the Attacker back](#forced-movement) by `Q` Fields. |
 | **Foolproof**             | The first successful Attack each Round is treated as one Damage grade higher. I.e. Glancing -> Solid; Solid -> Masterful|
 | **Relentless**            | Once per Round, when an Attack with this weapon is successful, you may make one additional free Attack, with Ob `+1`. |
 | **Executioner**           | Attacks with this weapon deal an additional `Q * 2` Pure Damage to a foe whose HP are less than `20`. |
@@ -1886,7 +1913,7 @@ Activities are categorized as follows:
 A QoD is a time-keeping unit, not an activity allowance. Just because an activity takes a Lengthy or Extended amount of time, doesn't necessarily mean nothing else could be done within the same QoD. And just how many Brief activities fit into a QoD isn't necessarily all that important. It is the GM's responsibility to advance the Quarter when an appropriate amount of time should have passed. 
 
 ## Resting
-After a long day's work, Character's require rest, to recover their strength. A distinction is made between a **Full Rest** and a **Partial Rest**, each of which allows [Recovery](#recovery).
+After a long day's work, Characters require rest, to recover their strength. A distinction is made between a **Full Rest** and a **Partial Rest**, each of which allows [Recovery](#recovery).
 
 * A **Full Rest** requires at least one full QoD of *actively resting*. That implies spending most of that time sleeping or meditating. 
 * A **Partial Rest** is **Lengthy** and may fit inside a QoD, beside other activities. 
@@ -1903,8 +1930,8 @@ When spending time to Rest, Characters may recover from the hardships of their d
 Whenever resting in an **unsafe environment**, such as out in the wild or on a city's streets, animals, bandits or monsters - given the setting and narrative allow for it - might surprise any resting Characters. Therefore, it is advisable to set up a watch, which may prevent or at least warn of impending ambushes. 
 
 When setting up a watch, those who stay awake must decide how many shifts they will take. The total number of shifts required for a Rest depends on its length and may be divided up between the Characters staying on Watch. For every shift a Character takes, they recover less HP and Stamina, while also reducing Strain less:
-* **Full Rest**: `6` shifts are required. `-10` HP and `-2` Stamina recovery, `-1` Strain reduction, per shift. 
-* **Partial Rest**: A single shift is required. `-5` HP and `-1` Stamina recovery, `-1` Strain reduction, per shift. 
+* **Full Rest**: `6` shifts are required. Per shift, recover `10` HP and `2` Stamina less and lower strain by `1` point less. 
+* **Partial Rest**: A single shift is required. Per shift, recover `5` HP and `1` Stamina less and lower strain by `1` point less. 
 
 Be careful who stays awake - those on watch could fall asleep during their vigil! To determine whether they succumb to their own exhaustion, they must Test their [Self-Control](#self-control-toughwit) once, at the beginning of their watch. The Ob is equal to the number of shifts they take, plus their current negative [Stamina](#stamina--strain). If multiple Characters stay up for the watch during the same shift, they can help each other stay awake, reducing the Ob by `1`, for each Character. The Ob to stay awake can never be reduced to less than `1`. 
 
@@ -1963,7 +1990,7 @@ Typically, a project can only be worked on with access to necessary resources an
 This classification determines the resolution mechanism of a Project. **Trivial Projects** don't require the overhead of being treated like a proper Project. 
 
 ### Trivial Project
-A **Trivial Project** is a [Brief](#quarters-of-a-day-qod) and simple activity. It doesn't require a stationary work station or special materials, which means it can often be done on the side, even while traveling. 
+A **Trivial Project** is a [Brief](#quarters-of-a-day-qod) and simple activity. It doesn't require a stationary workstation or special materials, which means it can often be done on the side, even while traveling. 
 
 > Crafting simple arrows, cooking a meal, quickly repairing a torn shirt, asking around for common knowledge, and so on.
 
@@ -1996,7 +2023,7 @@ Mechanically, Invention Projects work like Complex Projects:
     1. ...determine [Work-Rate](#determining-work-rate).
     2. ...determine [Progress Increment](#determining-progress-increment).
 
-That's it. This is how all Projects are built, the only difference is that system-provided Assets come with predetermind Work-Rate and Progress Increment. 
+That's it. This is how all Projects are built, the only difference is that system-provided Assets come with predetermined Work-Rate and Progress Increment. 
 
 > Narratively, every Work-Session will advance you through the following loop. By how much, will depend on the nature of the Project. Sometimes, a single Work-Session may catapult you forward several steps. Other times, only a single step. In the end, it doesn't matter from a mechanics stand-point, but may help you envision your Project in greater detail. The GM can even leverage this cycle to give you Project Events completely unique to your particular Project. 
 > * Designing
@@ -2115,9 +2142,9 @@ Walk through the following table twice. Once for Scale and once for Logistics. T
 | --------------------------- | ------------------------------------------ | ---------------------------------------------------------------------------- | ---------------------- |
 | **Trivial**                 | A single or tiny product.                  | Resources are easy to procure, store and use. Can work with improvised tools, anywhere. | 8 |
 | **Simple**                  | A few products, or a moderately sized one. | Resources may be easy to procure, store and use. Can be done anywhere, but only with proper tools. | 12 |
-| **Medium**                  | Several products or large one.             | Resources may be challenging to procure, store and use. Can only be done at a dedicated work station, with proper tools. | 18 |
-| **Specialized**             | Many products or a huge one.               | Resources are hard to come by, difficult to store and use properly. Can only be done at a dedicated work station, with specialized tools. | 24 |
-| **Monumental**              | Industrial-scale product count or an enormous one. | Resources are very scarce, perilous or difficult to store and use properly. Can only be done at a highly specialized work station, with equally specialized tools. | 30+ |
+| **Medium**                  | Several products or large one.             | Resources may be challenging to procure, store and use. Can only be done at a dedicated workstation, with proper tools. | 18 |
+| **Specialized**             | Many products or a huge one.               | Resources are hard to come by, difficult to store and use properly. Can only be done at a dedicated workstation, with specialized tools. | 24 |
+| **Monumental**              | Industrial-scale product count or an enormous one. | Resources are very scarce, perilous or difficult to store and use properly. Can only be done at a highly specialized workstation, with equally specialized tools. | 30+ |
 
 > 3D printing a model: Trivial Scale, Simple Logistics -> Progress Increment `12`
 > 
@@ -2460,7 +2487,7 @@ In the table above, "harm" means inflicting Damage, negative Conditions or in an
 
 | Heroic Act <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img>                                  | Heroic Act Momentum Shift | Heroic Act Description | Desperate Measure Description | Desperate Measure Momentum Shift | Desperate Measure <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
 | ---------------------------------------------------------------------------------------------------------------------- | ------------------------- | ---------------------- | ----------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------- |
-| Death Mark <br><img src="../../img/heroic-act_death-mark.svg" width="64px" height="64px"></img>                        | `-15`                     | Until the end of combat, a chosen enemy is [Marked](#marked). Every [Instance of Direct Damage](#damage--effects) they suffer causes them `+1` point of [Bleeding](#bleeding). This [Condition](#condition) cannot be removed normally. | Until the end of combat, a chosen **enemy and PC** are [Marked](#marked). Whenever either of thm suffer an [Instance of Direct Damage](#damage--effects), they also suffer `+1` point of [Bleeding](#bleeding). The effects from Death Pact and Damage over time effects do not trigger the Bleeding increase. This [Condition](#condition) cannot be removed normally, and ends automatically when one of the two Characters is struck down. Also, when that happens, the survivor gains `10` [Temporary HP](#temporary-health-points). | `+15` | Death Pact <br><img src="../../img/desperate-measure_death-pact.svg" width="64px" height="64px"></img> |
+| Death Mark <br><img src="../../img/heroic-act_death-mark.svg" width="64px" height="64px"></img>                        | `-15`                     | Until the end of combat, a chosen enemy is [Marked](#marked). Every [Instance of Direct Damage](#damage--effects) they suffer causes them `+1` point of [Bleeding](#bleeding). This [Condition](#condition) cannot be removed normally. | Until the end of combat, a chosen **enemy and PC** are [Marked](#marked). Whenever either of them suffer an [Instance of Direct Damage](#damage--effects), they also suffer `+1` point of [Bleeding](#bleeding). The effects from Death Pact and Damage over time effects do not trigger the Bleeding increase. This [Condition](#condition) cannot be removed normally, and ends automatically when one of the two Characters is struck down. Also, when that happens, the survivor gains `10` [Temporary HP](#temporary-health-points). | `+15` | Death Pact <br><img src="../../img/desperate-measure_death-pact.svg" width="64px" height="64px"></img> |
 | Finest Hour <br><img src="../../img/heroic-act_finest-hour.svg" width="64px" height="64px"></img>                      | `-30`                     | A PC of choice gets an immediate Turn, with `4` [AP](#action-points-ap). | All PCs get an immediate Turn, with `3` [AP](#action-points-ap), but also suffer `+3` points of [Bleeding](#bleeding). | `+20` | Final Hour <br><img src="../../img/desperate-measure_final-hour.svg" width="64px" height="64px"></img> |
 | Finish It! <br><img src="../../img/heroic-act_finish-it.svg" width="64px" height="64px"></img>                         | `-30`                     | A chosen PC launches an immediate Attack against a chosen foe, with `1` [Edge](#edge). If successful, that foe suffers its `Injury count * 3` points of additional Psychic Damage, after all other Damage is resolved. | A chosen PC launches an immediate Attack against a chosen foe, with `1` [Edge](#edge). If successful, the foe suffers its `Injury count * 4` points of additional Psychic Damage, after all other Damage is resolved. If the foe survives even after the additional Damage is applied, the PC suffers `(Injury count * 3) + 5` points of Psychic Damage. | `+10` | You or Me <br><img src="../../img/desperate-measure_you-or-me.svg" width="64px" height="64px"></img> |
 | Pre-Emptive Strikes <br><img src="../../img/heroic-act_pre-emptive-strikes.svg" width="64px" height="64px"></img>      | `-30`                     | For `2` Rounds, a chosen PC's first self-initiated [Attack Action](#Attacking) every Round costs no [AP](#action-points-ap)! | Until the end of combat, a chosen PC's first self-initiated [Attack Action](#Attacking) every Round costs no [AP](#action-points-ap), with `1` [Edge](#edge). However, one foe gets the same boon, albeit without the Edge bonus! | `+30` | Martial Trance <br><img src="../../img/desperate-measure_breakout-strikes.svg" width="64px" height="64px"></img> |
@@ -2783,10 +2810,10 @@ Whether as a well-honed skill and way of life, or through a disappointing childh
 | Level | Name                 | AP | Ob      | Description        |
 | ----- | -------------------- | -- | ------- | ------------------ |
 | 0     | Reckless Assault     | 1  |         | Gain `1` [Edge](#edge) for your next Attack. Suffer a `-1D` penalty to all [Defense Tests](#defending) until the start of your next Turn. |
-| 1     | Grit Your Teeth      |    |         | **Reaction**: Upon suffering an [Injury](#injury), gain an *additional* [Grit Point](#grit-points), but causes `1` [Strain](#stamina--strain)! |
+| 1     | Grit Your Teeth      |    |         | **Reaction**: Upon suffering an [Injury](#injury), gain an *additional* [Grit Point](#grit-points), but suffer `1` [Strain](#stamina--strain)! |
 | 1     | Hit me? Hit you!     | 1  |         | **Reaction**: Upon suffering Damage, immediately hit your Attacker back, dealing `Str` Bludgeoning Damage to them. Lose `1` [Stamina](#stamina--strain)! |
-| 1     | The Blood Quickens!  | 1  |         | Increase your [Stamina](#stamina--strain) by `1` for every point in [Bleeding](#bleeding) you currently have, but also increase your Bleeding by `+1`! |
-| 2     | Pain is Strength     | 2  |         | **Reaction** Upon successfully Attacking a foe, for every active [Injury](#injury) you currently have, deal <br> `≤ 1`: `2` Bludgeoning <br> `= 2`: `4` Bludgeoning <br> `≥ 3`: `6` Bludgeoning <br> as additional Damage. You lose `1` [Stamina](#stamina--strain). |
+| 1     | The Blood Quickens!  | 1  |         | Increase your [Stamina](#stamina--strain) by `1` for every point in [Bleeding](#bleeding) you currently have, but also suffer `+1` Bleeding! |
+| 2     | Pain is Strength     | 2  |         | **Reaction**: Upon successfully Attacking a foe, for every active [Injury](#injury) you currently have, deal <br> `≤ 1`: `2` Bludgeoning <br> `= 2`: `4` Bludgeoning <br> `≥ 3`: `6` Bludgeoning <br> as additional Damage. You lose `1` [Stamina](#stamina--strain). |
 | 3     | Injury Collector     | 0  | 2       | **Reaction**: Upon suffering an [Injury](#injury), suffer an **additional** Injury and its Grit Point, and immediately set both Injuries to Treated. |
 
 | Level | Heroic Act <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | Heroic Act Momentum Shift | Heroic Act Description | Desperate Measure Description | Desperate Measure Momentum Shift | Desperate Measure <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
@@ -2819,8 +2846,6 @@ Moving silently and performing actions undetected.
 #### Swimming (Agi/Tough)
 The ability to safely stay afloat and move around in water. 
 
-For every point in **swimming**, a Character can move an additional `1` per [AP](#action-points-ap) spent or every `5` seconds. 
-
 #### Thievery (Agi/Awar)
 Pickpocketing and lockpicking. 
 
@@ -2841,7 +2866,7 @@ Orienting oneself in the world and finding and following tracks.
 #### Shield (Str/Tough)
 Expertise at defending oneself using a shield. 
 
-For any ally next to you, who's also using a shield, you both gain `+1D` on your Defense Tests. 
+**Passive**: For any ally next to you, who's also using a shield, you both gain `+1D` on your Defense Tests. 
 
 | Level | Name                 | AP | Ob      | Description        |
 | ----- | -------------------- | -- | ------- | ------------------ |
@@ -2870,12 +2895,12 @@ Traits: [Melee](#foundational-weapon-traits)
 | ----- | -------------------------- | -- | ------------------------------------ | --------------------- |
 | 0     | Basic Attack               | 2  | Opposed                              | Punch, kick or headbutt a ST. <br>`≤ 1`: `Str` Bludgeoning <br> `= 2`: `Str * 2` Bludgeoning <br> `≥ 3`: `Str * 2` Bludgeoning; Knock your opponent [Prone](#prone) |
 | 0     | Shove                      | 2  | Opposed by [Strength](#strength-str) | Push a ST. <br> `≤ 1`: Knock-Back `2`. <br> `= 2`: Knock-Back `3` and take their place, if you desire. Does not provoke [Opportunity Attacks](#opportunity-Attacks). <br> `≥ 3`: Knock-Back `4` and take their place, if you desire. Does not provoke [Opportunity Attacks](#opportunity-Attacks). |
-| 1     | Grapple                    | 2  | Opposed by Unarmed Combat            | [Grapple](#grappled) a ST. You can not use at least one hand for as long as you're grappling. <br> `≤ 1`: The target is [Grappled](#grappled). <br> `= 2`: The target is [Grappled](#grappled) and knocked [Prone](#prone) or disarmed, if possible. <br> `≥ 3`: The target is [Grappled](#grappled), knocked [Prone](#prone) and disarmed, if possible. |
+| 1     | Grapple                    | 2  | Opposed by Unarmed Combat            | [Grapple](#grappled) a ST. You must use at least one hand to maintain the Grapple, and cannot use that hand for other purposes. <br> `≤ 1`: The target is [Grappled](#grappled). <br> `= 2`: The target is [Grappled](#grappled) and knocked [Prone](#prone) or disarmed, if possible. <br> `≥ 3`: The target is [Grappled](#grappled), knocked [Prone](#prone) and disarmed, if possible. |
 | 3     | Be My Shield!              | 2  |                                      | **Reaction**: Once per Round, if grappling an enemy and being hit with an Attack, make *them* take the hit, instead. The grappled enemy gets **no chance** to Defend and both you and them are moved so they stand in between you and your Attacker. |
 
 | Level | Heroic Act <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | Heroic Act Momentum Shift | Heroic Act Description | Desperate Measure Description | Desperate Measure Momentum Shift | Desperate Measure <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
 | ----- | ------------------------------------------------------------------------------------- | ------------------------- | ---------------------- | ----------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------- |
-| 4     | Hammer and Anvil | `-15` | A PC may immediately Attack a foe, dealing `Strength` points of Bludgeoning Damage and Force-Moving the foe by `Strength` Fields. Adjacent allies may assist, each providing `+1` Field of movement. | A PC may immediately Attack an adjacent foe, dealing `Strength * 2` points of Bludgeoning Damage and force moving their foe by `Strength * 2` Fields, but also pushing themself in the opposite direction by the same distance. | `+15` | All Anvil |
+| 4     | Hammer and Anvil | `-15` | A PC may immediately Attack a foe, dealing `Strength` points of Bludgeoning Damage and knocking the foe back `Strength` Fields. Adjacent allies may assist, each providing `+1` Field of movement. | A PC may immediately Attack an adjacent foe, dealing `Strength * 2` points of Bludgeoning Damage and knocking the foe back `Strength * 2` Fields, but also pushing themself in the opposite direction by the same distance. | `+15` | All Anvil |
 
 #### Weapon < Weapon-Family > (< Base Attributes >)
 Handling a weapon of a specific [Weapon-Family](#weapon-family). 
@@ -2913,10 +2938,8 @@ Speaking commands with booming authority.
 | ----- | ---------------------- | -- | ------- | ------------------ |
 | 0     | Focus!                 | 1  | 1       | Spend `1` [Stamina](#stamina--strain) <br> `≤ 1`: Grant another Character `+1D` for their next Test. <br> `= 2`: Grant another Character `+2D` for their next Test. <br> `≥ 3`: Grant another Character `1` Edge for their next Test. |
 | 0     | Shake It Off!          | 2  | 2       | Remove another Character's [Exhausted](#exhausted) or [Terrified](#terrified) [Condition](#condition). |
-| 0     | Taunt                  | 2  | Opposed by [Self-Control](#self-control-toughwit) | <br> `≤ 1`: Force a designated target to Attack *you* on their next Turn. <br> `= 2`: Force a designated target to Attack *you* on their next Turn, at Ob `+1`. <br> `≥ 3`: Force up to two designated targets to Attack *you* on their next Turn, at Ob `+1`. |
 | 1     | Hit That One!          | 1  |         | [Mark](#marked) a ST of choice. Moving your Mark to a different target, clears it from the previous one. |
-| 1     | Back Off, Fool!        | 1  | Opposed by [Toughness](#toughness-tough) | <br> `≤ 1`: Force a designated target to back away from you for `1` Field. <br> `= 2`: Force a designated target to back away from you for `2` Fields. <br> `≥ 3`: Force up to two designated targets to back away from you for `2` Fields. |
-| 2     | Deep Lungs             |    | 2       | Once per Round, immediately regain `1` [AP](#action-points-ap), at the cost of `1` [Stamina](#stamina--strain). |
+| 2     | Deep Lungs             |    |         | Once per Round, immediately regain `1` [AP](#action-points-ap), at the cost of `1` [Stamina](#stamina--strain). |
 
 ##### Commanding Specialization - Taskmaster
 Ensuring others perform to expectation - regardless of whether they want to.
@@ -2945,15 +2968,22 @@ See [Trade](#trade) on how to use this Skill on a more abstract level.
 Can also be used as a sort of catch-all Skill for [Appraisal](#appraisal), but at a penalty of `+1` Ob. 
 
 #### Persuasion (Wit/Wit)
-Cunning use of words to influence another Character's way of thinking.
+Cunning use of words to influence another Character's way of thinking. Used for persuasion, deception and intimidation. Opposed by Persuasion or [Self-Control](#self-control-toughwit), depending on circumstance. 
 
+| Level | Name                 | AP | Ob     | Description        |
+| ----- | -------------------- | -- | ------ | ------------------ |
+| 0     | Taunt                  | 2  | Opposed by [Self-Control](#self-control-toughwit) | `≤ 1`: Force a designated target to Attack *you* on their next Turn. <br> `= 2`: Force a designated target to Attack *you* on their next Turn, at Ob `+1`. <br> `≥ 3`: Force up to two designated targets to Attack *you* on their next Turn, at Ob `+1`. |
+| 1     | Back Off, Fool!        | 2  | Opposed by [Self-Control](#self-control-toughwit) | Intimidate a ST, up to `2` Fields away, into backing off. This Forced-Movement cannot cause collision Damage. <br> `≤ 1`: Force them back `1` Field. <br> `= 2`: Force them back `2` Fields. <br> `≥ 3`: Force them back `3` Fields. |
+
+##### Are They Lying?
 Whether you speak truth or falsehood makes no difference to your audience. You want them to believe your words either way - and mechanically speaking, this way your intent isn't telegraphed. Furthermore, you are encouraged to [Fork](#skill-forking) other Skills into your Persuasion Tests that may be related to the topic of conversation. 
 
 Of course, this begs the question - how to know if another Character *is* lying? Barring any evidence or knowledge to the contrary, Characters can only determine whether they believe the *act* of the other Character. Does it *seem* like they're speaking the truth? You may Oppose their Persuasion attempt with [Observation](#observation-awarawar). But even if you succeed, your GM should not outright tell you whether you *are* being deceived. Instead, they should give you hints - faults in the *act* of the other Character - a nervous twitch, a strange pitch in the voice, avoiding eye-contact, visible sweat and similar tells. And even then, *you* will have to figure out whether you are being deceived. 
 
-If you are trying to convince someone else to act or behave a certain way, they may Oppose this with [Self-Control](#self-control-toughwit). You may also try to intimidate someone else to the same effect. Whether you succeed should largely depend on whether circumstance favors your side. You may also intimidate someone by blackmailing them. But whether you succeed depends on whether you can prove your threats aren't empty. 
-
+##### Nuanced Results
 Successfully persuading someone should rarely yield an absolute result. Even if your attempt has scored many Hits and your words are masterfully spoken, another Character may still remain skeptical. They may believe your words, but you won't change their entire way of thinking *just like that*. Like real people in the real world, the other Character may ponder your words for a while before agreeing or even disagreeing. But they are likely open to further conversation.
+
+Intimidation's success should likely depend on whether you can prove your threats aren't empty. Even then, a very proud individual might not cower and beg for mercy, but rather act defiant, despite heeding your words. 
 
 #### Riding (Agi/Awar)
 Riding and controlling a mount. In and outside of [Combat](#combat), a rider will inherit the [Speed](#combat-movement) of the mount they're on. 
@@ -3394,7 +3424,7 @@ A creature who has been made unnaturally **Jealous**, will do anything in their 
 ### Marked
 <img src="../../img/health-condition-marked.svg" style="width: 3rem; height: 3rem;"></img>
 
-A **Marked** creature suffers `+5` Pure Damage from all [Direct Sources](#damage--effects), but only once per Attack, or if that is unapplicable, only once per Source. 
+A **Marked** creature suffers `+5` Pure Damage from all [Direct Sources](#damage--effects), but only once per Attack, or if that is inapplicable, only once per Source. 
 
 * Automatic Shrug-Off: After `1` Round.
 
@@ -3469,7 +3499,7 @@ See also [Illness](#illness).
 | 17 - 24    | Water's Curse     | The victim sweats uncontrollably and has watery stools, thus dehydrating rapidly and losing consciousness frequently. `-1D4` [Toughness](#toughness-tough); [Exhausted](#exhausted). | [Medicine](#medicine-agiwit) Ob `1D4`; Reduces the duration by `1D10` and suspends the ill-effects for `24` hours. |
 | 25 - 32    | Jazz-Hands        | The victim can't stop the tremors in their arms. Any action requiring precise movements is impossible. `-1D4` [Agility](#agility-agi). | [Medicine](#medicine-agiwit) Ob `1`; The ill-effects are suspended for `24` hours. |
 | 33 - 40    | Brain Rot         | The victim's mind dulls. They find it difficult to form coherent thoughts. `-1D4` [Wit](#wit-wit). | [Medicine](#medicine-agiwit) Ob `1`; The ill-effects are suspended for `24` hours. |
-| 41 - 48    | Feeble Tounge     | The tounge flops and waggles around uncontrollably. Speech is impaired. `-1D4` [Wit](#wit-wit). | [Medicine](#medicine-agiwit) Ob `1D4`; Reduces the duration by `2D4` days. |
+| 41 - 48    | Feeble Tongue     | The tongue flops and waggles around uncontrollably. Speech is impaired. `-1D4` [Wit](#wit-wit). | [Medicine](#medicine-agiwit) Ob `1D4`; Reduces the duration by `2D4` days. |
 | 49 - 56    | Wound Fever       | [Injuries](#injury) of the victim refuse *any* **treatment**. | [Medicine](#medicine-agiwit) Ob `2`; Sets the duration to `1D10` days. |
 | 57 - 64    | Filth Fever       | The victim coughs uncontrollably and violently, with awful-smelling breath. `-1D4` [Toughness](#toughness-tough). | [Medicine](#medicine-agiwit) Ob `1D4 + 1`; Removes the Illness on the next QoD. |
 | 65 - 80    | Coldness of Heart | The victim feels distant, as if they were only spectators in their own body. `-1D4` [Awareness](#awareness-awar). | [Medicine](#medicine-agiwit) Ob `1D4`; Reduces the duration by `2D4` days. |
@@ -3488,7 +3518,7 @@ One should always keep in mind that despite the game mechanical effects of a mut
 | 20 - 25    | Deformed Leg           | The leg deforms and bends in ways it was never meant to. `-1` [Agility](#agility-agi). |
 | 26 - 32    | Deformed Face          | A morphed visage, forever stuck in agony, horror and anger. `+1` [Commanding](#commanding-toughwit), `-1` [Acting](#acting-awarwit). |
 | 33 - 39    | Internal Changes       | Something deep within isn't quite right. `-1` [Toughness](#toughness-tough). |
-| 40 - 46    | Bulbous Head           | Part of the cranium grows tumurously. The brain is weighed and slowed down. `-1` [Wit](#wit-wit). |
+| 40 - 46    | Bulbous Head           | A tumor grows on the cranium. The brain is weighed and slowed down. `-1` [Wit](#wit-wit). |
 | 47 - 53    | Animal Ears            | The ears morph into something resembling animal ears (or another animal's ears). Despite the obvious reason for ridicule, there are no penalties. `+1` [Awareness](#awareness-awar) (hearing). |
 | 54 - 59    | Animal Tail            | A tail sprouts where there was perhaps never meant to be one. Or an additional tail sprouts. Despite the obvious reason for ridicule, there are no penalties. `+1` [Acrobatics](#acrobatics-agistr). |
 | 60 - 66    | Atrophy                | The muscles deflate and unnatural weakness takes hold. `-1` [Strength](#strength-str) |
@@ -3837,7 +3867,7 @@ The overall power-level of a NPC is **broadly abstracted** as **Challenge Rating
 ## NPC Squads
 **NPC Squads** are groups of NPCs who are **all of the same type**, who will act as **a single unit**. They share resources and always act together, as a cohesive group. 
 
-Squads are useful in two ways. Firstly, they allow PCs to feel more heroic, by quickly felling many foes before them. Secondly, it allows you to more easily challenge your players tactically, as the higher number of foes lets you control the effectively battlefield, with reduced bureaucratic overhead. A Squad with a lot of members should find it easy to surround the PCs, or to block off their access to some strategic location. 
+Squads are useful in two ways. Firstly, they allow PCs to feel more heroic, by quickly felling many foes before them. Secondly, it allows you to more easily challenge your players tactically, as the higher number of foes lets you control the battlefield more effectively, with reduced bureaucratic overhead. A Squad with a lot of members should find it easy to surround the PCs, or to block off their access to some strategic location. 
 
 The recommended minimum number of NPCs in the same squad is `3`, while at most, it should be `8`. The specifics of this depend on the type of NPC you are using. Very weak creatures can be safely used in higher numbers, than more powerful foes. For every creature in the Squad, the sum of their CR, halved (RU) results in their Squad CR. 
 
@@ -4040,7 +4070,7 @@ As Hostility Actions can really mix up combat, it would be wise to refrain from 
 # NPC Builder
 A Module may provide you with some pre-defined NPCs to work with, but you will most likely have to, and perhaps desire to, invent your own, too. This chapter aims to provide a step-by-step process for NPC creation, based on several parameters that you get to pick from. 
 
-Every choice you make, will affect a creature's [Challenge Rating (CR)](#challenge-rating-cr), which serves as a **broad abstraction** of how challenging to deal with it will be. Note that when preparing a combat encounter, more than just the sum of the opponents' CR values will be a factor. For more on this, see the chapter [Enounter Builder](#combat-encounter-builder). Even when you assign weaknesses, CR cannot be less than `1`. 
+Every choice you make, will affect a creature's [Challenge Rating (CR)](#challenge-rating-cr), which serves as a **broad abstraction** of how challenging to deal with it will be. Note that when preparing a combat encounter, more than just the sum of the opponents' CR values will be a factor. For more on this, see the chapter [Encounter Builder](#combat-encounter-builder). Even when you assign weaknesses, CR cannot be less than `1`. 
 
 First, you must decide whether you need a **person**, an **animal** or a **monster**. A reminder from the [NPC](#non-player-characters-npcs) chapter:
 
@@ -4060,7 +4090,7 @@ The next steps after this are to assign a [Creature-Family](#creature-family) an
 ## Creature-Family
 A **Creature-Family** defines a grouping of creatures or NPCs that share certain defining properties. Such a grouping can be as broad or granular as you like. Broad examples would be "Aquatic", "Plantoid", "Human", "Demon", and so on. But you can also be as specific as "Worshippers of Gra-Shoal", "Swine-Beasts", "Secret Police of the grand duchy of Vivrait" and so on. You may of course also introduce sub-families, as needed. 
 
-Creature-Families don't just apply an overarching flavor to each of its members, but also groups their capabilities in a certain way. You may define [Hostility Actions](#hostility) that are associated with a Creature-Family. All its members thus automatically inherit those Hostility Actions! For example, when you want all Demons to have a Hostility Action named "Demonic Blood-Rage", you only need to define it once, for the "Demon" Creature-Family and then place all Demons within it. They automatiaclly get to use that Hostility Action, without you having to specify it on their NPC sheets. 
+Creature-Families don't just apply an overarching flavor to each of its members, but also group their capabilities in a certain way. You may define [Hostility Actions](#hostility) that are associated with a Creature-Family. All its members thus automatically inherit those Hostility Actions! For example, when you want all Demons to have a Hostility Action named "Demonic Blood-Rage", you only need to define it once, for the "Demon" Creature-Family and then place all Demons within it. They automatically get to use that Hostility Action, without you having to specify it on their NPC sheets. 
 
 ## Combat Roles
 A creature's role informs you about how to best employ it in a combat encounter. When used within their role, they will perform better and be a more challenging foe. You can also purposefully use a creature contra to their role, to make them easier to deal with. 
@@ -4072,7 +4102,7 @@ A creature's role informs you about how to best employ it in a combat encounter.
 * **Disruptor**: Disturbs enemy formations, by force moving foes around or inserting themself into an enemy formation. 
 * **Guardian**: Protects allies. 
 * **Multiplier**: May create copies of itself or another type of creature, as a means of reinforcing its own side of the conflict. 
-* **Sentry**: Observant and often stands guard. Willy call for aid, as soon as it notices anything out of the ordinary. 
+* **Sentry**: Observant and often stands guard. Will call for aid, as soon as it notices anything out of the ordinary. 
 * **Shock-Trooper**: Deals lots of Damage, preferring to flank enemies. Doesn't usually survive much Damage. 
 * **Supporter**: Improves the capabilities of their allies and/or weakens foes. 
 * **Tank**: Draws attention to itself and can survive a lot of punishment. Prefers the front-line. Tends to deal little Damage, but may be good at disrupting enemy formations, for example by moving opponents around a lot. 
@@ -4250,7 +4280,7 @@ Attacks from in front of the creature cannot Damage it! It still suffers [Flanki
 
 ## Choosing NPC Characteristics
 * You may increase each Attribute `+1` at the cost of `1` point. 
-* You may increase Stability or Defense `+1` at the cost of `1` points. 
+* You may increase Stability or Defense `+1` at the cost of `1` point. 
 
 ## Choosing NPC Skills
 Custom Skills are that which brings the spice to every NPC and you are free to build them however you like, but keep the following guidelines in mind:
@@ -4287,7 +4317,7 @@ The following Hostility Actions are a general offering for you to pick and choos
 **`-8` Hostility**: The creature immediately becomes [Berserked](strive-core.md#berserk) and deals an additional `5` points of Bludgeoning Damage on all their Attacks, until the end of the Round. 
 
 ### Get Off Me! (-5 points; +3 CR)
-**`-5` Hostility**: The creature pushes back all other, adjacent creatures by `3` Fields. 
+**`-5` Hostility**: The creature pushes all other, adjacent creatures back by `3` Fields. 
 
 ### Resonance Cascade (-4 points; +2 CR)
 **`-5` Hostility**: The creature and its allies begin to hum or thrum in the same cadence, as if one, with dizzying intensity. All other creatures, within a distance of `10` Fields to any of the resonating ones, lose `1` AP!
@@ -4347,7 +4377,7 @@ To **decide ER**, starting at `0`:
   * Are there hazards that cause Damage? 
   * Are there choke-points? Such as tight corridors or easy to hold doorways?
 * Will there be objectives besides defeating all enemies? How easy to complete will they be?
-  * Examples might be: escorting someone or something to safety, holding a certain location for a certain time, destroying to disabling a machine under time pressure, capture someone or something before it gets away, and so on.
+  * Examples might be: escorting someone or something to safety, holding a certain location for a certain time, destroying or disabling a machine under time pressure, capture someone or something before it gets away, and so on.
   * For every objective, increase ER by `3`. 
 * Questions on armor:
   * Do the enemies have armor that the PCs cannot easily circumvent? Increase ER by `2`. 
