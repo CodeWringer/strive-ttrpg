@@ -54,7 +54,7 @@ That is a very broad description, but is sufficient for the purposes of this doc
 
 The system is best suited for long-term "sandbox" style games, running indefinitely, within which the players decide where to go and what to do. One-shots are possible but may not provide the best experience, as several of the system's mechanics require breaks in play. Even so, more narrowly directed experiences may be possible, but will require shortcuts to be taken when it comes to *time* - how long it takes to recover from Injuries and Illnesses, how long it takes to Craft and to Practice, and so on. 
 
-## Word-Builder Friendly
+## World-Builder Friendly
 The last, but by no means least focus point of STRIVE is the fact that it is aimed at GMs and players who enjoy doing their own world-building. To support this feature, STRIVE is designed to be modular and easily extensible. You are encouraged to hack and adapt the system to fit your needs.
 
 By default, you are not forced to support a specific world or theme. These things are deliberately left in your hands. You may bring any world you like and adapt STRIVE to work within it. However, if you feel daunted by all the heavy lifting that implies, STRIVE's supplements, called **Modules** may lift much of that burden from you. 
@@ -117,7 +117,7 @@ By using STRIVE (that includes but is not limited to viewing, reading, referenci
   - [Tactical](#tactical)
   - [Character Evolution](#character-evolution)
   - [Long-Running Campaigns](#long-running-campaigns)
-  - [Word-Builder Friendly](#word-builder-friendly)
+  - [World-Builder Friendly](#world-builder-friendly)
     - [Modular](#modular)
 - [How To Read This Document](#how-to-read-this-document)
 - [Credits \& Honorable Mentions](#credits--honorable-mentions)
@@ -577,7 +577,7 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Aspiration](#aspiration)                                   | A Character's secondary and more immediate goal, based on recent events. |
 | [Asset Slot](#worn--equipped)                               | A space on the Character sheet where worn/wielded equipment is noted. Any Asset in an Asset Slot does not count towards [Luggage](#luggage). |
 | [Asset](#assets)                                            | A *thing* that a Character may own and/or carry with them. May also be an uncarriable piece of Property, such as a castle. |
-| [Assistance](#providing-assistance)                         | A Character can passively help another with a Test, by providing `+1D` for each of their Known Skills relevant to the Test. In other words, this is like Forking, but from allies as the source. |
+| [Assistance](#providing-assistance)                         | A Character can passively help another with a Test, by providing `+1D`, if they have at least one Known Skill relevant to the Test. |
 | [Assurance](#quirk)                                         | A PC's Quirk that ensures the PC may enter a given troublesome situation under more favorable circumstances. |
 | [Attack Modifier](#weapon-traits)                           | Modifies an [Attack's Profile](#damage--effects). |
 | [Attack Profile](#damage--effects)                          | The three graded Damage and effect definitions of an Attack. |
@@ -617,8 +617,8 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Death's Door](#deaths-door)                                | A Condition only PCs can have. This is their final battle with death. |
 | [Defender](#defending)                                      | A Character who is target of another's Action. The distinction whether this is a hostile or benign action does not matter. |
 | [Defense Test](#attacking)                                  | A Test made to oppose the Attack of another Character. |
-| [Degree of Failure](#graduated-test)                        | The number Hits missing to meet the Ob. |
-| [Degree of Success](#graduated-test)                        | The number Hits rolled that exceeds the Ob. |
+| [Degree of Failure](#graduated-test)                        | The number of Hits missing to meet the Ob. |
+| [Degree of Success](#graduated-test)                        | The number of Hits rolled that exceeds the Ob. |
 | [Derived Attributes](#derived-attributes)                   | An Attribute whose value stems from other sources. It cannot be Advanced independently. |
 | [Desperate Measure](#momentum-actions)                      | When Momentum is low, Desperate Measures become available, and allow PCs to turn around the wheel of fate in a fight. |
 | [Difficult Terrain](#combat-movement)                       | Halves movement per AP. |
@@ -656,12 +656,12 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Grit Point](#grit-points)                                  | A one-time resource that is earned through Injuries, which can be spent as a last-ditch effort to turn the wheel of fate around. |
 | [Guarded](#guarded)                                         | A Condition that grants `1` Edge on a Defense Test. |
 | [Hand of Fate](#hand-of-fate)                               | Refers to the game's selection of available Fate-Cards. |
-| [Hasted](#hasted)                                           | A Condition that grants `+1` AP and one free movement Action, per Turn. |
+| [Hasted](#hasted)                                           | A Condition that grants `+1` AP and reduces the cost of one movement Action by `1` AP, per Turn. |
 | [Health Point(s) (HP)](#health-points-hp)                   | The resource that separates a Character from death. |
 | [Heroic Act](#momentum-actions)                             | When Momentum is high, Heroic Acts become available, and allow PCs to dominate a fight. |
 | [Hit Limit](#testing-a-skill)                               | Determines how many rolled Hits may actually factor into the result of a Test. This is equal to your Skill's Level, plus `1`, but can be temporarily raised through Edge, Skill Forking and other Characters providing assistance. |
 | [Hit](#tests)                                               | Positive result of an individual die-roll in a Test. |
-| [Hostility Action](#hostility)                              | A special event that benefits only the PCs' foes. This is the counter point to Momentum Actions. |
+| [Hostility Action](#hostility)                              | A special event that benefits only the PCs' foes. This is the counterpoint to Momentum Actions. |
 | [Hostility](#hostility)                                     | A special resource the GM receives to occasionally activate Hostility Actions with, to shake up a Combat encounter. |
 | [Illness](#illness)                                         | A serious long-term health impediment of a Character. |
 | [Immolated](#immolated)                                     | A Condition that causes Burning Damage every Tick. |
@@ -759,6 +759,7 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Surrounded](#flanking)                                     | The second degree of Flanking. Armor and shield no longer protect **at all**. `-2D` to any Defense Test.  |
 | [Sustained](#sustained)                                     | A **Sustained** effect can be kept active indefinitely and does not follow the [Concentration](#concentration) rules. |
 | [Swap-Out](#swap-out)                                       | A Combat Action that lets two adjacent Characters switch places without provoking Opportunity Attacks. |
+| [Targeting-Type](#targeting-types)                          | Specifies how many targets an Action may affect. |
 | [Teaching](#teaching)                                       | During Down-Time, Characters may teach others, to help them with Advancement Progress. |
 | [Temporary Health Point(s)](#temporary-health-points)       | A separate Health Point resource that is reduced before regular Health Points and whose loss does not cause Injuries. |
 | [Terrified](#terrified)                                     | A Condition that forces a Character to flee from whatever the source of their terror is. |
@@ -926,7 +927,7 @@ The outcome of the Test is graduated. That means, the number of Hits rolled fact
 
 A Graduated Test can occur in two forms. The first is without an Ob threshold for failure and the second is *with* such a threshold. When a Graduated Test has an Ob, then at least that number of Hits must be rolled, in order to succeed the Test, at all. Any Hits rolled past the Ob, determine the **Degree Of Success**. However, not achieving at least Ob number of Hits results in the Test being counted as a failure. 
 
-On the other hand, a failure doesn't have to be *absolute*. The number of Hits *missing* to reach the Ob threshold determine the **Degree Of Failure**. Therefore, there might be a chance to "fail forward" - a success, but with complications, whose severity depends on the Degree Of Failure. 
+On the other hand, a failure doesn't have to be *absolute*. The number of Hits *missing* to reach the Ob threshold determines the **Degree Of Failure**. Therefore, there might be a chance to "fail forward" - a success, but with complications, whose severity depends on the Degree Of Failure. 
 
 #### Creative Test
 For this type of Test, a scenario is played through fairly abstractly. The GM outlines various challenges that must be overcome and what consequences the players may expect if they succeed or fail in overcoming these challenges. Also, they set a number of successes that the PCs must accrue, in order to succeed this Test. A good base number should be slightly lower than or even just half the number of PCs in the group. But particularly challenging Creative Tests may have a higher number. 
@@ -1608,9 +1609,9 @@ All Damage is inflicted with one of these types, which dictate the type of [Inju
 | Slashing    | Usually inflicted by any sort of cutting/slashing weapon, like a blade, or a talon. | [Medicine](#medicine-agiwit) | `+1` [Bleeding](#bleeding), once and immediately. |
 
 ### Armor & Damage Resistances
-Some creatures can resist certain [Damage Types](#damage-types) naturally, while others may wear [Armor](#armor-assets) to the same effect. 
+Some creatures can resist certain [Damage Types](#damage-types) naturally, while others may wear [Armor](#armor-assets) to the same effect. A positive number indicates a Damage reduction, while a negative number implies a vulnerability, which means every time the particular Damage Type is suffered, an additional amount of it is suffered. 
 
-How much Damage is resisted, depends on the specifics of the creature or Character and their [Equipment](#worn--equipped). 
+> A natural vulnerability of `-5` Burning means the creature in question always suffers an additional `5` points of Burning Damage, whenever Burning Damage is dealt to it. 
 
 ### Boons & Penalties
 Boons and penalties to the Level of an [Attribute](#attributes) or [Skill](#skills) can be incurred from several different sources, such as [Injuries](#injury), [Illnesses](#illness), [Mutations](#list-of-mutations) and [Conditions](#condition). Boons and penalties may be temporary or permanent, depending on their source. 
@@ -1808,7 +1809,7 @@ Weapon Traits whose focus lies on altering how they can be used.
 
 | Versatility Weapon Traits | Description                                                                                   | 
 | ------------------------- | --------------------------------------------------------------------------------------------- |
-| **Effortless**            | Once per Round, an Attack with this weapon costs `-1` AP, down to no less than `1`. |
+| **Effortless**            | Once per Round, an Attack with this weapon costs `1` AP less, down to no less than `1`. |
 | **Returning**             | Whether through some supernatural force, or an intricate mechanical contraption, when [Thrown](#throwing), the weapon automatically returns to you after it has landed.  |
 
 ##### Legendary Weapon Traits
@@ -2257,7 +2258,7 @@ Every Turn, every Character regains `4` **Action Points (AP)** to spend on actio
   * Handing an object over to a Character adjacent to you, is a Basic Action (assuming you don't have to force it on them). 
   * Pulling something from your bag or getting a weapon ready (from your back, scabbard or wherever you keep it) also counts as a movement Action and costs `1` AP. 
 * Any **Action** requiring a Test usually costs `2` AP. 
-* **Reactions** often costs `1` AP, but could cost more, and **don't** count as a Basic Action. 
+* **Reactions** often cost `1` AP, but could cost more, and **don't** count as a Basic Action. 
 * [Expertises](#expertise) can cost varying amounts of AP. The exact number will be noted on the Expertise in question. 
 
 While AP are vital, you usually don't need to worry too much about optimizing their use. When unsure how to structure your Turn, [Guarding](#guarded) yourself is usually a good idea. You may of course also ask other players and the GM to clarify your current options. 
@@ -3392,7 +3393,7 @@ A **Guarded** creature may [Defend](#defending) against the next Attack that wou
 ### Hasted
 <img src="../../img/health-condition-hasted.svg" style="width: 3rem; height: 3rem;"></img>
 
-A **Hasted** creature gets `+1` [AP](#action-points-ap) per Turn and can, once per Turn, move at `-1` AP cost, down to no less than `0` (Stamina and Strain costs, and difficult terrain still apply). This can also reduce the AP cost of movement Actions, such as [Disengage](#disengage).
+A **Hasted** creature gets `+1` [AP](#action-points-ap) per Turn and can, once per Turn, reduce the cost of a movement Action by `1` AP, down to no less than `0` (Stamina and Strain costs, and difficult terrain still apply). This can also reduce the AP cost of movement Actions, such as [Disengage](#disengage).
 
 ### Immolated
 <img src="../../img/health-condition-burning.svg" style="width: 3rem; height: 3rem;"></img>
@@ -3508,7 +3509,7 @@ See also [Illness](#illness).
 | 96 - 100   | Red Death         | The victim starts bleeding from all of their orifices, with no end in sight. Causes `2` points of [Bleeding](#bleeding) every QoD it is active. | [Surgery](#surgery-agiwit) Ob `2`; The Illness is removed within a QoD. |
 
 ## List of Mutations
-One should always keep in mind that despite the game mechanical effects of a mutation, the appearance of an affected individual will also be severly altered. Other Characters and creatures may react with disgust, fear, disdain, pity, or any other way that seems appropriate. 
+One should always keep in mind that despite the game mechanical effects of a mutation, the appearance of an affected individual will also be severely altered. Other Characters and creatures may react with disgust, fear, disdain, pity, or any other way that seems appropriate. 
 
 | Range D100 | Name                   | Effect                            |
 | ---------- | ---------------------- | --------------------------------- |
@@ -3639,7 +3640,7 @@ To make combat encounters challenging, you may play around with the number of op
 
 Present the close-quarters warrior PC with an opponent who's out of reach. Have the blood-letting fanatic PC deal with a foe that can't bleed. Present the mage PC with an opponent clad in magic resistant material. But always keep in mind one thing - the foes your players engage should always have weaknesses which the PCs can discover. And ideally, one party member should be able to help another. 
 
-> The player party's mage is ambushed by an anti-mage fanatic. The mage shoots fire at their assailant, but finds the fire dissipate into nothing more than hot smoke right before the fanatic's eyes. But the mage's ally, a halberd-wielding ex-footsoldier jumps in and lands a devastating blow, severly injuring the fanatic. 
+> The player party's mage is ambushed by an anti-mage fanatic. The mage shoots fire at their assailant, but finds the fire dissipate into nothing more than hot smoke right before the fanatic's eyes. But the mage's ally, a halberd-wielding ex-footsoldier jumps in and lands a devastating blow, severely injuring the fanatic. 
 > 
 > The wounded fanatic cannot fight on and attempts to flee. The PCs can now attempt to Attack the fleeing fanatic with conventional means, or let them go. The mage alone might not have had such an easy time of it. But thanks to their ally, they didn't have to fear that foe. 
 
@@ -3965,7 +3966,7 @@ The Squad's Attack does benefit from [Flanking](#flanking), even from its own me
 ##### Squad On Squad Violence
 Sometimes, the PCs are involved in a Combat that has two groups battling each other. The PCs might be a third party trying to cross a battlefield, or they may have brought allies. In case those two NPC Squads are GM-controlled, their fight is abstracted away, to accelerate the Combat's pace. 
 
-Under such circumstances, the Turns involving Squad vs. Squad should go by very quickly. When you have them performing Attacks against one another, don't bother rolling *any* Damage, and don't bother with Defense, at all! Simply assume they hit each other, and appyly the Damage. Simply **multiply the number of the Attacking Squad's surviving members by `3`** and apply the resulting number as Effective Damage from one Squad to the other. Ignore armor and resistances. 
+Under such circumstances, the Turns involving Squad vs. Squad should go by very quickly. When you have them performing Attacks against one another, don't bother rolling *any* Damage, and don't bother with Defense, at all! Simply assume they hit each other, and apply the Damage. Simply **multiply the number of the Attacking Squad's surviving members by `3`** and apply the resulting number as Effective Damage from one Squad to the other. Ignore armor and resistances. 
 
 > A Squad with three members Attacks another Squad. Apply `9 = 3 (Squad members) * 3 (always)` to the Attacked Squad, and move on. 
 
@@ -4113,7 +4114,7 @@ You may assign as many or as few roles to a creature as you like, but you should
 ## NPC Traits
 When choosing Traits from the lists below, keep in mind all of them are really just suggestions, to quickly get you started designing your own NPCs. Once you get a feel for the numbers, for what *feels* like a balanced creature, you can easily expand the list with your own Traits. In fact, you don't need to use the point-buy-system, at all, if you have experience in creature design.
 
-Ultimately, what makes a creature *balanced* in terms of power and ability, so that it can reasonable be defeated, is to always give it some significant weakness. A creature that can easily deal lots of Damage should be pretty weak itself, forcing it to take a cautious approach. A creature that can survive a lot of Damage without batting an eye should probably not deal much Damage itself. If you combine such strengths, make sure to give it some other weakness, like tying its ability to act to an environmental effect that triggers only once every other Round or to another NPC which controls it. Perhaps its strength is only temporary or only effective when supported by allies. There are many ways in which a creature can have significant weaknesses for the PCs to find and exploit, which will please their players when they do. 
+Ultimately, what makes a creature *balanced* in terms of power and ability, so that it can actually be defeated, is to always give it some significant weakness. A creature that can easily deal lots of Damage should be pretty weak itself, forcing it to take a cautious approach. A creature that can survive a lot of Damage without batting an eye should probably not deal much Damage itself. If you combine such strengths, make sure to give it some other weakness, like tying its ability to act to an environmental effect that triggers only once every other Round or to another NPC which controls it. Perhaps its strength is only temporary or only effective when supported by allies. There are many ways in which a creature can have significant weaknesses for the PCs to find and exploit, which will please their players when they do. 
 
 However, you are not limited to creating balanced creatures. You can also design deliberately *unfair* creatures, who are god-like in their powers. But if you do, be aware that the PCs should probably not be allowed to try and fight such a being. Or if you do allow them to try, have the creature put a "gentle" stop to it, like a parent scolding their child. Or perhaps the god-creature is so powerful it simply needn't care about what the PCs do, anyway. Such a being should likely result in a narrative challenge, rather than a combat one. This could also be the villain of the campaign, who starts off unfairly strong, but as the PCs progress through the campaign, they destroy the villain's sources of power and eliminate their allies, causing the villain to weaken and finally become defeatable. 
 
