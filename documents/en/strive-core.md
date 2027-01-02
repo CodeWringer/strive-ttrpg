@@ -1,6 +1,6 @@
 <div style="text-align: center; font-size: 6rem">STRIVE</div>
 <div style="text-align: center; font-size: 2rem">Heroic, Cooperative, Tactical, Evolving, World-Builder Friendly</div>
-<div style="text-align: center; font-size: 1rem">Version 27</div>
+<div style="text-align: center; font-size: 1rem">Version 28</div>
 
 # Introduction
 **STRIVE** is a table-top role-playing game (TTRPG), requiring a **game master (GM)** and at least one **player** to play. Play itself works as a conversation, in which players tell the GM what their Characters attempt to do and the GM determines what actually happens. The rules outlined in this document, supplementary documents and a set of dice are used to help with that. <br>
@@ -3416,7 +3416,7 @@ A creature who has been made unnaturally **Jealous**, will do anything in their 
 
 * Graded
 * Shrug Off: `-1` point with a [Self-Control](#self-control-toughwit) [Test](#tests) with Ob `2`. 
-* Immediate Cancel: When the creature is made [Unconscious](#unconscious), the source of the jealousy is removed or the creature acquires that which they covet. 
+* Immediate Cancel: When you become [Unconscious](#unconscious), the source of the jealousy is removed or the creature acquires that which they covet. 
 * Difficult Repeats: Whenever shrugging off this Condition, you become **guarded** against it until the start of your next Turn, making any Attack or effect enacted against you that would cause you to suffer it again `+1` Ob harder for your foes. 
 
 ### Marked
@@ -3433,7 +3433,7 @@ A creature who is **Pacified** is unable to *willingly* take any action that wou
 
 * Graded
 * Shrug Off: `-1` point with a [Self-Control](#self-control-toughwit) [Test](#tests) with Ob `1`. 
-* Immediate Cancel: When the creature is made [Unconscious](#unconscious) or the source of the pacification is removed.
+* Immediate Cancel: When you become [Unconscious](#unconscious) or the source of the pacification is removed.
 * Difficult Repeats: Whenever shrugging off this Condition, you become **guarded** against it until the start of your next Turn, making any Attack or effect enacted against you that would cause you to suffer it again `+1` Ob harder for your foes. 
 
 ### Poisoned
@@ -3475,7 +3475,7 @@ A **Terrified** creature **must** flee from whatever it is that terrified them, 
 
 * Graded
 * Shrug Off: `-1` point with a [Self-Control](#self-control-toughwit) [Test](#tests) with Ob `1`. 
-* Immediate Cancel: When the creature is made [Unconscious](#unconscious), the source of terror is removed or the creature can no longer perceive the source of terror in any way for a short time (`2` Turns or half a minute).
+* Immediate Cancel: When you become [Unconscious](#unconscious), the source of terror is removed or the creature can no longer perceive the source of terror in any way for a short time (`2` Turns or half a minute).
 * Difficult Repeats: Whenever shrugging off this Condition, you become **guarded** against it until the start of your next Turn, making any Attack or effect enacted against you that would cause you to suffer it again `+1` Ob harder for your foes. 
 
 ### Unconscious

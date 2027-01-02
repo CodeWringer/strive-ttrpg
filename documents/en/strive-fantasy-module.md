@@ -173,7 +173,7 @@ The Module introduces:
     - [Radiator](#radiator)
     - [Tempered](#tempered)
   - [Archetype Characters](#archetype-characters)
-    - [The Arcaenologist](#the-arcaenologist)
+    - [The Arcanologist](#the-arcanologist)
     - [The Performer](#the-performer)
     - [The Surgeon](#the-surgeon)
     - [The Tired Monster Hunter](#the-tired-monster-hunter)
@@ -354,7 +354,7 @@ A [Health Condition](./strive-core.md#condition) that, when it reaches `10`, cau
   * `Corruption >= 2`: `-1D` to **all** Tests.
   * `Corruption >= 5`: Suffer `3` Pure Damage every Tick. 
   * `Corruption >= 7`: Once a Round, suffer `1` random [Mutation](./strive-core.md#list-of-mutations). 
-* Shrug Off: `-1` point with a [Medicine](./strive-core.md#medicine-agiwit), [Surgery](./strive-core.md#surgery-agiwit), [Restoration](#restoration-arcawar) or [Artificing](#artificing-arcwit) [Test](#tests) with Ob `2`. 
+* Shrug Off: `-1` point with a [Medicine](./strive-core.md#medicine-agiwit), [Surgery](./strive-core.md#surgery-agiwit), [Restoration](#restoration-arcawar) or [Artificing](#artificing-arcwit) [Test](./strive-core.md#tests) with Ob `2`. 
 * Automatic Shrug-Off: `-1` point at the end of the Turn. 
 
 # Magic
@@ -438,9 +438,9 @@ In the following table:
 | --------------------------------------------------------------------- | ----- | -------- | ----------| ------------------------- | ---- | ---- |
 | **Touch**                                                             | **0** | `1`      | `1`       | `Opposed - SI` / `SI`     |      | `+1` |
 | **Point**                                                             | **1** | `SI`     | `SI * 2`  | `Opposed` / `SI`          |      |      |
-| **Object** / **Surface**, up to `SI * 3` Squares in diameter.         | **2** | `AoE`    | `SI * 3`  | `SI`                      |      |      |
-| **Line** / **Cone**, up to `SI * 4` Squares far.                      | **3** | `AoE`    | `1`       | `SI + 1`                  | `+1` | `-1` |
-| **Sphere** / **Ring** / **Cube**, up to `SI * 2` Squares in diameter. | **4** | `AoE`    | `SI * 3`  | `SI + 1`                  | `+1` | `-1` |
+| **Object** / **Surface**, up to `SI * 3` Fields in diameter.         | **2** | `AoE`    | `SI * 3`  | `SI`                      |      |      |
+| **Line** / **Cone**, up to `SI * 4` Fields far.                      | **3** | `AoE`    | `1`       | `SI + 1`                  | `+1` | `-1` |
+| **Sphere** / **Ring** / **Cube**, up to `SI * 2` Fields in diameter. | **4** | `AoE`    | `SI * 3`  | `SI + 1`                  | `+1` | `-1` |
 
 ## Arcane Overheat & Slag
 Magic takes a toll on the caster's body and mind. As magic currents flow through their body, **Arcane Overheat** and **Arcane Slag** build up within them. Too much Arcane Overheat, and the mage will suffer ever escalating Penalties! 
@@ -647,7 +647,7 @@ Crafting: Work-Rate: `2 / QoD`, PI: `30`, Ob: `+1`, requires:
 The engine negates `Q` side-effect of the [Malevite Orb](#malevite).
 
 ### Cerebillium
-**Cerebillium** is an odd material, that resembles white marble, with faintly glowing veins of green and turqoise running through it. This material is unique in that it always creates a small magical current on its own, which flows back and forth through the veins. 
+**Cerebillium** is an odd material, that resembles white marble, with faintly glowing veins of green and turquoise running through it. This material is unique in that it always creates a small magical current on its own, which flows back and forth through the veins. 
 
 These veins tend to grow more numerous over time and to "connect" with each other, forming an intricate web. This process is slow and it may take years for any significant change to become noticeable. 
 
@@ -667,14 +667,14 @@ Crystals differ from Runes in that they cannot hold any Spells from the Schools 
 #### Equipment Crystals
 **Equipment Crystals** offer bespoke passive Boons or active Spells, whose potency and drawbacks are scaled by the Crystal's rarity grading:
 1. **Common** Crystals offer the weakest Boons, almost always as a trade-off for some Penalty, or instead offer a weaker Spell. 
-   1. SI `2`, Ob: `1`, Arcane Slag: `1`
-   2. Between `1-5` Charges.
+   1. SI `2`
+   2. Ob: `1`
 2. **Rare** Crystals offer the strong Boons, frequently as a trade-off for some Penalty, and offer a potent Spell. 
-   1. SI `4`, Ob: `2`, Arcane Slag: `1`
-   2. Between `1-10` Charges.
+   1. SI `4`
+   2. Ob: `2`
 3. **Legendary** Crystals offer the strongest Boons, and potential trade-offs, as well as extremely potent Spells. These Crystals offer fantastical abilities that can have a heavy impact on a Character's capabilities. 
-   1. SI `6`, Ob: `3`, Arcane Slag: `2`
-   2. Between `1-20` Charges.
+   1. SI `6`
+   2. Ob: `3`
 
 The number of **Charges** of a Crystal limit how often it can be used. A depleted Crystal ceases to function, entirely. It no longer provides any Boons, Penalties or Spells to use, as long as it is depleted. Unless otherwise noted, Crystals automatically recharge, at a rate of `1 / QoD`. A Charge is always consumed when a Crystal is activated, regardless of any Action's, Test's or other resolution's outcome that it affects. 
 
@@ -682,14 +682,14 @@ Every Equipment Crystal can have one or both of the following functions:
 1. A **Spell** that can be invoked as an Action:
    1. This always consumes one of the Crystal's Charges.
    2. This always costs `2` AP.
-   3. The user always accumulates Arcane Slag, as determined by the Crystal's rarity.
-   4. Requires a [Rune-Using](#rune-using-agiwit) Test, at an Ob determined by the Crystal's rarity. Failing the Test results in the Charge being wasted, and the Spell failing, but there are no Backfire effects. 
+   3. The user always accumulates `1` [Arcane Slag](#arcane-overheat--slag).
+   4. Requires a [Rune-Using](#rune-using-agiwit) Test, with the Ob determined by the Crystal's rarity. Failing the Test results in the Charge being wasted, and the Spell failing, but there are no Backfire effects. 
 2. A **Socket Effect** for when it is inserted into a [Socket](#sockets) on an Asset, modifying how this piece of equipment functions. These are often passive Boons and Penalties that are tied to some condition. 
    1. Whenever a Socket Effect's conditions are fulfilled, you may choose to activate it, which always consumes one Charge. A Socket Effect can only be activated once for every situation that satisfies its conditions. 
    2. Only one Socket Effect may modify the same Action, Test or other resolution. If multiple Socket Effects could apply, choose which one to activate. An exception applies to [Synergies](#magic-crystal-synergies), which can activate together. 
    3. While a Crystal is socketed, any Spell it offers cannot be invoked!
 
-By default, the minimum Bulk for any Crystal is `1`. Crystals cannot have less Bulk than this! 
+By default, the minimum Bulk for any Crystal is `1`. Crystals cannot have less Bulk than this! In addition, Crystals are not stackable! 
 
 ##### Sockets
 Assets of `Q 3+` can have up to `3` Sockets, one for each `Q` above `2`, into which [Crystals](#crystal-magic) may be inserted.
@@ -713,9 +713,15 @@ Unless an explicit synergy is noted, only one Socket Effect may modify the same 
 ##### Synergies
 Crystal synergies add a particular function when two Crystals are either **socketed into the same Asset**, or their **Spells are invoked together**. See also the [catalogue of synergies](#magic-crystal-synergies). 
 
-When activated as Socketed Crystals, the Socket Penalty of both Crystals also activates, if applicable. There are no additional Penalties from the synergy. 
+1. Invoking a **Spell Synergy** of non-Socketed Crystals:
+   1. Costs `2` AP, causes `1` [Arcane Slag](#arcane-overheat--slag) and requires one [Rune-Using](#rune-using-agiwit) Test, with the Ob determined by the Crystal with the greater rarity. Failing the Test results in the Charges being wasted, and the Spell failing, but there are no Backfire effects. 
+   2. Instead of each Crystal's Spell, only their synergy Spell activates. 
+2. Invoking a **Synergy of Socketed Crystals**:
+   1. Activation costs no AP and requires no Test, unless the synergy in question states otherwise. 
+   2. Instead of each Crystal's individual effects, only their synergy effect activates. 
+   3. The Socket Penalty of **both** Crystals activates, if applicable. There are no additional Penalties from the synergy itself. 
 
-When activated in either configuration, a Charge is always consumed from **both** Crystals.
+When activated in either configuration, a Charge is always consumed from **both** Crystals. 
 
 #### Integrated Crystals
 **Integrated Crystals** are components of a larger machine and don't quite follow the same rules. These Crystals mostly serve narrative purposes and allow more fantastical magical phenomena to be reasonably explainable. However, Integrated Crystals **only function in the System** they are integrated into! You cannot remove one from its system, insert it into a Socket and expect it to function the same way. In fact, it won't do anything at all! Integrated Crystals serve the GM, who can use them for world-building purposes. For example, they can keep an air ship aloft, power a robot or heat water so people can enjoy a hot shower. As a GM, be mindful to watch the power-creep this enables. The more powerful and fantastical magical machines should likely be very expensive and difficult to produce, have some significant drawback, or the Crystals they require are exceedingly rare. Of course, this is entirely your call, as is your world. 
@@ -844,80 +850,6 @@ A unique material, grown by a very specific family of fungus that thrives only i
 
 It has found practical use as a means of preserving the immaterial - thoughts, emotions, [Magic Echoes](#magic-echoes) and even raw knowledge. 
 
-### Magical Assets
-Every mundane object can be turned into a magical wonder. They can take any form, and their magic may be arbitrarily complex. Magical Assets all work the same way - using modular building blocks called Magic Traits, whose combination allows an interpretation of the magic's actual effects. These rules are deliberately kept light, with room for interpretation, so that the GM has to adjudicate. This way, Magical Assets are very flexible. You can define your own, simply by combining Magic Traits. Even contradictory Traits may be possible, with some creative interpretation. 
-
-All Magical Assets follow the same basic structure:
-1. A mundane [Medium](#magic-asset-medium) becomes the carrier of a magical enchantment. 
-2. One or more [Targets](#magic-asset-target) determine who or what gets affected. 
-3. One or more [Triggers](#magic-asset-trigger) determine how the magic is activated. 
-4. One or more [Magic Effects](#magic-asset-effect) determine the type and magnitude of the magic. 
-   1. The [SI](#spell-intensity-si) of a charge determines the magnitude of the magical effect. For example, at SI `1` [Pyromancy](#pyromancy-arcarc), this results in a small candle flame, SI `3` in a roaring fire and SI `5+` in a radiant inferno. 
-5. One or more [Manifestations](#magic-asset-manifestation) determine what form the effect takes on, once activated. 
-6. A single [Duration](#magic-asset-duration) determines the longevity of the effect. 
-
-Creation of a Magical Asset is primarily handled through [Artificing](#artificing-arcwit), but also requires other Magic Schools, based on the respectively chosen magics:
-1. An Artificing [Project](./strive-core.md#projects) prepares the Magical Asset. 
-   1. The [Quality](./strive-core.md#projects) achieved dictates fundamental aspects of the Magical Asset. 
-2. A separate Test of each required Magic School charges its respective magical effects. 
-   1. Failing one of the Tests results in only the respective magic not working. This means it is possible to partially charge a Magical Asset! 
-
-#### Magic Asset Medium
-A mundane Medium, such as a bottle, stone, ring, sword, cloak, etc. Anything will work. 
-
-#### Magic Asset Target
-Determines what gets affected by the magic, once activated. 
-
-| Target         | Description                                                 |
-| -------------- | ----------------------------------------------------------- |
-| Area           | Affects everything in an area.                              |
-| Creature       | Affects only one or more creatures, specific or in general. |
-| Material       | Affects only specific materials or elements.                |
-| Medium         | Affects the Medium, only.                                   |
-| Object         | Affects only one or more objects, specific or in general.   |
-| Wielder        | Affects only who wields the Medium.                         |
-
-#### Magic Asset Trigger
-Determines what activates the magic. 
-
-| Trigger                 | Description                                  |
-| ----------------------- | -------------------------------------------- |
-| Command                 | Activates when a specific command is given.  |
-| Contact                 | Activates when it comes in contact with a specific substance. |
-| Environmental Condition | Activates when exposed to the right environmental conditions. |
-| Health State            | Activates when it detects a particular health state change, such as low HP, an Injury, death, or similar. |
-| Immediate               | Activates as soon as the magic is charged. |
-| Impact                  | Activates when sufficient force is applied. |
-| Manual                  | Activates when manually interacted with. |
-| Proximity               | Activates when in proximity to something else. |
-| Time                    | Activates when a certain amount of time has elapsed. |
-
-#### Magic Asset Effect
-Determines the type of magic effect. This is where the actual [Schools of Magic](#list-of-magic-schools) come into play. Through them, you can define the magic's behavior. 
-
-#### Magic Asset Manifestation
-Determines the shape and volume affected. 
-
-| Manifestation   | Description                                              |
-| --------------- | -------------------------------------------------------- |
-| Beam            | An up to `Q * 2` Squares long AoE line.                  |
-| Cone            | An up to `Q` Squares long AoE cone.                      |
-| Sphere          | An up to `Q` Squares AoE diameter shape.                 |
-| Surface         | An up to `Q * 2` Squares large surface, overlaid ontop of another surface. |
-| Projectile      | A projectile that can be shot up to `Q * 2` Squares far. Its size is determined by the respective magic's SI. |
-
-
-| Gas             | An up to `Q` Squares AoE diameter gas.                   |
-| Solid           | An up to `Q` Squares large solid.                        |
-#### Magic Asset Duration
-Determines how long the magic lasts, once activated. 
-
-| Duration        | Description                                  |
-| --------------- | -------------------------------------------- |
-| Instant         | Lasts only momentarily.                      |
-| Sustained       | Lasts indefinitely.                          |
-| Temporary       | Lasts one or more Turns or Rounds.           |
-| Until Triggered | Lasts until triggered again.                 |
 
 ## Magic Momentum Actions
 These magic-themed Momentum Actions complement the [Core Momentum Actions](./strive-core.md#momentum-actions). 
@@ -977,7 +909,7 @@ See also the [Core rule's Asset appendix](./strive-core.md#assets-appendix).
 | Acid Arrows              | 1    | 20              | `4 / QoD` / `18`      | Ammunition for a bow that deals `Q * 2` additional points of Acid damge. A small acid-filled vial tips these arrows, ready to burst upon impact. |
 | Acid Bomb                | 1    | 3               | `4 / QoD` / `18`      | A small fragile shell with two compartments, filled with two liquids which, when they combine, act as a powerful acid. When shattered, deals `QD6 Acid` Damage to whatever it hits. |
 | Arrows                   | 1    | 20              | `4 / QoD` / `8`       | Ammunition for a bow. |
-| Blackpowder Bomb         | 1    | 2               | `3 / QoD` / `18` / +1 | A small iron-shelled bomb, filled with blackpowder. A short fuse sticks out and must be lit to set it off. Once lit, the bomb will detonate after `3` Turns. Deals `QD4 Bludgeoning + QD4 Burning` Damage to anyone in a `2` Square AoE radius. |
+| Blackpowder Bomb         | 1    | 2               | `3 / QoD` / `18` / +1 | A small iron-shelled bomb, filled with blackpowder. A short fuse sticks out and must be lit to set it off. Once lit, the bomb will detonate after `3` Turns. Deals `QD4 Bludgeoning + QD4 Burning` Damage to anyone in a `2` Field AoE radius. |
 | Bolts                    | 1    | 20              | `4 / QoD` / `8`       | Ammunition for a crossbow. |
 | Calming Tea              | 1    | 3               | `3 / QoD` / `8`       | This herbal tea has the ability to calm nerves. Removes [Berserk](./strive-core.md#berserk), [Jealous](./strive-core.md#jealous) and [Terrified](./strive-core.md#terrified). Best enjoyed steaming hot, but not necessarily. |
 | Clothing                 | 1    | 2               | `2 / QoD` / `12`      | A full set of clothes, head to toe. |
@@ -1055,7 +987,7 @@ Offers excellent Slashing protection, but little else.
 #### Heavy Armor
 A set of heavy armor with excellent protection, at the cost of encumbering the wearer greatly. Example: full plate armor. 
 
-Offers the best all-round protection, but has a particular weakness with Bludgeoning Damage - an armour's joints are its weakness and can deform when struck with force. 
+Offers the best all-round protection, but has a particular weakness with Bludgeoning Damage - an armor's joints are its weakness and can deform when struck with force. 
 
 * `+5` [Strain](./strive-core.md#stamina--strain) while worn.
 * `+2` [Stability](./strive-core.md#stability-stabil) while worn.
@@ -1132,7 +1064,7 @@ One and two-handed axes. See also its corresponding [Skill](#weapon-axe-strstr).
 #### Chained Blade 
 An exotic weighted, down-angled blade, perfect for throwing and connected to a very light chain or rope, for easy retrieval. Such a weapon requires masterful precision and rewards its user with great versatility. See also its corresponding [Skill](#weapon-chained-blade-agiagi).
 
-Requires knowing [Acrobatics](#acrobatics-agistr) and [Throwing](./strive-core.md#throwing), each at Level `3+`. 
+Requires knowing [Acrobatics](./strive-core.md#acrobatics-agistr) and [Throwing](./strive-core.md#throwing), each at Level `3+`. 
 
 * [Melee](./strive-core.md#foundational-weapon-traits), [Ranged (max. 8)](./strive-core.md#foundational-weapon-traits), [Prefer Range](./strive-core.md#foundational-weapon-traits)
 * Work-Rate: `2 / QoD`, PI: `18`
@@ -1279,10 +1211,6 @@ These Skills have a dominant physical aspect and are directly tied to a Characte
 #### Rune-Using (Agi/Wit)
 Skill at using [Magic Runes](#runes). 
 
-| Level | Name                 | AP | Ob     | Descripti          |
-| ----- | -------------------- | -- | ------ | ------------------ |
-| 4     | Hot Potato           | 1  | 3      | If using a Rune would fail and result in a [Spell-Backfire](#spell-backfire), drop the Rune, causing it to fire at...<br> `≤ 1`: `-1` SI. <br> `= 2`: `-2` SI. <br> `≥ 3`: `-3` SI. |
-
 #### Sailing (Awar/Wit)
 Steering and maintaining a naval vessel. 
 
@@ -1416,7 +1344,7 @@ The ability to make armor from conventional materials, such as metal and leather
 * [Light Armor](#light-armor) (1x)
 * [Medium Armor](#medium-armor) (1x)
 * [Heavy Armor](#heavy-armor) (1x)
-* [Asset Socket](#sockets-in-assets) (but only for armor)
+* [Asset Socket](#sockets) (but only for armor)
 
 #### Ambersmithing (Str/Wit)
 The ability to make things from [Amberite](#amberite) and [Ambersteel](#ambersteel). 
@@ -1465,7 +1393,7 @@ The ability to create every-day Assets and tools from metal.
 [Crafting](./strive-core.md#projects):
 * [Tools](#general-assets) (2x)
 * [Trap: Bear](#general-assets) (1x)
-* [Asset Socket](#sockets-in-assets) (but only for non-armor and non-weapons)
+* [Asset Socket](#sockets) (but only for non-armor and non-weapons)
 
 #### Bow-Making (Agi/Awar)
 The ability to craft bows and crossbows. 
@@ -1566,7 +1494,7 @@ The ability to make weapons from metal.
 * [Light Blade](#light-blade) (1x)
 * [Long Blade](#long-blade) (1x)
 * [Polearm](#polearm) (1x)
-* [Asset Socket](#sockets-in-assets) (but only for weapons)
+* [Asset Socket](#sockets) (but only for weapons)
 
 At Level `4+`, you may also craft the following:
 * At the cost one `-1 Q`, it is possible to add each of the following to a weapon (the weapon **must** have at least `Q 2`):
@@ -1623,7 +1551,7 @@ The setting of arcane traps and creation of arcane artifacts and materials. Can 
 
 [Crafting](./strive-core.md#projects):
 * [Arcane Engine](#arcane-engine) (1x)
-* [Asset Socket](#sockets-in-assets)
+* [Asset Socket](#sockets)
 * [Magic Recorder](#general-assets) (1x)
 * [Magic Scroll](#magic-scrolls) (1x)
 
@@ -1631,7 +1559,7 @@ The setting of arcane traps and creation of arcane artifacts and materials. Can 
 
 | Level | Name                 | AP | Distance                | Ob                             | Effect(s)                      | Backfire Effect(s) |
 | ----- | -------------------- | -- | ----------------------- | ------------------------------ | ------------------------------ | ------------------ |
-| 0     | Place Arcane Charge  | 2  | `1`                     | `SI`                           | Focus arcane energy on a point in hand's reach. The surface begins to glow and become magically receptive. Any other spell that is then cast at the same spot, fills the arcane charge. A trigger defined by you will then unleash the stored spell. Note only simple triggers are possible. The charge cannot make distinctions like friend or foe. Example triggers: on touch, on detection of movement in front of the charge, on detection of sound, on the utterance of a specific word. The arcane charge lasts `SI * 4` hours. After that, it harmlessly dissipates. The charge is stationary - it cannot be moved. For every `3 SI` of the Arcane Charge, the spell it holds may be `+1 SI` stronger. | You suffer `+1` [Strain](./strive-core.md#strain) and the arcane charge becomes unstable. Roll a `D4` to determine in what way. On a `1`: the stored spell loses half (RD) its `SI` in strength. `2`: the charge triggers in `1D10` minutes. `3`: the charge now only triggers on touch. `4`: the stored spell is overriden. Instead, upon triggering, the charge now emits an excruciatingly loud noise. |
+| 0     | Place Arcane Charge  | 2  | `1`                     | `SI`                           | Focus arcane energy on a point in hand's reach. The surface begins to glow and become magically receptive. Any other spell that is then cast at the same spot, fills the arcane charge. A trigger defined by you will then unleash the stored spell. Note only simple triggers are possible. The charge cannot make distinctions like friend or foe. Example triggers: on touch, on detection of movement in front of the charge, on detection of sound, on the utterance of a specific word. The arcane charge lasts `SI * 4` hours. After that, it harmlessly dissipates. The charge is stationary - it cannot be moved. For every `3 SI` of the Arcane Charge, the spell it holds may be `+1 SI` stronger. | You suffer `+1` [Strain](./strive-core.md#strain) and the arcane charge becomes unstable. Roll a `D4` to determine in what way. On a `1`: the stored spell loses half (RD) its `SI` in strength. `2`: the charge triggers in `1D10` minutes. `3`: the charge now only triggers on touch. `4`: the stored spell is overridden. Instead, upon triggering, the charge now emits an excruciatingly loud noise. |
 | 0     | Imitate Arcane Echo  | 2  | `10`                    | `SI`                           | Draw from a [Magic Echo](#magic-echoes) located up to `10` Fields away and re-new it, casting it again at SI `+1`. This can only be done once per Echo and cannot be used to re-cast *this* spell. The Echo is destroyed by this action. |  |
 | 1     | Elemental Shield     | 2  | `1`                     | `SI`                           | **Concentration (2)**: Arcane energy envelops your skin, to counter one specific element of your choosing. You or a ST of your choice, within hand's reach, suffer `SI * 2` less Damage of that element's type of Damage. Available elements are: [Acid, Burning, Electrical, Freezing, Poison](./strive-core.md#damage-types). |  |
 | 1     | Slag Bomb            | 2  | `6 + SI`                | `SI`                           | Cause `+SI` [Arcane Slag](#arcane-overheat--slag) to all targets within a `3` Field AoE radius at a spot of your choosing. |  |
@@ -1823,7 +1751,7 @@ Creation of non-physical influences on the senses. That includes images, sounds 
 
 | Level | Name                 | Preparation | Ritualists | Phases      | Ob      | Effect(s)                      | Side-Effect(s)     |
 | ----- | -------------------- | ----------- | ---------- | ----------- | ------- | ------------------------------ | ------------------ |
-| 4     | Fake World           | Elaborate   | `1 to 3`   | `1 to 5`    | `4`     | **Concentration (3)**: Create a stationary illusion of image, sound and smell in a radius of up to `SI * 10` Fields around you. The illusion is flawless and can only be debunked with an Observation Test at Ob `SI + 1`. |
+| 4     | Fake World           | Elaborate   | `1 to 3`   | `1 to 5`    | `4`     | **Concentration (3)**: Create a stationary illusion of image, sound and smell in a radius of up to `SI * 10` Fields around you. The illusion is flawless and can only be debunked with an Observation Test at Ob `SI + 1`. |  |
 
 ### Pyromancy (Arc/Arc)
 The summoning and control of fire. 
@@ -1844,7 +1772,7 @@ The summoning and control of fire.
 
 | Level | Name                 | Preparation | Ritualists | Phases      | Ob      | Effect(s)                      | Side-Effect(s)     |
 | ----- | -------------------- | ----------- | ---------- | ----------- | ------- | ------------------------------ | ------------------ |
-| 5     | Rain of Fire         | Elaborate   | `1 to 3`   | `1 to 5`    | `4`     | **Concentration (4)**: Fire rains from the sky in a `SI * 10` Field radius, up to `SI * 15` Fields far away. Everything caught in the falling flames and sparks catches fire, suffering `SI * 3` Burning Damage and `+1` [Immolated](./strive-core.md#immolated) Condition! | The blanket of firery precipitation has holes. |
+| 5     | Rain of Fire         | Elaborate   | `1 to 3`   | `1 to 5`    | `4`     | **Concentration (4)**: Fire rains from the sky in a `SI * 10` Field radius, up to `SI * 15` Fields far away. Everything caught in the falling flames and sparks catches fire, suffering `SI * 3` Burning Damage and `+1` [Immolated](./strive-core.md#immolated) Condition! | The blanket of fiery precipitation has holes. |
 
 ### Restoration (Arc/Awar)
 The mending of the body and mind.
@@ -1886,7 +1814,7 @@ In the common tongue, blood magic, utilizes fresh mage blood to disturbing effec
 
 | Level | Name                 | Preparation | Ritualists | Phases      | Ob      | Effect(s)                      | Side-Effect(s)     |
 | ----- | -------------------- | ----------- | ---------- | ----------- | ------- | ------------------------------ | ------------------ |
-| 3     | Crimson Tracks       | Simple      | `1 to 3`   | `1 to 5`    | `2`     | If you have someone's blood, use it to track them up to `SI * 150` Fields far. If successful, you get a general sense of how far away and in what direction relative to your facing they are. You also glimpse a momentary fragment of their current emotional state. | The victim is overcome with an odd premonition and becomes aware *someone* attempted to track them. | Instead of tracking the target, it instead becomes briefly aware of the Ritualists' thoughts and emotions and may figure out *who* was trying to track them. |
+| 3     | Crimson Tracks       | Simple      | `1 to 3`   | `1 to 5`    | `2`     | If you have someone's blood, use it to track them up to `SI * 150` Fields far. If successful, you get a general sense of how far away and in what direction relative to your facing they are. You also glimpse a momentary fragment of their current emotional state. | The victim is overcome with an odd premonition and becomes aware *someone* attempted to track them. | 
 
 ### Soul-Binding (Arc/Tough)
 Also referred to as **necromancy**, this is the art and skill of calling souls from the Plane Of The Dead and binding them, to reanimate corpses or animate an otherwise unliving body. 
@@ -1958,7 +1886,7 @@ This list supplements the list of Injuries of the [Core rules](./strive-core.md#
 | Amber Curse       | `2D10` Days     | The victim finds it difficult to feel the flow of magic through their body. `-1D4` [Arcana](#arcana-arc); `-1D4` to any magic Skills and [Rune-Using](#rune-using-agiwit). | Conventional methods cannot treat this Illness. It can be treated with a potion of powdered [Abyssalite](#abyssalite). |
 
 ## List of Character Traits
-The following is a list of all [Character Traits](#character-traits) of this Module.  See also the [Core Character Traits](./strive-core.md#list-of-character-traits).
+The following is a list of all [Character Traits](#list-of-character-traits) of this Module.  See also the [Core Character Traits](./strive-core.md#list-of-character-traits).
 
 ### Anti-Mage
 You are entirely incapable of Magic, to the point that the Arcanosphere slows around you. Your [Arcana](#arcana-arc) Attribute can never be above Level `0`. All Magic used against you loses `1` [SI](#spell-intensity-si) **or** deals `5` points of Damage less - *you choose*.
@@ -1983,7 +1911,7 @@ This section contains some pre-defined archetypal Characters. These are mostly r
 
 Their name, species, gender, age and other details are left up to you to fill out, with the help of your GM, as such details must fit their world and cannot be predicted here. Also, the initial drivers are designed to get these Characters to come together and co-operate. There is no point in playing lone wolves. You are very much expected to replace the drivers and come up with your own after the first session of play. 
 
-### The Arcaenologist
+### The Arcanologist
 After so many years of study and dedication to dusty tomes and repeated lectures, you realize the world cannot be found in books and scrolls - it is *out there*. Perhaps it is not yet too late to experience it all?
 
 **Ambition**: Perhaps I could leave a lasting legacy, as well? I will craft a legendary magical artifact!
@@ -1996,7 +1924,7 @@ After so many years of study and dedication to dusty tomes and repeated lectures
 **Quirks**:
 1. Troublemaker: When frightened, I tend to have outbursts of my pyromanic magic. 
 2. Troublemaker: I tend to drone on and ramble, testing the patience of others, especially in negotiations. 
-3. Assurance: The world of magic practicioners is small enough and well connected - I know most others who engage in my craft. 
+3. Assurance: The world of magic practitioners is small enough and well connected - I know most others who engage in my craft. 
 
 | Agi          | Awar         | Str          | Tough        | Wit          | Arc (Core)   |
 | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ |
@@ -2052,12 +1980,12 @@ The Performer may seem like a chaotic troublemaker, but if you pick them, don't 
 * Warcrobat - at the cost of `2` points that would have gone to Skills.
 
 **Skills**:
-* **Acrobatics,**:Level: `3`
-* **Acting,**:Level: `3`
-* **Entertainment,**:Level: `3`
-* **History,**:Level: `1`
-* **Self-Control,**:Level: `2`
-* **Throwing,**:Level: `3`
+* **Acrobatics**: Level: `3`
+* **Acting**: Level: `3`
+* **Entertainment**: Level: `3`
+* **History**: Level: `1`
+* **Self-Control**: Level: `2`
+* **Throwing**: Level: `3`
 * **Weapon \<Chained-Blade\>**: Level `4`
 
 **Assets**:
@@ -2454,11 +2382,11 @@ A stunted, bipedal fish-creature with a large maw lined with countless crooked s
   * `= 2`: `7` Slashing
   * `≥ 3`: `9` Slashing
 * **Throw Harpoon (Agi/Awar)**:
-  * Throw a net to impede your foes' movement.
+  * Up to `2` times per Combat, throw a rusty harpoon at a ST. 
   * Level: `3`, AP: `2`, Ob: Opposed, Ranged: `6`, Prefer Range, Innate
   * `≤ 1`: `4` Piercing
-  * `= 2`: `5` Piercing
-  * `≥ 3`: `7` Piercing
+  * `= 2`: `6` Piercing
+  * `≥ 3`: `8` Piercing
 
 ### Fishman Champion
 A broad, bipedal fish-creature with a large maw lined with countless crooked shark-teeth. This variant is much taller and more muscular, with two pairs of finned arms. It holds a trident in one of its hands, around which arcs of electricity jump to its hands. 
@@ -2491,9 +2419,9 @@ A broad, bipedal fish-creature with a large maw lined with countless crooked sha
 * **Trident Thrust (Agi/Str)**:
   * Stab a ST with your trident. 
   * Level: `4`, AP: `2`, Ob: `2`, Melee, AoE, Innate
-  * `≤ 1`: `6` Slashing
-  * `= 2`: `8` Slashing
-  * `≥ 3`: `12` Slashing
+  * `≤ 1`: `6` Piercing
+  * `= 2`: `8` Piercing
+  * `≥ 3`: `12` Piercing
 * **Throw Lightning (Agi/Arc)**:
   * Throw a bolt of lightning at a ST.
   * Level: `3`, AP: `2`, Ob: Opposed, Ranged: `10`, Innate
@@ -2749,7 +2677,7 @@ Stilted legs hold aloft a large body comprised of tendrils pulsating with light.
 **Skills**:
 * **Puppeteer (Agi/Arc)**:
   * Jam your flesh tendrils in a victim's skin, taking control of them, up to `5` Fields away, with `+1` Edge for the Test. If successful, the victim is under your direct control and cannot move on their own, although they may still think and speak of their own volition. The victim may attempt to break free from your control at the end of your Turn, with a successful Self-Control Test, at Ob `4`. An ally may attempt to sever the tendrils or pull loose their ally, with a Test at Ob `3`. 
-  * For as long as a victim is Puppeteered, it will suffer all Damage directed towards the Threaded Terror, who suffers no Damage. 
+  * For as long as a victim is Puppeteered, it will suffer all Damage directed towards the Threaded Puppeteer, who suffers no Damage. 
   * Level: `5`, AP: `2`, Ob: Opposed, Ranged, ST, Innate
 * **Zap (Agi/Arc)**:
   * Send a bolt of lightning from your tendrils to a ST victim, up to `5` Fields away.
@@ -2790,7 +2718,7 @@ A massive, monstrous mass of bare flesh and bone. Its skin is like fish's mail, 
   * Level: `6`, AP: `2`, ST, Innate
   * Roll `1D6`, on `1`: We Were More, `2`: You Were Not There, `3`: You Were Weaker, `4`: A Cage, `5`: You Were Slower, `6`: Being Alive
   * **We Were More**:
-    * `1D4`, Spawn up to... 1: `5` [Huskfallen](#huskfallen), 2: `3` [Hunched Dread](#hunched-dread), 3: `2` [Threaded Terror](#threaded-puppeteer), 4: `1` [Tentacled Tarbeast](#tentacled-tarbeast)
+    * `1D4`, Spawn up to... 1: `5` [Huskfallen](#huskfallen), 2: `3` [Hunched Dread](#hunched-dread), 3: `2` [Threaded Puppeteer](#threaded-puppeteer), 4: `1` [Tentacled Tarbeast](#tentacled-tarbeast)
     * Only fills up the numbers of allies, but does not exceed them. For example, through this Ability, no more than `5` Huskfallen can exist at a time. 
   * **You Were Not There**:
     * Displace up to `3` foes randomly (see [Random Direction](./strive-core.md#random-direction)), up to `6` Fields far.
@@ -2828,7 +2756,7 @@ Like all draconics, they're enthralled by shiny things, like gold and jewelry, b
 * **Power**: Elite, CR: `15`
 * **Roles**: Disruptor, Guardian
   * Will always prefer to flee from combat, rather than stay and fight. 
-  * A very difficult to pin-down creature. It has a high BI, good amount of defence dice and can turn invisible. 
+  * A very difficult to pin-down creature. It has a high BI, good amount of Defense dice and can turn invisible. 
   * It will use its Elemental Breath only at the utmost need, and only in the hopes of scaring off its foes. 
 * **Behavior**:
   * Roams the fringes of civilization, playing harmless pranks on its populace. Will often leave a present as an apology for the prank. 
@@ -2851,11 +2779,11 @@ Like all draconics, they're enthralled by shiny things, like gold and jewelry, b
 
 **Skills**:
 * **Pacify (Arc/Arc)**:
-  * Breathe a sparkling dust that stills all violent thoughts. 
-  * Level: `6`, AP: `2`, Ob: `1`, Ranged, AoE `5` cone, Innate
-  * `≤ 1`: `8` Piercing
-  * `= 2`: `11` Piercing
-  * `≥ 3`: `14` Piercing
+  * Breathe a sparkling dust that stills all violent thoughts, causing [Pacified](./strive-core.md#pacified). 
+  * Level: `6`, AP: `2`, Ob: `1`, AoE `5` cone, Innate
+  * `≤ 1`: `3` Pacified
+  * `= 2`: `4` Pacified
+  * `≥ 3`: `5` Pacified
 * **Turn Invisible (Arc/Arc)**:
   * **Concentration**: Become [Invisible](./strive-core.md#invisible).
   * Level: `6`, AP: `1`, Innate
@@ -2864,7 +2792,7 @@ Like all draconics, they're enthralled by shiny things, like gold and jewelry, b
   * Level: `6`, AP: `4`, Ob: `2`, AoE `8` cone, Innate
   * `≤ 1`: `8` Acid, Burning, Freezing or Electrical
   * `= 2`: `10` Acid, Burning, Freezing or Electrical
-  * `≥ 3`: `12` Acid, Burning, Freezing or Electrical
+  * `≥ 3`: `14` Acid, Burning, Freezing or Electrical
 * **Healing Breath (Arc/Arc)**:
   * Unleash a colorful torrent that heals wounds and soothes pain. 
   * Level: `6`, AP: `4`, Ob: `2`, AoE `3` cone, Innate
@@ -4042,7 +3970,7 @@ The following [Hostility Actions](./strive-core.md#hostility) are available to a
 * All non-Swine suffer `-1D` to all Tests.
 
 ### Swine Belcher
-This variant is small and stunted. Its legs are too short and deformed to be useful, so it stands on and walks with its hands, instead. But don't be fooled, this creature is not defenceless. Vile residue runs down its maw, hinting at its repugnant weaponry. 
+This variant is small and stunted. Its legs are too short and deformed to be useful, so it stands on and walks with its hands, instead. But don't be fooled, this creature is not defenseless. Vile residue runs down its maw, hinting at its repugnant weaponry. 
 
 * **Power**: Feeble, CR: `2`
 * **Roles**: Sentry, Artillery
@@ -4221,7 +4149,7 @@ A hulking mass of Swine and muscle, towering above its lesser brethren. Despite 
   * `= 2`: `Strength (= 8)` Bludgeoning; Force-move `2`
   * `≥ 3`: `Strength + 2 (= 10)` Bludgeoning; Force-move `3`
 * **Tusk Thrust (Agi/Str)**:
-  * Slam into a ST with your enormous tusks, imapling your victim upon them. 
+  * Slam into a ST with your enormous tusks, impaling your victim upon them. 
   * Level: `3`, AP: `2`, Ob: `Opposed`, Melee, ST, Innate
   * `≤ 1`: `2` Piercing; Force-move `1`
   * `= 2`: `4` Piercing; Force-move `2`
@@ -4265,14 +4193,14 @@ An intelligent and cruel leader among the Swine. Its gaze attentively surveys al
   * A shaman commands respect and terror.
   * Level: `5`, Innate
   * **Fire Up The Blood**:
-    * Strike up a haunting chant, in demonic language, stirring the blood of your fellow Swine. One of of them, up to `15` Fields away is enraged, as their demonic blood begins to boil and leak out of their eyes and nostrils. Until the end of Combat, every tick, this enraged Swine suffers `3` points of Pure Damage, but also deals an additional `8` points of Bludgeoning Damage on every successful Attack. 
+    * Strike up a haunting chant, in demonic language, stirring the blood of your fellow Swine. One of them, up to `15` Fields away is enraged, as their demonic blood begins to boil and leak out of their eyes and nostrils. Until the end of Combat, every Tick, this enraged Swine suffers `3` points of Pure Damage, but also deals an additional `8` points of Bludgeoning Damage on every successful Attack. 
     * AP: `3`, Ob: `2`, ST (ally Swine), Ranged: `15`, Vocal
   * **Drums Of Terror**:
-    * Beating on a drum with a human face stretched across it, instill terror in your foes. Every non-Swine in a `15` Field AoE radius around must succeed a Self-Control Test with Ob equal to the Shaman's `Hits + 1`, or else become [Terrified](strive-core.md#terrified) of the shaman. 
-    * AP: `2`, Ob: `Opposed by Self-Control + 1`, MST, Ranged: `15`, Auditory
+    * Beating on a drum with a human face stretched across it, instill terror in your foes. Every non-Swine in a `15` Field AoE radius around must succeed a [Self-Control](./strive-core.md#self-control-toughwit) Test with Ob equal to the Shaman's `Hits + 1`, or else become [Terrified](strive-core.md#terrified) of the shaman. 
+    * AP: `2`, Ob: `1`, AoE, Ranged: `15`, Auditory
   * **You Die When I Let You!**:
     * **Reaction**: Once in a battle, when an ally's HP are reduced to `0`, they are instead reduced to your `Hits * 3`. 
-    * AP: `1`, Ranged, Vocal
+    * AP: `1`, Ranged: `15`, Vocal
 
 ### Swine Skewerer
 This variant has full dark-red fur and much shorter tusks. It moves deftly, albeit sloppily. 
@@ -4931,13 +4859,13 @@ A huge flesh golem with proportions like a gorilla and a strong carapace of meta
 
 **Skills**: 
 * **Cleave (Agi/Str)**:
-  * Strike at all targets in an AoE cone, up to `4` Squares far, with your sword. 
+  * Strike at all targets in an AoE cone, up to `4` Fields far, with your sword. 
   * Level `5`, AP: `2`, Ob: `Opposed`, Melee, ST, Innate
   * `≤ 1`: `8` Slashing; Knock-Back `1` Field
   * `= 2`: `10` Slashing; Knock-Back `2` Fields
   * `≥ 3`: `13` Slashing; Knock-Back `3` Fields
 * **Thrust (Agi/Awar)**:
-  * Thrust your massive sword at a ST, up to `3` Squares far away. 
+  * Thrust your massive sword at a ST, up to `3` Fields far away. 
   * Level `5`, AP: `2`, Ob: `Opposed`, Melee, ST, Innate
   * `≤ 1`: `6` Piercing; Knock-Back `2` Fields
   * `= 2`: `7` Piercing; Knock-Back `4` Fields
@@ -5021,7 +4949,7 @@ Traits:
 
 **Skills**:
 * **Breath Of The Void (Arc/Arc)**:
-  * Draw the energy out of a `5` Field AoE cone in front of you. Every living creature also suffers `+1` stack of the **Voidchilled** Condition. Once it reaches `5` stacks on the victim, it resets zo `0` and spawns another Void's Breath. It decreases by `-1` automatically, at the end of the victim's Turn. 
+  * Draw the energy out of a `5` Field AoE cone in front of you. Every living creature also suffers `+1` stack of the **Voidchilled** Condition. Once it reaches `5` stacks on the victim, it resets to `0` and spawns another Void's Breath. It decreases by `-1` automatically, at the end of the victim's Turn. 
   * Level: `5`, AP: `5`, AoE, Ranged
   * `≤ 1`: `4` Freezing; Foe Tough `≤ 1`: Heal self `+3` HP
   * `= 2`: `6` Freezing; Foe Tough `≤ 3`: Heal self `+3` HP
