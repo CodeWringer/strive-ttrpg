@@ -850,6 +850,7 @@ A Test must be made whenever there is an **Obstacle** to overcome - some **Actio
 >
 > However, when the same situation takes place during a time-critical phase, for example in a burning house and the door being locked, then a Test to quickly force the lock or break down the door would be warranted. 
 
+<!-- TODO -->
 ### Intent & Action
 The players drive the story and the action. They decide what their Character will try to do and the GM will help them figure out if things will go as planned. 
 
@@ -2254,13 +2255,13 @@ A **Sustained** effect can be kept active indefinitely, for as long as the user 
 Sustained effects should mostly be reserved for *special* NPC abilities, machines or environmental hazards and only for when those effects being interruptible wouldn't make sense. 
 
 ## Action Points (AP)
-**Action Points (AP)** are a temporary resource available to every combatant, which are spent to perform [Actions, Basic Actions and Reactions](#action-basic-action--reaction). A Character cannot perform an action if they cannot pay its AP cost. An exception applies to [Emergency Defense](#defending). A Character may have at most `5` AP, at any time. 
+**Action Points (AP)** are a temporary resource available to every combatant during Combat, which are spent to perform [Actions, Basic Actions and Reactions](#action-basic-action--reaction). A Character cannot perform an action if they cannot pay its AP cost. An exception applies to [Emergency Defense](#defending). A Character may have at most `5` AP, at any time. 
 
 The base AP refresh amount is `4`. At the start of their Turn, every Character regains this amount, plus any current modifier to that number. For their first Turn of Combat, Characters regain no AP! Instead, at the start Combat, all [non-surprised](#surprise-round) Characters start with `4` AP, while all surprised Characters start with `0` AP. As soon as the Surprise Round is over, all surprised combatants gain their normal amount of AP, which is reduced by any [Emergency Defense](#defending) they made during the Surprise Round.
 
-> A [Hasted](#hasted) Character regains `1` AP more, thus starting Combat with `5` AP and regains this amount!
+> A [Hasted](#hasted) Character regains `1` AP more, thus starting Combat with `5` AP and after their first Turn regains this amount every Turn!
 > 
-> An [Exhausted](#exhausted) Character regains `2` AP less, thus starting Combat with only `2` AP and only regains this amount!
+> An [Exhausted](#exhausted) Character regains `2` AP less, thus starting Combat with only `2` AP and after their first Turn only regains this amount every Turn!
 
 While AP management is vital, you usually don't need to worry too much about optimizing perfectly. When unsure how to best spend your AP, [Guarding](#guarded) yourself is usually a sensible investment. You can also [save AP](#action-point-saving) for later use. Reactions typically cost AP to activate, so having one or two AP left over at the end of the Turn can prove useful. 
 
