@@ -69,7 +69,7 @@ For example, the Fantasy Module adds fantasy medieval themed Skills and Assets a
 # How To Read This Document
 STRIVE understands itself first and foremost as a rule system. *This* document is designed as an unobtrusive reference which you are expected to read once, and after that only open to quickly look up whatever rule you currently need to re-familiarize yourself with.
 
-Most rules have a certain degree of vagueness to them. This is at least partially deliberate as the situations that can come up during play are simply too varied and numerous to possibly cover completely with rules, without requiring epic tomes filled to the brim with highly specific rulings for highly specific situations. Instead, the game relies on the GM to arbitrate in most situations. The rules herein serve as a point of orientation for the GM. How *they* interpret the rules, is how the rules are to be understood. 
+Most rules have a certain degree of vagueness to them. This is at least partially deliberate as the situations that can come up during play are simply too varied and numerous to possibly cover completely with rules, without requiring epic tomes filled to the brim with highly specific rulings for highly specific situations. Instead, the game relies on the GM to arbitrate in most situations. The rules herein serve as a point of orientation for the GM. How *they* interpret the rules is how the rules are to be understood. 
 
 Whenever you come across a capitalized term, it has some game mechanical meaning and can be found in the [glossary](#glossary) for quick look-up. 
 
@@ -78,13 +78,13 @@ Whenever you come across a capitalized term, it has some game mechanical meaning
 
 There are my two small, yet inexorable groups of play-testers, whose feedback has been invaluable and without whom this game would not be anywhere near as complete! It is them who keep me motivated and whose excitement for STRIVE is reflected in me!
 
-And of course, such a project did not come into existence in a vacuum. Inspiration and lessons were found in a variety of places, such as other TTRPGs. Each of them deserves an honorable mention and in what ways they differ from STRIVE. It bears stating here that neither STRIVE, nor I as its designer, are in any way affiliated with, sponsored or endorsed by the products and website mentioned below. These are simply honorable mentions of other RPGs and sources for inspiration. 
+And of course, such a project did not come into existence in a vacuum. Inspiration and lessons were found in a variety of places, such as other TTRPGs. Each of them deserves an honorable mention, along with an explanation of how it differs from STRIVE. It bears stating here that neither STRIVE, nor I as its designer, are in any way affiliated with, sponsored or endorsed by the products and website mentioned below. These are simply honorable mentions of other RPGs and sources for inspiration. 
 
 * If you are interested in a medieval fantasy world and enjoy the Driver and Fate-Card systems, but care little for STRIVE's emphasis on combat, **Burning Wheel** may be what you seek. 
 * For heroic medieval fantasy, where combat is the core - even more so than in STRIVE -, check out **Draw Steel**. Its unique Malice mechanic and how combatants are constantly moved around keeps combat interesting all throughout. And if you dislike STRIVE's class-less player Character approach, Draw Steel is the polar opposite, in this regard. 
 * **Symbaroum** offers haunting and marvelous artworks in an equally fascinating dark medieval fantasy world. The way in which you can customize your Character builds are plentiful and really fun to experiment with! Skill Expertises and some Traits were inspired by this system.
 * For grim dark fantasy, with a more complex injury system, take a look at **Zweihänder**, which in turn appears inspired by **Warhammer Fantasy**. Its list of professions and skills offers an incredible wealth of Character customization! 
-* **The Black Eye**, or **Das Schwarze Auge** in German, which leans very heavily into the simulationist spectrum, with intricate systems for almost everything, a fully worked out world in a medieval fantasy setting and with a unique way of handling skill tests. Rolling three dice and letting the skill's level compensate for bad rolls is quite unique, which partly inspired STRIVE's dice mechanics. 
+* **The Black Eye**, or **Das Schwarze Auge** in German, leans heavily toward the simulationist spectrum, with intricate systems for almost everything, a fully worked out world in a medieval fantasy setting and with a unique way of handling skill tests. Rolling three dice and letting the skill's level compensate for bad rolls is quite unique, which partly inspired STRIVE's dice mechanics. 
 * The Momentum system was inspired by the video-game **Rogue Trader**, which has its own version of such a system. It is a great Classic RPG set in the Warhammer 40K universe. 
 
 Also worth mentioning is the RPG Design subreddit, where one can find many in-depth analyses about game mechanics. Many lessons may be found here, which, with some effort, can be molded into concrete mechanics for your own rpg.
@@ -150,7 +150,6 @@ By using STRIVE (that includes but is not limited to viewing, reading, referenci
       - [Helpers Learn](#helpers-learn)
     - [Edge](#edge)
     - [Test Success Likelihoods](#test-success-likelihoods)
-  - [Actions, Reactions \& Passives](#actions-reactions--passives)
 - [Character](#character)
   - [Abilities](#abilities)
     - [Attributes](#attributes)
@@ -169,8 +168,6 @@ By using STRIVE (that includes but is not limited to viewing, reading, referenci
       - [Learning Skills](#learning-skills)
       - [Beginner's Luck](#beginners-luck)
       - [Expertise](#expertise)
-      - [Concentration](#concentration)
-      - [Sustained](#sustained)
     - [Languages](#languages)
     - [Advancement](#advancement)
       - [Experience Points (XP)](#experience-points-xp)
@@ -269,6 +266,14 @@ By using STRIVE (that includes but is not limited to viewing, reading, referenci
   - [Seller's Chart](#sellers-chart)
   - [Buyer's Chart](#buyers-chart)
 - [Combat](#combat)
+  - [Action, Basic Action \& Reaction](#action-basic-action--reaction)
+    - [Action](#action)
+    - [Basic Action](#basic-action)
+    - [Reaction](#reaction)
+  - [Passive, Concentration \& Sustained](#passive-concentration--sustained)
+      - [Passive](#passive)
+      - [Concentration](#concentration)
+      - [Sustained](#sustained)
   - [Action Points (AP)](#action-points-ap)
     - [Action Point Saving](#action-point-saving)
   - [Combat Movement](#combat-movement)
@@ -610,19 +615,19 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Creature-Family](#creature-family)                         | A defined grouping of NPCs that can share Hostility Actions. |
 | [Crippled](#crippled)                                       | A Condition suffered when a Character has too many Injuries, making all their Tests harder to succeed. |
 | [D4, D6, D8, D10, D12, D20, D100](#dice)                    | Abbreviates and refers to a die with a specific face count. |
-| [Damage Resistance](#armor--damage-resistances)             | Passively reduces Damage suffered, much like Armor, but can only be innate |
+| [Damage Resistance](#armor--damage-resistances)             | Passively reduces Damage suffered, much like Armor, but can only be innate. |
 | [Damage Type](#damage-types)                                | All Damage falls into one of the Damage Types, which also determines the type of Injury such Damage may cause. |
 | [Damage](#damage--effects)                                  | Damage is the number that reduces [HP](#health-points-hp), as a result of Attacks or environmental hazards. |
 | [Death Threshold](#squad-hp)                                | In the context of NPC Squads, this determines the threshold when a member of the Squad is eliminated when the Squad takes Damage. |
 | [Death's Door](#deaths-door)                                | A Condition only PCs can have. This is their final battle with death. |
-| [Defender](#defending)                                      | A Character who is target of another's Action. The distinction whether this is a hostile or benign action does not matter. |
+| [Defender](#defending)                                      | A Character who is the target of another's Action. The distinction whether this is a hostile or benign action does not matter. |
 | [Defense Test](#defending)                                  | A Test made to oppose the Attack of another Character. |
 | [Degree of Failure](#graduated-test)                        | The number of Hits missing to meet the Ob. |
 | [Degree of Success](#graduated-test)                        | The number of Hits rolled that exceeds the Ob. |
 | [Derived Attributes](#derived-attributes)                   | An Attribute whose value stems from other sources. It cannot be Advanced independently. |
 | [Desperate Measure](#momentum-actions)                      | When Momentum is low, Desperate Measures become available, and allow PCs to turn around the wheel of fate in a fight. |
 | [Difficult Terrain](#combat-movement)                       | Halves movement per AP. |
-| [Direct Damage](#damage--effects)                           | Damage that always comes from an [Action or Reaction](#actions-reactions--passives). |
+| [Direct Damage](#damage--effects)                           | Damage that always comes from an [Action or Reaction](#action-basic-action--reaction). |
 | [Disengage Action](#disengage)                              | A Combat Action that lets a Character safely avoid an Opportunity Attack. |
 | [Dissolving](#dissolving)                                   | A Condition that causes Acid Damage every Tick. |
 | [Distance Increment (DI)](#ranged)                          | Indicates a ranged weapon's/Attack's range increments. Attacking past this number of Fields incurs penalties to the Attack. |
@@ -634,7 +639,7 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Electrified](#electrified)                                 | A Condition that forces a Character to spasm uncontrollably and thus be Force-Moved. |
 | [Encounter Rating (ER)](#combat-encounter-builder)          | A numerical assessment of encounter difficulty. |
 | [Encounter Safety (ES)](#combat-encounter-builder)          | A numerical assessment of PC strength. |
-| [Exhausted](#exhausted)                                     | A Condition that Character suffer when they exert themselves too much. It makes them lethargic and their Tests harder to succeed. |
+| [Exhausted](#exhausted)                                     | A Condition that a Character suffers when they exert themselves too much. It makes them lethargic and their Tests harder to succeed. |
 | [Experience Point(s) (XP)](#experience-points-xp)           | Allows unrestricted Character Advancement. |
 | [Expertise](#expertise)                                     | A sub-ability of a Skill. |
 | [Extended](#quarters-of-a-day-qod)                          | An Extended activity takes several hours or more, and is very likely to advance the current [QoD](#quarters-of-a-day-qod).  |
@@ -662,7 +667,7 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Hit Limit](#testing-a-skill)                               | Determines how many rolled Hits may actually factor into the result of a Test. This is equal to your Skill's Level, plus `1`, but can be temporarily raised through Edge, Skill Forking and other Characters providing assistance. |
 | [Hit](#tests)                                               | Positive result of an individual die-roll in a Test. |
 | [Hostility Action](#hostility)                              | A special event that benefits only the PCs' foes. This is the counterpoint to Momentum Actions. |
-| [Hostility](#hostility)                                     | A special resource the GM receives to occasionally activate Hostility Actions with, to shake up a Combat encounter. |
+| [Hostility](#hostility)                                     | A special resource the GM uses to activate Hostility Actions and shake up a Combat encounter. |
 | [Illness](#illness)                                         | A serious long-term health impediment of a Character. |
 | [Immolated](#immolated)                                     | A Condition that causes Burning Damage every Tick. |
 | [Indirect Damage](#damage--effects)                         | Damage that always comes from the environment, or from Damage over time [Health Conditions](#condition). |
@@ -705,15 +710,15 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Owning Skill](#expertise)                                  | The Skill an Expertise is part of. |
 | [Pacified](#pacified)                                       | A Condition that makes a creature unable to *willingly* take any action that would directly or indirectly harm any other creature. |
 | [Partial Rest](#resting)                                    | Spending a lengthy time during a QoD on active rest, which allows at least some [Recovery](#recovery). |
-| [Passive](#actions-reactions--passives)                     | An effect that is always active (when a defined condition is met). |
+| [Passive](#passive)                                         | An effect that is always active (when a defined condition is met). |
 | [Penalized Attribute](#core-favored-normal--penalized-attributes)| An Attribute that is much harder to Advance. |
 | [Penalty](#boons--penalties)                                | A negative effect on a Character, for example one that reduces the dice available for Tests. |
 | [Personality](#personality)                                 | Describes a Character's desires and ways of thinking. |
 | [Player Character (PC)](#introduction)                      | The type of Character that players are in control of. |
-| [Poison-Chamber](#poison-chamber)                           | A Weapon Trait that indicates a weapon deals additional Poison Damage. |
+| [Poison-Chamber](#offensive-weapon-traits)                  | A Weapon Trait that indicates a weapon deals additional Poison Damage. |
 | [Poisoned](#poisoned)                                       | A Condition that causes Poison Damage every Tick. |
 | [Practice](#practice)                                       | During Down-Time, Characters may practice for Advancement Progress. |
-| [Precise](#precise)                                         | A Weapon Trait that indicates a weapon is more effective. |
+| [Precise](#offensive-weapon-traits)                         | A Weapon Trait that indicates a weapon is more effective. |
 | [Prefer Range](#foundational-weapon-traits)                 | A Weapon Trait that indicates a weapon is harder to use against adjacent targets. |
 | [Primary Damage](#damage--effects)                          | The most significant [Damage Type](#damage-types) of [Effective Damage](#damage--effects) **after** Armor and Resistances are applied. |
 | [Progress Increment (PI)](#complex-project)                 | An abstraction for the amount of work a Project involves, in terms of [Scale and Logistics](#determining-progress-increment). |
@@ -734,12 +739,12 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Range Only](#foundational-weapon-traits)                   | A Weapon Trait that indicates a weapon cannot be used against adjacent targets. |
 | [Ranged](#foundational-weapon-traits)                       | A Weapon Trait for all ranged weapons. |
 | [Raw Level](#raw-vs-modified-level)                         | The Level value before Boons and Penalties have been applied to it. |
-| [Reaction](#actions-reactions--passives)                    | An Action that may occur when a defined condition is met. |
+| [Reaction](#action-basic-action--reaction)                  | An Action that may occur when a defined condition is met. |
 | [Recipe](#crafting-it-again)                                | The product of a Complex Project (if it produced one) becomes a Recipe, which can be produced again, with the same Quality and Complications, but faster and easier. |
 | [Resting](#resting)                                         | Spending time asleep or in deep meditation, allowing a Character to recover their health. |
 | [Retainer](#retainers--pets)                                | A NPC that works for one of the PCs. This can be a pet or hireling and is mostly controlled by a player. |
 | [Rooted](#rooted)                                           | A Condition that disallows a Character from moving of their own volition. |
-| [Round](#initiative-order)                                  | A Round comprises all Turns of Characters currently in Initiative Order. When all Characters have had their Turn, a Round is concluded and the next Round begun. |
+| [Round](#initiative-order)                                  | A Round comprises all Turns of Characters currently in an Initiative Order. When all Characters have had their Turn, a Round concludes and the next Round begins. |
 | [Rounded Down (RD)](#rounded-up--rounded-down)              | Indicates a step or result of a calculation is supposed to be rounded down. |
 | [Rounded Up (RU)](#rounded-up--rounded-down)                | Indicates a step or result of a calculation is supposed to be rounded up. |
 | [Serrated](#offensive-weapon-traits)                        | A Weapon Trait that indicates a weapon causes additional Bleeding. |
@@ -816,7 +821,7 @@ The following types of dice come into play:
 * `D100` - one-hundred-sided dice. Just one of these will be enough. Can be substituted with two `D10`s. 
 
 ## Before the Game
-The very first step of preparing for play, is to decide on a theme, world and setting of the game. Ideally, the players and GM decide together, but ultimately, the GM's preferences should hold a greater weight. When a GM isn't really interested in the theme, world and setting, the game will quickly start feeling like a chore to them. The result is they lose motivation to keep running the game. No one wants that. But not to worry! As long as you communicate and respect your GM's wishes, you'll have no problem finding common ground. 
+The very first step of preparing for play is to decide on a theme, world and setting of the game. Ideally, the players and GM decide together, but ultimately, the GM's preferences should hold a greater weight. When a GM isn't really interested in the theme, world and setting, the game will quickly start feeling like a chore to them. The result is they lose motivation to keep running the game. No one wants that. But not to worry! As long as you communicate and respect your GM's wishes, you'll have no problem finding common ground. 
 
 * The **theme** describes the types of adventures the PCs will experience and what tone they'll have. Is it grimdark or heroic? Is it survival-horror or calm and relaxing? Will politics be important?
 * The **setting** determines the framework that holds the world - what technology, what kinds of creatures and what kinds of environments can be expected? Is it medieval fantasy? Contemporary? The wild-west? Perhaps science-fiction?
@@ -848,7 +853,7 @@ A Test must be made whenever there is an **Obstacle** to overcome - some **Actio
 ### Intent & Action
 The players drive the story and the action. They decide what their Character will try to do and the GM will help them figure out if things will go as planned. 
 
-As a player, when deciding on what to do, make sure you state the **intent** of your action, like "I want to find incriminating evidence against a merchant". Then, the GM will need to know *how* you aim to follow up on your intent. Describe the Action you will take. The clearer, the better. "I will ask around", would allow the GM to guide you along. But there are still details left to fill in. Who and where will you ask? What will you ask them? So, a better intent would be "I will ask the other merchants at the market what they think about this one merchant". That leaves no room for doubt *how* you wish to achieve your goal, which makes the GM's job easier and the game flow better. The GM could now have each merchant tell the PC some rumours or observed past activities and behaviors of that one merchant, some of which may be of a sketchy nature, like "I swear I saw him down at the docks, speaking to some shady looking people" or "She always seems wary of people walking behind her".
+As a player, when deciding on what to do, make sure you state the **intent** of your action, like "I want to find incriminating evidence against a merchant". Then, the GM will need to know *how* you aim to follow up on your intent. Describe the Action you will take. The clearer, the better. Saying 'I will ask around', would allow the GM to guide you along. But there are still details left to fill in. Who and where will you ask? What will you ask them? So, a better intent would be "I will ask the other merchants at the market what they think about this one merchant". That leaves no room for doubt *how* you wish to achieve your goal, which makes the GM's job easier and the game flow better. The GM could now have each merchant tell the PC some rumors or observed past activities and behaviors of that one merchant, some of which may be of a sketchy nature, like "I swear I saw him down at the docks, speaking to some shady looking people" or "She always seems wary of people walking behind her".
 
 When deciding on what to do and how to do it, also keep in mind your Character's [Personality](#virtues--vices) as that should inform you of the kinds of actions they might take. 
 
@@ -864,7 +869,7 @@ Whenever the outcome of an action or situation is uncertain, a Test may be calle
 
 Either a `6` or a `5` rolled on a single die counts as a **Hit**. Other values are considered **Misses**. Hits are required in order to succeed a Test, while Misses will cause it to fail.
 
-How many Hits are needed to succeed a Test, is determined by the GM or by other Characters, via a mechanism called **Obstacle** (henceforth referred to as **Ob**). The Test can only succeed, if at least as many Hits are rolled, as the given Ob. 
+How many Hits are needed to succeed a Test is determined by the GM or by other Characters, via a mechanism called **Obstacle** (henceforth referred to as **Ob**). The Test can only succeed, if at least as many Hits are rolled, as the given Ob. 
 
 > For example, to succeed a Test at Ob `3`, at least `3` Hits must be rolled to succeed the Test. Any less, and the outcome is a failure. 
 
@@ -887,7 +892,7 @@ A **Hit Limit**, equal to the Level of the Skill itself, plus `1`, governs the *
 
 It is possible to Fork into Skill Tests, granting more dice and raising the Hit Limit by `1`, for **each** Forked Skill! **Do not forget to Fork your Skills into your Tests!**
 
-> A Character is asked to Test a Skill, which is Level `2`, at Ob `4`. Its two Base Attributes have the Levels of `3` and `4`. Their sum of `7`, is the number of `D6` available for the Test. 
+> A Character is asked to Test a Skill, which is Level `2`, at Ob `4`. Its two Base Attributes have the Levels of `3` and `4`. Their sum of `7` is the number of `D6` available for the Test. 
 > 
 > They roll `6`, `6`, `5`, `5`, `3`, `2` and `1`, of which `4` are Hits! But because their Skill is only Level `2`, they may only take `3 = 2 (from the Skill's Level) + 1 (always)` of those Hits for the Test's result, thus failing the Test.
 >
@@ -1054,23 +1059,6 @@ And then there are the [Fate-Cards](#hand-of-fate), which can also provide signi
 
 In conclusion, what can be said is, dice pool systems are complex, but also flexible. While the exact numbers are too plentiful to remember and the success likelihoods concealed by the number of dice, you rarely actually need to know them. What you need to know are the Ob thresholds and that Edge is *important*. 
 
-## Actions, Reactions & Passives
-Everything a Character does is always categorized as either an **Action** or a **Reaction**. 
-
-An **Action** occurs as something a Character does themself. An Action is usually self-initiated, but doesn't have to be. 
-
-> For example, a mind-controlled Character can be made to walk onto a minefield as one of their Actions, but because this happens against their will, such an Action isn't considered self-initiated.
-
-A **Reaction** is an Action that may occur when a defined condition is met. A Reaction is always implicitly optional, unless stated otherwise. 
-
-> For example, when a Character is successfully Attacked in Combat, they may use one of their Reactions to reduce the Damage they suffer. 
-
-A **Passive** is an effect that is always active (when a defined condition is met). A Passive may be the result of an Action, Reaction, Trait or other circumstance. 
-
-> For example, the Acrobatics Skill grants you easier Defense Tests, as long as you aren't wearing heavy armor. 
-
-These terms are mostly interesting during [Combat](#combat), but can also find use outside of it. In case you're wondering and are coming from other TTRPGs - in STRIVE there are no limits on your number of Actions or Reactions, save one - [Action Points](#action-points-ap). As long as you have the AP for it, you can repeat the same Action or Reaction as many times as it will let you. 
-
 # Character
 A Character is a representation of a sentient creature in the game world. They're an amalgam of their [Abilities](#abilities), [Personality](#virtues--vices), [Health](#health) and [Assets](#assets). These rules apply to all Player Characters (PCs). 
 
@@ -1217,26 +1205,6 @@ An Ob may be noted on an Expertise. In order to activate it, a Test of the Ownin
 
 [Weapon Skills](#weapon--weapon-family---base-attributes-) use Expertises to denote the ways one can Attack with them. 
 
-#### Concentration
-A **Concentration** effect can be kept active indefinitely, for as long as the user desires or is conscious for. Under normal circumstances, a Character may only have **one Concentration** effect active at the same time. 
-
-Concentration can be broken! If it is broken, all maintained effects immediately end.
-* This happens automatically, when a Character is made [**Unconscious**](#unconscious). 
-* When suffering an **Injury**, a **negative** [**Condition**](#condition) or at least `6` points of [**Effective Damage**](#damage--effects), **Concentration is threatened**. When Concentration is threatened, a [Self-Control](#self-control-toughwit) Test is required to maintain it. The Ob will be determined by the source of the Concentration. In case of an ability (i.e. Skill or Expertise), the Ob will be noted in its description in the form `Concentration (N):`, where *N* is the Ob.
-
-> An Expertise whose description starts with "**Concentration (3)**:" requires a Self-Control Test at Ob `3` to maintain its effects **when threatened**. 
-
-The Self-Control Test to maintain Concentration is required **only once** when threatened. 
-
-> An Attack that causes a negative Condition, Damage and an Injury does **not** cause three Self-Control Tests. It only necessitates **one**. 
-
-When a target of a Concentration effect leaves its area or distance of influence, it immediately becomes unaffected by the Concentration effect. However, it will become affected again by the Concentration effect if it re-enters the area or distance of influence. 
-
-#### Sustained
-A **Sustained** effect can be kept active indefinitely, for as long as the user desires, or the respective conditions apply. Under normal circumstances, a creature may only have **one Sustained** effect active at the same time. Sustained effects can **not** be interrupted the same way that Concentration effects can. 
-
-These effects are mostly reserved for *special* NPC abilities. 
-
 ### Languages
 Characters know languages that allow them to communicate. Each language a Character knows is graded and may optionally also allow reading and writing in it. Outside of mundane, everyday communication, when a Character tries to understand more advanced speech or writing in a given language, they may roll a [Test](#tests) for it. For the Test, your number of dice is composed of your Wit, summed with the number of bonus dice your degree of proficiency grants. It is impossible to understand a language you do not know. 
 
@@ -1382,7 +1350,7 @@ Aspirations should be written down as a *conviction*, followed by an *actionable
 > 
 > With that they set the stage for their Character when the next session arrives. The GM thus has an idea of what story elements to prepare for and the other players know why the one PC suddenly acts more suspiciously and inquisitively. 
 
-Whether fulfilling an Aspiration is realistic or not, is not as important as making sure it reflects what your Character believes in. You may very much have unrealistic goals, but they must be in line with what you expect your Character to *want*. 
+Whether fulfilling an Aspiration is realistic or not is not as important as making sure it reflects what your Character believes in. You may very much have unrealistic goals, but they must be in line with what you expect your Character to *want*. 
 
 > Someone very selfish is unlikely to want to help poor orphans living on the street to find a loving family and new home, without any promise of reward for themselves. Even if helping those orphans would likely be very easy to accomplish in the next session, unless it can be plausibly explained, the Character should probably not receive an Aspiration to help those orphans. 
 >
@@ -1553,7 +1521,7 @@ Your **maximum Stamina** is equal to your [Toughness](#toughness-tough), multipl
 
 Stamina can go into **negative numbers**! When that happens, the Character becomes [Exhausted](#exhausted) from over-exertion. While Exhausted, a Character further losing Stamina, must succeed a [Self-Control](#self-control-toughwit) [Test](#tests) at Ob equal to their current degree of negative Stamina, or else fall [Unconscious](#unconscious). An Exhausted Character can also no longer perform *any* Action or Reaction that would cost Stamina! Once Stamina is **no longer negative**, the Exhausted [Condition](#condition) is removed, automatically. 
 
-> When at `-3` Stamina, a Character loses another point of Stamina, bringing them to `-4`. They must now succeed a Self-Control Test at Ob `4`, or else fall Unconscious! 
+> When at `-3` Stamina, a Character loses another point of Stamina, bringing them to `-4`. They must now succeed a [Self-Control](#self-control-toughwit) Test at Ob `4`, or else fall Unconscious! 
 
 Maximum Stamina may be reduced by [Strain](#strain) or other sources, but can never be less than `1`. 
 
@@ -1658,10 +1626,10 @@ Every humanoid Character has the following Asset Slots for worn & equipped Asset
 ### Luggage
 In addition to the things a Character can *wear* on their person, they can also carry around things in a backpack, in pouches, slung over the shoulder or however else you like. These things are considered a Character's **Luggage**. 
 
-Things such as money, valuables, camping equipment, tools, provisions, ammunition and so on, all count as Luggage. How much Luggage a Character can have on them, is determined by their [Carrying Capacity](#carrying-capacity). 
+Things such as money, valuables, camping equipment, tools, provisions, ammunition and so on, all count as Luggage. How much Luggage a Character can have on them is determined by their [Carrying Capacity](#carrying-capacity). 
 
 #### Carrying Capacity
-How much [Luggage](#luggage) a Character can comfortably have on them, is determined by their **Carrying Capacity**, which is a Bulk limit of Assets that a person can be carrying around on their person. [Worn & equipped](#worn--equipped) Assets are *excluded* and don't count towards this limit. 
+How much [Luggage](#luggage) a Character can comfortably have on them is determined by their **Carrying Capacity**, which is a Bulk limit of Assets that a person can be carrying around on their person. [Worn & equipped](#worn--equipped) Assets are *excluded* and don't count towards this limit. 
 
 A Character's Carrying Capacity is determined by their `Strength * 3`. 
 
@@ -1816,7 +1784,7 @@ Weapon Traits whose focus lies on altering how they can be used.
 ##### Legendary Weapon Traits
 These Weapon Traits modify an [Attack's Profile](#damage--effects) in a particularly powerful way. These are available solely at the GM's discretion and may serve as a source of inspiration for them to create their own unique entries. You may create general, re-usable Weapon traits that modify the basic systems of an Attack, such as how many AP it costs, how far away it can threaten foes and how many and such. But you may also create highly specific Weapon Traits that modify a specific [Weapon Skill's](#weapon--weapon-family---base-attributes-) Attacks, to make them truly unique. Also, when doing so, keep in mind Weapon Traits must modify something that already exists on a Skill, instead of adding a completely unrelated new ability. 
 
-> For example, a Weapon Trait that turns a Melee Attack into a Ranged AoE Burning Attack, is good. But adding the ability to also summon a dragon once a week, should be avoided, and may instead be better expressed as an Asset Ability or a completely new Skill. 
+> For example, a Weapon Trait that turns a Melee Attack into a Ranged AoE Burning Attack is good. But adding the ability to also summon a dragon once a week, should be avoided, and may instead be better expressed as an Asset Ability or a completely new Skill. 
 
 | Legendary Weapon Traits   | Description                                                                                   | 
 | ------------------------- | --------------------------------------------------------------------------------------------- |
@@ -1965,7 +1933,9 @@ Note that Delaying your Turn does not prevent you suffering [Condition](#conditi
 > Once the Round is nearly over, and the PC gets to act again, they may immediately begin. They **don't** have to apply the Immolated Condition again! 
 
 ### Surprise Round
-If one party is surprised, for example during an ambush, then the ambushing party gets to act for a full Round, without the ambushed party getting a chance to act. This is called a **Surprise Round**. After the Surprise Round Initiative Order is handled as normal. Additionally, any surprised Characters **do not** get their starting [AP](#action-points-ap), until the end of the Surprise Round! 
+If one party is surprised, for example during an ambush, then the ambushing party gets to act for a full Round, without the ambushed party getting a chance to act. This is called a **Surprise Round**. After the Surprise Round Initiative Order is handled as normal. 
+
+All surprised Characters start with `0` [AP](#action-points-ap)! Once the Surprise Round is over, all surprised combatants immediately regain their normal amount of AP.
 
 Usually, circumstance may grant a Surprise Round, but in case it doesn't you may Test for it, with [Stealth](#stealth-agiawar) Opposed by [Observation](#observation-awarawar). 
 
@@ -2232,44 +2202,65 @@ The supply is assumed to be relative to the demand. The more something is in dem
 | **Very High** | Extended, Ob `3`, 110%      | Extended, Ob `4`, 160%      | Extended, Ob `5`, 180%      | Quarterly, Ob `6`, 200%     | 
 
 # Combat
-When diplomacy fails, hostilities ensue. This is when the game enters into a state that is handled very carefully. How time is *sliced* and when Characters get to act, is crucial. Time is divided into **Rounds** and those into **Turns**. Combat ends, when neither side has the ability or will left to fight. 
+**Combat** begins when diplomacy fails. Time is divided into **Rounds**, which are divided into **Turns**. The timing and order of Characters' actions are crucial. Every Round represents about five seconds of action and every Turn takes up a small slice of that time. Combat ends when neither side has the ability or will to keep fighting. 
 
-At the Start of every Combat, [Initiative Order](#initiative-order) must be determined. Then, check if a [Surprise Round](#surprise-round) is in order. During combat, when Characters act one after another. Each gets a Turn, as determined by the Initiative Order. How many actions they get to perform, depends solely on the [AP](#action-points-ap) they have available for that Turn. Unless it is a [Surprise Round](#surprise-round), all Characters start with their typical amount of AP and only regain AP during the second Round, at the earliest. 
+At the start of every Combat, determine [Initiative Order](#initiative-order). Then, check if a [Surprise Round](#surprise-round) is in order. Characters then act one after another, taking Turns in the order determined by Initiative Order. If there is a Surprise Round, then in the first Round of Combat, all surprised combatants' Turns are skipped, but their [Ticks](#ticks) still trigger.
 
-General Actions during combat are:
-* [Attacking](#Attacking)
-* [Throwing](#throwing)
-* [Moving](#combat-movement)
-  * [Disengaging](#disengage)
-  * [Pushing Through](#push-through)
-  * [Swapping out](#swap-out)
-* Speaking
+[Action Points](#action-points-ap) are a temporary resource available to every combatant, which limits how many [Actions, Basic Actions and Reactions](#action-basic-action--reaction) they can perform in a Round. 
 
-General Reactions during combat are:
-* [Opportunity Attacks](#opportunity-Attacks)
-* [Defending](#defending)
-  * [Defending an ally](#defending-an-ally)
+## Action, Basic Action & Reaction
+Everything a Character can do is categorized in one of the following ways. Note that in other places of the document, for brevity's sake, a non-capitalized 'action' refers to either of these. 
+
+### Action
+This is the use of [Skills](#skills), [Expertises](#expertise) and [Attacks](#attacking). [Throwing](#throwing) and special movements during Combat, i.e. [Disengaging](#disengage), [Pushing Through](#push-through) and [Swapping out](#swap-out) are also Actions. By default, any action that isn't a Basic Action or Reaction falls into this category. 
+* Costs `2` AP, unless stated otherwise.
+* Can only be performed by a Character during their own Turn. 
+
+### Basic Action
+This is [normal movement](#combat-movement), handing an object to an adjacent Character (assuming you don't have to force it on them), pulling something from your [Luggage](#luggage) or getting a weapon ready. Speaking or shouting a short phrase is free, but a proper conversation will cost `1` or more AP, depending on how much you have to say, at the GM's discretion. 
+* Costs `1` AP, unless stated otherwise.
+* Can only be performed by a Character during their own Turn. 
+
+### Reaction
+This is an action that *may* be performed immediately when a certain condition is met. [Defense](#defending), [Defending an ally](#defending-an-ally) and [Opportunity Attacks](#opportunity-attacks) belong to this category. 
+* Costs a variable amount of AP, as stated on the Reaction in question.
+* May be performed by a Character during another Character's Turn. 
+
+## Passive, Concentration & Sustained
+Some effects can remain active for a long time. They are categorized in one of the following ways.
+
+#### Passive
+A **Passive** is an effect that is always active while its conditions are met and may be the result of an [Action, Reaction](#action-basic-action--reaction), [Trait](#character-traits) or circumstance. 
+
+#### Concentration
+A **Concentration** effect can be kept active indefinitely, for as long as the user desires or is conscious for. Under normal circumstances, a Character may only have **one Concentration** effect active at the same time. 
+
+Concentration can be broken! If it is broken, all maintained effects immediately end.
+* This happens automatically, when a Character is made [**Unconscious**](#unconscious). 
+* When suffering an **Injury**, a **negative** [**Condition**](#condition) or at least `6` points of [**Effective Damage**](#damage--effects), **Concentration is threatened**. When Concentration is threatened, a [Self-Control](#self-control-toughwit) Test is required to maintain it. The Ob will be determined by the source of the Concentration. In case of an ability (i.e. Skill or Expertise), the Ob will be noted in its description in the form `Concentration (N):`, where *N* is the Ob.
+
+> An Expertise whose description starts with "**Concentration (3)**:" requires a Self-Control Test at Ob `3` to maintain its effects **when threatened**. 
+
+The Self-Control Test to maintain Concentration is required **only once** when threatened. 
+
+> An Attack that causes a negative Condition, Damage and an Injury does **not** cause three Self-Control Tests. It only necessitates **one**. 
+
+When a target of a Concentration effect leaves its area or distance of influence, it immediately becomes unaffected by the Concentration effect. However, it will become affected again by the Concentration effect if it re-enters the area or distance of influence. 
+
+#### Sustained
+A **Sustained** effect can be kept active indefinitely, for as long as the user desires and the respective conditions are met. Under normal circumstances, a creature may only have **one Sustained** effect active at the same time. Sustained effects can **not** be interrupted the same way that Concentration effects can. 
+
+Sustained effects should mostly be reserved for *special* NPC abilities. 
 
 ## Action Points (AP)
-Every Turn, every Character regains `4` **Action Points (AP)** to spend on actions during their Turn. If they do not have enough AP for an Action, they may not perform it. 
+At the start of their Turn, every Character regains `4` **Action Points (AP)** to spend on [Actions, Basic Actions and Reactions](#action-basic-action--reaction). If they do not have enough AP for an action, they may not perform it. A Character may have at most `5` AP, at any time. 
 
-* Any **Basic Action**, that is, any Action not requiring a [Test](#tests), costs `1` AP:
-  * Speaking or shouting a short phrase is free. A proper conversation will cost `1` or more AP, depending on how much you have to say, at the GM's discretion. 
-  * [Normal movement](#combat-movement) counts as a Basic Action. 
-  * Handing an object over to a Character adjacent to you, is a Basic Action (assuming you don't have to force it on them). 
-  * Pulling something from your bag or getting a weapon ready (from your back, scabbard or wherever you keep it) also counts as a movement Action and costs `1` AP. 
-* Any **Action** requiring a Test usually costs `2` AP. 
-* **Reactions** often cost `1` AP, but could cost more, and **don't** count as a Basic Action. 
-* [Expertises](#expertise) can cost varying amounts of AP. The exact number will be noted on the Expertise in question. 
+At the start of a Combat encounter, all [non-surprised](#surprise-round) Characters start with `4` AP. All surprised Characters start with `0` AP, but gain their normal starting amount as soon as the Surprise Round is over. 
 
-While AP are vital, you usually don't need to worry too much about optimizing their use. When unsure how to structure your Turn, [Guarding](#guarded) yourself is usually a good idea. You may of course also ask other players and the GM to clarify your current options. 
-
-At the start of a Combat encounter, **all non-surprised Characters** start with `4` AP. After that, AP are only regained per-Character, upon the start of their Turn. 
+While AP management is vital, you usually don't need to worry too much about optimizing perfectly. When unsure how to best spend your AP, [Guarding](#guarded) yourself is usually a sensible investment. You can also [save up some AP](#action-point-saving) to spend them during your next Turn. 
 
 ### Action Point Saving
-If a Character ends their Turn with any AP unspent, those AP will be saved up and be available as additional AP at the start of their next Turn. 
-
-However, even with saved-up AP, the maximum a Character may **begin their Turn with** remains `5`. 
+If a Character ends their Turn with any AP unspent, those AP will be saved up and become available as additional AP at the start of the Character's next Turn. However, even with saved-up AP, the maximum AP a Character may begin their Turn with remains `5`. 
 
 ## Combat Movement
 Under normal circumstances, a Character (an average human) can move up to `4` Fields per AP spent. 
@@ -2313,7 +2304,7 @@ When a Character falls more than `3` Fields and impacts with the ground, then th
 > A Character with Acrobatics `3` falls off a suspension bridge, down a shallow ravine. They fall a distance of `11` Fields. Upon impacting the ground, they will suffer `13 = ((11 - 3) * 2) - 3 (from Acrobatics)` points of Pure Damage. 
 
 ### Swap-Out
-It is possible to swap positions with an adjacent ally, without provoking an [Opportunity Attack](#opportunity-Attacks) for either Character. This Action costs `2` [AP](#action-points-ap). 
+It is possible to swap positions with an adjacent ally, without provoking an [Opportunity Attack](#opportunity-attacks) for either Character. This Action costs `2` [AP](#action-points-ap). 
 
 The ally in question may Oppose this action with [Strength](#strength-str) (both Characters will have to compete with this Attribute). 
 
@@ -2334,7 +2325,7 @@ The Attack roll itself determines the severity of Damage and effects. They are *
 When Damage is reduced through [Armor and Resistances](#armor--damage-resistances), it can never be reduced to less than `0`, unless specific exceptions state otherwise. 
 
 Some additional terminology:
-* **Direct Damage** always comes directly from an [Action or Reaction](#actions-reactions--passives).
+* **Direct Damage** always comes directly from an [Action or Reaction](#action-basic-action--reaction).
 * **Indirect Damage** always comes from the environment, or from Damage over time [Health Conditions](#condition). 
 * **Instance of Damage** refers to the moment in time when Damage is suffered, before it is reduced by [Armor and Resistances](#armor--damage-resistances). Multiple Types of Damage may be part of the same Instance of Damage. 
 * **Effective Damage** refers to the Damage number that is actually applied to HP, after [Armor and Resistances](#armor--damage-resistances) and [Temporary HP](#temporary-health-points) have been applied. Damage that is completely negated by Armor and Resistances is **not** part of the Effective Damage. 
@@ -2363,19 +2354,19 @@ When a Character is within reach of another hostile Character's weapon, they're 
 
 Performing an Opportunity Attack costs `1` [AP](#action-points-ap) at a `-1D` penalty and will **halt** the enemy in question, preventing their movement, regardless of whether the Attack hits. When an Opportunity Attack against them is declared, the Defending Character may choose to [Push Through](#push-through), thus getting to move after all, but if they do, the Attacker instead of losing a die, gains `1` [Edge](#edge) for their Opportunity Attack!
 
-An Opportunity Attack is a [Reaction](#actions-reactions--passives) and a Character may only perform **one Opportunity Attack, per Round**. 
+An Opportunity Attack is a [Reaction](#action-basic-action--reaction) and a Character may only perform **one Opportunity Attack, per Round**. 
 
 It is possible to avoid an Opportunity Attack with a [Disengage](#disengage) Combat Action. 
 
 #### Disengage
-It is possible to move out of an enemy's [Range of Opportunity](#opportunity-Attacks) without provoking an [Opportunity Attack](#opportunity-Attacks), by **Disengaging**, which costs `2` [AP](#action-points-ap). The Disengaging Character **must** move in a direction that will get them out of the Range of Opportunity the fastest and safest, as far as `1` AP of movement would get them. 
+It is possible to move out of an enemy's [Range of Opportunity](#opportunity-attacks) without provoking an [Opportunity Attack](#opportunity-attacks), by **Disengaging**, which costs `2` [AP](#action-points-ap). The Disengaging Character **must** move in a direction that will get them out of the Range of Opportunity the fastest and safest, as far as `1` AP of movement would get them. 
 
 > Just because jumping off a cliff would be the fastest way out of a Range of Opportunity, doesn't mean this is the safest direction to go. A Character trying to Disengage is trying to move safely, after all. If the safest direction is through the Range of Opportunity, then so be it. 
 
 When Disengaging from more than one Range of Opportunity in the same action, every additional Range of Opportunity past the first adds a cost of `1` additional AP. 
 
 #### Push Through
-It is possible to **Push Through** a [Range of Opportunity](#opportunity-Attacks), which cannot halt movement, but in doing so, grants the Opportunity Attack `1` [Edge](#edge). 
+It is possible to **Push Through** a [Range of Opportunity](#opportunity-attacks). This movement cannot be stopped, but grants `1` [Edge](#edge) to Opportunity Attacks against the Character who is Pushing Through. 
 
 ### Flanking
 In a normal duel situation, a person in armor or with a shield will always have an advantage over the person without. There are still ways to get around these defenses, but they usually involve managing to throw the opponent to the ground or using specific [Expertises](#expertise). Simply continuing trying to hit someone in armor in a straight fight will not yield you the results you seek. 
@@ -2410,7 +2401,7 @@ When Attacking with [Bludgeoning](#damage-types), you may knock another Characte
 > On the other hand, the same stealthy human Attacking a giant from stealth with a club cannot knock that giant unconscious, assuming that giant to have a Toughness of `10`. The difference of `8` Levels is simply too great. 
 
 ## Defending
-Successfully **Defending** against an Attack negates all its Damage and other effects from occurring. Defense is a [Reaction](#actions-reactions--passives) and requires an [Opposed Test](#opposed-test). If the Attacker achieves more Hits than the Defender, they win. If it is a tie or the Attacker achieves fewer Hits, the Defender wins. 
+Successfully **Defending** against an Attack negates all its Damage and other effects from occurring. Defense is a [Reaction](#action-basic-action--reaction) and requires an [Opposed Test](#opposed-test). If the Attacker achieves more Hits than the Defender, they win. If it is a tie or the Attacker achieves fewer Hits, the Defender wins. 
 
 > If the Attacker achieves `3` and the Defender `2` Hits, then the Attacker wins. If both achieve `3` Hits, then the Defender wins. If the Attacker achieves `3` and the Defender `4` Hits, then the Defender wins. 
 
@@ -2492,10 +2483,10 @@ In the table above, "harm" means inflicting Damage, negative Conditions or in an
 | Death Mark <br><img src="../../img/heroic-act_death-mark.svg" width="64px" height="64px"></img>                        | `-15`                     | Until the end of combat, a chosen enemy is [Marked](#marked). Every [Instance of Direct Damage](#damage--effects) they suffer causes them `+1` point of [Bleeding](#bleeding). This [Condition](#condition) cannot be removed normally. | Until the end of combat, a chosen **enemy and PC** are [Marked](#marked). Whenever either of them suffer an [Instance of Direct Damage](#damage--effects), they also suffer `+1` point of [Bleeding](#bleeding). The effects from Death Pact and Damage over time effects do not trigger the Bleeding increase. This [Condition](#condition) cannot be removed normally, and ends automatically when one of the two Characters is struck down. Also, when that happens, the survivor gains `10` [Temporary HP](#temporary-health-points). | `+15` | Death Pact <br><img src="../../img/desperate-measure_death-pact.svg" width="64px" height="64px"></img> |
 | Finest Hour <br><img src="../../img/heroic-act_finest-hour.svg" width="64px" height="64px"></img>                      | `-30`                     | A PC of choice gets an immediate Turn, with `4` [AP](#action-points-ap). | All PCs get an immediate Turn, with `3` [AP](#action-points-ap), but also suffer `+3` points of [Bleeding](#bleeding). | `+20` | Final Hour <br><img src="../../img/desperate-measure_final-hour.svg" width="64px" height="64px"></img> |
 | Finish It! <br><img src="../../img/heroic-act_finish-it.svg" width="64px" height="64px"></img>                         | `-30`                     | A chosen PC launches an immediate Attack against a chosen foe, with `1` [Edge](#edge). If successful, that foe suffers its `Injury count * 3` points of additional Psychic Damage, after all other Damage is resolved. | A chosen PC launches an immediate Attack against a chosen foe, with `1` [Edge](#edge). If successful, the foe suffers its `Injury count * 4` points of additional Psychic Damage, after all other Damage is resolved. If the foe survives even after the additional Damage is applied, the PC suffers `(Injury count * 3) + 5` points of Psychic Damage. | `+10` | You or Me <br><img src="../../img/desperate-measure_you-or-me.svg" width="64px" height="64px"></img> |
-| Pre-Emptive Strikes <br><img src="../../img/heroic-act_pre-emptive-strikes.svg" width="64px" height="64px"></img>      | `-30`                     | For `2` Rounds, a chosen PC's first self-initiated [Attack Action](#Attacking) every Round costs no [AP](#action-points-ap)! | Until the end of combat, a chosen PC's first self-initiated [Attack Action](#Attacking) every Round costs no [AP](#action-points-ap), with `1` [Edge](#edge). However, one foe gets the same boon, albeit without the Edge bonus! | `+30` | Martial Trance <br><img src="../../img/desperate-measure_breakout-strikes.svg" width="64px" height="64px"></img> |
-| Tactical Repositioning <br><img src="../../img/heroic-act_tactical-repositioning.svg" width="64px" height="64px"></img>| `-10`                     | All PCs may immediately reposition, moving up to `10` Fields, without triggering any [Opportunity Attacks](#opportunity-Attacks). Normal [movement rules](#combat-movement) apply. | All PCs may immediately reposition, moving up to `15` Fields, without triggering any [Opportunity Attacks](#opportunity-Attacks). Normal [movement rules](#combat-movement) apply. However, up to three foes immediately gain `1`, or one foe `3` [AP](#action-points-ap). | `+10` | Desperate Repositioning <br><img src="../../img/desperate-measure_desperate-repositioning.svg" width="64px" height="64px"></img> |
-| Unyielding <br><img src="../../img/heroic-act_unyielding.svg" width="64px" height="64px"></img>                        | `-20`                     | For `2` Rounds, a chosen PC may freely [Counter-Attack](#counter-Attack) all Attacks directed against them or an adjacent ally with `1` [Edge](#edge). | Until the end of combat, a chosen PC may freely [Counter-Attack](#counter-Attack) all Attacks directed against them or an adjacent ally with `1` [Edge](#edge). However up to `3` times per Round, all foes may now also freely [Counter-Attack](#counter-Attack) this PC's Attacks. The limit is a total across all foes, **not** for each foe individually. | `+20` | Cornered <br><img src="../../img/desperate-measure_cornered.svg" width="64px" height="64px"></img> |
-| Get Off Me!                                                                                                            | `-10`                     | All foes adjacent to a chosen PC are pushed back `2` Fields and cannot resist this Forced-Movement. That PC may then move up to `4` Fields, without triggering [Opportunity Attacks](#opportunity-Attacks). | A chosen PC switches places with an adjacent foe, and may then move up to `4` Fields, without provoking [Opportunity Attacks](#opportunity-Attacks). The foe they switched with may react and launch an immediate free [Counter-Attack](#counter-Attack), but cannot prevent the PC from moving. | `+10` | Outta My Way! |
+| Pre-Emptive Strikes <br><img src="../../img/heroic-act_pre-emptive-strikes.svg" width="64px" height="64px"></img>      | `-30`                     | For `2` Rounds, a chosen PC's first self-initiated [Attack Action](#attacking) every Round costs no [AP](#action-points-ap)! | Until the end of combat, a chosen PC's first self-initiated [Attack Action](#attacking) every Round costs no [AP](#action-points-ap), with `1` [Edge](#edge). However, one foe gets the same boon, albeit without the Edge bonus! | `+30` | Martial Trance <br><img src="../../img/desperate-measure_breakout-strikes.svg" width="64px" height="64px"></img> |
+| Tactical Repositioning <br><img src="../../img/heroic-act_tactical-repositioning.svg" width="64px" height="64px"></img>| `-10`                     | All PCs may immediately reposition, moving up to `10` Fields, without triggering any [Opportunity Attacks](#opportunity-attacks). Normal [movement rules](#combat-movement) apply. | All PCs may immediately reposition, moving up to `15` Fields, without triggering any [Opportunity Attacks](#opportunity-attacks). Normal [movement rules](#combat-movement) apply. However, up to three foes immediately gain `1`, or one foe `3` [AP](#action-points-ap). | `+10` | Desperate Repositioning <br><img src="../../img/desperate-measure_desperate-repositioning.svg" width="64px" height="64px"></img> |
+| Unyielding <br><img src="../../img/heroic-act_unyielding.svg" width="64px" height="64px"></img>                        | `-20`                     | For `2` Rounds, a chosen PC may freely [Counter-Attack](#counter-attack) all Attacks directed against them or an adjacent ally with `1` [Edge](#edge). | Until the end of combat, a chosen PC may freely [Counter-Attack](#counter-attack) all Attacks directed against them or an adjacent ally with `1` [Edge](#edge). However up to `3` times per Round, all foes may now also freely [Counter-Attack](#counter-attack) this PC's Attacks. The limit is a total across all foes, **not** for each foe individually. | `+20` | Cornered <br><img src="../../img/desperate-measure_cornered.svg" width="64px" height="64px"></img> |
+| Get Off Me!                                                                                                            | `-10`                     | All foes adjacent to a chosen PC are pushed back `2` Fields and cannot resist this Forced-Movement. That PC may then move up to `4` Fields, without triggering [Opportunity Attacks](#opportunity-attacks). | A chosen PC switches places with an adjacent foe, and may then move up to `4` Fields, without provoking [Opportunity Attacks](#opportunity-attacks). The foe they switched with may react and launch an immediate free [Counter-Attack](#counter-attack), but cannot prevent the PC from moving. | `+10` | Outta My Way! |
 | Toughened Up                                                                                                           | `-15`                     | You may distribute a total of `40` [Temporary HP](#temporary-health-points) across all PCs, limited to each having at most `10`. | All PCs gain `10` [Temporary HP](#temporary-health-points), limited to them having at most this amount, but also suffer `3` [Strain](#strain). | `+15` | Scarred Up |
 | Locked In <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | `-20` | For `2` Rounds, all of a single chosen PC's Self-Control Tests gain `1` [Edge](#edge). | For `2` Rounds, all of a single chosen PC's Self-Control Tests **always succeed**, but once those Rounds have passed, they suffer `2` [Strain](#strain) and begin their next Turn with `2` AP less! | `+20` | Frantic Focus <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
 
@@ -2641,7 +2632,7 @@ If you need inspiration, the following tables might help a spark along:
 | 8 | You took on a job, but after its completion, your employer bailed on you, without paying up. Now, you're looking for new work. And, perhaps, a means of getting revenge. |
 
 ### Determine Name
-Any interesting Character should have an interesting name. Whether you set a name or personality first, is entirely up to you. Although, you might prefer to delay this step until much later, once you've determined the other aspects of your Character. Whichever you find easier is fine. 
+Any interesting Character should have an interesting name. Whether you set a name or personality first is entirely up to you. Although, you might prefer to delay this step until much later, once you've determined the other aspects of your Character. Whichever you find easier is fine. 
 
 If you can't come up with a name, you can ask your GM for inspiration, since they'll likely know the world and the culture(s) your Character can stem from and what kinds of names are common there. 
 
@@ -2666,7 +2657,7 @@ The following table provides appearance traits for you to pick via the roll of a
 | 10        | Scrawny     | Broken     | Pierced    | Greased  |
 
 ### Determine Personality
-Perhaps more important than a name, is the personality that it represents. Think about what you want your Character to be like - are they very sociable? Or perhaps a taciturn brute who'd rather let their actions speak? A cruel man of science? A socialite with friends everywhere? The options are plentiful!
+Perhaps more important than a name is the personality that it represents. Think about what you want your Character to be like - are they very sociable? Or perhaps a taciturn brute who'd rather let their actions speak? A cruel man of science? A socialite with friends everywhere? The options are plentiful!
 
 Refer to the table in the [Virtues & Vices](#virtues--vices) section. You can choose freely, where to place your "x", for every row. You can even leave every trait at "undecided" and find out through play what your Character is like. If you prefer, you can even let chance decide for you! For that, roll a `D6` for every row. A `1` results in a "Signature" trait on the left side of the scale, while a `6` results in a "Signature" trait on the right side of the scale. Using this method, you will **not** have *any* "undecided" traits in the end. 
 
@@ -2734,7 +2725,7 @@ If you want to neutralize a Penalized Attribute, do so now, in advance of beginn
 If you want to neutralize a Penalized Attribute, do so now, in advance of beginning the procedure. 
 
 1. Roll `5D4`. 
-2. Line up your dice to form and then read them from one end to the other, noting each value. The order in which they are written down, is the order in which they'll be applied to the Attributes. 
+2. Line up your dice in a row, then read them from one end to the other, noting each value. The order in which they are written down is the order in which they'll be applied to the Attributes. 
 3. Ensure Penalized Attributes have a Level less than `4`. 
 4. If you didn't neutralize a Penalized Attribute, choose one [Core Attribute](#core-favored-normal--penalized-attributes). Set its to Level `4`. 
 5. Count up the total of your values and subtract it from `13`.
@@ -2876,7 +2867,7 @@ Expertise at defending oneself using a shield.
 
 | Level | Heroic Act <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | Heroic Act Momentum Shift | Heroic Act Description | Desperate Measure Description | Desperate Measure Momentum Shift | Desperate Measure <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
 | ----- | ------------------------------------------------------------------------------------- | ------------------------- | ---------------------- | ----------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------- |
-| 4     | Launch! | `-15` | An adjacent ally jumps onto your shield, as you brace yourself and then, in a fluid motion, launch them over you. This way, your ally may travel up to your `Strength` Fields, without provoking [Attacks of Opportunity](#opportunity-Attacks). If they land adjacent to a foe, they may make an immediate free Attack against that foe. | An adjacent ally jumps onto your shield, as you brace yourself and then, with all your might, in a fluid motion, launch them over you. This way, your ally may travel up to your `Strength * 2` Fields, without provoking [Attacks of Opportunity](#opportunity-Attacks). If they land adjacent to a foe, they may make an immediate free Attack against that foe, with `1` [Edge](#edge). *However*, **you** suffer `3` [Strain](#stamina--strain). | `+15` | Strained Launch |
+| 4     | Launch! | `-15` | An adjacent ally jumps onto your shield, as you brace yourself and then, in a fluid motion, launch them over you. This way, your ally may travel up to your `Strength` Fields, without provoking [Attacks of Opportunity](#opportunity-attacks). If they land adjacent to a foe, they may make an immediate free Attack against that foe. | An adjacent ally jumps onto your shield, as you brace yourself and then, with all your might, in a fluid motion, launch them over you. This way, your ally may travel up to your `Strength * 2` Fields, without provoking [Attacks of Opportunity](#opportunity-attacks). If they land adjacent to a foe, they may make an immediate free Attack against that foe, with `1` [Edge](#edge). *However*, **you** suffer `3` [Strain](#stamina--strain). | `+15` | Strained Launch |
 
 #### Trapping (Awar/Wit)
 Setting traps in places where they're difficult to detect and the ability to disarm them. Used to set traps such as bear traps, pits filled with spikes, land mines and so on.
@@ -2896,7 +2887,7 @@ Traits: [Melee](#foundational-weapon-traits)
 | Level | Name                       | AP | Ob                                   | Description           |
 | ----- | -------------------------- | -- | ------------------------------------ | --------------------- |
 | 0     | Basic Attack               | 2  | Opposed                              | Punch, kick or headbutt a ST. <br>`≤ 1`: `Str` Bludgeoning <br> `= 2`: `Str * 2` Bludgeoning <br> `≥ 3`: `Str * 2` Bludgeoning; Knock your opponent [Prone](#prone) |
-| 0     | Shove                      | 2  | Opposed by [Strength](#strength-str) | Push a ST. <br> `≤ 1`: Knock-Back `2`. <br> `= 2`: Knock-Back `3` and take their place, if you desire. Does not provoke [Opportunity Attacks](#opportunity-Attacks). <br> `≥ 3`: Knock-Back `4` and take their place, if you desire. Does not provoke [Opportunity Attacks](#opportunity-Attacks). |
+| 0     | Shove                      | 2  | Opposed by [Strength](#strength-str) | Push a ST. <br> `≤ 1`: Knock-Back `2`. <br> `= 2`: Knock-Back `3` and take their place, if you desire. Does not provoke [Opportunity Attacks](#opportunity-attacks). <br> `≥ 3`: Knock-Back `4` and take their place, if you desire. Does not provoke [Opportunity Attacks](#opportunity-attacks). |
 | 1     | Grapple                    | 2  | Opposed by Unarmed Combat            | [Grapple](#grappled) a ST. You must use at least one hand to maintain the Grapple, and cannot use that hand for other purposes. <br> `≤ 1`: The target is [Grappled](#grappled). <br> `= 2`: The target is [Grappled](#grappled) and knocked [Prone](#prone) or disarmed, if possible. <br> `≥ 3`: The target is [Grappled](#grappled), knocked [Prone](#prone) and disarmed, if possible. |
 | 3     | Be My Shield!              | 2  |                                      | **Reaction**: Once per Round, if grappling an enemy and being hit with an Attack, make *them* take the hit, instead. The grappled enemy gets **no chance** to Defend and both you and them are moved so they stand in between you and your Attacker. |
 
@@ -2913,7 +2904,7 @@ Add Expertises to this Skill that define the available ways to use its respectiv
 > 
 > This may be all you need. A grading would force you to add escalating effects, but perhaps it is well balanced, as it is. Adding gradings would threaten that balance. Or might simply be more bother to add than you care for at the moment, which is totally fine!
 
-Note that any Attack Profile you define, is the **normal**, unmodified Attack Profile. Weapon Assets may modify this Attack Profile, and those changes can be incorporated into the Skill once the specific Weapon Asset is being wielded by the Character, to save yourself the hassle of looking that data up. Of course, once the Weapon Asset is unequipped, its modifications on the Skill must be reverted. 
+Note that any Attack Profile you define is the **normal**, unmodified Attack Profile. Weapon Assets may modify this Attack Profile, and those changes can be incorporated into the Skill once the specific Weapon Asset is being wielded by the Character, to save yourself the hassle of looking that data up. Of course, once the Weapon Asset is unequipped, its modifications on the Skill must be reverted. 
 
 ### Social Skills
 These Skills have a dominant social aspect and are strongly related to a Character's *social Attributes*. 
@@ -3062,7 +3053,7 @@ The ability to tell flora and fauna apart and to know of their attributes, such 
 
 | Level | Name                 | AP | Ob     | Description        |
 | ----- | -------------------- | -- | ------ | ------------------ |
-| 1     | Dirty Weapon/Ammo    | 2  | 2      | Grab some dirt or filth and rub it on a melee weapon or some ammo. When an [Attack](#Attacking) with that weapon or the ammo inflicts an [Injury](#injury), the victim suffers `+1` point of [Poisoned](#poisoned). |
+| 1     | Dirty Weapon/Ammo    | 2  | 2      | Grab some dirt or filth and rub it on a melee weapon or some ammo. When an [Attack](#attacking) with that weapon or the ammo inflicts an [Injury](#injury), the victim suffers `+1` point of [Poisoned](#poisoned). |
 
 | Level | Heroic Act <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | Heroic Act Momentum Shift | Heroic Act Description | Desperate Measure Description | Desperate Measure Momentum Shift | Desperate Measure <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
 | ----- | ------------------------------------------------------------------------------------- | ------------------------- | ---------------------- | ----------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------- |
@@ -3086,7 +3077,7 @@ This Skill may also find use in forensics, to identify poisons or the type of we
 
 | Level | Heroic Act <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | Heroic Act Momentum Shift | Heroic Act Description | Desperate Measure Description | Desperate Measure Momentum Shift | Desperate Measure <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
 | ----- | ------------------------------------------------------------------------------------- | ------------------------- | ---------------------- | ----------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------- |
-| 4     | Immediate Response | `-25` | **You** may immediately move up to `5` Fields and treat a chosen Character without needing [Medical Supplies](#general-assets) and without triggering [Opportunity Attacks](#opportunity-Attacks). You get `1` [Edge](#edge) for the treatment attempt. This does not cost you any [AP](#action-points-ap). | **You** may immediately move up to `10` Fields and treat a chosen Character without needing [Medical Supplies](#general-assets) and without triggering [Opportunity Attacks](#opportunity-Attacks). You get `2` [Edge](#edge) for the treatment attempt. This does not cost you any [AP](#action-points-ap). *However*, **you** suffer `1` [Injury](#injury) *after* the treatment attempt. | `+15` | Panic Medic |
+| 4     | Immediate Response | `-25` | **You** may immediately move up to `5` Fields and treat a chosen Character without needing [Medical Supplies](#general-assets) and without triggering [Opportunity Attacks](#opportunity-attacks). You get `1` [Edge](#edge) for the treatment attempt. This does not cost you any [AP](#action-points-ap). | **You** may immediately move up to `10` Fields and treat a chosen Character without needing [Medical Supplies](#general-assets) and without triggering [Opportunity Attacks](#opportunity-attacks). You get `2` [Edge](#edge) for the treatment attempt. This does not cost you any [AP](#action-points-ap). *However*, **you** suffer `1` [Injury](#injury) *after* the treatment attempt. | `+15` | Panic Medic |
 
 #### Surgery (Agi/Wit)
 The ability to invasively treat ailments without making things worse for the patient. 
@@ -3117,7 +3108,7 @@ This governs the understanding of what makes defensive structures effective and 
 
 | Level | Heroic Act <br><img src="../../img/heroic-acts.svg" width="64px" height="64px"></img> | Heroic Act Momentum Shift | Heroic Act Description | Desperate Measure Description | Desperate Measure Momentum Shift | Desperate Measure <br><img src="../../img/desperate-measures.svg" width="64px" height="64px"></img> |
 | ----- | ------------------------------------------------------------------------------------- | ------------------------- | ---------------------- | ----------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------- |
-| 4     | Take and Hold! <br><img src="../../img/heroic-act_take-and-hold.svg" width="64px" height="64px"></img> | `-30` | Designate an area up to `5` Fields in diameter that lasts `3` Rounds. Any PC and ally inside this zone can make `1` free Defense Test and gains `1` [Edge](#edge) for it. If such a zone already exists, it is replaced with the new one. Momentum gain clarification: the first Defense Test of a PC within the zone is **not** eligible to gain Momentum. | Designate an area up to `10` Fields in diameter. Until the end of combat, any PC and ally inside this zone receives `1` [Edge](#edge) for every Defense Test and may freely [Counter-Attack](#counter-Attack) every Attack directed against them, up to `2` times per Round. But every PC and ally *outside* this zone suffers `+1` Ob for **every Test**. If such a zone already exists, it is replaced with the new one. Momentum gain clarification: Defense Tests inside the zone are **never** eligible to gain Momentum. | `+30` | Not A Step Back! <br><img src="../../img/desperate-measure_not-a-step-back.svg" width="64px" height="64px"></img> |
+| 4     | Take and Hold! <br><img src="../../img/heroic-act_take-and-hold.svg" width="64px" height="64px"></img> | `-30` | Designate an area up to `5` Fields in diameter that lasts `3` Rounds. Any PC and ally inside this zone can make `1` free Defense Test and gains `1` [Edge](#edge) for it. If such a zone already exists, it is replaced with the new one. Momentum gain clarification: the first Defense Test of a PC within the zone is **not** eligible to gain Momentum. | Designate an area up to `10` Fields in diameter. Until the end of combat, any PC and ally inside this zone receives `1` [Edge](#edge) for every Defense Test and may freely [Counter-Attack](#counter-attack) every Attack directed against them, up to `2` times per Round. But every PC and ally *outside* this zone suffers `+1` Ob for **every Test**. If such a zone already exists, it is replaced with the new one. Momentum gain clarification: Defense Tests inside the zone are **never** eligible to gain Momentum. | `+30` | Not A Step Back! <br><img src="../../img/desperate-measure_not-a-step-back.svg" width="64px" height="64px"></img> |
 
 ### Artisan Skills
 All artisan Skills require a mix of physical and mental Attributes, for the purpose of creating a wide variety of things. Mechanically speaking, these are [Crafting](#projects) Skills.
@@ -3356,7 +3347,7 @@ A **Drug-Addicted** creature must take their drug once every day, or else enter 
 ### Electrified
 <img src="../../img/health-condition-electrified.svg" style="width: 3rem; height: 3rem;"></img>
 
-An **Electrified** creature spasms, uncontrollably. They are force-moved in a [random direction](#random-direction) by `1` Field, which may trigger [Opportunity Attacks](#opportunity-Attacks). 
+An **Electrified** creature spasms, uncontrollably. They are force-moved in a [random direction](#random-direction) by `1` Field, which may trigger [Opportunity Attacks](#opportunity-attacks). 
 
 * Automatic Shrug-Off: At the end of the Turn. 
 
@@ -3381,7 +3372,7 @@ For every point in **Frostbitten**, a creature suffers `-1D` to all [Tests](#tes
 ### Grappled
 <img src="../../img/health-condition-grappled.svg" style="width: 3rem; height: 3rem;"></img>
 
-A **Grappled** creature is unable to move freely, counts as `+1` degree of [Flanked](#flanking), can no longer contribute to Flanking themselves, and can no longer perform [Opportunity Attacks](#opportunity-Attacks)!
+A **Grappled** creature is unable to move freely, counts as `+1` degree of [Flanked](#flanking), can no longer contribute to Flanking themselves, and can no longer perform [Opportunity Attacks](#opportunity-attacks)!
 
 * Immediate Cancel: By winning an [Opposed](#opposed-test) [Unarmed Combat](#unarmed-combat-agistr) [Test](#tests) against the grappler. 
 
@@ -3433,7 +3424,7 @@ A **Marked** creature suffers `+5` Pure Damage from all [Direct Sources](#damage
 ### Pacified
 <img src="../../img/health-condition-pacified.svg" style="width: 3rem; height: 3rem;"></img>
 
-A creature who is **Pacified**, is unable to *willingly* take any action that would directly or indirectly harm any other creature. Note, the creature is not physically unable to cause harm, but they **really** don't want to. 
+A creature who is **Pacified** is unable to *willingly* take any action that would directly or indirectly harm any other creature. Note, the creature is not physically unable to cause harm, but they **really** don't want to. 
 
 * Graded
 * Shrug Off: `-1` point with a [Self-Control](#self-control-toughwit) [Test](#tests) with Ob `1`. 
@@ -3452,7 +3443,7 @@ A **Poisoned** creature suffers `2` points of [Poison](#damage-types) Damage eve
 ### Prone
 <img src="../../img/health-condition-prone.svg" style="width: 3rem; height: 3rem;"></img>
 
-A creature who is **Prone**, is `+1` Ob harder to hit with ranged Attacks, but counts as `+1` degree of [Flanked](#flanking), in melee. 
+A creature who is **Prone** is `+1` Ob harder to hit with ranged Attacks, but counts as `+1` degree of [Flanked](#flanking), in melee. 
 
 * Immediate Cancel: It costs `1` [AP](#action-points-ap) to stand up. 
 
@@ -3562,9 +3553,9 @@ In a running game, when inviting additional players, always make sure to involve
 ### Your Game
 There is an *unspoken social contract* between you, the GM and your players. Everyone at the table agrees that you *get to call the shots*. You present every scenario and its challenges, you arbitrate and moderate and you narrate and listen. 
 
-When presenting challenges and obstacles to the PCs, keep in mind it is **not** your job to think of possible solutions. *That*, is the *players' job*. It is also not your job to come up with PC reactions, emotions, thoughts or goals. That is also the players' job and furthermore, *their* prerogative. This point is further explained in [Player Agency](#player-agency). 
+When presenting challenges and obstacles to the PCs, keep in mind it is **not** your job to think of possible solutions. *That* is the *players' job*. It is also not your job to come up with PC reactions, emotions, thoughts or goals. That is also the players' job and furthermore, *their* prerogative. This point is further explained in [Player Agency](#player-agency). 
 
-The rules are in your hands. If you find one of **STRIVE**'s rules not to be agreeable, you may change it, so that it fits your game. This is called *house-ruling* - introducing unofficial rules that are only in effect at your table. In fact, you're hereby strongly encouraged to modify and add to the rules, as you see fit. Especially the list of Skills is non-exhaustive, meaning, there is a very high chance one of your players will eventually want their Character to do something, for which there isn't a Skill defined, yet. You can even allow your players to invent Skills. That way, not *all* of the work lies on you, but be mindful that you'll have to ensure the Skills *make sense* and don't result in a Character *suddenly* becoming an invulnerable power-house. 
+The rules are in your hands. If you find one of **STRIVE**'s rules not to be agreeable, you may change it, so that it fits your game. This is called *house-ruling* - introducing unofficial rules that are only in effect at your table. In fact, you're hereby strongly encouraged to modify and add to the rules, as you see fit. Especially Skill catalogue is non-exhaustive, so a player will eventually want their Character to do something for which no Skill is defined. You can let players invent Skills, too. You can even allow your players to invent Skills. That way, not *all* of the work lies on you, but be mindful that you'll have to ensure the Skills *make sense* and don't result in a Character *suddenly* becoming an invulnerable powerhouse. 
 
 With the **authority** to *make decisions*, also comes a certain **responsibility**. It is your task to entertain your players. Not like a comedian or a singer, but something more subtle and complex than that. You agree to keep your players **interested and engaged** in your game. You agree to weave their Characters into stories of which *even you* may have no idea how they'll play out. In your rulings, you must **be fair and consistent**. No player is favored. They're **all** your friends and guests. Abuse your authority, and players will eventually leave your table. 
 
@@ -3579,7 +3570,7 @@ The game can only happen, because of your players - the people *willing* to be a
 
 Understand how your players think and how they enjoy their table-top role-playing game experience. If they like combat and loathe interacting with NPCs, you can cater to that, by presenting them with lots of *interesting* combat scenarios. On the other hand, if they love to role-play, they'll probably enjoy meeting and interacting with varied and quirky NPCs. 
 
-Figuring out how to get your players engaged in your game and noticing that engagement, can be a very rewarding sensation. It is a sign of a fun and worth-while experience and will cement their interest in your game! 
+Figuring out how to get your players engaged in your game and noticing that engagement can be a very rewarding sensation. It is a sign of a fun and worthwhile experience and will cement their interest in your game! 
 
 # Running The Game
 While the previous sections provide an overview of the expectations of a GM, this sections aims to help you fulfill those expectations. 
@@ -3597,10 +3588,9 @@ In fact, you may even correct some of the details of how events *actually* playe
 ### Personality & Driver Adjustments
 After a recap of the last session, players should have a basis from which to work new [Drivers](#drivers) into their Character and to shift [Personality](#virtues--vices). Allow them a few minutes to think and discuss. 
 
-Once everyone has their Characters figured out, have everyone, one by one, read Drivers and personality changes out aloud. There are two reasons to do this:
-1. The other players can know, if an Aspiration targets their Character. So if a PC (player) starts acting odd towards another player (their PC), that player knows it's part of the role-play and not directed towards them as a person. <br>
-It also allows the player whose Character is targeted by the Aspiration to form ideas on how to react to it. This serves as [Fair Warning](#fair-warning). 
-1. It familiarizes you with their Drivers, which ***you have to know***, so that you may prepare scenarios that *challenge* or *feed* those drivers. It may be wise to take notes on their drivers - what the driver is and how you might challenge or feed it.
+Once everyone has their Characters figured out, have everyone, one by one, read Drivers and personality changes aloud. There are two reasons to do this:
+1. If an Aspiration targets another PC, their player is informed and gets a chance to veto the Aspiration. So if a PC starts acting odd towards another PC, their player knows it's part of the role-play, rather than a personal slight. 
+2. It familiarizes you with their Drivers, which ***you have to know***, so that you may prepare scenarios that *challenge* or *feed* those drivers. It may be wise to take notes on their drivers - what the driver is and how you might challenge or feed it.
 
 Be mindful that players knowing the Aspirations of their fellow PCs should not be allowed to meta-game. 
 
@@ -3687,7 +3677,7 @@ Make sure to regularly feed or challenge **each** PCs' Drivers. This is importan
 > And so it goes on, with continually more escalating scenarios, which all culminate into the final confrontation, potentially many real-world sessions into the future, when the PC gets to put the final nail in that Ambition's coffin - and ***earn*** their [AFP](#ambition-fate-points).
 
 #### Anchor Your PCs Down
-Another resource, is a base of operations. This is a very meaningful and powerful tool, to anchor your PCs to a particular domain. Expect them to want to return to their base of operations regularly. While this *may* narrow the radius of exploration your players are willing to go, it doesn't necessarily have to. What it is guaranteed to do, however, is make your players care about *that space* in the world, in particular. 
+Another resource is a base of operations. This is a very meaningful and powerful tool, to anchor your PCs to a particular domain. Expect them to want to return to their base of operations regularly. While this *may* narrow the radius of exploration your players are willing to go, it doesn't necessarily have to. What it is guaranteed to do, however, is make your players care about *that space* in the world, in particular. 
 
 Be mindful *where* in the world you give them such a resource, because that is where the players will want to spend a lot of time. Make sure it is a location where quests can easily come to them. Damsels in distress, kings in need and robbed merchants all require a reachable door to knock at. A very remote location might not see a lot of *action* or *visitors*. 
 
@@ -3713,7 +3703,7 @@ Have your players change your world. No matter what they do, the PCs' actions ar
 
 If they ruthlessly slaughter a tribe of non-humans, they might inadvertently cause an increased radicalization among the other tribes of those same non-humans. Likewise, if the PCs go around protecting villages against raids, those villages might prosper and the villagers might offer gifts (like a warm meal and bed) to the PCs. 
 
-On the other hand, if the players are actively trying to change a major aspect of the world, like the political structure in a neighboring country, allow it - but make it difficult. The players will have to work a bit to achieve that goal. Not just in terms of time invested, but in terms of creative preparation. 
+On the other hand, if the players are actively trying to change a major aspect of the world, like the political structure in a neighboring country, allow it - but make it difficult. The players will have to work a bit to achieve that goal. This requires both an investment of time and creative preparation. 
 
 This is the most powerful way to narratively challenge players. It helps them see your fictional world as *real* and they start thinking about the consequences of their actions more often. This encourages peaceful and creative solutions, where before they might have preferred blunt violence. 
 
@@ -3738,7 +3728,7 @@ Some players may not be interested in talking much. They might simply enjoy part
 If you have any very passive players, you can still keep them engaged, by providing them other opportunities to shine. A Skill Test that only their Character can even attempt, for example. Still, be observant of their reaction. Are they participating only reluctantly? If so, to re-iterate - don't force them to do anything they're uncomfortable with. Perhaps they're really having a good time just being there, enjoying the social aspect of being at your table, rather than the game itself. And that doesn't have to be a bad thing. If they're having a good time, then your efforts are well spent. 
 
 #### Player Agency
-A very important thing to remember is that **all decisions** are made **by your players**, not *you*. This is understood as "player-agency" - a player's ability to make a meaningful decision, which impacts your world and the story plot, even when in collision with your own expectations or plans. And their ability to dictate their own Character's behavior. This may be one of *the most important* pieces of advice contained in this document. Their Character, is a player's most valuable possession, at your table. Let them keep it. 
+A very important thing to remember is that **all decisions** are made **by your players**, not *you*. This is understood as **player-agency** - a player's ability to make a meaningful decision, which impacts your world and the story, even when in collision with your own expectations or plans. Player-agency also describes a players prerogative to dictate their own Character's behavior. This may be one of *the most important* pieces of advice contained in this document. Their Character is a player's most valuable possession at your table - let them keep it. 
 
 Ask your players, whenever there is a choice to be made, what their decision will be. *They* decide. You may of course make suggestions, based on the information you have given them. Suggestions that would be obvious to their Characters, such as avoiding a confrontation that they should know they cannot win. But if the players decide to head into the confrontation regardless of your advice against it, let them. It is their choice to make. 
 
@@ -3763,7 +3753,7 @@ When presenting multiple options, avoid overloading your players with *too many*
 To re-iterate - **reward behaviors** you wish to **encourage**. 
 
 #### Fair Warning
-Another tool in your bag, is the ability to give a player *fair warning* of something that will come up during the next session. 
+Another tool in your bag is the ability to give a player *fair warning* of something that will come up during the next session. 
 
 This means telling a player well ahead of time that during the next session a situation may crop up in which they'll have to react. 
 
@@ -3815,18 +3805,18 @@ STRIVE doesn't impose a world on you. You are not forced to play with any pre-de
 
 STRIVE's Modules can help you answer the question of theme and even setting. For example, if you want to play in a medieval fantasy world, STRIVE's Fantasy Module may get you started faster. 
 
-In the end, the world you play in, is yours alone. You may choose an existing world from another RPG, or craft an entirely new one, which is no small feat and a hobby in itself. Fortunately, you don't need all of it to be perfectly detailled before you begin running the game. All you really need, is a rough idea of *what's where* and a detailed idea of where the PCs are *now*. Starting with a village in the woods and a nearby goblin lair, is a classic fantasy example. 
+In the end the world you play in is yours alone. You may choose an existing world from another RPG, or craft an entirely new one, which is no small feat and a hobby in itself. Fortunately, you don't need all of it to be perfectly detailed before you begin running the game. All you really need is a rough idea of *what's where* and a detailed idea of where the PCs are *now*. Starting with a village in the woods and a nearby goblin lair is a classic fantasy example. 
 
 Your players may aid you in crafting the world and will usually prefer doing so during play, rather than outside of it. If you allow them to change your world through their actions, it becomes a much more dynamic and almost life-like beast. If they defend the village from the goblins and destroy their lair, the village might start to prosper. More trade might come in, and through the traders, the PCs might learn about other places they could visit and acquire more and better supplies.
 
 ## First Impressions Are Definitive
-Whenever you introduce a new aspect of your world, that introduction will stick. In whatever way you portray an aspect of your world, *that*, is how players will remember it. A first impression tends to teach us **fundamental expectations**. 
+Whenever you introduce a new aspect of your world, that introduction will stick. In whatever way you portray an aspect of your world, *that* is how players will remember it. A first impression tends to teach us **fundamental expectations**. 
 
 For this reason, it is often wise to introduce **normality first**, instead of the exception. If you have the PCs get robbed the first time they enter a city, they'll henceforth expect to be robbed *every* time they enter a city. Especially when faced with hostile experiences, the first time PCs interact with a new aspect of the world, that aspect will seem more hostile in general. Combine many such experiences, and you end up with a world that seems extremely hostile. Unless if you're playing a grimdark campaign, you should be wary of arriving at such a state. 
 
 If it is normal to arrive in a new city safely, find secure lodgings, go to the market or inn and *not* be robbed or molested, then that should be the first impression the PCs get to experience. Unless, of course, there is solid narrative reason why that shouldn't be the case. Even so, it *will* paint a picture the players won't soon forget. 
 
-This is also why PCs should be expected to behave as their origin cultures dictate. This point is probably up for contention, as PCs are usually somewhat special. They may deviate to an extent, but even so, the "elf in the party" defines the very perception of elves to all the players. The way that PC behaves, is the way players will expect all elves to behave, because that is often their first exposure to people of that culture (and yes, elves most certainly also have various differing cultures, which further complicates the issue). However, this is not to say you should step in whenever the PC "misbehaves" and prevent their action outright. After all, *you* do not decide the PC's actions. Their player does. But you may offer counsel and inform them that their PC probably *knows* they're currently acting atypical. And perhaps the player just doesn't enjoy the cultural background of their PC. If so, you may want to let them change it. There is little point in forcing a player to play a PC they don't enjoy playing. 
+This is also why PCs should be expected to behave as their origin cultures dictate. This point is probably up for contention, as PCs are usually somewhat special. They may deviate to an extent, but even so, the "elf in the party" defines the very perception of elves to all the players. The way that PC behaves is the way players will expect all elves to behave, because that is often their first exposure to people of that culture (and yes, elves most certainly also have various differing cultures, which further complicates the issue). However, this is not to say you should step in whenever the PC "misbehaves" and prevent their action outright. After all, *you* do not decide the PC's actions. Their player does. But you may offer counsel and inform them that their PC probably *knows* they're currently acting atypical. And perhaps the player just doesn't enjoy the cultural background of their PC. If so, you may want to let them change it. There is little point in forcing a player to play a PC they don't enjoy playing. 
 
 ## Character Background Matters
 There may be times when a player may choose a specific species and cultural background, only because they know it will grant their Character a specific boon at Character creation. They might not have any interest in experiencing the Character as would be appropriate. They might pick an unfitting name or have their Character act in a very atypical fashion for members of that species and cultural background. 
@@ -3891,7 +3881,7 @@ The total HP pool is equal to the sum of its members' maximum HP numbers: `HP Sq
 
 The maximum HP per member determines the increments of the Squad's **Death Thresholds**. There are as many Death Thresholds as there are members in the Squad, the first of which always begins at `0` HP. The following Death Thresholds are then determined in ascending order. 
 
-> A Squad of `3` members, each with `10` maximum HP, result in Death Thresholds in increments of `10`: `0`, `10`, `20`. 
+> A Squad of `3` members, each with `10` maximum HP, results in Death Thresholds in increments of `10`: `0`, `10`, `20`. 
 
 Every time any of the members suffer Damage, it is applied to the shared HP pool. Whenever the shared HP reach or fall below a Death Threshold, one of the Squad members dies. The member directly Attacked always dies first. If enough Damage has been dealt to kill more than one, the next closest Squad member dies, too. If multiple Death Thresholds are crossed by the same Damage source, resolve each of them, in succession.
 
@@ -3948,7 +3938,7 @@ The Squad (re-)gains AP only as a whole. You do not track AP for each individual
 Every time a Squad acts, members may be skipped (i.e. they do nothing), if reasonable. For example, in a tight corridor, not all members of an all melee fighter Squad may be able to reach their foes. They cannot reasonably Attack and thus, simply do nothing, instead. 
 
 #### Squad Movement
-When a Squad spends AP to move, **all** members of the Squad get to move, at the same time. And they **must** try and maintain [Cohesion](#squad-cohesion). These movements *can* trigger [Opportunity Attacks](#opportunity-Attacks), which will halt only those members who were Opportunity Attacked. 
+When a Squad spends AP to move, **all** members of the Squad get to move, at the same time. And they **must** try and maintain [Cohesion](#squad-cohesion). These movements *can* trigger [Opportunity Attacks](#opportunity-attacks), which will halt only those members who were Opportunity Attacked. 
 
 ##### Squad Cohesion
 It is imperative that all members of the Squad form a single, cohesive group wherein every member must be within a distance of at most `3` Fields to at least one other member. If any members should leave the group, for example because their nearest peer was killed or they were force-moved away, then the next time the Squad acts, these members must try and move closer towards the Squad, until they reform its **Cohesion**, as a **single** group. 
@@ -3993,12 +3983,12 @@ A Squad with an attached Captain enjoys one of the following benefits for you to
 
 If the Captain is felled, the Squad loses the bonus immediately. 
 
-A Captain can but does not have to be a tactical leader. It could simply be a creature that bullies others into obedience, is so powerful and respected others simply flock to it or has some other power with which it may influence the will of others to obey it. 
+A Captain can but does not have to be a tactical leader. It could simply be a creature that bullies others into obedience, is so powerful and respected that others simply flock to it or has some other power with which it may influence the will of others to obey it. 
 
 ## Bring NPCs To Life
 Much like the PCs, or in fact real people, *proper* NPCs lead their own lives, with their own Ambition, Aspirations, Quirks, strengths and weaknesses. Keeping track of all of the numbers that implies, can become quite the challenge. But you won't need all of that data from the start, or even to track it all the time. Flesh out and update only as needed, to keep the work-load on your end low. You have enough work on your plate, as it is. Another way to think about NPCs is such: they are actors, who are born when they walk on stage, and who die, when they walk off stage. Every time they appear, you and your players may learn more about them and such knowledge comes gradually, bit by bit, over a long time. You'll only ever learn more than mere surface-level knowledge about the long-term actors. 
 
-Whenever the PCs encounter someone new, all you really need, is a **rough idea** of *who* that NPC *is* and how you *expect* them to interact with the PCs. You don't have to know all their history, nor all of their strengths, weaknesses or even their agenda. Discover those only as needed. 
+Whenever the PCs encounter someone new, all you really need is a **rough idea** of *who* that NPC *is* and how you *expect* them to interact with the PCs. You don't have to know all their history, nor all of their strengths, weaknesses or even their agenda. Discover those only as needed. 
 
 And *who* an NPC is, depends on several factors, such as:
 * their social status (e.g. a noble vs. a peasant)
@@ -4008,9 +3998,9 @@ And *who* an NPC is, depends on several factors, such as:
 * their financial status
 * what you *think* their agenda *should be*, based on the above
 
-While putting on an accent and visibly acting out the quirks of an NPC certainly helps in bringing them to life, what's more important is how they interact with the PCs. Are they supportive of the PCs? Do they offer a warm meal whenever they see the PCs or do they bar their door and close the window curtains? Do they stand up defiantly or cower meekly? In fact, even something as simple as ignoring the PCs can say a lot about what the NPC thinks about them. This, especially, helps the players learn how their Character fits into your world and how they're perceived within in.
+While putting on an accent and visibly acting out the quirks of an NPC certainly helps in bringing them to life, what's more important is how they interact with the PCs. Are they supportive of the PCs? Do they offer a warm meal whenever they see the PCs or do they bar their door and close the window curtains? Do they stand up defiantly or cower meekly? In fact, even something as simple as ignoring the PCs can say a lot about what the NPC thinks about them. This, especially, helps the players learn how their Character fits into your world and how they're perceived within it.
 
-You also get to use NPCs as a tool to feed players information and rumors. Be careful how you approach false rumors and lies. Players have a tendency to assume everything the GM says is true. So when an NPC feeds them false information, they tend not to question it. Before you can effectively use false information as a tool, you'll have to establish that NPCs will not always speak the truth. Perhaps by introducing an NPC, who will tell the most outrageous, but obvious, lies. Maybe even about the PCs. That would certainly make your players skeptical. The specifics of this are entirely up to you and your specific game, of course. 
+You also get to use NPCs as a tool to feed players information and rumors. Be careful how you approach false rumors and lies. Players have a tendency to assume everything the GM says is true. So when an NPC feeds them false information, they tend not to question it. Before you can effectively use false information as a tool, you'll have to establish that NPCs will not always speak the truth. One way to establish this is by introducing an NPC who tells the most outrageous but obvious lies. Maybe even about the PCs. That would certainly make your players skeptical. The specifics of this are entirely up to you and your specific game, of course. 
 
 ## Retainers & Pets
 More often than not, you'll have NPCs be the source of quests, adventures and troubles for the PCs. But you can also have some NPCs that work for the PCs. This, especially, gives players a greater sense of agency in your world. It allows them to "move pieces on the board", to enact schemes and have some passive interaction happening, in the background. These NPCs are called **Retainers** and the PC they follow is their **Mentor**. Pets are considered another form of Retainer. 
@@ -4054,7 +4044,7 @@ Advancing their Attributes and Skills is **only possible** through spending thei
 ## Legendary Actions
 Some creatures and Characters may have access to so-called **Legendary Actions**. These are particularly powerful or special abilities intended to make boss encounters more challenging and interesting and to give them more staying power. In contrast to [Hostility Actions](#hostility), these abilities do not require Hostility. Instead, they often have a limited number of uses, tracked per creature. In addition, these abilities don't cost AP, but may have conditions that must be met to activate. 
 
-Legendary Actions are optional. You may choose to disregard them at will. Or rather, are advised only to employ them for boss creatures. 
+Legendary Actions are optional and are best reserved solely for boss creatures. But you don't *have* to use Legendary Actions, at all. 
 
 # Hostility
 PCs have access to [Momentum Actions](strive-core.md#momentum) and earn or lose Momentum with the tides in combat. But you as the GM earn **Hostility**, regardless of how the combat is going. At the start of every **combat Round**, you earn `1`, plus the number of PCs and their allies in the encounter. You can accrue at most `50` Hostility.
@@ -4074,7 +4064,7 @@ A Module may provide you with some pre-defined NPCs to work with, but you will m
 
 Every choice you make, will affect a creature's [Challenge Rating (CR)](#challenge-rating-cr), which serves as a **broad abstraction** of how challenging to deal with it will be. Note that when preparing a combat encounter, more than just the sum of the opponents' CR values will be a factor. For more on this, see the chapter [Encounter Builder](#combat-encounter-builder). Even when you assign weaknesses, CR cannot be less than `1`. 
 
-First, you must decide whether you need a **person**, an **animal** or a **monster**. A reminder from the [NPC](#non-player-characters-npcs) chapter:
+First, you must decide whether you need a **person**, an **animal** or a **monster**. A reminder from the [NPC](#non-player-character-npc) chapter:
 
 * **People**: These are sentient, sapient and civilized folk, who can be reasoned with and interacted with on the same level as the PCs. See them as you do real people. There are no rules or mechanics dictating how they should behave, but they are *expected* to engage with the PCs and to react to the PCs' actions. 
 * **Animals**: Sentient, but not sapient, these are creatures driven by animalistic instinct. They are neither inherently evil, nor good, and mostly care only about their base needs. Think: wolves, bears, dogs and the like. But these may also be fantastical creatures, such as dragons, gryphons, space-whales and so on. 
@@ -4148,7 +4138,7 @@ Additions:
 * `-3` point: **Flyer**: Can move at full speed mid-air, as far and as long as it wants and at any elevation. 
 
 #### Leaper (-3 points; +3 CR)
-The creature can jump up to `6` Fields far, in a high arc, without provoking [Attacks of Opportunity](#opportunity-Attacks), over the heads of its foes. This costs `1` [AP](./strive-core.md#action-points-ap) and `1` [Stamina](#stamina--strain). 
+The creature can jump up to `6` Fields far, in a high arc, without provoking [Attacks of Opportunity](#opportunity-attacks), over the heads of its foes. This costs `1` [AP](./strive-core.md#action-points-ap) and `1` [Stamina](#stamina--strain). 
 
 Additions:
 * `-2` points: **Dervish**: When leaping over opponents, this creature may also launch free Attacks against each of them, but with Ob `+1`.
@@ -4195,7 +4185,7 @@ This creature cannot be [Force-Moved](strive-core.md#forced-movement).
 This creature suffers `-1` degree of [Flanking](strive-core.md#flanking). It cannot become Surrounded.
 
 #### Unstoppable (-1 points; +1 CR)
-The creature cannot be stopped by [Opportunity Attacks](strive-core.md#opportunity-Attacks). 
+The creature cannot be stopped by [Opportunity Attacks](strive-core.md#opportunity-attacks). 
 
 #### Unstunnable (-1 points; +2 CR)
 The creature cannot be [Stunned](strive-core.md#stunned). 
@@ -4213,7 +4203,7 @@ Additions:
 * `-3` points: **Precise**: Always deals `8` points of Damage, instead.
 
 #### Disease-Ridden (-1 point; +1 CR)
-The first Damage this creature deals on another that can contract diseases, will force a Test to resist disease from that creature. The victim must succeed a Toughness Test at Ob equal to half their Toughness, rounded up, or else suffer a random [Illness](#illness). 
+The first time this creature deals Damage to another creature capable of contracting [diseases](#illness), the victim must make a [Test](#shrugging-off-an-illness) to resist the disease. If they fail the Test, they suffer a random Illness. 
 
 Suitable for: Any type of undead, rats and swamp creatures.
 
@@ -4310,7 +4300,7 @@ Kick up dust, spray a cloud of ink or spew spores that heavily obscure vision, i
 The following Hostility Actions are a general offering for you to pick and choose from, as you deem fit for a combat encounter. You are free to invent your own, with these as a reference and STRIVE Modules may also offer more of these. 
 
 ### Advance! (-4 points; +2 CR)
-**`-3` Hostility**: The creature and up to `3` of its allies may immediately and freely move up to `5` Fields far. These movements may provoke [Opportunity Attacks](#opportunity-Attacks)!
+**`-3` Hostility**: The creature and up to `3` of its allies may immediately and freely move up to `5` Fields far. These movements may provoke [Opportunity Attacks](#opportunity-attacks)!
 
 ### Collect Bounty (-4 points; +3 CR)
 **`-5` Hostility**: The creature moves up to `10` Fields and makes an immediate and free Attack against a chosen foe. Until the end of combat, or until a new victim is chosen with this ability, that foe is [Marked](strive-core.md#marked)!
@@ -4327,7 +4317,7 @@ The following Hostility Actions are a general offering for you to pick and choos
 Suitable for: Any creature that could reasonably emit such a thrumming sound, such as bats, frogs or machines
 
 ### Slip Away (-5 points; +3 CR)
-**`-5` Hostility**: When a foe moves into a space adjacent to this creature, as a Reaction, it may immediately move away, for up to `5` Fields, without provoking [Opportunity Attacks](strive-core.md#opportunity-Attacks)!
+**`-5` Hostility**: When a foe moves into a space adjacent to this creature, as a Reaction, it may immediately move away, for up to `5` Fields, without provoking [Opportunity Attacks](strive-core.md#opportunity-attacks)!
 
 ### Sinkhole (-8 points; +2 CR)
 **`-8` Hostility**: The ground gives and in a `5` Field AoE radius around the creature, drops by `5` Fields. All creatures with `Stability ≤ 2` are covered by earth, become [Prone](strive-core.md#prone) and suffer `6` points of Bludgeoning Damage. All creatures with `Stability ≤ 3` become [Prone](strive-core.md#prone). 
