@@ -850,20 +850,19 @@ A Test must be made whenever there is an **Obstacle** to overcome - some **Actio
 >
 > However, when the same situation takes place during a time-critical phase, for example in a burning house and the door being locked, then a Test to quickly force the lock or break down the door would be warranted. 
 
-<!-- TODO -->
 ### Intent & Action
 The players drive the story and the action. They decide what their Character will try to do and the GM will help them figure out if things will go as planned. 
 
-As a player, when deciding on what to do, make sure you state the **intent** of your action, like "I want to find incriminating evidence against a merchant". Then, the GM will need to know *how* you aim to follow up on your intent. Describe the Action you will take. The clearer, the better. Saying 'I will ask around', would allow the GM to guide you along. But there are still details left to fill in. Who and where will you ask? What will you ask them? So, a better intent would be "I will ask the other merchants at the market what they think about this one merchant". That leaves no room for doubt *how* you wish to achieve your goal, which makes the GM's job easier and the game flow better. The GM could now have each merchant tell the PC some rumors or observed past activities and behaviors of that one merchant, some of which may be of a sketchy nature, like "I swear I saw him down at the docks, speaking to some shady looking people" or "She always seems wary of people walking behind her".
+As a player, when deciding on what to do, make sure you state the **intent** of your action, like "I want to find incriminating evidence against a merchant". Then, the GM will need to know *how* you aim to follow up on your intent. Describe the Action you will take. The clearer, the better. Saying "I will ask around", would allow the GM to guide you along. But there are still details left to fill in. Who and where will you ask? What will you ask them? So, a better intent would be "I will ask the other merchants at the market what they think about this one merchant". That leaves no room for doubt *how* you wish to achieve your goal, which makes the GM's job easier and the game flow better. The GM could now have each merchant tell the PC some rumors or observed past activities and behaviors of that one merchant, some of which may be of a sketchy nature, like "I swear I saw him down at the docks, speaking to some shady looking people" or "She always seems wary of people walking behind her".
 
-When deciding on what to do and how to do it, also keep in mind your Character's [Personality](#virtues--vices) as that should inform you of the kinds of actions they might take. 
+When deciding on what to do and how to do it, also keep in mind your Character's [Personality](#personality) as that should inform you of the kinds of actions they might take. 
 
 ## After the Session
 After a session is done, the players and GM stick around to discuss which players earned [Fate-Points](#fate-points). This is where players are nominated for Fate-Points, by each other and by the GM. If everyone agrees, the Fate-Points are awarded. Players can and should lobby for their Fate-Points, but shouldn't beg. If most everyone else says no, then that decision stands. 
 
 Also after the session, players and the GM discuss whether a PC should lose a [Quirk](#quirk), because they have acted against it or haven't gotten to play it out at all. 
 
-Players may now spend earned Fate-Points to buy cards (boons) from the [Hand of Fate](#hand-of-fate) and adjust their Character's [Personality](#virtues--vices) and [Aspirations](#aspiration). This may also be postponed to the start of the next session. 
+Players may now spend earned Fate-Points to buy cards (boons) from the [Hand of Fate](#hand-of-fate) and adjust their Character's [Personality](#personality) and [Aspirations](#aspiration). This may also be postponed to the start of the next session. 
 
 ## Tests
 Whenever the outcome of an action or situation is uncertain, a Test may be called for by the GM, in order to resolve it. 
@@ -1061,7 +1060,7 @@ And then there are the [Fate-Cards](#hand-of-fate), which can also provide signi
 In conclusion, what can be said is, dice pool systems are complex, but also flexible. While the exact numbers are too plentiful to remember and the success likelihoods concealed by the number of dice, you rarely actually need to know them. What you need to know are the Ob thresholds and that Edge is *important*. 
 
 # Character
-A Character is a representation of a sentient creature in the game world. They're an amalgam of their [Abilities](#abilities), [Personality](#virtues--vices), [Health](#health) and [Assets](#assets). These rules apply to all Player Characters (PCs). 
+A Character is a representation of a sentient creature in the game world. They're an amalgam of their [Abilities](#abilities), [Personality](#personality), [Health](#health) and [Assets](#assets). These rules apply to all Player Characters (PCs). 
 
 A guide on Character creation can be found [in the appendix](#character-creation). It has been placed there based on the assumption you won't have to look up Character creation as often as the other core rules. 
 
@@ -2709,7 +2708,7 @@ For Quirks, you're fairly free to pick and choose, so long as you keep in mind t
 > An improved version would be "whenever an ally near me is in trouble, I come to their aid". 
 
 ### Determine Abilities
-Next up, you can reinforce your Character's [Personality](#virtues--vices) with the abilities they have. Or even prepare a conflict of what your Character *can* do and what they *think* they can do. 
+Next up, you can reinforce your Character's [Personality](#personality) with the abilities they have. Or even prepare a conflict of what your Character *can* do and what they *think* they can do. 
 
 #### Choosing Attributes
 There are two methods for determining your Character's Attributes: manual and semi-random. 
@@ -3592,7 +3591,7 @@ It is important you only correct them on *crucial* plot points, which they reall
 In fact, you may even correct some of the details of how events *actually* played out, based on what your players re-tell. This is best done silently. No need to encourage *meta-gaming*, which has your players intentionally recapping the last session incorrectly, in a way to make you change details in their Characters' favor. 
 
 ### Personality & Driver Adjustments
-After a recap of the last session, players should have a basis from which to work new [Drivers](#drivers) into their Character and to shift [Personality](#virtues--vices). Allow them a few minutes to think and discuss. 
+After a recap of the last session, players should have a basis from which to work new [Drivers](#drivers) into their Character and to shift [Personality](#personality). Allow them a few minutes to think and discuss. 
 
 Once everyone has their Characters figured out, have everyone, one by one, read Drivers and personality changes aloud. There are two reasons to do this:
 1. If an Aspiration targets another PC, their player is informed and gets a chance to veto the Aspiration. So if a PC starts acting odd towards another PC, their player knows it's part of the role-play, rather than a personal slight. 
