@@ -616,7 +616,7 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Death Threshold](#squad-hp)                                | In the context of NPC Squads, this determines the threshold when a member of the Squad is eliminated when the Squad takes Damage. |
 | [Death's Door](#deaths-door)                                | A Condition only PCs can have. This is their final battle with death. |
 | [Defender](#defending)                                      | A Character who is target of another's Action. The distinction whether this is a hostile or benign action does not matter. |
-| [Defense Test](#attacking)                                  | A Test made to oppose the Attack of another Character. |
+| [Defense Test](#defending)                                  | A Test made to oppose the Attack of another Character. |
 | [Degree of Failure](#graduated-test)                        | The number of Hits missing to meet the Ob. |
 | [Degree of Success](#graduated-test)                        | The number of Hits rolled that exceeds the Ob. |
 | [Derived Attributes](#derived-attributes)                   | An Attribute whose value stems from other sources. It cannot be Advanced independently. |
@@ -667,12 +667,13 @@ As STRIVE is meant primarily as a rule-book to help you quickly find what you ne
 | [Immolated](#immolated)                                     | A Condition that causes Burning Damage every Tick. |
 | [Indirect Damage](#damage--effects)                         | Damage that always comes from the environment, or from Damage over time [Health Conditions](#condition). |
 | [Initiative Order](#initiative-order)                       | Defines the order Characters get to act in during tense situations, like Combat. |
+| [Initiative](#initiative-order)                             | The number that determines when a Character gets to act, in a Round. |
 | [Injury Shrug-Off](#shrugging-off-an-injury)                | When a Character suffers enough Damage to potentially also suffer an Injury, they may try to shrug it off, thus avoiding the Injury. |
 | [Injury](#injury)                                           | A serious health impediment of a Character, suffered through Damage, when failing a Shrug-Off Test. |
 | [Innate Ability](#innate-abilities)                         | A special ability that a Character has access to based on their ancestry. |
 | [Instance of Damage](#damage--effects)                      | Refers to the moment in time when Damage is suffered, before it is reduced by [Armor and Resistances](#armor--damage-resistances). Multiple Types of Damage may be part of the same Instance of Damage. |
 | [Invisible](#invisible)                                     | A Condition that allows a creature to move unseen, without provoking [Opportunity Attacks](#opportunity-attacks) and makes the creature `+2` Ob harder to Attack with abilities that rely on sight. |
-| [Jealous](#jealous)                                         | A Condition that makes a Character feel desperately compelled acquire *something*. |
+| [Jealous](#jealous)                                         | A Condition that makes a Character feel desperately compelled to acquire *something*. |
 | [Knock-Back](#forced-movement)                              | Forces a Character away from another. |
 | [Known Skill](#skills)                                      | A Skill at Level `1+`, which is still considered known to the Character. They can properly utilize such a Skill. |
 | [Language](#languages)                                      | A Character's ability to communicate and potentially read and write in a language that exists in your GM's world. |
@@ -923,7 +924,7 @@ This type of Test is useful for situations where the GM decides to create very f
 > Obviously, such a situation should not arise often, as Stepped Tests can quickly grow tiring. 
 
 #### Graduated Test
-The outcome of the Test is graduated. That means, the number of Hits rolled factor into the outcome. 
+The outcome of the Test is graduated. That means, the number of rolled Hits factors into the outcome. 
 
 A Graduated Test can occur in two forms. The first is without an Ob threshold for failure and the second is *with* such a threshold. When a Graduated Test has an Ob, then at least that number of Hits must be rolled, in order to succeed the Test, at all. Any Hits rolled past the Ob, determine the **Degree Of Success**. However, not achieving at least Ob number of Hits results in the Test being counted as a failure. 
 
@@ -945,7 +946,7 @@ Creative Tests can be a great solution to quickly handle chase sequences or trav
 #### Opposed Test
 This type of Test occurs, when two Characters come into opposition. 
 
-The Character who initiates the Test, requires the Opposed Test to be made and is considered the **Attacker**. The other Character forced into opposition is considered the **Defender**. Who wins, and by how much, is determined by comparing the number of Hits each Character achieves. The one with the **most Hits is the winner**. But if there is a **tie**, the **Defending** Character is considered the winner. 
+The Character who initiates the **Opposed Test** is considered the **Attacker**. The other Character forced into opposition is considered the **Defender**. Who wins, and by how much, is determined by comparing the number of Hits each Character achieves. The one with the **most Hits is the winner**. But if there is a **tie**, the **Defending** Character is considered the winner. 
 
 > For example, a Character tries to sneak past another, the sneaking Character will have to succeed a [Stealth](#stealth-agiawar) Test, while the other Character will have to succeed an [Observation](#observation-awarawar) Test. In this scenario the Character Testing their Stealth is considered the Attacker, while the passive Character being *forced* to Test their Observation is considered the Defender. 
 
@@ -956,7 +957,7 @@ The Character who initiates the Test, requires the Opposed Test to be made and i
 [Forking](#skill-forking) into Opposed Tests is **not allowed**, both for Attacker and Defender!
 
 ### Tests Bring about Learning
-Every time a Character's [Skills](#skills) **or** [Attributes](#base-characteristics) are Tested, they earn `1` [XP](#experience-points-xp). *And* [Skills](#skills) progress individually, whenever they are Tested. 
+Every time a Character's [Skills](#skills) **or** [Attributes](#attributes) are Tested, they earn `1` [XP](#experience-points-xp). *And* [Skills](#skills) progress individually, whenever they are Tested. 
 
 See also [Advancement](#advancement). 
 
@@ -1047,11 +1048,11 @@ With `2` Edge:
   * Ob `4`: `7` dice for `48%` and `9` for `74%` success rates.
   * Ob `5`: `9` dice for `47%` and `12` for `75%` success rates.
 
-As you can see, Edge decreases the number of dice you need to reach significant thresholds. But this is not the same as lowering the Ob, as on average, each Edge grants `+1` average number of Hits. For Tests where the number of Hits matters, this is a big deal!
+As you can see, Edge decreases the number of dice you need to reach significant thresholds. But this is not the same as lowering the Ob - as each Edge improves the average number of Hits by `1` and for Tests where the number of Hits matters, this is a big deal!
 
 And then there are the [Fate-Cards](#hand-of-fate), which can also provide significant boosts to odds of success, for those Tests where success *really* matters!
 
-In conclusion, what can be said is, dice pool systems are complex, but also flexible. While the exact numbers are too plentiful to remember and the success likelihoods concealed by the number of dice, you rarely actually need to know them. What you need to know are the Ob thresholds and that Edge is *a big deal*. 
+In conclusion, what can be said is, dice pool systems are complex, but also flexible. While the exact numbers are too plentiful to remember and the success likelihoods concealed by the number of dice, you rarely actually need to know them. What you need to know are the Ob thresholds and that Edge is *important*. 
 
 ## Actions, Reactions & Passives
 Everything a Character does is always categorized as either an **Action** or a **Reaction**. 
@@ -1685,14 +1686,14 @@ Armor serves as life insurance, because it reduces the Damage suffered after a D
 | Armor Trait            | Description                                                                                   | 
 | ---------------------- | --------------------------------------------------------------------------------------------- |
 | **Bulwark**            | Adjacent allies gain `1` [Edge](#edge) to Defense Tests against Attacks originating from your side of the battlefield. |
-| **Cargo-Ready**        | Increases Luggage capacity by `Q`, but also increases Strain from wearing the armor by `1`. |
+| **Cargo-Ready**        | Increases Luggage capacity by `Q`, but also increases Strain from wearing the armor by `1`.   |
 | **Fortress**           | Once per Round, reduce the Damage from an Attack by `Q` points.                               |
 | **Insulated**          | Reduces environmental Damage by `Q`.                                                          |
-| **Muffled**            | Grants `1` [Edge](#edge) to Stealth Tests.                                                   |
+| **Muffled**            | Grants `1` [Edge](#edge) to Stealth Tests.                                                    |
 | **Padded**             | Reduces [Forced-Collision](#forced-collision) Damage by `Q`.                                  |
 | **Reinforced**         | Reduces a single [Instance of Damage](#damage--effects) of `10` or more points by `Q`.        |
 | **Supporting**         | Adjacent allies get `+1` [Stability](#stability-stabil).                                      |
-| **Ventilated**         | Reduces Strain caused by wearing this armor by `Q - 2`, minimum `1` points.                   |
+| **Ventilated**         | Reduces Strain caused by wearing this armor by `Q - 2`, minimum `1` point.                    |
 
 #### Legendary Armor Traits
 These Armor Traits modify an armor in a particularly powerful way. These are available solely at the GM's discretion and may serve as a source of inspiration for them to create their own unique entries. 
@@ -1702,7 +1703,7 @@ These Armor Traits modify an armor in a particularly powerful way. These are ava
 | **Defiant**            | Once in Combat, when you successfully Defend against an Attack, gain `Q` Temporary HP.        |
 | **Impenetrable**       | Once per Round, ignore `Q` points of Armor penetration or Pure Damage.                        |
 | **Last Stand**         | While at or below `20` HP, reduce all Damage suffered by `Q`.                                 |
-| **Reactive Armor**     | Once per Round, after suffering Damage, gain `1` [Guarded](#guarded).                        |
+| **Reactive Armor**     | Once per Round, after suffering Damage, gain `1` [Guarded](#guarded).                         |
 | **Resuscitating**      | The first time in Combat that you would be reduced to `0` HP, remain at `1` HP instead.       |
 | **Second Skin**        | Ignore all Strain imposed by this Armor.                                                      |
 
@@ -1900,7 +1901,7 @@ There are two broad distinctions of time-flow made:
   * [Combat](#combat) is the most prominent and mechanically supported example. 
   * Aside Combat, other such situations can stem from tense negotiations, (perilous) exploration, general role-play and so on. 
 
-Regardless of how quickly time currently flows, every in-game day is divided into the four [Quarters of Day](#quarters-of-a-day-qod). Everything the PCs do, takes places during at least one of these. 
+Regardless of how quickly time currently flows, every in-game day is divided into the four [Quarters of Day](#quarters-of-a-day-qod). Everything the PCs do takes places during at least one of these. 
 
 ## Quarters of a Day (QoD)
 Each day is divided into four Quarters: **Night**, **Dawn**, **Midday**, and **Dusk**. Each Quarter lasts approximately six hours. Translated to a `24`-hour clock, Night is from `00:00` to `06:00`, Dawn from `06:00` to `12:00`, Midday from `12:00` to `18:00` and finally Dusk is from `18:00` to `00:00`. 
@@ -2189,9 +2190,9 @@ Selling and buying things can take a surprising amount of time. If prices are to
 
 For trade, there the [Mercantilism](#mercantilism-awarwit) [Skill](#skills) is chief. Using this Skill requires a [Graduated Test](#graduated-test) with an Ob threshold to be made. The Degree Of Success factors into getting a better price.
 
-The number of dice in play for a Graduated Test of this Skill determine both the chance to successfully trade something and the time it takes to trade it. It is the GM's duty to determine demand and supply of the thing being sold on the market, as well as how well known the PC is as a reputable trader. A low demand, coupled with a low reputation as a trader, should result in a high Ob for the Test (such as a `4` or even `5`). On the other hand, if demand is high, reputation might not matter much and result in a much lower Ob. 
+The number of dice in play for a Graduated Test of this Skill determines both the chance to successfully trade something and the time it takes to trade it. It is the GM's duty to determine demand and supply of the thing being sold on the market, as well as how well known the PC is as a reputable trader. A low demand, coupled with a low reputation as a trader, should result in a high Ob for the Test (such as a `4` or even `5`). On the other hand, if demand is high, reputation might not matter much and result in a much lower Ob. 
 
-It is possible to roll with fewer dice, than would be available for the Graduated Test. [Forked Skills](#skill-forking) can also provide a die each, but note that *every* die, including those from Forked Skills, increase the time required. The number of Hits and Misses achieved has no effect on the time taken. Merely the *number* of dice that were rolled matters. 
+It is possible to roll with fewer dice, than would be available for the Graduated Test. [Forked Skills](#skill-forking) can also provide a die each, but note that *every* die, including those from Forked Skills, increases the time required. The number of Hits and Misses achieved has no effect on the time taken. Merely the *number* of dice that were rolled matters. 
 
 To get an ear on the ground and figure out what the local market is like, a Character can spend time to walk around, talk to people, ask for prices of common goods and get a feel for the wealth of the local populace. 
 
@@ -2343,13 +2344,13 @@ Some additional terminology:
 The number of targets that an [Expertise](#expertise) can apply to, with a single use, is defined through the **Targeting-Types**. 
 
 #### Single Target (ST)
-**Single Target** (**ST**) affects only a one specific target, which may usually Defend itself in some way.
+**Single Target** (**ST**) affects only one specific target, which may usually Defend itself in some way.
 
 #### Multiple Single Target (MST)
 **Multiple Single Target** (**MST**) affects at least one and up to a certain maximum number of targets, each of which may usually Defend themself. However, only a single Attack roll is made, no matter how many targets are affected. The Defenders all oppose the same roll made by the Attacker. 
 
 #### Area of Effect (AoE)
-**Area of Effect** (**aoe**) affects *every* target that is in the area of effect. The victims can only Defend through certain special Skills or Expertises.
+**Area of Effect** (**AoE**) affects *every* target that is in the area of effect. The victims can only Defend through certain special Skills or Expertises.
 
 There are four types of shapes that AoE effects can have:
 * <img src="../../img/aoe-radius.svg" style="width: 2rem; height: 2rem;"></img> A radius.
@@ -2358,7 +2359,7 @@ There are four types of shapes that AoE effects can have:
 * <img src="../../img/aoe-line.svg" style="width: 2rem; height: 2rem;"></img> A line.
 
 ### Opportunity Attacks
-When a Character is within weapon's reach of another hostile Character, they're considered within the other's **Range of Opportunity**. Whenever a Character in an enemy's Range of Opportunity **moves away** from that enemy, that enemy can *choose* to perform an **Opportunity Attack**. 
+When a Character is within reach of another hostile Character's weapon, they're considered within the other's **Range of Opportunity**. Whenever a Character in an enemy's Range of Opportunity **moves away** from that enemy, that enemy can *choose* to perform an **Opportunity Attack**. 
 
 Performing an Opportunity Attack costs `1` [AP](#action-points-ap) at a `-1D` penalty and will **halt** the enemy in question, preventing their movement, regardless of whether the Attack hits. When an Opportunity Attack against them is declared, the Defending Character may choose to [Push Through](#push-through), thus getting to move after all, but if they do, the Attacker instead of losing a die, gains `1` [Edge](#edge) for their Opportunity Attack!
 
@@ -2381,15 +2382,15 @@ In a normal duel situation, a person in armor or with a shield will always have 
 
 This circumstance changes, when the opponent is flanked and surrounded. Most armor and all shields are designed to protect the most from frontal Attacks and even the more masterful armors must still allow some cracks in between armor plates. Also, armor is usually thinner on the back, which means it's easier to find a spot where the material is weak. Therefore, by flanking an armored opponent, you can negate at least some of the armor's effect. 
 
-To **Flank** an opponent, two allies must be within their weapons' range to and on **opposite sides** of the opponent. If both are Attacking from the same side, then the armor and shield will continue protecting fully. This applies to melee and ranged Attacks. 
+To **Flank** an opponent, two allies must be within their weapons' reach to and on **opposite sides** of the opponent. If both are Attacking from the same side, then the armor and shield will continue protecting fully. This applies to melee and ranged Attacks. 
 
-Three allies can **Surround** the opponent, rendering their defenses completely useless. The third ally can **freely** choose a spot within weapon's reach. 
+Three allies can **Surround** the opponent, rendering their defenses completely useless. The third ally can **freely** choose a spot within their weapon's reach. 
 
 * When **Unthreatened**, the armor and shield protect fully. No Defense penalties. 
 * When **Flanked**, the armor and shield protect only half (RU) as much. `-1D` to any Defense Test. 
 * When **Surrounded**, the armor and shield no longer protect **at all**. `-2D` to any Defense Test. 
 
-If one of the allies is using a weapon with a property to increase its reach, for example [Long Reach](#general-weapon-traits), then they need not be adjacent to the enemy to count towards the Flanking effect (but still within their weapon's reach to the enemy). 
+If one of the allies is using a weapon with a property to increase its reach, for example [Long Reach](#foundational-weapon-traits), then they need not be adjacent to the enemy to count towards the Flanking effect (but still within their weapon's reach to the enemy). 
 
 The following two graphics illustrate valid spots for a second ally to enter, to Flank the Character in the center. 
 
@@ -2427,7 +2428,7 @@ Defense is classified as follows:
 > An Attack that is noted as costing "`2` AP/Guarded" allows spending either `2` AP, OR `2` Guarded OR `1` AP and `1` Guarded to Defend. But in either case, to be allowed to even attempt the Defense, you must spend `2` points, in total. 
 
 ### AoE Defense
-Defending against [Area Of Effect](#area-of-effect) Attacks has the same Ob as the AoE Attack, plus one. If successful, you suffer only half (RD) of the AoE's Damage and effects. If effects cannot be reasonably halved, they can instead be avoided, altogether. If the AoE Attack has no Ob, treat it as if it has Ob `2`. This Defense works on a per-Character basis. Everyone affected must Defend themselves, but may also be [Defended by an ally](#defending-an-ally) to the same effect. 
+Defending against [Area Of Effect](#area-of-effect-aoe) Attacks has the same Ob as the AoE Attack, plus one. If successful, you suffer only half (RD) of the AoE's Damage and effects. If effects cannot be reasonably halved, they can instead be avoided, altogether. If the AoE Attack has no Ob, treat it as if it has Ob `2`. This Defense works on a per-Character basis. Everyone affected must Defend themselves, but may also be [Defended by an ally](#defending-an-ally) to the same effect. 
 
 > An Attacker uses an AoE Attack at Ob `2`. Having rolled their Attack Test, they determined their AoE Attack will deal `9` Burning damage to all foes around them. 
 >
@@ -2702,7 +2703,7 @@ Now, the time to determine your three [Aspirations](#aspiration) has come. Yet a
 > These two Aspirations allow these Characters to come into conflict, despite their good intentions. How it will play out, no one can say. But it is sure to make for an interesting conflict!
 
 ##### Choosing Quirks
-Lastly, you need three [Quirks](#quirk) for your Character. Ideally, at least one of them should allow your GM getting your PC into *trouble*. 
+Lastly, you need three [Quirks](#quirk) for your Character. Ideally, at least one of them should give your GM an opportunity to get your PC into *trouble*. 
 
 For Quirks, you're fairly free to pick and choose, so long as you keep in mind that Quirks cannot alter facts of the narrative and have easily identifiable triggers. 
 
@@ -3028,7 +3029,7 @@ Types/families are the broad terms that describe multiple specific creatures as 
 Knowledge about the geography of the world. Used to recall the location of places in relation to each other. 
 
 #### Geology (Awar/Wit)
-Knowledge about minerals, sediments, rock and geothermal activity. Useful to find ore veins, to tell when damp stone implies a nearby underwater river or lakes and when hot stone implies volcanic activity. Can also be useful to determine how deep underground one finds themself. 
+Knowledge about minerals, sediments, rock and geothermal activity. Useful to find ore veins, to tell when damp stone implies a nearby underground river or lakes and when hot stone implies volcanic activity. Can also be useful to determine how deep underground one finds themself. 
 
 Every miner will have at least some amount of geological knowledge, even if they're not explicitly aware of it. 
 
@@ -3090,7 +3091,7 @@ This Skill may also find use in forensics, to identify poisons or the type of we
 #### Surgery (Agi/Wit)
 The ability to invasively treat ailments without making things worse for the patient. 
 
-Failing a Test of this Skill while treating a patient, causes the patient to suffer `N` [Slashing based Injuries](#damage-types), where *N* is the number of Hits that were still needed to reach the Ob.
+Failing a Test of this Skill while treating a patient causes the patient to suffer `N` [Slashing-based Injuries](#damage-types), where *N* is the number of Hits that were still needed to reach the Ob.
 
 > Failing a Test at Ob `3`, by having achieved only `1` Hit, means the patient now suffers `2` Injuries. 
 
@@ -3108,7 +3109,7 @@ This governs the understanding of what makes defensive structures effective and 
 | ----- | ---------------------- | -- | ------ | ------------------ |
 | 0     | Blitz Stratagem        | 1  |        | Turn a Key Zone into a Zone of Mobility, replacing all its effects. You and all allies beginning their movement from within this zone may move an additional `6` Fields per [AP](#action-points-ap) spent. |
 | 0     | Breakthrough Stratagem | 1  | 0      | Turn a Key Zone into a Breakthrough Zone, replacing all its effects. All enemies inside the zone, who are Attacked, may also be [Knocked back](#forced-movement), by `Hits` Fields. |
-| 0     | Designate Key Zone     | 1  |        | **Concentration (2)**: Designate a zone up to `4` Fields in radius (i.e. `8` in diameter), up to `15` Fields far away. If such a zone already exists, it may be moved, retaining its currents effects. You instruct your allies to get the most out of this area. Once you designate a type for it, they *will* know what to do. Effects from allies' zones do not stack with this one, if their zone is of the same type. |
+| 0     | Designate Key Zone     | 1  |        | **Concentration (2)**: Designate a zone up to `4` Fields in radius (i.e. `8` in diameter), up to `15` Fields far away. If such a zone already exists, it may be moved, retaining its current effects. You instruct your allies to get the most out of this area. Once you designate a type for it, they *will* know what to do. Effects from allies' zones do not stack with this one, if their zone is of the same type. |
 | 1     | Killzone Stratagem     | 1  |        | Turn a Key Zone into a Killzone, replacing all its effects. All enemies inside the zone are [Marked](#marked) for one Round. |
 | 1     | Trenchline Stratagem   | 1  | 0      | Turn a Key Zone into a Trenchline Zone, replacing all its effects. All Damage you and your allies within the zone suffer is reduced by `Hits * 2`. Also, your and your allies' [Stability](#stability-stabil) is increased by `2` while in the zone. |
 | 2     | Fear Stratagem         | 1  | 0      | Turn a Key Zone into a Zone of Fear, replacing all its effects. All enemies inside this zone, who suffer Damage must succeed a [Self-Control](#self-control-toughwit) Test at Ob equal to your `Hits`, or else become [Terrified](#terrified) of you and your allies inside the zone. |
@@ -3154,7 +3155,7 @@ The following is a list of all [Character Traits](#character-traits) of the core
 You can throw objects `+4` Fields far, regardless of their Bulk and gain `1` [Edge](#edge) for all [Throwing](#throwing) Tests.
 
 ### Dual Wielder
-Gain the ability to effectively use two weapons at the same time. When making successful Attacks with one weapon, add half (RU) of the other's Damage to Attacks and gain `+1D` for Defense Tests made.
+Gain the ability to effectively use two weapons at the same time. When making successful Attacks with one weapon, add half (RU) of the other weapon's Damage. Gain `+1D` for your Defense Tests.
 
 ### Deep Lungs
 Raise your maximum Stamina by `5`. 
@@ -3332,7 +3333,7 @@ A **Crippled** creature suffers `+1` Ob to **all** Tests, for each [Injury](#inj
 ### Death's Door
 **Death's Door** is a Condition only a PC can have and represents their final battle with death. 
 
-A PC at **Death's Door** must succeed at least one [Toughness](#toughness-tough) Test out of a possible of three. If they never succeed, they perish, irrevocably. The Ob is determined as half of the creature's [Toughness](#toughness-tough), rounded up. Such a Test must be made once at the end of every Turn. 
+A PC at **Death's Door** must succeed at least one of three [Toughness](#toughness-tough) Tests. If they never succeed, they perish, irrevocably. The Ob is determined as half of the creature's [Toughness](#toughness-tough), rounded up. Such a Test must be made once at the end of every Turn. 
 
 A creature can be helped out of the **Death's Door** Condition, if their [HP](#health-points-hp) are brought back up to at least `1`. When granted Temporary HP, a creature is also back up on their feet, but their Death's Door Condition is **frozen**, **not removed**. Once they go down the next time, they immediately and automatically fail one of their Death's Door Tests! 
 
@@ -3549,7 +3550,7 @@ It is *your world* and *your game*, but the other people at the table are *your 
 Before inviting or interviewing your first player, you'll have to define a few parameters. 
 * What theme and setting will the game have? A grimdark campaign of desperate survival? A heroic war against evil gods? A Cthulean horror mystery? An epic space opera in a galaxy full of conflict? Or something else entirely? 
   * Will you be following a pre-defined narrative (e.g. an adventure book) or throw the PCs in a sandbox and let them go wherever they will? 
-* How may sessions will you host? A one-shot, two-shot or other number? Perhaps you don't want to place a limit and simply keep running the game for as long as it remains fun. 
+* How many sessions will you host? A one-shot, two-shot or other number? Perhaps you don't want to place a limit and simply keep running the game for as long as it remains fun. 
 * If the game is online, do you expect everyone to be using webcams or do you make that optional?
 * Are there any taboo subjects that you will dodge during play and expect your players to avoid? Torture, racism, sexism and such? Your players should get a say in this, too.
 * Do you expect people at the table to always act in-character? Do you expect players to speak as their Character would? Or do you see such behavior as entirely optional? Forcing it may make players uncomfortable very quickly, so be careful with this one. 
@@ -4134,7 +4135,7 @@ Additions:
 * `-1` point: **Sticky**: The creature can cling to any surface, without restriction. 
 
 #### Fast (-2 points; +2 CR)
-This creature moves an additional `+2` Fields, per AP spent. Exclusive with [Shambler](#shambler-2-points). 
+This creature moves an additional `+2` Fields, per AP spent. Exclusive with [Shambler](#shambler-3-points--3-cr). 
 
 Additions:
 * `-N` points: Can move an additional `N * 2` Fields per AP spent. 
@@ -4163,7 +4164,7 @@ Additions:
 These Traits help a creature survive longer or at least deter certain forms of Attack against it. 
 
 #### Armored (-3 points; +4 CR)
-The creature is naturally armored. You can spend up to `8` points on a Damage type (excluding Pure) it protects against. Cannot be armored against a Damage type it is also [Vulnerable](#vulnerable-2-points) against. 
+The creature is naturally armored. You can spend up to `8` points on a Damage type (excluding Pure) it protects against. Cannot be armored against a Damage type it is also [Vulnerable](#vulnerable-2-points--2-cr) against. 
 
 Additions:
 * `-N` points: **Heavily Armored**: You can spend an additional `N * 4` points on Damage protections. 
@@ -4226,23 +4227,23 @@ Successful Attacks deal an additional `5` points of poison Damage.
 These Traits grant a creature weaknesses that make it easier to defeat. 
 
 #### Drowner (+1 point; -1 CR)
-If thrown in the water, the creature will drop like a rock. If it can drown, it will, unless rescued from such a horrible demise. Exclusive with [Swimmer](#swimmer--2-points)
+If thrown in the water, the creature will drop like a rock. If it can drown, it will, unless rescued from such a horrible demise. Exclusive with [Swimmer](#swimmer--1-point-1-cr)
 
 #### Light-weight (+2 points; -2 CR)
 The creature is easier to Force-Move and can be pushed an additional `2` Fields per instance of being moved. 
 
 #### Shambler (+3 points; -3 CR)
-The creature lacks finer motor skill and can move at most `2` Fields per AP spent. Exclusive with [Fast](#fast--2-points). 
+The creature lacks finer motor skill and can move at most `2` Fields per AP spent. Exclusive with [Fast](#fast--2-points-2-cr). 
 
 Suitable for: Zombies, heavy robots, primitive armored vehicles (e.g. very early tanks)
 
 #### Sluggish (+4 points; -3 CR)
-The creature is slow to think, move and act. It starts its Turn with only `3` AP, instead of the default. Exclusive with [Hyperactive](#hyperactive--7-points). 
+The creature is slow to think, move and act. It starts its Turn with only `3` AP, instead of the default. Exclusive with [Hyperactive](#hyperactive--1-points-1-cr). 
 
 Suitable for: Creatures you wish to employ en masse, such as zombies, or powerful creatures whose action economy you wish to limit
 
 #### Vulnerable (+2 points; -2 CR)
-The creature is especially susceptible to a specific type of Damage, and will suffer an additional `5` points thereof, whenever it is suffered. Whatever Damage type it is vulnerable to, it cannot be [Armored](#armored--2-points) against. 
+The creature is especially susceptible to a specific type of Damage, and will suffer an additional `5` points thereof, whenever it is suffered. Whatever Damage type it is vulnerable to, it cannot be [Armored](#armored--3-points-4-cr) against. 
 
 This weakness Trait can be picked multiple times. 
 
@@ -4253,7 +4254,7 @@ These are very powerful Traits that should be reserved for special creatures who
 This creature starts with and can use `3` [Grit Points](#grit-points), regains `1` Grit Point at the start of its Turn and gains `1` Grit Point whenever it suffers an [Injury](#injury). 
 
 #### Hyperactive (-1 points; +1 CR)
-This creature regains `5` AP per Turn, instead of the default. Exclusive with [Sluggish](#sluggish-4-points). 
+This creature regains `5` AP per Turn, instead of the default. Exclusive with [Sluggish](#sluggish-4-points--3-cr). 
 
 Additions:
 * `-3` points, `+4` CR: **Disruptive**: Gets to act once after every foe's Turn and regains `1` AP each time.
